@@ -53,6 +53,7 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 - **Make Operations Idempotent.** Designing commands, lifecycle steps, or loops that run amid crashes and retries. Converge to the same end state.
 - **Migrate Callers Then Delete Legacy APIs.** Introducing a new internal API while old callers exist. Migrate and delete in one wave.
 - **Separate Before Serializing Shared State.** Concurrent actors might write the same file, branch, key, or object. Eliminate the sharing first.
+- **Know What Isolation Shares.** Handing a worker a worktree, container, or local stack. List what it still shares with the user (stash, refs, ports, databases, credentials) and make each safe by structure, not instruction.
 
 **Verification**
 
