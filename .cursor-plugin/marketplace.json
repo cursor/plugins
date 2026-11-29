@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "leadpages",
+      "source": "third_party/leadpages",
+      "description": "Create, edit, and publish landing pages, sites, and blog posts in Leadpages, apply brand kits, manage assets and form automations, and read leads, heatmaps, and personalization data."
     }
   ]
 }

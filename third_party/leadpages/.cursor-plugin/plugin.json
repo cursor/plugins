@@ -1,0 +1,38 @@
+{
+  "name": "leadpages",
+  "displayName": "Leadpages",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Create, edit, and publish landing pages, sites, and blog posts in Leadpages, apply brand kits, manage assets and form automations, and read leads, heatmaps, and personalization data.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://leadpages.com/developers/docs/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "leadpages",
+    "landing pages",
+    "websites",
+    "blogs",
+    "brand kit",
+    "lead generation",
+    "forms",
+    "marketing",
+    "personalization",
+    "heatmaps",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "leadpages",
+    "landing-pages",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
