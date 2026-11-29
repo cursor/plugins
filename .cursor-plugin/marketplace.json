@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "wingify",
+      "source": "third_party/wingify",
+      "description": "Read Wingify campaign reports and daily data, analyze heatmaps and session recordings, calculate sample sizes, and create, clone, update, start, pause, or stop A/B and Split URL tests."
     }
   ]
 }
