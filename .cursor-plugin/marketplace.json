@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "smartlead",
+      "source": "third_party/smartlead",
+      "description": "Create and run cold email campaigns, manage leads and mailboxes, work Master Inbox replies, find prospects, and read deliverability and campaign analytics in Smartlead."
     }
   ]
 }
