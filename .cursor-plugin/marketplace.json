@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "levels",
+      "source": "third_party/levels",
+      "description": "Ask about your Levels glucose readings, spikes, Zones, trends, daily stats, insights, and lab results, and log, edit, or delete meals, exercise, sleep, weight, and other entries in your Levels account."
     }
   ]
 }

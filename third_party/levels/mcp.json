@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "levels": {
+      "type": "http",
+      "url": "https://app.levels.com/mcp"
+    }
+  }
+}
