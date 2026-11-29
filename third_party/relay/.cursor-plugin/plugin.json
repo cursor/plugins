@@ -1,0 +1,40 @@
+{
+  "name": "relay",
+  "displayName": "Relay",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Query Relay business banking balances, transactions, and card spend across every account in plain language, search transactions by account, card, date, or amount, break down spend by cardholder, and get secure statement download links. Read-only, with your Relay login.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mcp.docs.relayfi.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "relay",
+    "relayfi",
+    "business banking",
+    "banking",
+    "balances",
+    "transactions",
+    "cards",
+    "card spend",
+    "statements",
+    "invoices",
+    "small business",
+    "finance",
+    "mcp"
+  ],
+  "category": "finance-and-legal",
+  "tags": [
+    "relay",
+    "banking",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

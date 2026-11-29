@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "relay",
+      "source": "third_party/relay",
+      "description": "Query Relay business banking balances, transactions, and card spend across every account in plain language, search transactions by account, card, date, or amount, break down spend by cardholder, and get secure statement download links. Read-only, with your Relay login."
     }
   ]
 }
