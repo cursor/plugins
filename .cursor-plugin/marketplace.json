@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "parcellab",
+      "source": "third_party/parcellab",
+      "description": "Review and configure customer journeys and messages, Order Status Page and Returns Portal themes and translations, notifications, returns, and order status lookups in parcelLab."
     }
   ]
 }
