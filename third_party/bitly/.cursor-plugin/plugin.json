@@ -1,0 +1,37 @@
+{
+  "name": "bitly",
+  "displayName": "Bitly",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Create, update, and track short links and QR Codes, pull click and scan analytics, and manage groups, custom domains, and Bitly Sites.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://dev.bitly.com/bitly-mcp/overview/quickstart/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "bitly",
+    "short-links",
+    "url-shortener",
+    "qr-codes",
+    "link-analytics",
+    "custom-domains",
+    "link-in-bio",
+    "marketing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "bitly",
+    "links",
+    "qr-codes",
+    "analytics",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

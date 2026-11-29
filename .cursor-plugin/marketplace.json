@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "bitly",
+      "source": "third_party/bitly",
+      "description": "Create, update, and track short links and QR Codes, pull click and scan analytics, and manage groups, custom domains, and Bitly Sites."
     }
   ]
 }
