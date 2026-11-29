@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "360dialog": {
+      "type": "http",
+      "url": "https://mcp.360dialog.com/mcp"
+    }
+  }
+}
