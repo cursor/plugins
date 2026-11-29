@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "assemblyai",
+      "source": "third_party/assemblyai",
+      "description": "Transcribe audio and video with speaker labels, then summarize, translate, extract action items, redact PII, and manage transcripts in AssemblyAI."
     }
   ]
 }
