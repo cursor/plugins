@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "mlabs",
+      "source": "third_party/mlabs",
+      "description": "Schedule and edit social media posts, manage Workflow approvals, and analyze performance, reports, and competitors in mLabs."
     }
   ]
 }

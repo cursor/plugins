@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mlabs": {
+      "type": "http",
+      "url": "https://mcp.mlabs.io/mcp",
+      "placement": "server"
+    }
+  }
+}
