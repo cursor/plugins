@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "enterpret",
+      "source": "third_party/enterpret",
+      "description": "Query customer feedback from support tickets, sales calls, app reviews, surveys, and Slack in Enterpret to find complaint trends, feature requests, segment patterns, and verbatim quotes linked to source records."
     }
   ]
 }
