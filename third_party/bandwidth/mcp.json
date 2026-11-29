@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bandwidth": {
+      "type": "http",
+      "url": "https://agents.labs.bandwidth.com/api/v1/mcp/"
+    }
+  }
+}

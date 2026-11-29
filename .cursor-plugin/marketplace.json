@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "bandwidth",
+      "source": "third_party/bandwidth",
+      "description": "Browse Bandwidth Agent Builder voice agents, phone numbers, tools, documents, and call history, build call reports, search the docs, and create, edit, and validate draft agents."
     }
   ]
 }
