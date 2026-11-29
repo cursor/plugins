@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "laravel-cloud": {
+      "type": "http",
+      "url": "https://cloud.laravel.com/mcp"
+    }
+  }
+}
