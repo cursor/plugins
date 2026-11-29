@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nansen": {
+      "type": "http",
+      "url": "https://mcp.nansen.ai/ra/connector-curated/mcp",
+      "placement": "server"
+    }
+  }
+}
