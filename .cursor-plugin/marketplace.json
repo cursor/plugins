@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "lev",
+      "source": "third_party/lev",
+      "description": "Search and manage deals, documents, checklists, contacts, companies, notes, lender matches, placements, pipelines, and term sheets in Lev, and look up CRE market rates."
     }
   ]
 }
