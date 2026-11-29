@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "fade",
+      "source": "third_party/fade",
+      "description": "Build a brand kit from a brand's website and assets, then plan, remake, and generate video ads with Fade by Wix, approving the priced plan and storyboard before rendering."
     }
   ]
 }
