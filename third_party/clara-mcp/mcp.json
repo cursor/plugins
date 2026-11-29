@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clara-mcp": {
+      "type": "http",
+      "url": "https://mx.clara.team/mcp"
+    }
+  }
+}

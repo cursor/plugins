@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "clara-mcp",
+      "source": "third_party/clara-mcp",
+      "description": "List corporate cards and transactions, lock or unlock a card, attach receipts to transactions, and switch companies in Clara."
     }
   ]
 }
