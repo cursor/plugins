@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "wego",
+      "source": "third_party/wego",
+      "description": "Search live flight and hotel prices, flight schedules, cheapest destinations, places, public holidays, and visa-free destinations on Wego, read-only, with links to book on wego.com."
     }
   ]
 }
