@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lightyear": {
+      "type": "http",
+      "url": "https://mcp.lightyear.com"
+    }
+  }
+}
