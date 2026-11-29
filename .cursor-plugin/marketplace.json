@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "scalable-capital",
+      "source": "third_party/scalable-capital",
+      "description": "View your Scalable Capital holdings, cash, and transactions, research securities with quotes, charts, and news, manage watchlists and price alerts, and prepare buy/sell orders and savings plans for your confirmation."
     }
   ]
 }
