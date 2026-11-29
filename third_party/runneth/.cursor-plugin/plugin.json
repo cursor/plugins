@@ -1,0 +1,38 @@
+{
+  "name": "runneth",
+  "displayName": "Runneth",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Hand paid-social marketing work to Runneth, Motion's marketing agent: analyze Meta and TikTok ad results, find top ads and ad fatigue, and get briefs, static ads, and reports back.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://runneth.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "runneth",
+    "motion",
+    "marketing",
+    "paid-social",
+    "meta-ads",
+    "tiktok-ads",
+    "creative-strategy",
+    "ad-performance",
+    "briefs",
+    "reports",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "runneth",
+    "marketing",
+    "advertising",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

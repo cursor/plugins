@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "runneth",
+      "source": "third_party/runneth",
+      "description": "Hand paid-social marketing work to Runneth, Motion's marketing agent: analyze Meta and TikTok ad results, find top ads and ad fatigue, and get briefs, static ads, and reports back."
     }
   ]
 }
