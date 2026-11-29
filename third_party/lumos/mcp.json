@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lumos": {
+      "type": "http",
+      "url": "https://api.lumos.com/mcp/admin"
+    }
+  }
+}
