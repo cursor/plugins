@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "uhomes-uk",
+      "source": "third_party/uhomes-uk",
+      "description": "Search and compare student housing on uhomes.com by university, city, neighborhood, or transit stop, filter by budget, room type, commute, and brand, read property details, and get booking links."
     }
   ]
 }

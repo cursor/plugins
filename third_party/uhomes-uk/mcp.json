@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "uhomes-uk": {
+      "type": "http",
+      "url": "https://ai.uhomes.com/api/uhomesai/mcp/v1/a3f8b2c1/claude",
+      "headers": {
+        "X-Cursor-Plugin": "uhomes-uk"
+      }
+    }
+  }
+}
