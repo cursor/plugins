@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "beacons-ai",
+      "source": "third_party/beacons-ai",
+      "description": "Edit your Beacons link-in-bio pages and media kits, manage store products, read sales and audience analytics, review brand deals, create invoices, and configure Instagram Smart Replies."
     }
   ]
 }

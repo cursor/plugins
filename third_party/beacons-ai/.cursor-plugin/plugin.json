@@ -1,0 +1,38 @@
+{
+  "name": "beacons-ai",
+  "displayName": "Beacons AI",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Edit your Beacons link-in-bio pages and media kits, manage store products, read sales and audience analytics, review brand deals, create invoices, and configure Instagram Smart Replies.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://beacons.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "beacons",
+    "beacons-ai",
+    "link-in-bio",
+    "media-kit",
+    "creator",
+    "creator-economy",
+    "brand-deals",
+    "invoices",
+    "analytics",
+    "smart-replies",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "beacons",
+    "creator",
+    "link-in-bio",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
