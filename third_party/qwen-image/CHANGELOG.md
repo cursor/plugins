@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Use Qwen product artwork in the plugin card.
+
 ## 1.0.1
 
 - Reuse the existing hosted Qwen Image MCP instead of bundling a local Node server. The hosted server exposes generation, editing, model listing, and same-task retrieval tools.
