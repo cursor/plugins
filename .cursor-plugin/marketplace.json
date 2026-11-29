@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "tldv",
+      "source": "third_party/tldv",
+      "description": "Search meetings and pull transcripts, AI notes, action items, and meeting details from tl;dv across Google Meet, Zoom, Teams, and in-person calls."
     }
   ]
 }
