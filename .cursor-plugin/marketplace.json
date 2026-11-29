@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "laravel-cloud",
+      "source": "third_party/laravel-cloud",
+      "description": "Deploy and manage applications, environments, compute, databases, caches, domains, queues, and commands, and read logs and metrics on Laravel Cloud."
     }
   ]
 }
