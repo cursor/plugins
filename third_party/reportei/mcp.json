@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reportei": {
+      "type": "http",
+      "url": "https://app.reportei.com/mcp"
+    }
+  }
+}
