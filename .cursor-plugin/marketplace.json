@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "viirtue",
+      "source": "third_party/viirtue",
+      "description": "Look up call history, users, devices, and phone numbers, call-center queue statistics, AI voice agent call logs, and fax delivery in your Viirtue-powered cloud phone system."
     }
   ]
 }

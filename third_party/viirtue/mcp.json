@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "viirtue": {
+      "type": "http",
+      "url": "https://mcp.viirtue.com/mcp",
+      "placement": "server"
+    }
+  }
+}
