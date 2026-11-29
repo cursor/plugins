@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "phillip-securities": {
+      "type": "http",
+      "url": "https://ai.poems.com.sg/mcp",
+      "placement": "server"
+    }
+  }
+}
