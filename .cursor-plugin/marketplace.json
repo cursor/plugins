@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "cointracker",
+      "source": "third_party/cointracker",
+      "description": "Track your crypto portfolio across connected exchanges and wallets, review tax summaries, realized gains and losses, and disposals, find tax-loss harvesting opportunities, and add wallets to your CoinTracker account."
     }
   ]
 }

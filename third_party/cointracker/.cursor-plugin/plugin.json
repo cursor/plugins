@@ -1,0 +1,37 @@
+{
+  "name": "cointracker",
+  "displayName": "CoinTracker",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Track your crypto portfolio across connected exchanges and wallets, review tax summaries, realized gains and losses, and disposals, find tax-loss harvesting opportunities, and add wallets to your CoinTracker account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://support.cointracker.com/hc/en-us/articles/51001183609361-Connect-CoinTracker-to-your-AI-client",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "cointracker",
+    "crypto",
+    "cryptocurrency",
+    "portfolio",
+    "taxes",
+    "capital-gains",
+    "tax-loss-harvesting",
+    "wallets",
+    "exchanges",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "cointracker",
+    "crypto",
+    "taxes",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
