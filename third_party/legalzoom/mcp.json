@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "legalzoom": {
+      "type": "http",
+      "url": "https://www.legalzoom.com/mcp/grok"
+    }
+  }
+}
