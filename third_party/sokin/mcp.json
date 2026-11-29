@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sokin": {
+      "type": "http",
+      "url": "https://mcp.sokin.com/mcp"
+    }
+  }
+}

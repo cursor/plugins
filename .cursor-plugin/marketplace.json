@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "sokin",
+      "source": "third_party/sokin",
+      "description": "Check multi-currency balances and ledgers, get FX quotes, look up and manage beneficiaries, and prepare payment instructions for your approval in Sokin."
     }
   ]
 }
