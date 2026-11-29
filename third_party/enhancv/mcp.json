@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "enhancv": {
+      "type": "http",
+      "url": "https://api.enhancv.com/mcp"
+    }
+  }
+}
