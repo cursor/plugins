@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hyper3d-by-deemos": {
+      "type": "http",
+      "url": "https://api.hyper3d.com/api/mcp"
+    }
+  }
+}
