@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "treasuryspring": {
+      "type": "http",
+      "url": "https://api.treasuryspring.com/api/v1/mcp",
+      "placement": "server"
+    }
+  }
+}
