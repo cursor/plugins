@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "snaplii",
+      "source": "third_party/snaplii",
+      "description": "Buy discounted gift cards, check your Snaplii Cash balance, pay bills, and send transfers from a pre-funded Snaplii account with limits you set."
     }
   ]
 }
