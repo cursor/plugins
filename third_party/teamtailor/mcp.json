@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "teamtailor": {
+      "type": "http",
+      "url": "https://mcp.teamtailor.com/mcp",
+      "placement": "server"
+    }
+  }
+}
