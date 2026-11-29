@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "rewst": {
+      "type": "http",
+      "url": "https://app.rewst.ai/mcp",
+      "placement": "server"
+    }
+  }
+}
