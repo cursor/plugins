@@ -842,6 +842,11 @@
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "funnel",
+      "source": "third_party/funnel",
+      "description": "Query cross-channel marketing data, field definitions, and workspace context from Funnel, and manage custom fields, exports, data sources, dashboards, and budgets with approval."
     }
   ]
 }
