@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shopback": {
+      "type": "http",
+      "url": "https://connect.shopback.com/shopping-agent/mcp"
+    }
+  }
+}

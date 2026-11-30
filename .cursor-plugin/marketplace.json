@@ -844,6 +844,11 @@
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
     },
     {
+      "name": "shopback",
+      "source": "third_party/shopback",
+      "description": "Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, and create tracked shopping trips."
+    },
+    {
       "name": "ace-music",
       "source": "third_party/ace-music",
       "description": "Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task."
