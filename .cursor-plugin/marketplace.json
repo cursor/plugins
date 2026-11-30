@@ -834,14 +834,14 @@
       "description": "Compare courier rates, create shipments, buy labels, book pickups, track parcels, and read shipping analytics across 550+ couriers."
     },
     {
-      "name": "jobber",
-      "source": "third_party/jobber",
-      "description": "Look up clients, quotes, jobs, visits, and invoices, and create clients, requests, and quotes."
-    },
-    {
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "shopback",
+      "source": "third_party/shopback",
+      "description": "Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, and create tracked shopping trips."
     },
     {
       "name": "notfair",
