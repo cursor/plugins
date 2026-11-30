@@ -59,3 +59,6 @@ The hosted server's tool descriptions, schemas and returned integration instruct
 
 [Form Backend](https://www.jotform.com/agents/form-backend/) · [Form Backend MCP](https://mcp.jotform.com/form-backend) · [Support](https://www.jotform.com/contact/) · [Privacy](https://www.jotform.com/privacy/) · [Terms](https://www.jotform.com/terms/)
 
+## License
+
+MIT
