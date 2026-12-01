@@ -31,6 +31,12 @@ claude code prefixes plugin commands and agents, so `/poteto-mode` is `/pstack:p
 
 claude code installs a generated copy of pstack, including this readme and the guide, from [`harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack) at the repository root. after you change pstack, run `node scripts/generate-pstack-harness-trees.mjs` from the repository root and commit the result. ci fails while the generated copy is out of date.
 
+### checking skill discovery in Codex
+
+Codex installation and agent support are tracked in [#734](https://github.com/cursor/plugins/issues/734). If you're testing pstack in the desktop app, start a new local chat, type `$` in the composer, and search for `poteto-mode`. Select the skill if it appears. You can also search the [slash command menu](https://learn.chatgpt.com/docs/reference/slash-commands). Entries starting with `prompts:` are custom prompts.
+
+If the skill is missing, include your OS, desktop app version, install method, and the entry you saw in the picker when reporting it. For a manual install on Windows, include the folder containing `SKILL.md`. The agent can read a file by path even when the picker has no entry for it.
+
 ## get started
 
 two steps:
