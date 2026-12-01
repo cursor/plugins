@@ -852,6 +852,11 @@
       "name": "reddit",
       "source": "third_party/reddit",
       "description": "Search and read Reddit posts, comments, communities, and profiles."
+    },
+    {
+      "name": "lemlist",
+      "source": "third_party/lemlist",
+      "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
     }
   ]
 }
