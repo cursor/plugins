@@ -847,6 +847,11 @@
       "name": "ploid",
       "source": "third_party/ploid",
       "description": "Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index."
+    },
+    {
+      "name": "reddit",
+      "source": "third_party/reddit",
+      "description": "Search and read Reddit posts, comments, communities, and profiles."
     }
   ]
 }
