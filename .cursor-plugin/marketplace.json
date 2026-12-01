@@ -852,6 +852,11 @@
       "name": "reddit",
       "source": "third_party/reddit",
       "description": "Search and read Reddit posts, comments, communities, and profiles."
+    },
+    {
+      "name": "rho",
+      "source": "third_party/rho",
+      "description": "Check business balances, transactions, bills, cards, and expenses, and prepare transfers that you approve in Rho."
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "name": "rho",
+  "displayName": "Rho",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Check business balances, transactions, bills, cards, and expenses, and prepare transfers that you approve in Rho.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.rho.co/docs/v1/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "rho",
+    "banking",
+    "business-banking",
+    "finance",
+    "transactions",
+    "corporate-cards",
+    "expenses",
+    "bill-pay",
+    "accounts-payable",
+    "transfers",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "rho",
+    "banking",
+    "finance",
+    "mcp"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "RHO_API_TOKEN": {
+        "type": "string",
+        "title": "Rho API Access Token",
+        "description": "Token (rhobat_...) created by an Account Owner or Admin in Rho banking settings. Grant only the scopes you need; a token with any write scope requires an IP allowlist."
+      }
+    },
+    "required": [
+      "RHO_API_TOKEN"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}
