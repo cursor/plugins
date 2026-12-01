@@ -38,11 +38,25 @@ export type ReviewDecision =
   | "CHANGES_REQUESTED"
   | "REVIEW_REQUIRED"
   | null;
+export interface ReviewerReview {
+  readonly login: string;
+  readonly state: "APPROVED" | "CHANGES_REQUESTED" | "DISMISSED";
+  readonly submittedAt: string;
+}
+export type PendingReviewRequest =
+  | { readonly kind: "user" | "bot"; readonly login: string }
+  | { readonly kind: "team"; readonly slug: string };
+export interface ReviewDetails {
+  readonly latestByReviewer: readonly ReviewerReview[];
+  readonly pendingRequests: readonly PendingReviewRequest[];
+  readonly historyMayBeTruncated: boolean;
+}
 export interface PullRequestFacts {
   readonly context: PrContext;
   readonly mergeable: "MERGEABLE" | "CONFLICTING" | "UNKNOWN";
   readonly mergeStateStatus: MergeStateStatus;
   readonly reviewDecision: ReviewDecision;
+  readonly reviewDetails: ReviewDetails;
   readonly headRefOid: string | null;
   readonly headRefName: string;
   readonly baseRefName: string;
