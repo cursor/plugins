@@ -158,6 +158,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `shopback` | [ShopBack](third_party/shopback/) | Cursor | Integrations | Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, and create tracked shopping trips. |
 | `ploid` | [Ploid](third_party/ploid/) | Cursor | Integrations | Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index. |
 | `reddit` | [Reddit](third_party/reddit/) | Cursor | Integrations | Search and read Reddit posts, comments, communities, and profiles. |
+| `rho` | [Rho](third_party/rho/) | Cursor | Integrations | Check business balances, transactions, bills, cards, and expenses, and prepare transfers that you approve in Rho. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
