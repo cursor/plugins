@@ -844,6 +844,11 @@
       "description": "Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, and create tracked shopping trips."
     },
     {
+      "name": "ploid",
+      "source": "third_party/ploid",
+      "description": "Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index."
+    },
+    {
       "name": "notfair",
       "source": "third_party/notfair",
       "description": "Operate Google, Meta, X, LinkedIn, Reddit, and TikTok Ads plus GA4, Search Console, GoHighLevel, and WordPress through one OAuth MCP."
