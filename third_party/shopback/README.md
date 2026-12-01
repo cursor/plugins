@@ -21,7 +21,11 @@ In Grok Bot, open **Settings → Plugins**, install **ShopBack**, and complete t
   "mcpServers": {
     "shopback": {
       "type": "http",
-      "url": "https://connect.shopback.com/shopping-agent/mcp"
+      "url": "https://connect.shopback.com/shopping-agent/mcp",
+      "placement": "server",
+      "auth": {
+        "CLIENT_ID": "5e6eca57-4794-427c-a7ca-620e7b88d770"
+      }
     }
   }
 }
@@ -29,7 +33,7 @@ In Grok Bot, open **Settings → Plugins**, install **ShopBack**, and complete t
 
 Auth is OAuth 2.0 authorization code with PKCE (S256) against ShopBack's authorization server at `connect.shopback.com`. The server answers unauthenticated requests with `401` and a `WWW-Authenticate` challenge pointing at `connect.shopback.com/.well-known/oauth-protected-resource/shopping-agent/mcp`; authorization-server metadata is at `connect.shopback.com/.well-known/oauth-authorization-server`. Cursor prompts for ShopBack sign-in when the plugin connects, so there is no API key to configure. Each user signs in with their own ShopBack account, and the connection sees the offers, market, and eligibility of that member.
 
-ShopBack's authorization server does not offer Dynamic Client Registration; ShopBack registers integrating clients itself. The scopes are `openid`, `offline_access`, `offers:read`, `trips:create`, `promos:claim`, and `images:write`.
+ShopBack's authorization server does not offer Dynamic Client Registration; ShopBack registers integrating clients itself, and this plugin uses the public OAuth client ID ShopBack pre-registered for it (`auth.CLIENT_ID` above). The OAuth flow runs server-side (`"placement": "server"`). The scopes are `openid`, `offline_access`, `offers:read`, `trips:create`, `promos:claim`, and `images:write`.
 
 ## Before you connect
 
