@@ -361,7 +361,7 @@
     {
       "name": "xero",
       "source": "third_party/xero",
-      "description": "Read and write invoices, contacts, reports, and payroll."
+      "description": "Read invoices, contacts, payments, and reports, and create draft invoices."
     },
     {
       "name": "outlook",

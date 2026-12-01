@@ -1,16 +1,8 @@
 {
   "mcpServers": {
     "xero": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@xeroapi/xero-mcp-server@latest"
-      ],
-      "env": {
-        "XERO_CLIENT_ID": "${XERO_CLIENT_ID}",
-        "XERO_CLIENT_SECRET": "${XERO_CLIENT_SECRET}"
-      }
+      "type": "http",
+      "url": "https://api.cursor.com/rest-mcp/xero/mcp"
     }
   }
 }
