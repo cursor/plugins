@@ -26,18 +26,5 @@
     "mcp",
     "finance"
   ],
-  "variables": {
-    "type": "object",
-    "properties": {
-      "CLIENT_ID": {
-        "type": "string",
-        "title": "Xero client ID",
-        "description": "Client ID of a Xero app that uses Auth code with PKCE, from My Apps at developer.xero.com. Xero has no client registration endpoint, so sign-in needs this app."
-      }
-    },
-    "required": [
-      "CLIENT_ID"
-    ]
-  },
   "mcpServers": "./mcp.json"
 }

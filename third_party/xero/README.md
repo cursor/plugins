@@ -8,7 +8,7 @@ Read a Xero organisation's invoices, contacts, payments, bank transactions, orga
 
 1. Open **Cursor Settings → Plugins**.
 2. Search for **Xero**.
-3. Click **Install**, then set the Xero client ID (below) and complete the Xero sign-in prompt.
+3. Click **Install**, then complete the Xero sign-in prompt and choose the organisations to share on Xero's consent screen.
 
 Or run `/add-plugin xero` in chat.
 
@@ -19,31 +19,13 @@ Or run `/add-plugin xero` in chat.
   "mcpServers": {
     "xero": {
       "type": "http",
-      "url": "https://mcp.xero.com/mcp",
-      "auth": {
-        "CLIENT_ID": "${CLIENT_ID}"
-      }
+      "url": "https://mcp.xero.com/mcp"
     }
   }
 }
 ```
 
-Auth is OAuth 2.0 with PKCE against `identity.xero.com`. Xero has no client registration endpoint, so the plugin needs the client ID of a Xero app. A PKCE app has no client secret.
-
-## Setup
-
-1. Sign in at [developer.xero.com](https://developer.xero.com), open **My Apps**, and create an app with **Auth code with PKCE** as the grant type.
-2. Register the redirect URIs Cursor uses. Xero matches them exactly and accepts only https, or http on localhost.
-
-   | Surface | Redirect URI |
-   | --- | --- |
-   | Desktop | `http://localhost:8787/callback` |
-   | Web and Cloud Agents | `https://www.cursor.com/agents/mcp/oauth/callback` |
-
-3. Copy the app's **Client ID** and set it as **Xero client ID** in **Dashboard → Plugins → Configure**.
-4. Complete the Xero sign-in when Cursor prompts, and choose the organisations to share on Xero's consent screen.
-
-On a team marketplace an admin can set the client ID once for everyone. Each member still signs in to Xero, so tool calls run with that member's Xero access.
+Auth is OAuth 2.0 with PKCE against `identity.xero.com`, through Cursor's Xero app. You do not need a Xero developer app or a client ID. Each person signs in to Xero, so tool calls run with that person's Xero access.
 
 ## Scopes
 
