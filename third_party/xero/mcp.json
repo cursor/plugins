@@ -2,7 +2,10 @@
   "mcpServers": {
     "xero": {
       "type": "http",
-      "url": "https://api.cursor.com/rest-mcp/xero/mcp"
+      "url": "https://mcp.xero.com/mcp",
+      "auth": {
+        "CLIENT_ID": "${CLIENT_ID}"
+      }
     }
   }
 }

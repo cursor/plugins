@@ -2,17 +2,12 @@
   "name": "xero",
   "displayName": "Xero",
   "version": "2.0.0",
-  "minClientVersions": {
-    "cursor": "never",
-    "grokbot": "0.30.0",
-    "sand": "0.30.0"
-  },
-  "description": "Read invoices, contacts, payments, and reports, and create draft invoices.",
+  "description": "Read invoices, contacts, payments, bank transactions, and financial reports.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://github.com/cursor/plugins/tree/main/third_party/xero",
+  "homepage": "https://developer.xero.com/ai",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "logo": "assets/logo.png",
@@ -31,5 +26,18 @@
     "mcp",
     "finance"
   ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "CLIENT_ID": {
+        "type": "string",
+        "title": "Xero client ID",
+        "description": "Client ID of a Xero app that uses Auth code with PKCE, from My Apps at developer.xero.com. Xero has no client registration endpoint, so sign-in needs this app."
+      }
+    },
+    "required": [
+      "CLIENT_ID"
+    ]
+  },
   "mcpServers": "./mcp.json"
 }
