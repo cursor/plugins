@@ -1,4 +1,4 @@
-# Bring Your Own Salesforce
+# Salesforce (Custom)
 
 Cursor plugin that connects agents to [Salesforce](https://www.salesforce.com) through [Salesforce Hosted MCP](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/), Salesforce's first-party [Model Context Protocol](https://modelcontextprotocol.io/) service.
 
@@ -7,7 +7,7 @@ Run SOQL and SOSL, inspect object schemas, traverse relationships, and create, u
 ## Install
 
 1. Open **Cursor Settings → Plugins**.
-2. Search for **Bring Your Own Salesforce**.
+2. Search for **Salesforce (Custom)**.
 3. Click **Install**, then set the server URL and consumer key (below) and complete the Salesforce sign-in prompt.
 
 Or run `/add-plugin salesforce` in chat.
