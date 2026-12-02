@@ -1,0 +1,24 @@
+{
+  "name": "veyrul-media",
+  "version": "1.0.0",
+  "description": "Find source-backed media workflows and open full guides for editing, sound, animation and production.",
+  "author": {
+    "name": "Veyrul"
+  },
+  "homepage": "https://veyrul.com",
+  "repository": "https://github.com/the-media-vampire/veyrul-integrations",
+  "license": "MIT-0",
+  "keywords": [
+    "media",
+    "video-editing",
+    "audio",
+    "animation",
+    "production",
+    "mcp"
+  ],
+  "logo": "assets/veyrul.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "displayName": "Veyrul Media Guides",
+  "category": "integrations"
+}

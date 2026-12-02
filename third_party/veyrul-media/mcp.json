@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "veyrul-guides": {
+      "type": "http",
+      "url": "https://veyrul.com/v2/connect/mcp"
+    }
+  }
+}
