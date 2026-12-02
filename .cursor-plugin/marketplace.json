@@ -361,7 +361,7 @@
     {
       "name": "xero",
       "source": "third_party/xero",
-      "description": "Read and write invoices, contacts, reports, and payroll."
+      "description": "Read invoices, contacts, payments, bank transactions, and financial reports."
     },
     {
       "name": "outlook",
@@ -847,6 +847,16 @@
       "name": "ploid",
       "source": "third_party/ploid",
       "description": "Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index."
+    },
+    {
+      "name": "reddit",
+      "source": "third_party/reddit",
+      "description": "Search and read Reddit posts, comments, communities, and profiles."
+    },
+    {
+      "name": "lemlist",
+      "source": "third_party/lemlist",
+      "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
     },
     {
       "name": "ace-music",
