@@ -857,6 +857,11 @@
       "name": "lemlist",
       "source": "third_party/lemlist",
       "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
+    },
+    {
+      "name": "veyrul-media",
+      "source": "third_party/veyrul-media",
+      "description": "Find source-backed media workflows and open full guides for editing, sound, animation and production."
     }
   ]
 }
