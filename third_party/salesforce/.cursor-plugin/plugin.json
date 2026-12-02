@@ -1,7 +1,7 @@
 {
   "name": "salesforce",
-  "displayName": "Salesforce",
-  "version": "1.0.0",
+  "displayName": "Bring Your Own Salesforce",
+  "version": "1.0.1",
   "description": "Query, create, and update records in your org.",
   "author": {
     "name": "Cursor",
