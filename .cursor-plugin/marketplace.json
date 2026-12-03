@@ -149,11 +149,6 @@
       "description": "Query, create, and update records in your org."
     },
     {
-      "name": "salesforce-headless-360",
-      "source": "third_party/salesforce-headless-360",
-      "description": "Manage records, users, and org setup across Salesforce."
-    },
-    {
       "name": "playwright",
       "source": "third_party/playwright",
       "description": "Navigate, click, screenshot, and test in a real browser."
@@ -361,7 +356,7 @@
     {
       "name": "xero",
       "source": "third_party/xero",
-      "description": "Read and write invoices, contacts, reports, and payroll."
+      "description": "Read invoices, contacts, payments, bank transactions, and financial reports."
     },
     {
       "name": "outlook",
@@ -834,14 +829,34 @@
       "description": "Compare courier rates, create shipments, buy labels, book pickups, track parcels, and read shipping analytics across 550+ couriers."
     },
     {
-      "name": "jobber",
-      "source": "third_party/jobber",
-      "description": "Look up clients, quotes, jobs, visits, and invoices, and create clients, requests, and quotes."
-    },
-    {
       "name": "folk",
       "source": "third_party/folk",
       "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "shopback",
+      "source": "third_party/shopback",
+      "description": "Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, and create tracked shopping trips."
+    },
+    {
+      "name": "ploid",
+      "source": "third_party/ploid",
+      "description": "Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index."
+    },
+    {
+      "name": "reddit",
+      "source": "third_party/reddit",
+      "description": "Search and read Reddit posts, comments, communities, and profiles."
+    },
+    {
+      "name": "lemlist",
+      "source": "third_party/lemlist",
+      "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
+    },
+    {
+      "name": "apero",
+      "source": "third_party/apero",
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
     },
     {
       "name": "publer",
