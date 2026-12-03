@@ -149,11 +149,6 @@
       "description": "Query, create, and update records in your org."
     },
     {
-      "name": "salesforce-headless-360",
-      "source": "third_party/salesforce-headless-360",
-      "description": "Manage records, users, and org setup across Salesforce."
-    },
-    {
       "name": "playwright",
       "source": "third_party/playwright",
       "description": "Navigate, click, screenshot, and test in a real browser."
@@ -857,6 +852,11 @@
       "name": "lemlist",
       "source": "third_party/lemlist",
       "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
+    },
+    {
+      "name": "apero",
+      "source": "third_party/apero",
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
     },
     {
       "name": "notfair",
