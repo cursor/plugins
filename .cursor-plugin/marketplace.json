@@ -867,6 +867,11 @@
       "name": "publer",
       "source": "third_party/publer",
       "description": "Create, schedule, and publish social media posts, manage drafts, ideas, labels, and media, and review analytics and competitor performance in Publer."
+    },
+    {
+      "name": "zapier",
+      "source": "third_party/zapier",
+      "description": "Run actions in your connected apps, and deploy Zaps that keep running on a schedule, a webhook, or an app event."
     }
   ]
 }
