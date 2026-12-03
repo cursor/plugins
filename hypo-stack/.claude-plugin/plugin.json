@@ -1,0 +1,10 @@
+{
+  "name": "hypo-stack",
+  "version": "0.1.0",
+  "description": "Hypothesis- and strategy-driven data analysis on top of pstack: decide first, grow a Yes/No hypothesis tree, verify the data before trusting a number, and report from the tree.",
+  "author": {
+    "name": "Tokihisa"
+  },
+  "license": "MIT",
+  "keywords": ["hypo-stack", "hypo-mode", "data-analysis", "eda", "hypothesis", "pstack"]
+}

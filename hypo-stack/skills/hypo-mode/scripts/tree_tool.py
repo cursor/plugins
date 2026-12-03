@@ -1,0 +1,327 @@
+#!/usr/bin/env python3
+"""Hypothesis tree for exploratory data analysis. Each node is a Yes/No question. Answer nodes with evidence, cut the
+ones whose answer would not change what you do, and let the tree tell you what to check next.
+
+Tree file (JSON):
+
+{
+  "decision": "Roll the new onboarding out to everyone, or hold it",
+  "nodes": [
+    {"id": "logging", "kind": "validity", "question": "Is signup_completed logged on every platform?",
+     "data": "events, count by platform and day", "no": "Fix logging first. No decision yet."},
+    {"id": "lift", "kind": "hypothesis", "parent": "logging", "when": "yes",
+     "question": "Is 7-day retention at least 2 points higher in the new flow?",
+     "data": "cohort table, 7-day retention by flow", "yes": "Roll out", "no": "Hold"}
+  ]
+}
+
+kind is "validity" (can the measurement be trusted) or "hypothesis". "yes" and "no" hold the action taken on that
+answer. A branch may leave its action out when a child node hangs on it, meaning the child's "when" names that branch.
+The tool adds "status" (open, yes, no, or cut) with "evidence" or "reason", and appends every change to "history":
+answers, cuts, and the nodes you added, reworded, or removed in the JSON since its last write. Everything else is derived: a node under
+the branch its parent did not take is not reached, and the open nodes whose parents are answered are next.
+
+  tree_tool.py prune TREE                       cut open nodes whose two answers lead to the same action
+  tree_tool.py cut TREE ID REASON               cut a node by judgment, with the reason
+  tree_tool.py answer TREE ID yes|no EVIDENCE   record an answer and the evidence for it
+  tree_tool.py show TREE                        check the tree and print it, with what to check next
+  tree_tool.py report TREE                      print the facts of the results report: conclusion, evidence, cuts
+"""
+
+import json
+import os
+import sys
+from datetime import datetime
+
+KINDS = ("validity", "hypothesis")
+BRANCHES = ("yes", "no")
+NOOP = "both answers lead to the same action"
+
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def now():
+    return datetime.now().astimezone().isoformat(timespec="seconds")
+
+
+def reconcile(tree):
+    """Append added, reworded, and removed entries for node edits made in the JSON since the last write."""
+    history = tree.setdefault("history", [])
+    last = {}
+    for e in history:
+        if e["op"] in ("added", "reworded"):
+            last[e["id"]] = e["question"]
+        elif e["op"] == "removed":
+            last.pop(e["id"], None)
+    at = now()
+    for n in tree.get("nodes", []):
+        if n.get("id") not in last:
+            history.append({"at": at, "id": n.get("id"), "op": "added", "question": n.get("question", "")})
+        elif last[n["id"]] != n.get("question", ""):
+            history.append({"at": at, "id": n["id"], "op": "reworded", "from": last[n["id"]], "question": n.get("question", "")})
+    ids = {n.get("id") for n in tree.get("nodes", [])}
+    history += [{"at": at, "id": nid, "op": "removed", "question": q} for nid, q in last.items() if nid not in ids]
+
+
+def save(path, tree, events=()):
+    reconcile(tree)
+    tree["history"] += [{"at": now(), **e} for e in events]
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(tree, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def status(n):
+    return n.get("status", "open")
+
+
+def has_action(n, branch):
+    return bool(str(n.get(branch, "")).strip())
+
+
+def children(nodes, n, branch=None):
+    return [c for c in nodes if c.get("parent") == n["id"] and branch in (None, c.get("when"))]
+
+
+def is_noop(nodes, n):
+    if children(nodes, n) or not all(has_action(n, b) for b in BRANCHES):
+        return False
+    norm = lambda s: " ".join(str(s).split()).casefold()
+    return norm(n["yes"]) == norm(n["no"])
+
+
+def reached(by_id, n):
+    """False when n is cut, or sits below a cut or below the branch an answered ancestor did not take."""
+    if status(n) == "cut":
+        return False
+    seen = set()
+    while n.get("parent") in by_id and n["id"] not in seen:
+        seen.add(n["id"])
+        parent = by_id[n["parent"]]
+        if status(parent) == "cut" or (status(parent) in BRANCHES and status(parent) != n.get("when")):
+            return False
+        n = parent
+    return True
+
+
+def frontier(nodes):
+    by_id = {n["id"]: n for n in nodes}
+    ready = [
+        n for n in nodes
+        if status(n) == "open" and reached(by_id, n)
+        and (n.get("parent") is None or status(by_id[n["parent"]]) == n.get("when"))
+    ]
+    return sorted(ready, key=lambda n: n["kind"] != "validity")
+
+
+def settled(nodes):
+    by_id = {n["id"]: n for n in nodes}
+    return [
+        (n, n[status(n)]) for n in nodes
+        if status(n) in BRANCHES and reached(by_id, n) and not children(nodes, n, status(n)) and has_action(n, status(n))
+    ]
+
+
+def problems(tree):
+    found = []
+    if not str(tree.get("decision", "")).strip():
+        found.append('"decision" is empty. Ask what the analysis decides before building the tree.')
+    nodes = tree.get("nodes", [])
+    by_id = {}
+    for n in nodes:
+        if not n.get("id") or n["id"] in by_id:
+            found.append(f"node {n.get('id')!r}: id is missing or repeated")
+        else:
+            by_id[n["id"]] = n
+    for n in by_id.values():
+        nid = n["id"]
+        for field in ("question", "data"):
+            if not str(n.get(field, "")).strip():
+                found.append(f"{nid}: {field} is empty")
+        if n.get("kind") not in KINDS:
+            found.append(f"{nid}: kind must be one of {', '.join(KINDS)}")
+        if status(n) not in ("open", "cut", *BRANCHES):
+            found.append(f"{nid}: status must be open, yes, no, or cut")
+        parent = n.get("parent")
+        if parent is not None:
+            if parent not in by_id:
+                found.append(f"{nid}: parent {parent!r} does not exist")
+            if n.get("when") not in BRANCHES:
+                found.append(f'{nid}: "when" must be "yes" or "no" under parent {parent!r}')
+        elif "when" in n:
+            found.append(f'{nid}: has "when" but no parent')
+        for b in BRANCHES:
+            if not has_action(n, b) and not children(nodes, n, b):
+                found.append(f"{nid}: the {b} branch has neither an action nor a child")
+        if status(n) == "open" and is_noop(nodes, n):
+            found.append(f"{nid}: {NOOP}. Run prune.")
+        seen, cur = set(), n
+        while cur.get("parent") in by_id:
+            if cur["id"] in seen:
+                found.append(f"{nid}: parent chain loops")
+                break
+            seen.add(cur["id"])
+            cur = by_id[cur["parent"]]
+    return found
+
+
+def fail(messages):
+    for m in messages:
+        print(m, file=sys.stderr)
+    sys.exit(1)
+
+
+def node(tree, nid):
+    match = [n for n in tree.get("nodes", []) if n.get("id") == nid]
+    if not match:
+        fail([f"no node {nid!r}"])
+    return match[0]
+
+
+def prune(path):
+    tree = load(path)
+    nodes = tree.get("nodes", [])
+    cut = [n for n in nodes if status(n) == "open" and is_noop(nodes, n)]
+    for n in cut:
+        n["status"], n["reason"] = "cut", NOOP
+        print(f"cut {n['id']}: {n['question']} (both answers: {n['yes']})")
+    save(path, tree, [{"id": n["id"], "op": "cut", "reason": NOOP} for n in cut])
+    print(f"{len(cut)} cut, {sum(status(n) == 'open' for n in nodes)} open")
+
+
+def cut(path, nid, reason):
+    tree = load(path)
+    n = node(tree, nid)
+    n["status"], n["reason"] = "cut", reason
+    n.pop("evidence", None)
+    save(path, tree, [{"id": nid, "op": "cut", "reason": reason}])
+    print(f"cut {nid}: {reason}")
+
+
+def answer(path, nid, value, evidence):
+    if value not in BRANCHES or not evidence.strip():
+        fail(["answer takes yes or no, then the evidence"])
+    tree = load(path)
+    found = problems(tree)
+    if found:
+        fail(found)
+    nodes, n = tree["nodes"], node(tree, nid)
+    if status(n) == "cut":
+        fail([f"{nid} is cut ({n.get('reason')}). Set its status back to open to answer it."])
+    if status(n) == "open":
+        ready = frontier(nodes)
+        if n not in ready:
+            fail([f"{nid} is not next. Answer its parent first, or it sits under a cut or an untaken branch."])
+        validity = [r["id"] for r in ready if r["kind"] == "validity"]
+        if n["kind"] == "hypothesis" and validity:
+            fail([f"answer the open validity nodes first: {', '.join(validity)}"])
+    was = status(n)
+    n["status"], n["evidence"] = value, evidence
+    save(path, tree, [{"id": nid, "op": "answered", "from": was, "to": value, "evidence": evidence}])
+    print(f"{nid} = {value}" + (f" (was {was})" if was in BRANCHES and was != value else ""))
+
+
+def show(path):
+    tree = load(path)
+    found = problems(tree)
+    if found:
+        fail(found)
+    nodes = tree["nodes"]
+    by_id = {n["id"]: n for n in nodes}
+    out = ["# Hypothesis tree", "", f"**Decision:** {tree['decision']}", ""]
+
+    def walk(n, depth):
+        mark = {"open": "[ ]", "yes": "[Y]", "no": "[N]", "cut": "[x]"}[status(n)]
+        if status(n) == "open" and not reached(by_id, n):
+            mark = "[-]"
+        pad = "  " * depth
+        when = f"{n['when']} → " if n.get("parent") else ""
+        out.append(f"{pad}- {when}{mark} `{n['id']}` ({n['kind']}) {n['question']}")
+        if status(n) in BRANCHES:
+            out.append(f"{pad}  - evidence: {n['evidence']}")
+        if status(n) == "cut":
+            out.append(f"{pad}  - cut: {n.get('reason', '')}")
+        for b in BRANCHES:
+            if has_action(n, b):
+                out.append(f"{pad}  - if {b}: {n[b]}")
+            for c in children(nodes, n, b):
+                walk(c, depth + 1)
+
+    for root in (n for n in nodes if n.get("parent") is None):
+        walk(root, 0)
+    ready, done = frontier(nodes), settled(nodes)
+    out += ["", "`[ ]` open, `[Y]` `[N]` answered, `[x]` cut, `[-]` not reached", "", "## Next", ""]
+    out += [f"- `{n['id']}` ({n['kind']}) {n['question']} (data: {n['data']})" for n in ready] or ["- nothing open"]
+    if done:
+        out += ["", "## Settled", ""]
+        out += [f"- `{n['id']}` = {status(n)}: {action}" for n, action in done]
+    out.append("")
+    if not any(status(n) in BRANCHES for n in nodes):
+        out.append("Nothing is answered yet. Stop here, show this tree to the user, and wait for approval before you run any query.")
+    elif not ready:
+        out.append("Nothing is open on a reached branch. Report the settled actions.")
+    print("\n".join(out))
+
+
+def report(path):
+    tree = load(path)
+    found = problems(tree)
+    if found:
+        fail(found)
+    nodes = tree["nodes"]
+    by_id = {n["id"]: n for n in nodes}
+    order = []
+
+    def walk(n):
+        order.append(n)
+        for c in children(nodes, n):
+            walk(c)
+
+    for root in (n for n in nodes if n.get("parent") is None):
+        walk(root)
+    done, ready = settled(nodes), frontier(nodes)
+    out = ["# Analysis report", "", f"**Decision:** {tree['decision']}", "", "## Conclusion", ""]
+    out += [f"- {action} (`{n['id']}` = {status(n)})" for n, action in done] or ["- Not settled."]
+    if ready:
+        out.append("- Still open: " + ", ".join(f"`{n['id']}`" for n in ready))
+    out += ["", "## Evidence", ""]
+    out += [f"- `{n['id']}` {n['question']} **{status(n)}**. {n['evidence']}" for n in order if status(n) in BRANCHES] or ["- Nothing answered."]
+    cut_nodes = [n for n in order if status(n) == "cut"]
+    if cut_nodes:
+        out += ["", "## Hypotheses cut", ""]
+        out += [f"- `{n['id']}` {n['question']} {n.get('reason', '')}" for n in cut_nodes]
+    unreached = [n for n in order if status(n) == "open" and not reached(by_id, n)]
+    if unreached:
+        out += ["", "## Not examined (ruled out by an earlier answer)", ""]
+        out += [f"- `{n['id']}` {n['question']}" for n in unreached]
+    if tree.get("history"):
+        line = {
+            "added": lambda e: f"added: {e['question']}",
+            "reworded": lambda e: f"reworded: {e['from']} → {e['question']}",
+            "removed": lambda e: f"removed: {e['question']}",
+            "answered": lambda e: f"answered {e['to']}" + (f" (was {e['from']})" if e["from"] in BRANCHES else "") + f". {e['evidence']}",
+            "cut": lambda e: f"cut: {e['reason']}",
+        }
+        out += ["", "## How the hypotheses changed", ""]
+        out += [f"- {e['at']} `{e['id']}` {line[e['op']](e)}" for e in tree["history"]]
+    print("\n".join(out))
+
+
+def main(argv):
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8")
+    cmd, args = (argv[1], argv[2:]) if len(argv) > 1 else (None, [])
+    commands = {"prune": (prune, 1), "cut": (cut, 3), "answer": (answer, 4), "show": (show, 1), "report": (report, 1)}
+    if cmd not in commands or len(args) != commands[cmd][1]:
+        print(__doc__, file=sys.stderr)
+        sys.exit(2)
+    commands[cmd][0](*args)
+
+
+if __name__ == "__main__":
+    main(sys.argv)

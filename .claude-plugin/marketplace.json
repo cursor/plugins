@@ -14,6 +14,11 @@
       "name": "pstack",
       "source": "./harness/pstack/claude-code",
       "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence."
+    },
+    {
+      "name": "hypo-stack",
+      "source": "./hypo-stack",
+      "description": "Hypothesis- and strategy-driven data analysis on top of pstack: decide first, grow a Yes/No hypothesis tree, verify the data before trusting a number, and report from the tree."
     }
   ]
 }
