@@ -159,6 +159,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `reddit` | [Reddit](third_party/reddit/) | Cursor | Integrations | Search and read Reddit posts, comments, communities, and profiles. |
 | `lemlist` | [lemlist](third_party/lemlist/) | Cursor | Integrations | Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist. |
 | `apero` | [Apero](third_party/apero/) | Cursor | Integrations | Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server. |
+| `sift` | [Sift](third_party/sift/) | Cursor | Integrations | Search Sift's mobile top-up and gift card offers, quote a cart, place real orders, and check order status through Sift's agent commerce MCP server. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

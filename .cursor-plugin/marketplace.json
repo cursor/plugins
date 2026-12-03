@@ -857,6 +857,11 @@
       "name": "apero",
       "source": "third_party/apero",
       "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+    },
+    {
+      "name": "sift",
+      "source": "third_party/sift",
+      "description": "Search Sift's mobile top-up and gift card offers, quote a cart, place real orders, and check order status through Sift's agent commerce MCP server."
     }
   ]
 }
