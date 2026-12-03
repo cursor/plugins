@@ -862,6 +862,11 @@
       "name": "apero",
       "source": "third_party/apero",
       "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+    },
+    {
+      "name": "roadway",
+      "source": "third_party/roadway",
+      "description": "Connect agents to Roadway's AI Coworkers for performance marketing, grounded in Roadway's revenue attribution, through Roadway's official MCP server."
     }
   ]
 }
