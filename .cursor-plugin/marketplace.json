@@ -857,6 +857,11 @@
       "name": "apero",
       "source": "third_party/apero",
       "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+    },
+    {
+      "name": "opendoor",
+      "source": "third_party/opendoor",
+      "description": "Search homes for sale, look up Opendoor home-value ranges, estimate sale proceeds and mortgage payments, compare listing with selling to Opendoor, and answer questions from Opendoor Help."
     }
   ]
 }
