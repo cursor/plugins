@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opendoor": {
+      "type": "http",
+      "url": "https://ai.opendoor.com/api/mcp/grok"
+    }
+  }
+}
