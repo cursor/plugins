@@ -862,6 +862,11 @@
       "name": "apero",
       "source": "third_party/apero",
       "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+    },
+    {
+      "name": "assemblyai",
+      "source": "third_party/assemblyai",
+      "description": "Transcribe audio and video, label and identify speakers, summarize and translate transcripts, extract action items, and redact PII with AssemblyAI speech-to-text."
     }
   ]
 }
