@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sift-agent-commerce": {
+      "type": "http",
+      "url": "https://sift-mobile.com/api/agent/mcp"
+    }
+  }
+}
