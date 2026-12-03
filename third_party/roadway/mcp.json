@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roadway": {
+      "type": "http",
+      "url": "https://production.api.roadwayai.com/mcp"
+    }
+  }
+}
