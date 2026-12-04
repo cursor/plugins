@@ -61,7 +61,7 @@ The hosted runtime is the source of truth for tool names and schemas.
 - Orion Sleep: https://orionsleep.com
 - Server URL: https://mcp.orionsleep.com
 
-Logo is Orion Sleep's official wordmark, from the `Orion-Sleep` GitHub organization.
+Logo is Orion Sleep's official "o" mark, the 256×256 MCP logo published at https://cdn.orionsleep.com/mcp-logo.png.
 
 ## License
 
