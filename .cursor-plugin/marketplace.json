@@ -877,6 +877,11 @@
       "name": "capital-one-shopping",
       "source": "third_party/capital-one-shopping",
       "description": "Check Capital One Shopping Rewards rates and coupon codes for online stores, compare rewards across retailers, browse featured deals, and view your rewards balance and shopping trip status (US only)."
+    },
+    {
+      "name": "scalable-capital",
+      "source": "third_party/scalable-capital",
+      "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans."
     }
   ]
 }
