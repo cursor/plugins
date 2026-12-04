@@ -38,6 +38,17 @@ export type ReviewDecision =
   | "CHANGES_REQUESTED"
   | "REVIEW_REQUIRED"
   | null;
+/**
+ * A top-level pull request comment or a review body posted after the head commit. Reviewers can ask
+ * for changes without opening an inline thread, so these never appear in `reviewThreads`.
+ */
+export interface PrDiscussionItem {
+  readonly kind: "comment" | "review";
+  readonly authorLogin: string | null;
+  readonly body: string;
+  readonly createdAt: string;
+  readonly reviewState: string | null;
+}
 export interface PullRequestFacts {
   readonly context: PrContext;
   readonly mergeable: "MERGEABLE" | "CONFLICTING" | "UNKNOWN";
@@ -49,6 +60,8 @@ export interface PullRequestFacts {
   readonly state: "OPEN" | "CLOSED" | "MERGED";
   readonly mergedAt: string | null;
   readonly isDraft: boolean;
+  /** Populated by `parsePullRequest`; optional so hand-built fixtures stay valid. */
+  readonly discussionSinceHead?: readonly PrDiscussionItem[];
 }
 export interface OpenPullRequest {
   readonly number: PrNumber;
