@@ -129,6 +129,16 @@
       "description": "Report on campaigns, research keywords, and make previewed changes."
     },
     {
+      "name": "google-analytics",
+      "source": "third_party/google-analytics",
+      "description": "Run GA4 reports and manage property configuration."
+    },
+    {
+      "name": "google-search-console",
+      "source": "third_party/google-search-console",
+      "description": "Query search performance, inspect URLs, and manage sitemaps."
+    },
+    {
       "name": "gong",
       "source": "third_party/gong",
       "description": "Pull account summaries, deal insights, and call briefs."
@@ -137,11 +147,6 @@
       "name": "salesforce",
       "source": "third_party/salesforce",
       "description": "Query, create, and update records in your org."
-    },
-    {
-      "name": "salesforce-headless-360",
-      "source": "third_party/salesforce-headless-360",
-      "description": "Manage records, users, and org setup across Salesforce."
     },
     {
       "name": "playwright",
@@ -351,7 +356,7 @@
     {
       "name": "xero",
       "source": "third_party/xero",
-      "description": "Read and write invoices, contacts, reports, and payroll."
+      "description": "Read invoices, contacts, payments, bank transactions, and financial reports."
     },
     {
       "name": "outlook",
@@ -564,6 +569,16 @@
       "description": "Work with contacts, invoices, estimates, and items in Zoho Books."
     },
     {
+      "name": "business-central",
+      "source": "third_party/business-central",
+      "description": "Work with customers, vendors, items, sales and purchase documents, and the general ledger in Business Central."
+    },
+    {
+      "name": "sap-s4hana-cloud",
+      "source": "third_party/sap-s4hana-cloud",
+      "description": "Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -601,7 +616,7 @@
     {
       "name": "gopuff",
       "source": "third_party/gopuff",
-      "description": "Shop Gopuff from Grok Bot through Gopuff's official MCP server. Sign in with your Gopuff account; Gopuff handles the sign-in, and your searches, carts, and orders go to Gopuff under that account, so any order you place is charged and delivered like a normal Gopuff order.",
+      "description": "Groceries, snacks, drinks, fresh food and household essentials delivered in as fast as 15 minutes, with many Gopuff locations open 24/7. Ask Grok for a weekly restock, tonight's dinner, a party run, a late-night craving or your usual: it shops your nearest Gopuff at app prices with no markups or service fees, builds your cart, shows you the total, places the order when you say yes and tracks it to your door.",
       "minClientVersions": {
         "cursor": "never",
         "grokbot": "0.49.0",
@@ -609,13 +624,8 @@
       }
     },
     {
-      "name": "jobber",
-      "source": "third_party/jobber",
-      "description": "Work with clients, requests, quotes, jobs, visits, and invoices."
-    },
-    {
-      "name": "databricks-genie-one",
-      "source": "third_party/databricks-genie-one",
+      "name": "databricks-genie",
+      "source": "third_party/databricks-genie",
       "description": "Ask Databricks Genie questions about your workspace's data in plain language."
     },
     {
@@ -624,19 +634,239 @@
       "description": "Search, create, and update Lark Suite docs, and read Lark messages and groups."
     },
     {
+      "name": "lark-base",
+      "source": "third_party/lark-base",
+      "description": "Read and update tables, fields, views, and records in Lark Base."
+    },
+    {
       "name": "feishu",
       "source": "third_party/feishu",
       "description": "Search, create, and update Feishu docs, and read Feishu messages and groups."
     },
     {
-      "name": "framer",
-      "source": "third_party/framer",
-      "description": "Design, build, and edit your Framer sites, pages, and CMS content."
-    },
-    {
       "name": "vanta",
       "source": "third_party/vanta",
       "description": "Query and remediate compliance tests, controls, frameworks, risks, and vulnerabilities in Vanta."
+    },
+    {
+      "name": "ringcentral-phone",
+      "source": "third_party/ringcentral-phone",
+      "description": "Read call activity, AI call notes, SMS, voicemail, and fax, and send SMS."
+    },
+    {
+      "name": "ringcentral-chat",
+      "source": "third_party/ringcentral-chat",
+      "description": "Read team chats and posts, send messages, and manage teams, tasks, and notes."
+    },
+    {
+      "name": "servicenow",
+      "source": "third_party/servicenow",
+      "description": "Call the tools your admin publishes on a ServiceNow instance."
+    },
+    {
+      "name": "rippling",
+      "source": "third_party/rippling",
+      "description": "Look up people, time off, and company policy in Rippling, and file time-off requests and draft hires."
+    },
+    {
+      "name": "onepay",
+      "source": "third_party/onepay",
+      "description": "Access your OnePay accounts: balances, transactions, credit, Pay Later, investments, crypto, and rewards.",
+      "minClientVersions": {
+        "cursor": "never",
+        "grokbot": "0.49.0",
+        "sand": "0.49.0"
+      }
+    },
+    {
+      "name": "questrade",
+      "source": "third_party/questrade",
+      "description": "Read your Questrade portfolio, get live market data, and discuss potential trades.",
+      "minClientVersions": {
+        "cursor": "3.13.0",
+        "grokbot": "0.49.0",
+        "sand": "0.49.0"
+      }
+    },
+    {
+      "name": "tesla",
+      "source": "third_party/tesla",
+      "description": "Read your Tesla cars and energy sites, and send commands you confirm."
+    },
+    {
+      "name": "uber-courier",
+      "source": "third_party/uber-courier",
+      "description": "Get a price, book, track, and cancel a package delivery on your Uber account."
+    },
+    {
+      "name": "fitmetrics",
+      "source": "third_party/fitmetrics",
+      "description": "Review Trainerize clients and check-ins, and update macros, messages, and programs."
+    },
+    {
+      "name": "mixpanel",
+      "source": "third_party/mixpanel",
+      "description": "Query events, funnels, flows, and retention in Mixpanel, and manage dashboards, cohorts, experiments, and feature flags."
+    },
+    {
+      "name": "metricool",
+      "source": "third_party/metricool",
+      "description": "Plan and publish social posts, pull metrics and reports, and manage inbox, reviews, and ads across your Metricool brands."
+    },
+    {
+      "name": "eight-sleep",
+      "source": "third_party/eight-sleep",
+      "description": "Connect your Eight Sleep account to see your sleep scores, stages and heart metrics, check your Pod's status and temperature settings, and manage your alarms and your side of the Pod, with your approval for each change."
+    },
+    {
+      "name": "netsuite",
+      "source": "third_party/netsuite",
+      "description": "Work with records, reports, saved searches, and SuiteQL queries in NetSuite."
+    },
+    {
+      "name": "front",
+      "source": "third_party/front",
+      "description": "Search conversations, draft and send replies, and manage tags, tasks, and inboxes."
+    },
+    {
+      "name": "paypal",
+      "source": "third_party/paypal",
+      "description": "Work with invoices, orders, refunds, subscriptions, disputes, and transactions in PayPal."
+    },
+    {
+      "name": "engine",
+      "source": "third_party/engine",
+      "description": "Search and book hotels, shorten or cancel stays, and check support cases in Engine."
+    },
+    {
+      "name": "squarespace",
+      "source": "third_party/squarespace",
+      "description": "Brainstorm business names and check domain availability, pricing, and checkout links on Squarespace."
+    },
+    {
+      "name": "runta",
+      "source": "third_party/runta",
+      "description": "Create and run persistent agent runtimes, publish ports, and manage egress, checkpoints, and images in Runta."
+    },
+    {
+      "name": "hospitable",
+      "source": "third_party/hospitable",
+      "description": "Manage short-term rental properties, reservations, calendars, guest messages, tasks, payouts, and owner statements in Hospitable."
+    },
+    {
+      "name": "close",
+      "source": "third_party/close",
+      "description": "Search and update leads, contacts, opportunities, tasks, and conversations in Close."
+    },
+    {
+      "name": "factset",
+      "source": "third_party/factset",
+      "description": "Query FactSet fundamentals, prices, estimates, ownership, and company data."
+    },
+    {
+      "name": "redo",
+      "source": "third_party/redo",
+      "description": "Look up orders and customers, create and process returns, work support tickets, review marketing campaigns and automations, manage fulfillment and inventory, and build analytics reports in Redo."
+    },
+    {
+      "name": "strava",
+      "source": "third_party/strava",
+      "description": "Connect your Strava account so Grok can read your activities, stats, and athlete profile to answer questions about your training. You'll share your profile and activity data, including private activities. Access is read-only, and you can disconnect anytime from Strava's My Apps settings."
+    },
+    {
+      "name": "expensify",
+      "source": "third_party/expensify",
+      "description": "Connect your Expensify account so Grok can search your expenses, reports, receipts, and invoices to answer questions about your spending. You'll share the Expensify data your account can already see. Access is read-only, and you can revoke it anytime."
+    },
+    {
+      "name": "rillet",
+      "source": "third_party/rillet",
+      "description": "Query financial reports and manage customers, invoices, bills, contracts, and vendors in Rillet."
+    },
+    {
+      "name": "item",
+      "source": "third_party/item",
+      "description": "Search, create, and update CRM contacts, companies, and custom objects, run saved views, manage lists, notes, and tasks, and ask the Item assistant about your customer data."
+    },
+    {
+      "name": "hq",
+      "source": "third_party/hq",
+      "description": "Read and capture company knowledge, projects, policies, files, and skills, message teammates and bots, and call governed integrations in HQ by Indigo."
+    },
+    {
+      "name": "createos",
+      "source": "third_party/createos",
+      "description": "Deploy and manage projects, environments, deployments, domains, logs, cron jobs, security scans, templates, and sandboxes on NodeOps CreateOS."
+    },
+    {
+      "name": "fiscal-ai",
+      "source": "third_party/fiscal-ai",
+      "description": "Pull source-linked financials, filings, ratios, prices, segments, KPIs, ownership, fund letters, and news from Fiscal.ai."
+    },
+    {
+      "name": "lmty",
+      "source": "third_party/lmty",
+      "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public Markets, event timelines, and company, product, and person profiles."
+    },
+    {
+      "name": "sabre-developer-hub",
+      "source": "third_party/sabre-developer-hub",
+      "description": "Search and read Sabre Developer Hub documentation, OpenAPI specs, and Sabre-published agent skills for travel APIs, SDKs, and product collections."
+    },
+    {
+      "name": "freshbooks",
+      "source": "third_party/freshbooks",
+      "description": "Manage invoices, clients, expenses, bills, time tracking, and accounting reports."
+    },
+    {
+      "name": "campfire",
+      "source": "third_party/campfire",
+      "description": "Pull financial statements, ledgers, AR/AP, revenue recognition, and close status, and ask Ember about your books."
+    },
+    {
+      "name": "easyship",
+      "source": "third_party/easyship",
+      "description": "Compare courier rates, create shipments, buy labels, book pickups, track parcels, and read shipping analytics across 550+ couriers."
+    },
+    {
+      "name": "folk",
+      "source": "third_party/folk",
+      "description": "Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk."
+    },
+    {
+      "name": "shopback",
+      "source": "third_party/shopback",
+      "description": "Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, and create tracked shopping trips."
+    },
+    {
+      "name": "ploid",
+      "source": "third_party/ploid",
+      "description": "Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index."
+    },
+    {
+      "name": "reddit",
+      "source": "third_party/reddit",
+      "description": "Search and read Reddit posts, comments, communities, and profiles."
+    },
+    {
+      "name": "lemlist",
+      "source": "third_party/lemlist",
+      "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
+    },
+    {
+      "name": "apero",
+      "source": "third_party/apero",
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+    },
+    {
+      "name": "bill",
+      "source": "third_party/bill",
+      "description": "Work with bills, vendors, invoices, customers, and payments in BILL."
+    },
+    {
+      "name": "publer",
+      "source": "third_party/publer",
+      "description": "Create, schedule, and publish social media posts, manage drafts, ideas, labels, and media, and review analytics and competitor performance in Publer."
     },
     {
       "name": "artlist",
