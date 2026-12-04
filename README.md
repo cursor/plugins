@@ -8,6 +8,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 |:-------|:-------|:-------|:---------|:-------------------------------------|
 | `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |
 | `continual-learning` | [Continual Learning](continual-learning/) | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. |
+| `wengu` | [Wengu (温故)](wengu/) | tanbopiao | Developer Tools | Cross-session persistent memory for agents: capture observations, inject a compact index at session start, and retrieve through three progressive layers. Zero dependencies. |
 | `cursor-team-kit` | [Cursor Team Kit](cursor-team-kit/) | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation, and verification. |
 | `thermos` | [Thermos](thermos/) | Cursor | Developer Tools | Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows. |
 | `create-plugin` | [Create Plugin](create-plugin/) | Cursor | Developer Tools | Scaffold and validate new agent plugins. |
