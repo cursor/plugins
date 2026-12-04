@@ -1,0 +1,35 @@
+{
+  "name": "bill",
+  "displayName": "BILL",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Work with bills, vendors, invoices, customers, and payments in BILL.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.bill.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "bill",
+    "bill.com",
+    "accounts-payable",
+    "accounts-receivable",
+    "invoices",
+    "payments",
+    "finance",
+    "mcp"
+  ],
+  "category": "finance-and-legal",
+  "tags": [
+    "bill",
+    "accounts-payable",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
