@@ -882,6 +882,11 @@
       "name": "scalable-capital",
       "source": "third_party/scalable-capital",
       "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans."
+    },
+    {
+      "name": "fatetell",
+      "source": "third_party/fatetell",
+      "description": "Chinese astrology computed by FateTell's own BaZi engine: cast a BaZi (八字, Four Pillars) chart from any birth date, open the charts saved in your FateTell account, and check today's fortune and the Chinese almanac. Connecting signs you in to a FateTell account."
     }
   ]
 }
