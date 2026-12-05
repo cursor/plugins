@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "hooks": {
+    "Stop": [
+      {
+        "command": "./hooks/stop-hook.sh"
+      }
+    ],
+    "PostInvocation": [
+      {
+        "command": "./hooks/capture-response.sh"
+      }
+    ]
+  }
+}
