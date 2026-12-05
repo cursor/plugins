@@ -1,0 +1,33 @@
+{
+  "name": "facturadirecta",
+  "displayName": "FacturaDirecta",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.facturadirecta.com/en/ia/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "facturadirecta",
+    "invoicing",
+    "accounting",
+    "spain",
+    "freelancers",
+    "small business",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "facturadirecta",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
