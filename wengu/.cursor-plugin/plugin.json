@@ -1,0 +1,28 @@
+{
+  "name": "wengu",
+  "displayName": "Wengu (温故)",
+  "version": "1.0.0",
+  "description": "Cross-session persistent memory for agents: capture observations, inject a compact index at session start, and retrieve details through three progressive layers. Zero dependencies, pure Python standard library.",
+  "author": {
+    "name": "tanbopiao"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "agent-memory",
+    "persistence",
+    "cross-session",
+    "jsonl",
+    "zero-dependency"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "memory",
+    "productivity",
+    "agents"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
