@@ -1,12 +1,14 @@
 # Fish Audio for Cursor
 
-Generate Fish Audio speech and retrieve the finished audio. This standalone plugin reuses the [Ace Data Cloud fish MCP](https://github.com/AceDataCloud/MCPs/tree/main/fish) and includes a focused Agent skill. Available tools and limits come from the live MCP schema.
+Generate Fish Audio speech and retrieve the finished audio. This independent plugin is maintained by Ace Data Cloud, uses the [Ace Data Cloud fish MCP](https://github.com/AceDataCloud/MCPs/tree/main/fish), and includes a focused Agent skill. Available tools and limits come from the live MCP schema.
 
 [简体中文教程](readme/README_zh_Hans.md) · [Copyable first-run prompt](examples/first-run.md) · [Current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=fish_audio_cursor_shared_readme_pricing_en)
 
 ## 1. Search and install
 
-In Cursor 3.24, open **Customize → Browse Marketplace**, search for **Fish Audio**, confirm **Ace Data Cloud Dev** and the service logo, then click **Add**. Older releases may put Plugins under Settings. You can also use `/add-plugin fish-audio` in chat. If the official listing is not live, review this source under `~/.cursor/plugins/local/fish-audio/`; local installation does not prove Marketplace publication.
+In Cursor 3.24, open **Customize → Browse Marketplace**, search for **Fish Audio by Ace Data Cloud**, confirm **Ace Data Cloud Dev** and the service logo, then click **Add**. Older releases may put Plugins under Settings. You can also use `/add-plugin fish-audio-acedatacloud` in chat. If the listing is not live, review this source under `~/.cursor/plugins/local/fish-audio-acedatacloud/`; local installation does not prove Marketplace publication.
+
+The plugin identifier changed from `fish-audio` in version 2.0.0 because Cursor uses that name for a separate integration. Disable the old local copy before enabling the renamed copy to avoid duplicate tools, and configure the existing service key in the new plugin if needed.
 
 ## 2. Get a service API key
 
@@ -18,7 +20,7 @@ Use a service API key, not a platform management token. Do not put it in chat or
 
 ## 3. Configure the plugin
 
-Open **Customize → Plugins → Fish Audio → Configure**, paste the key string into **Ace Data Cloud API token**, and click **Save**. Cursor uses it as `ACEDATACLOUD_API_TOKEN`; the plugin adds `Bearer `. Reconnect the MCP server if tools are missing. The hosted endpoint needs no local Python installation.
+Open **Customize → Plugins → Fish Audio by Ace Data Cloud → Configure**, paste the key string into **Ace Data Cloud API token**, and click **Save**. Cursor uses it as `ACEDATACLOUD_API_TOKEN`; the plugin adds `Bearer `. Reconnect the MCP server if tools are missing. The hosted endpoint needs no local Python installation.
 
 ```json
 {

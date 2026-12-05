@@ -1,7 +1,7 @@
 {
-  "name": "fish-audio",
-  "displayName": "Fish Audio",
-  "version": "1.0.0",
+  "name": "fish-audio-acedatacloud",
+  "displayName": "Fish Audio by Ace Data Cloud",
+  "version": "2.0.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },

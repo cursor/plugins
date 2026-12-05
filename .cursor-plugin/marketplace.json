@@ -574,8 +574,8 @@
       "description": "Work with payments, orders, catalog, customers, and invoices."
     },
     {
-      "name": "fish-audio",
-      "source": "third_party/fish-audio",
+      "name": "fish-audio-acedatacloud",
+      "source": "third_party/fish-audio-acedatacloud",
       "description": "Generate Fish Audio speech and retrieve the finished audio."
     },
     {
