@@ -183,7 +183,6 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `phrase` | [Phrase](third_party/phrase/) | Cursor | Integrations | Work with the Phrase language platform for translation, terminology, and quality checks. |
 | `stack-overflow` | [Stack Overflow](third_party/stack-overflow/) | Cursor | Integrations | Search trusted answers and knowledge from your company's Stack Overflow Internal site. |
 | `alchemy` | [Alchemy](third_party/alchemy/) | Cursor | Integrations | Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps. |
-| `expo` | [Expo](third_party/expo/) | Cursor | Integrations | Develop, verify, deploy, and monitor mobile apps with Expo and React Native. |
 | `canny` | [Canny](third_party/canny/) | Cursor | Integrations | See what customers ask for in Canny, what each request is worth, and what to build next. |
 | `assemblyai` | [AssemblyAI](third_party/assemblyai/) | Cursor | Integrations | Transcribe audio and video, identify speakers, and summarize, translate, or redact transcripts with AssemblyAI. |
 | `quantum-metric` | [Quantum Metric](third_party/quantum-metric/) | Cursor | Integrations | Analyze funnels, errors, friction, and session replays in Quantum Metric to fix digital experience issues. |
