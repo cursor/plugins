@@ -10,11 +10,11 @@ Generate Happy Horse videos and retrieve the finished clip. 插件复用 [Ace Da
 
 在 [Cursor 插件市场](https://cursor.com/marketplace)或 **Customize** 中搜索 **Happy Horse**。如果显示由 **Ace Data Cloud Dev** 发布的条目，可选择 **Install**。
 
-也可从[独立插件 v1.0.2 发布页](https://github.com/AceDataCloud/HappyHorseCursor/releases/tag/v1.0.2)下载 **Source code (zip)**。将解压目录中的插件文件（包括隐藏的 `.cursor-plugin` 目录）复制到 `~/.cursor/plugins/local/happy-horse/`，然后运行 **Developer: Reload Window**。本地加载需要允许插件导入；如果编辑器已经安装市场版本，请只保留一份以免工具重复。[Cursor 本地安装说明](https://cursor.com/docs/plugins#test-plugins-locally)
+也可从[独立插件最新发布页](https://github.com/AceDataCloud/HappyHorseCursor/releases/latest)下载 **Source code (zip)**。将解压目录中的插件文件（包括隐藏的 `.cursor-plugin` 目录）复制到 `~/.cursor/plugins/local/happy-horse/`，然后运行 **Developer: Reload Window**。本地加载需要允许插件导入；如果编辑器已经安装市场版本，请只保留一份以免工具重复。[Cursor 本地安装说明](https://cursor.com/docs/plugins#test-plugins-locally)
 
 ## 2. 注册/登录并取得服务 API Token
 
-1. 打开 [Ace Data Cloud](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_zh_hans)注册或登录，再进入 [Applications 应用管理](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_zh_hans)；若尚无通用应用，先点 **Initialize General Application**。
+1. 打开 [Ace Data Cloud](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_zh_hans)注册或登录，再进入 [Applications 应用管理](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_zh_hans)，打开**通用应用**。
 2. 打开 **General application**，或已开通 **Happy Horse** 的专用应用；生成前确认权限、余额及[当前价格](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_pricing_zh_hans)。
 3. 使用下图标记 **1** 的复制按钮取已有 API Key；需要独立 Cursor 凭据时，点标记 **2** 的 **Manage Keys → Create**。
 

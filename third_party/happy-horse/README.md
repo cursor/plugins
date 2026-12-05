@@ -10,11 +10,11 @@ Generate Happy Horse videos and retrieve the finished clip. This standalone plug
 
 In [Cursor Marketplace](https://cursor.com/marketplace) or **Customize**, search for **Happy Horse**. If the entry from **Ace Data Cloud Dev** is available, select **Install**.
 
-To load a standalone copy, download **Source code (zip)** from the [v1.0.2 release](https://github.com/AceDataCloud/HappyHorseCursor/releases/tag/v1.0.2). Copy the contents of the extracted plugin folder, including its hidden `.cursor-plugin` directory, into `~/.cursor/plugins/local/happy-horse/`. Run **Developer: Reload Window**. Local imports must be allowed. Use one copy in the editor to avoid duplicate tools. [Cursor local installation instructions](https://cursor.com/docs/plugins#test-plugins-locally)
+To load a standalone copy, download **Source code (zip)** from the [latest release](https://github.com/AceDataCloud/HappyHorseCursor/releases/latest). Copy the contents of the extracted plugin folder, including its hidden `.cursor-plugin` directory, into `~/.cursor/plugins/local/happy-horse/`. Run **Developer: Reload Window**. Local imports must be allowed. Use one copy in the editor to avoid duplicate tools. [Cursor local installation instructions](https://cursor.com/docs/plugins#test-plugins-locally)
 
 ## 2. Register or sign in and get a service API token
 
-1. [Open Ace Data Cloud](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_en) and register or sign in. Then open [Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_en). If no General application exists, select **Initialize General Application**.
+1. [Open Ace Data Cloud](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_en) and register or sign in. Then open [Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_en). Open **General Application**.
 2. Open **General application** or an application enabled for **Happy Horse**. Confirm service access, balance and [current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_pricing_en) before any generation.
 3. Copy an existing API Key with the copy button marked **1** below, or open **Manage Keys** marked **2**, then **Create** for a dedicated Cursor token.
 
@@ -81,6 +81,6 @@ Screenshot sources, checksums and reuse boundaries: [image provenance](assets/tu
 | 429, timeout, or 5xx | Inspect the original task and usage history before another paid submission. |
 | Result URL will not open | Confirm a terminal success and use the URL returned by that call. |
 
-[Source](https://github.com/AceDataCloud/HappyHorseCursor) · [Report a problem](https://github.com/AceDataCloud/HappyHorseCursor/issues) · dev@acedata.cloud. The logo reuses an existing Ace Data Cloud integration asset. This tool plugin does not register a Cursor chat-model provider.
+[Source](https://github.com/AceDataCloud/HappyHorseCursor) · [Report a problem](https://github.com/AceDataCloud/HappyHorseCursor/issues) · dev@acedata.cloud. The logo uses the [HappyHorse website icon](https://happyhorse.com/favicon.ico). This tool plugin does not register a Cursor chat-model provider.
 
 [Register / sign in](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_en) · [Applications / API token](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_en) · [Current Happy Horse pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_pricing_en)

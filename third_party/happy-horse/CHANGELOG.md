@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Use the HappyHorse website's original product icon.
+
 ## 1.0.2
 
 - Show Happy Horse as the plugin display name and align the English and Chinese setup guides.
