@@ -1,0 +1,38 @@
+{
+  "name": "cursor-sdk",
+  "version": "1.0.0",
+  "description": "Build apps, scripts, and automations with the TypeScript SDK.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com",
+    "url": "https://cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/cursor-sdk",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "cursor-sdk",
+    "cursor",
+    "sdk",
+    "typescript",
+    "agents",
+    "automation",
+    "ci",
+    "mcp",
+    "streaming"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cursor SDK",
+    "shortDescription": "Build apps, scripts, and automations with the TypeScript SDK.",
+    "longDescription": "Build apps, scripts, and automations with the TypeScript SDK. Ships the `cursor-sdk` skill.",
+    "developerName": "Cursor",
+    "category": "Coding",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://cursor.com/docs/api/sdk/typescript",
+    "supportURL": "https://github.com/cursor/plugins/issues",
+    "logo": "./assets/logo.png"
+  }
+}
