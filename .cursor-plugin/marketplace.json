@@ -892,6 +892,66 @@
       "name": "webex",
       "source": "third_party/webex",
       "description": "Search and manage Webex meetings, summaries, transcripts, messages, files, call insights, and Vidcast videos through Cisco's Webex Suite MCP server."
+    },
+    {
+      "name": "esky",
+      "source": "third_party/esky",
+      "description": "Get travel information from eSky, the online travel agency, such as the destination countries eSky covers."
+    },
+    {
+      "name": "newegg",
+      "source": "third_party/newegg",
+      "description": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices."
+    },
+    {
+      "name": "vonage",
+      "source": "third_party/vonage",
+      "description": "Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs."
+    },
+    {
+      "name": "wego",
+      "source": "third_party/wego",
+      "description": "Search and compare live flights and hotels on Wego, find airports and cities, look up public holidays, and get checkout links to book."
+    },
+    {
+      "name": "binance",
+      "source": "third_party/binance",
+      "description": "Read live Binance market data, such as futures price tickers."
+    },
+    {
+      "name": "glassnode",
+      "source": "third_party/glassnode",
+      "description": "Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more."
+    },
+    {
+      "name": "seatgeek",
+      "source": "third_party/seatgeek",
+      "description": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices."
+    },
+    {
+      "name": "luxury-escapes",
+      "source": "third_party/luxury-escapes",
+      "description": "Search Luxury Escapes hotel offers by name, with guest ratings and links to the offer on Luxury Escapes."
+    },
+    {
+      "name": "wolfram",
+      "source": "third_party/wolfram",
+      "description": "Get computed answers from Wolfram|Alpha, run Wolfram Language code, and search Wolfram documentation."
+    },
+    {
+      "name": "dewa",
+      "source": "third_party/dewa",
+      "description": "Read the latest news from Dubai Electricity and Water Authority (DEWA)."
+    },
+    {
+      "name": "morpho",
+      "source": "third_party/morpho",
+      "description": "Read live Morpho vault, market, position, and docs data, and prepare unsigned transactions for your own wallet to sign. Never signs or sends."
+    },
+    {
+      "name": "redocly",
+      "source": "third_party/redocly",
+      "description": "Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs."
     }
   ]
 }
