@@ -1,0 +1,37 @@
+{
+  "name": "grok-voice",
+  "version": "0.1.0",
+  "description": "Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions.",
+  "author": {
+    "name": "Eric Zakariasson"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/grok-voice",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "grok",
+    "xai",
+    "voice",
+    "realtime",
+    "speech-to-speech",
+    "speech-to-text",
+    "text-to-speech",
+    "dictation",
+    "tts",
+    "stt"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Grok Voice",
+    "shortDescription": "Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions.",
+    "longDescription": "Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions. Ships skills: `add-dictation`, `add-read-aloud`, `add-voice`, `debug-voice`.",
+    "developerName": "Eric Zakariasson",
+    "category": "Coding",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://github.com/cursor/plugins/tree/main/grok-voice",
+    "supportURL": "https://github.com/cursor/plugins/issues",
+    "logo": "./assets/logo.png"
+  }
+}
