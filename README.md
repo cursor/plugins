@@ -178,6 +178,8 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `dewa` | [DEWA](third_party/dewa/) | Cursor | Integrations | Read the latest news from Dubai Electricity and Water Authority (DEWA). |
 | `morpho` | [Morpho](third_party/morpho/) | Cursor | Integrations | Read live Morpho vault, market, position, and docs data, and prepare unsigned transactions for your own wallet to sign. Never signs or sends. |
 | `redocly` | [Redocly](third_party/redocly/) | Cursor | Integrations | Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs. |
+| `productboard` | [Productboard](third_party/productboard/) | Cursor | Integrations | Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback. |
+| `pylon` | [Pylon](third_party/pylon/) | Cursor | Integrations | Search, read, create, and update Pylon support issues, and look up and manage customer accounts, contacts, and knowledge base content. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

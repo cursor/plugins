@@ -952,6 +952,16 @@
       "name": "redocly",
       "source": "third_party/redocly",
       "description": "Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs."
+    },
+    {
+      "name": "productboard",
+      "source": "third_party/productboard",
+      "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback."
+    },
+    {
+      "name": "pylon",
+      "source": "third_party/pylon",
+      "description": "Search, read, create, and update Pylon support issues, and look up and manage customer accounts, contacts, and knowledge base content."
     }
   ]
 }
