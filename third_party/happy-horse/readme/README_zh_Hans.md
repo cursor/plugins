@@ -67,6 +67,6 @@ Generate Happy Horse videos and retrieve the finished clip. 插件复用 [Ace Da
 | 429、超时或 5xx | 先检查原任务和用量记录，再决定是否再次付费提交。 |
 | 结果无法打开 | 确认终态成功，打开该次调用返回的地址。 |
 
-[源码](https://github.com/AceDataCloud/HappyHorseCursor) · [问题反馈](https://github.com/AceDataCloud/HappyHorseCursor/issues) · dev@acedata.cloud。图标复用 Ace Data Cloud 现有集成资源。本插件提供工具，不注册 Cursor 聊天模型 Provider。
+[源码](https://github.com/AceDataCloud/HappyHorseCursor) · [问题反馈](https://github.com/AceDataCloud/HappyHorseCursor/issues) · dev@acedata.cloud。图标使用 [HappyHorse 官网原图](https://happyhorse.com/favicon.ico)。本插件提供工具，不注册 Cursor 聊天模型 Provider。
 
 [注册/登录](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_zh_hans) · [Applications / API Token](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_zh_hans) · [当前Happy Horse价格](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_pricing_zh_hans)
