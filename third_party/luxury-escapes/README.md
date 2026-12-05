@@ -50,7 +50,7 @@ Luxury Escapes publishes no public documentation for this server that could be f
 - Luxury Escapes: https://luxuryescapes.com
 - Server URL: https://apiv2.luxuryescapes.com/api/mcp
 
-No logo is included yet. luxuryescapes.com could not be reached from the build environment when this plugin was added, and the only official copy found on GitHub is a 400×45 wordmark, too small to make a clean square icon.
+Logo is the official App Store icon from the Luxury Escapes app by Lux Group Limited.
 
 ## License
 

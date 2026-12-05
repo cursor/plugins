@@ -50,7 +50,7 @@ eSky publishes no public documentation for this server that could be found, and 
 - eSky: https://www.esky.com
 - Server URL: https://mcp.esky.com/claude
 
-No logo is included yet. esky.com could not be reached from the build environment when this plugin was added, and no verified eSky source for the logo was found on GitHub.
+Logo is the official App Store icon from the eSky app by ESKY PL S A.
 
 ## License
 

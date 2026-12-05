@@ -57,7 +57,7 @@ This list follows Wego's own description of the server in [wego/skills](https://
 - Wego for agents: https://agents.wego.com
 - Server URL: https://mcp.wego.com/public-app/v1/mcp
 
-No logo is included yet. wego.com could not be reached from the build environment when this plugin was added, and the `wego` GitHub organization avatar is a mascot, not the Wego logo.
+Logo is the official App Store icon from the Wego app by WEGO PTE. LTD.
 
 ## License
 

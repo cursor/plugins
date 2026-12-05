@@ -50,7 +50,7 @@ DEWA publishes no public documentation for this server that could be found, and 
 - DEWA: https://www.dewa.gov.ae
 - Server URL: https://aios.dewa.gov.ae/v2/mcp
 
-No logo is included yet. dewa.gov.ae could not be reached from the build environment when this plugin was added, and DEWA has no official GitHub organization to take a logo from.
+Logo is the official App Store icon from the DEWA app by DEWA.
 
 ## License
 
