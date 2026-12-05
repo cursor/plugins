@@ -887,6 +887,11 @@
       "name": "orion-sleep",
       "source": "third_party/orion-sleep",
       "description": "Control your Orion Sleep System temperature, schedule, and settings. Set yourself away, add a guest, and even read your sleep insights."
+    },
+    {
+      "name": "webex",
+      "source": "third_party/webex",
+      "description": "Search and manage Webex meetings, summaries, transcripts, messages, files, call insights, and Vidcast videos through Cisco's Webex Suite MCP server."
     }
   ]
 }
