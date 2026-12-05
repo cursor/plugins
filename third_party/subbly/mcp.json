@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "subbly": {
+      "type": "http",
+      "url": "https://mcp.subbly.dev/mcp",
+      "placement": "server"
+    }
+  }
+}

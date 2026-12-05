@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dealmachine": {
+      "type": "http",
+      "url": "https://mcp.dealmachine.com",
+      "placement": "server"
+    }
+  }
+}
