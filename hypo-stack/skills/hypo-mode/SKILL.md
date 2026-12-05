@@ -16,7 +16,7 @@ Analysis that serves a decision. pstack supplies the principles. This mode suppl
 
 ## Non-negotiables
 
-- First message → restate the decision or claim the work feeds and the smallest analysis that settles it. With no decision yet, asking for it is the first step.
+- First message → restate the decision or claim the work feeds and the smallest analysis that settles it. With no decision yet, asking for it is the first step. When the user only wants to know, ask for the candidate answers and a budget instead.
 - No query before the user approves the plan. No number in a report that did not pass a check.
 - The tree file is the state of the analysis. Change node status only through `tree_tool.py`.
 - A snag the user meets twice → propose a check or a tool, not a reminder.
