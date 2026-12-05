@@ -1,0 +1,33 @@
+{
+  "name": "creative-claw",
+  "displayName": "Creative Claw",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Generate and edit on-brand images, videos, speech, and branded graphics with Creative Claw.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://creativeclaw.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "creative claw",
+    "image generation",
+    "video generation",
+    "branding",
+    "graphics",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "creative-claw",
+    "images",
+    "video",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

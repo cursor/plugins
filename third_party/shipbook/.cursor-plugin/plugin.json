@@ -1,0 +1,33 @@
+{
+  "name": "shipbook",
+  "displayName": "Shipbook",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Investigate app issues with Shipbook's classified errors and log search.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://shipbook.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "shipbook",
+    "logging",
+    "mobile logs",
+    "errors",
+    "debugging",
+    "loglytics",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "shipbook",
+    "logging",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

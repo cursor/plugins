@@ -1,0 +1,32 @@
+{
+  "name": "submagic",
+  "displayName": "Submagic",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Edit videos with Submagic's AI editor, add captions, cut short clips, and publish to your socials.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.submagic.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "submagic",
+    "video editing",
+    "captions",
+    "short clips",
+    "social media",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "submagic",
+    "video",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

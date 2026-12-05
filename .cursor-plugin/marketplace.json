@@ -149,11 +149,6 @@
       "description": "Query, create, and update records in your org."
     },
     {
-      "name": "salesforce-headless-360",
-      "source": "third_party/salesforce-headless-360",
-      "description": "Manage records, users, and org setup across Salesforce."
-    },
-    {
       "name": "playwright",
       "source": "third_party/playwright",
       "description": "Navigate, click, screenshot, and test in a real browser."
@@ -862,6 +857,411 @@
       "name": "apero",
       "source": "third_party/apero",
       "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+    },
+    {
+      "name": "bill",
+      "source": "third_party/bill",
+      "description": "Work with bills, vendors, invoices, customers, and payments in BILL."
+    },
+    {
+      "name": "publer",
+      "source": "third_party/publer",
+      "description": "Create, schedule, and publish social media posts, manage drafts, ideas, labels, and media, and review analytics and competitor performance in Publer."
+    },
+    {
+      "name": "artlist",
+      "source": "third_party/artlist",
+      "description": "Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog."
+    },
+    {
+      "name": "capital-one-shopping",
+      "source": "third_party/capital-one-shopping",
+      "description": "Check Capital One Shopping Rewards rates and coupon codes for online stores, compare rewards across retailers, browse featured deals, and view your rewards balance and shopping trip status (US only)."
+    },
+    {
+      "name": "scalable-capital",
+      "source": "third_party/scalable-capital",
+      "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans."
+    },
+    {
+      "name": "orion-sleep",
+      "source": "third_party/orion-sleep",
+      "description": "Control your Orion Sleep System temperature, schedule, and settings. Set yourself away, add a guest, and even read your sleep insights."
+    },
+    {
+      "name": "webex",
+      "source": "third_party/webex",
+      "description": "Search and manage Webex meetings, summaries, transcripts, messages, files, call insights, and Vidcast videos through Cisco's Webex Suite MCP server."
+    },
+    {
+      "name": "esky",
+      "source": "third_party/esky",
+      "description": "Get travel information from eSky, the online travel agency, such as the destination countries eSky covers."
+    },
+    {
+      "name": "newegg",
+      "source": "third_party/newegg",
+      "description": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices."
+    },
+    {
+      "name": "vonage",
+      "source": "third_party/vonage",
+      "description": "Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs."
+    },
+    {
+      "name": "wego",
+      "source": "third_party/wego",
+      "description": "Search and compare live flights and hotels on Wego, find airports and cities, look up public holidays, and get checkout links to book."
+    },
+    {
+      "name": "binance",
+      "source": "third_party/binance",
+      "description": "Read live Binance market data, such as futures price tickers."
+    },
+    {
+      "name": "glassnode",
+      "source": "third_party/glassnode",
+      "description": "Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more."
+    },
+    {
+      "name": "seatgeek",
+      "source": "third_party/seatgeek",
+      "description": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices."
+    },
+    {
+      "name": "luxury-escapes",
+      "source": "third_party/luxury-escapes",
+      "description": "Search Luxury Escapes hotel offers by name, with guest ratings and links to the offer on Luxury Escapes."
+    },
+    {
+      "name": "wolfram",
+      "source": "third_party/wolfram",
+      "description": "Get computed answers from Wolfram|Alpha, run Wolfram Language code, and search Wolfram documentation."
+    },
+    {
+      "name": "dewa",
+      "source": "third_party/dewa",
+      "description": "Read the latest news from Dubai Electricity and Water Authority (DEWA)."
+    },
+    {
+      "name": "morpho",
+      "source": "third_party/morpho",
+      "description": "Read live Morpho vault, market, position, and docs data, and prepare unsigned transactions for your own wallet to sign. Never signs or sends."
+    },
+    {
+      "name": "redocly",
+      "source": "third_party/redocly",
+      "description": "Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs."
+    },
+    {
+      "name": "airtasker",
+      "source": "third_party/airtasker",
+      "description": "Browse the Airtasker marketplace, post tasks, and accept offers."
+    },
+    {
+      "name": "tactiq",
+      "source": "third_party/tactiq",
+      "description": "Search your Tactiq meetings and read their summaries, action items, and transcripts."
+    },
+    {
+      "name": "phrase",
+      "source": "third_party/phrase",
+      "description": "Work with the Phrase language platform for translation, terminology, and quality checks."
+    },
+    {
+      "name": "stack-overflow",
+      "source": "third_party/stack-overflow",
+      "description": "Search trusted answers and knowledge from your company's Stack Overflow Internal site."
+    },
+    {
+      "name": "alchemy",
+      "source": "third_party/alchemy",
+      "description": "Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps."
+    },
+    {
+      "name": "expo",
+      "source": "third_party/expo",
+      "description": "Develop, verify, deploy, and monitor mobile apps with Expo and React Native."
+    },
+    {
+      "name": "canny",
+      "source": "third_party/canny",
+      "description": "See what customers ask for in Canny, what each request is worth, and what to build next."
+    },
+    {
+      "name": "assemblyai",
+      "source": "third_party/assemblyai",
+      "description": "Transcribe audio and video, identify speakers, and summarize, translate, or redact transcripts with AssemblyAI."
+    },
+    {
+      "name": "quantum-metric",
+      "source": "third_party/quantum-metric",
+      "description": "Analyze funnels, errors, friction, and session replays in Quantum Metric to fix digital experience issues."
+    },
+    {
+      "name": "taskade",
+      "source": "third_party/taskade",
+      "description": "Work with your Taskade projects, tasks, AI agents, automations, and Taskade Genesis apps."
+    },
+    {
+      "name": "axiom",
+      "source": "third_party/axiom",
+      "description": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom."
+    },
+    {
+      "name": "plivo",
+      "source": "third_party/plivo",
+      "description": "Send SMS and WhatsApp messages, make calls, and manage phone numbers on your Plivo account."
+    },
+    {
+      "name": "pinata",
+      "source": "third_party/pinata",
+      "description": "Upload, share, and manage files on Pinata."
+    },
+    {
+      "name": "artificial-analysis",
+      "source": "third_party/artificial-analysis",
+      "description": "Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks."
+    },
+    {
+      "name": "magic-hour",
+      "source": "third_party/magic-hour",
+      "description": "Create and edit images and video with Magic Hour, such as text-to-image, image-to-video, face swap, and lip sync."
+    },
+    {
+      "name": "pixverse",
+      "source": "third_party/pixverse",
+      "description": "Create and edit videos and images with PixVerse through conversation."
+    },
+    {
+      "name": "ipinfo",
+      "source": "third_party/ipinfo",
+      "description": "Look up IP address geolocation, network ownership, and VPN, proxy, and Tor detection with IPinfo."
+    },
+    {
+      "name": "deliverect",
+      "source": "third_party/deliverect",
+      "description": "Ask about your restaurant's sales, orders, menus, and opening hours across locations and channels in Deliverect."
+    },
+    {
+      "name": "paperform",
+      "source": "third_party/paperform",
+      "description": "Create Paperform forms that take payments, bookings, and signatures, and analyze the results."
+    },
+    {
+      "name": "raindrop",
+      "source": "third_party/raindrop",
+      "description": "Search, save, and organize your bookmarks in Raindrop.io."
+    },
+    {
+      "name": "rocketreach",
+      "source": "third_party/rocketreach",
+      "description": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach."
+    },
+    {
+      "name": "pollo",
+      "source": "third_party/pollo",
+      "description": "Generate and edit images and video with leading models through one Pollo AI sign-in, with credit estimates."
+    },
+    {
+      "name": "tolstoy",
+      "source": "third_party/tolstoy",
+      "description": "Create images and videos from your store's products, manage your media library, and read store analytics with Tolstoy."
+    },
+    {
+      "name": "fish-audio",
+      "source": "third_party/fish-audio",
+      "description": "Generate lifelike speech, clone voices, and transcribe audio with Fish Audio."
+    },
+    {
+      "name": "gleap",
+      "source": "third_party/gleap",
+      "description": "Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles."
+    },
+    {
+      "name": "shipbook",
+      "source": "third_party/shipbook",
+      "description": "Investigate app issues with Shipbook's classified errors and log search."
+    },
+    {
+      "name": "process-street",
+      "source": "third_party/process-street",
+      "description": "Work with Process Street workflows, workflow runs, tasks, users, and data sets."
+    },
+    {
+      "name": "oobit",
+      "source": "third_party/oobit",
+      "description": "Pay online with single-use Oobit virtual cards, confirming each purchase in chat."
+    },
+    {
+      "name": "tomba",
+      "source": "third_party/tomba",
+      "description": "Find, verify, and enrich B2B email contacts with Tomba."
+    },
+    {
+      "name": "fair-value-calculator",
+      "source": "third_party/fair-value-calculator",
+      "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, screen them, and check your portfolio."
+    },
+    {
+      "name": "emailit",
+      "source": "third_party/emailit",
+      "description": "Send email, verify domains, and manage campaigns and webhooks in Emailit."
+    },
+    {
+      "name": "formaloo",
+      "source": "third_party/formaloo",
+      "description": "Build and manage Formaloo forms, submissions, apps, and integrations."
+    },
+    {
+      "name": "templated",
+      "source": "third_party/templated",
+      "description": "Render images, PDFs, and MP4 videos from your Templated templates."
+    },
+    {
+      "name": "redirhub",
+      "source": "third_party/redirhub",
+      "description": "Set up domain redirects, branded short links, and dynamic QR codes, and fix domain DNS with RedirHub."
+    },
+    {
+      "name": "convirza",
+      "source": "third_party/convirza",
+      "description": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews."
+    },
+    {
+      "name": "leadspicker",
+      "source": "third_party/leadspicker",
+      "description": "Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them."
+    },
+    {
+      "name": "jepto",
+      "source": "third_party/jepto",
+      "description": "Ask about live Google Ads, GA4, Search Console, Meta Ads, and Google Business Profile data for your Jepto clients."
+    },
+    {
+      "name": "shortsintel",
+      "source": "third_party/shortsintel",
+      "description": "Research short-form video and ads on TikTok, Instagram Reels, YouTube Shorts, and Facebook with ShortsIntel."
+    },
+    {
+      "name": "italic",
+      "source": "third_party/italic",
+      "description": "Search, recap, and save your Italic voice notes, and review what your workflows drafted."
+    },
+    {
+      "name": "evaboot",
+      "source": "third_party/evaboot",
+      "description": "Build LinkedIn Sales Navigator searches, export leads, find and verify emails, and push results to your CRM with Evaboot."
+    },
+    {
+      "name": "windsor-ai",
+      "source": "third_party/windsor-ai",
+      "description": "Report on and manage Google, Meta, TikTok, LinkedIn, and Microsoft ads and Instagram through Windsor.ai."
+    },
+    {
+      "name": "adplug",
+      "source": "third_party/adplug",
+      "description": "Check Google, LinkedIn, Microsoft, and Meta ad campaigns, flag what needs attention, and make changes you approve with AdPlug."
+    },
+    {
+      "name": "the-drive-ai",
+      "source": "third_party/the-drive-ai",
+      "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox, with changes previewed and undoable."
+    },
+    {
+      "name": "easypdf",
+      "source": "third_party/easypdf",
+      "description": "Edit, compress, merge, split, translate, and convert PDF files with easyPDF."
+    },
+    {
+      "name": "keboola",
+      "source": "third_party/keboola",
+      "description": "Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs."
+    },
+    {
+      "name": "phare",
+      "source": "third_party/phare",
+      "description": "Check and manage your Phare uptime monitors, incidents, maintenance windows, and status pages."
+    },
+    {
+      "name": "grain",
+      "source": "third_party/grain",
+      "description": "Search your Grain meeting recordings and transcripts for cited answers, follow-ups, and meeting prep."
+    },
+    {
+      "name": "facturadirecta",
+      "source": "third_party/facturadirecta",
+      "description": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account."
+    },
+    {
+      "name": "ambrook",
+      "source": "third_party/ambrook",
+      "description": "Read your Ambrook transactions, invoices, bills, and financial reports."
+    },
+    {
+      "name": "insertchat",
+      "source": "third_party/insertchat",
+      "description": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant."
+    },
+    {
+      "name": "zarla",
+      "source": "third_party/zarla",
+      "description": "Build, edit, and publish websites hosted by Zarla."
+    },
+    {
+      "name": "dadan",
+      "source": "third_party/dadan",
+      "description": "Record, edit, transcribe, translate, and share videos with Dadan."
+    },
+    {
+      "name": "contextqa",
+      "source": "third_party/contextqa",
+      "description": "Author, run, and debug ContextQA test cases."
+    },
+    {
+      "name": "subbly",
+      "source": "third_party/subbly",
+      "description": "Manage products, subscriptions, customers, orders, and coupons in your Subbly store."
+    },
+    {
+      "name": "mailslurp",
+      "source": "third_party/mailslurp",
+      "description": "Send, receive, and test email and SMS with MailSlurp."
+    },
+    {
+      "name": "buzzfy",
+      "source": "third_party/buzzfy",
+      "description": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy."
+    },
+    {
+      "name": "signal-house",
+      "source": "third_party/signal-house",
+      "description": "Send and track business SMS and MMS, manage phone numbers, and register 10DLC brands and campaigns in Signal House."
+    },
+    {
+      "name": "linqsender",
+      "source": "third_party/linqsender",
+      "description": "Check your LinqSender LinkedIn campaigns, read results and replies, and prepare new campaigns."
+    },
+    {
+      "name": "submagic",
+      "source": "third_party/submagic",
+      "description": "Edit videos with Submagic's AI editor, add captions, cut short clips, and publish to your socials."
+    },
+    {
+      "name": "creative-claw",
+      "source": "third_party/creative-claw",
+      "description": "Generate and edit on-brand images, videos, speech, and branded graphics with Creative Claw."
+    },
+    {
+      "name": "paidsync",
+      "source": "third_party/paidsync",
+      "description": "Manage your Google, Meta, LinkedIn, and TikTok ads with the PaidSync.ai agent."
+    },
+    {
+      "name": "dealmachine",
+      "source": "third_party/dealmachine",
+      "description": "Search properties, research owners, and build real estate lead lists with DealMachine."
     },
     {
       "name": "ace-music",
