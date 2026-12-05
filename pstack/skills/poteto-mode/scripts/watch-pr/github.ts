@@ -6,7 +6,7 @@ export const REVIEW_THREADS_QUERY =
 export const PR_COMMIT_STATUS_QUERY =
   "\nquery PrCommitStatuses($owner: String!, $repo: String!, $pr: Int!) {\n  repository(owner: $owner, name: $repo) {\n    pullRequest(number: $pr) {\n      commits(last: 50) {\n        nodes {\n          commit {\n            oid\n            statusCheckRollup {\n              state\n            }\n          }\n        }\n      }\n    }\n  }\n}\n";
 export const PR_CHECK_ROLLUP_QUERY =
-  "\nquery PrCheckRollup($owner: String!, $repo: String!, $pr: Int!, $after: String) {\n  repository(owner: $owner, name: $repo) {\n    pullRequest(number: $pr) {\n      commits(last: 1) {\n        nodes {\n          commit {\n            statusCheckRollup {\n              contexts(first: 100, after: $after) {\n                pageInfo {\n                  hasNextPage\n                  endCursor\n                }\n                nodes {\n                  __typename\n                  ... on CheckRun {\n                    name\n                    status\n                    conclusion\n                    detailsUrl\n                  }\n                  ... on StatusContext {\n                    context\n                    state\n                    targetUrl\n                  }\n                }\n              }\n            }\n          }\n        }\n      }\n    }\n  }\n}\n";
+  "\nquery PrCheckRollup($owner: String!, $repo: String!, $pr: Int!, $after: String) {\n  repository(owner: $owner, name: $repo) {\n    pullRequest(number: $pr) {\n      commits(last: 1) {\n        nodes {\n          commit {\n            statusCheckRollup {\n              contexts(first: 100, after: $after) {\n                pageInfo {\n                  hasNextPage\n                  endCursor\n                }\n                nodes {\n                  __typename\n                  ... on CheckRun {\n                    name\n                    status\n                    conclusion\n                    detailsUrl\n                    startedAt\n                    completedAt\n                  }\n                  ... on StatusContext {\n                    context\n                    state\n                    targetUrl\n                    createdAt\n                  }\n                }\n              }\n            }\n          }\n        }\n      }\n    }\n  }\n}\n";
 
 interface CommandResult {
   readonly code: number;
@@ -230,6 +230,10 @@ function checkDetails(value: Record<string, unknown>, nameKey: string) {
           ? value.detailsUrl
           : "",
     workflow: typeof value.workflow === "string" ? value.workflow : "",
+    startedAt:
+      typeof value.startedAt === "string" ? value.startedAt : undefined,
+    completedAt:
+      typeof value.completedAt === "string" ? value.completedAt : undefined,
   };
 }
 export function parseFastCheck(value: unknown): T.Check {
@@ -273,6 +277,8 @@ export function mapRollupNode(value: unknown): T.Check | null {
   const object = record(value, "rollup node");
   const typename = object.__typename;
   if (typename !== "CheckRun" && typename !== "StatusContext") return null;
+  if (typename === "StatusContext" && typeof object.createdAt === "string")
+    object.startedAt = object.createdAt;
   const details = checkDetails(
     object,
     typename === "CheckRun" ? "name" : "context"
@@ -529,7 +535,7 @@ export class GhGitHubReader implements T.GitHubReader {
       "--repo",
       `${context.owner}/${context.repo}`,
       "--json",
-      "name,state,description,link,workflow,bucket",
+      "name,state,description,link,workflow,bucket,startedAt,completedAt",
     ]);
     if ([0, 1, 8].includes(result.code) && result.stdout.trim()) {
       try {
@@ -610,12 +616,45 @@ export class GhGitHubReader implements T.GitHubReader {
   }
 }
 
+const runTimestamp = (check: T.Check): string | null =>
+  check.completedAt ?? check.startedAt ?? null;
+
+/**
+ * A rerun of the same check on the same head replaces the older run, but both
+ * runs show up in `gh pr checks` and in the GraphQL rollup. Counting the stale
+ * failure made the watcher exit on CI that was already re-running or green.
+ * Only the newest timed run of each (workflow, name) pair counts; when any run
+ * in a duplicate group carries no timing there is nothing to order by, so every
+ * run in that group still counts.
+ */
+export function dropSupersededRuns(checks: readonly T.Check[]): T.Check[] {
+  const groups = new Map<string, number[]>();
+  checks.forEach((check, index) => {
+    const key = `${check.workflow}\n${check.name}`;
+    groups.set(key, [...(groups.get(key) ?? []), index]);
+  });
+  const drop = new Set<number>();
+  for (const indices of groups.values()) {
+    if (indices.length < 2) continue;
+    const stamps = indices.map((index) => runTimestamp(checks[index]));
+    if (stamps.some((stamp) => stamp === null)) continue;
+    let winner = 0;
+    for (let position = 1; position < indices.length; position++)
+      if (stamps[position]! >= stamps[winner]!) winner = position;
+    indices.forEach((index, position) => {
+      if (position !== winner) drop.add(index);
+    });
+  }
+  return checks.filter((_, index) => !drop.has(index));
+}
+
 export async function resolveChecks(
   reader: T.GitHubReader,
   context: T.PrContext
 ): Promise<T.CheckRead> {
   const fast = await reader.checksFastPath(context);
-  const direct = fast.kind === "checks" ? nonEmpty(fast.checks) : null;
+  const direct =
+    fast.kind === "checks" ? nonEmpty(dropSupersededRuns(fast.checks)) : null;
   if (direct !== null) return { source: "gh-pr-checks", checks: direct };
   const checks: T.Check[] = [];
   let after: string | null = null;
@@ -624,7 +663,7 @@ export async function resolveChecks(
     checks.push(...page.checks);
     after = page.endCursor;
   } while (after !== null);
-  const fallback = nonEmpty(checks);
+  const fallback = nonEmpty(dropSupersededRuns(checks));
   if (fallback !== null) return { source: "graphql-rollup", checks: fallback };
   const suffix =
     fast.kind === "unusable"
