@@ -1,9 +1,0 @@
-# Changelog
-
-All notable changes to this plugin will be documented here.
-
-## 1.0.0 - initial release
-
-- Added the `expo` MCP server pointing at Expo's hosted MCP endpoint (`https://mcp.expo.dev/mcp`).
-- Sign-in uses OAuth with dynamic client registration: the server asks each user to sign in with their Expo account, and there is no API key or client ID to configure.
-- Logo: the official logo published in Expo's `expo/skills` repository on GitHub (`plugins/expo/assets/expo.png`).
