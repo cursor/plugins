@@ -48,7 +48,7 @@ Read the leaf in full for any principle you apply.
 
 In [`scripts/`](scripts/). Each prints its usage when run with no arguments.
 
-- `tree_tool.py`: the hypothesis tree. Prune, cut, answer, show what to check next, report, and keep the change history.
+- `tree_tool.py`: the hypothesis tree. Prune, cut, park and resume, answer, show what to check next, report, and keep the change history.
 - `pin.py`: fingerprint the input files, and check a rerun read the same bytes.
 - `data_check.py`: rows lost between steps, join keys that don't match, blanks or text in number columns. Imports into a notebook.
 

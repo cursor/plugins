@@ -17,12 +17,24 @@ Tree file (JSON):
 
 kind is "validity" (can the measurement be trusted) or "hypothesis". "yes" and "no" hold the action taken on that
 answer. A branch may leave its action out when a child node hangs on it, meaning the child's "when" names that branch.
-The tool adds "status" (open, yes, no, or cut) with "evidence" or "reason", and appends every change to "history":
-answers, cuts, and the nodes you added, reworded, or removed in the JSON since its last write. Everything else is derived: a node under
-the branch its parent did not take is not reached, and the open nodes whose parents are answered are next.
+
+A validity node whose answer only changes how you measure, not whether you go on, takes "gate": false. Its children
+leave out "when" and open after either answer, and it needs both actions, which record what the answer changed:
+
+    {"id": "coverage", "kind": "validity", "gate": false, "question": "Does every area have its roads mapped?",
+     "data": "road length per area", "yes": "Use every area", "no": "Keep short areas, note why in the report"},
+    {"id": "types", "kind": "hypothesis", "parent": "coverage", "question": "...", "data": "...", "yes": "...", "no": "..."}
+
+The tool adds "status" (open, yes, no, cut, or parked) with "evidence" or "reason", and appends every change to
+"history": answers, cuts, parks, resumes, and the nodes you added, reworded, or removed in the JSON since its last
+write. Cut means the answer would not change what you do. Parked means the user put the branch on hold. Both stop the
+nodes below them. Everything else is derived: a node under the branch its parent did not take is not reached, and the
+open nodes whose parents are answered are next.
 
   tree_tool.py prune TREE                       cut open nodes whose two answers lead to the same action
   tree_tool.py cut TREE ID REASON               cut a node by judgment, with the reason
+  tree_tool.py park TREE ID REASON              put an open node and the nodes below it on hold, with the reason
+  tree_tool.py resume TREE ID                   reopen a parked or cut node
   tree_tool.py answer TREE ID yes|no EVIDENCE   record an answer and the evidence for it
   tree_tool.py show TREE                        check the tree and print it, with what to check next
   tree_tool.py report TREE                      print the facts of the results report: conclusion, evidence, cuts
@@ -35,6 +47,8 @@ from datetime import datetime
 
 KINDS = ("validity", "hypothesis")
 BRANCHES = ("yes", "no")
+CLOSED = ("cut", "parked")
+MARKS = {"open": "[ ]", "yes": "[Y]", "no": "[N]", "cut": "[x]", "parked": "[p]"}
 NOOP = "both answers lead to the same action"
 
 
@@ -80,6 +94,18 @@ def status(n):
     return n.get("status", "open")
 
 
+def gates(n):
+    """True unless the node is a validity node marked "gate": false."""
+    return n.get("gate", True) is not False
+
+
+def opens(parent, child):
+    """True when the parent's answer lets the child go on."""
+    if status(parent) not in BRANCHES:
+        return False
+    return status(parent) == child.get("when") if gates(parent) else True
+
+
 def has_action(n, branch):
     return bool(str(n.get(branch, "")).strip())
 
@@ -96,14 +122,14 @@ def is_noop(nodes, n):
 
 
 def reached(by_id, n):
-    """False when n is cut, or sits below a cut or below the branch an answered ancestor did not take."""
-    if status(n) == "cut":
+    """False when n is cut or parked, or sits below one, or below the branch an answered ancestor did not take."""
+    if status(n) in CLOSED:
         return False
     seen = set()
     while n.get("parent") in by_id and n["id"] not in seen:
         seen.add(n["id"])
         parent = by_id[n["parent"]]
-        if status(parent) == "cut" or (status(parent) in BRANCHES and status(parent) != n.get("when")):
+        if status(parent) in CLOSED or (status(parent) in BRANCHES and not opens(parent, n)):
             return False
         n = parent
     return True
@@ -114,7 +140,7 @@ def frontier(nodes):
     ready = [
         n for n in nodes
         if status(n) == "open" and reached(by_id, n)
-        and (n.get("parent") is None or status(by_id[n["parent"]]) == n.get("when"))
+        and (n.get("parent") is None or opens(by_id[n["parent"]], n))
     ]
     return sorted(ready, key=lambda n: n["kind"] != "validity")
 
@@ -145,13 +171,18 @@ def problems(tree):
                 found.append(f"{nid}: {field} is empty")
         if n.get("kind") not in KINDS:
             found.append(f"{nid}: kind must be one of {', '.join(KINDS)}")
-        if status(n) not in ("open", "cut", *BRANCHES):
-            found.append(f"{nid}: status must be open, yes, no, or cut")
+        if status(n) not in MARKS:
+            found.append(f"{nid}: status must be one of {', '.join(MARKS)}")
+        if "gate" in n and (n["gate"] is not False or n.get("kind") != "validity"):
+            found.append(f'{nid}: "gate" can only be false, and only on a validity node')
         parent = n.get("parent")
         if parent is not None:
             if parent not in by_id:
                 found.append(f"{nid}: parent {parent!r} does not exist")
-            if n.get("when") not in BRANCHES:
+            elif not gates(by_id[parent]):
+                if "when" in n:
+                    found.append(f'{nid}: parent {parent!r} has "gate": false, so leave out "when"')
+            elif n.get("when") not in BRANCHES:
                 found.append(f'{nid}: "when" must be "yes" or "no" under parent {parent!r}')
         elif "when" in n:
             found.append(f'{nid}: has "when" but no parent')
@@ -203,6 +234,28 @@ def cut(path, nid, reason):
     print(f"cut {nid}: {reason}")
 
 
+def park(path, nid, reason):
+    tree = load(path)
+    n = node(tree, nid)
+    if status(n) != "open":
+        fail([f"{nid} is {status(n)}. Only an open node can be parked."])
+    n["status"], n["reason"] = "parked", reason
+    save(path, tree, [{"id": nid, "op": "parked", "reason": reason}])
+    print(f"parked {nid}: {reason}")
+
+
+def resume(path, nid):
+    tree = load(path)
+    n = node(tree, nid)
+    if status(n) not in CLOSED:
+        fail([f"{nid} is {status(n)}. Only a parked or cut node can be resumed."])
+    was = status(n)
+    n["status"] = "open"
+    n.pop("reason", None)
+    save(path, tree, [{"id": nid, "op": "resumed", "from": was}])
+    print(f"resumed {nid} (was {was})")
+
+
 def answer(path, nid, value, evidence):
     if value not in BRANCHES or not evidence.strip():
         fail(["answer takes yes or no, then the evidence"])
@@ -211,8 +264,8 @@ def answer(path, nid, value, evidence):
     if found:
         fail(found)
     nodes, n = tree["nodes"], node(tree, nid)
-    if status(n) == "cut":
-        fail([f"{nid} is cut ({n.get('reason')}). Set its status back to open to answer it."])
+    if status(n) in CLOSED:
+        fail([f"{nid} is {status(n)} ({n.get('reason')}). Run resume to reopen it before you answer it."])
     if status(n) == "open":
         ready = frontier(nodes)
         if n not in ready:
@@ -236,26 +289,29 @@ def show(path):
     out = ["# Hypothesis tree", "", f"**Decision:** {tree['decision']}", ""]
 
     def walk(n, depth):
-        mark = {"open": "[ ]", "yes": "[Y]", "no": "[N]", "cut": "[x]"}[status(n)]
+        mark = MARKS[status(n)]
         if status(n) == "open" and not reached(by_id, n):
             mark = "[-]"
         pad = "  " * depth
-        when = f"{n['when']} → " if n.get("parent") else ""
+        when = f"{n.get('when', 'either')} → " if n.get("parent") else ""
         out.append(f"{pad}- {when}{mark} `{n['id']}` ({n['kind']}) {n['question']}")
         if status(n) in BRANCHES:
             out.append(f"{pad}  - evidence: {n['evidence']}")
-        if status(n) == "cut":
-            out.append(f"{pad}  - cut: {n.get('reason', '')}")
+        if status(n) in CLOSED:
+            out.append(f"{pad}  - {status(n)}: {n.get('reason', '')}")
         for b in BRANCHES:
             if has_action(n, b):
                 out.append(f"{pad}  - if {b}: {n[b]}")
             for c in children(nodes, n, b):
                 walk(c, depth + 1)
+        if not gates(n):
+            for c in children(nodes, n):
+                walk(c, depth + 1)
 
     for root in (n for n in nodes if n.get("parent") is None):
         walk(root, 0)
     ready, done = frontier(nodes), settled(nodes)
-    out += ["", "`[ ]` open, `[Y]` `[N]` answered, `[x]` cut, `[-]` not reached", "", "## Next", ""]
+    out += ["", "`[ ]` open, `[Y]` `[N]` answered, `[x]` cut, `[p]` parked, `[-]` not reached", "", "## Next", ""]
     out += [f"- `{n['id']}` ({n['kind']}) {n['question']} (data: {n['data']})" for n in ready] or ["- nothing open"]
     if done:
         out += ["", "## Settled", ""]
@@ -291,10 +347,11 @@ def report(path):
         out.append("- Still open: " + ", ".join(f"`{n['id']}`" for n in ready))
     out += ["", "## Evidence", ""]
     out += [f"- `{n['id']}` {n['question']} **{status(n)}**. {n['evidence']}" for n in order if status(n) in BRANCHES] or ["- Nothing answered."]
-    cut_nodes = [n for n in order if status(n) == "cut"]
-    if cut_nodes:
-        out += ["", "## Hypotheses cut", ""]
-        out += [f"- `{n['id']}` {n['question']} {n.get('reason', '')}" for n in cut_nodes]
+    for st, title in (("cut", "Hypotheses cut"), ("parked", "Parked")):
+        held = [n for n in order if status(n) == st]
+        if held:
+            out += ["", f"## {title}", ""]
+            out += [f"- `{n['id']}` {n['question']} {n.get('reason', '')}" for n in held]
     unreached = [n for n in order if status(n) == "open" and not reached(by_id, n)]
     if unreached:
         out += ["", "## Not examined (ruled out by an earlier answer)", ""]
@@ -306,6 +363,8 @@ def report(path):
             "removed": lambda e: f"removed: {e['question']}",
             "answered": lambda e: f"answered {e['to']}" + (f" (was {e['from']})" if e["from"] in BRANCHES else "") + f". {e['evidence']}",
             "cut": lambda e: f"cut: {e['reason']}",
+            "parked": lambda e: f"parked: {e['reason']}",
+            "resumed": lambda e: f"resumed (was {e['from']})",
         }
         out += ["", "## How the hypotheses changed", ""]
         out += [f"- {e['at']} `{e['id']}` {line[e['op']](e)}" for e in tree["history"]]
@@ -316,7 +375,7 @@ def main(argv):
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8")
     cmd, args = (argv[1], argv[2:]) if len(argv) > 1 else (None, [])
-    commands = {"prune": (prune, 1), "cut": (cut, 3), "answer": (answer, 4), "show": (show, 1), "report": (report, 1)}
+    commands = {"prune": (prune, 1), "cut": (cut, 3), "park": (park, 3), "resume": (resume, 2), "answer": (answer, 4), "show": (show, 1), "report": (report, 1)}
     if cmd not in commands or len(args) != commands[cmd][1]:
         print(__doc__, file=sys.stderr)
         sys.exit(2)
