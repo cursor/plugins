@@ -1262,6 +1262,11 @@
       "name": "dealmachine",
       "source": "third_party/dealmachine",
       "description": "Search properties, research owners, and build real estate lead lists with DealMachine."
+    },
+    {
+      "name": "ace-music",
+      "source": "third_party/ace-music",
+      "description": "Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task."
     }
   ]
 }
