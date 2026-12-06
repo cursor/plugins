@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "expo": {
+      "type": "http",
+      "url": "https://mcp.expo.dev/mcp",
+      "placement": "server"
+    }
+  }
+}

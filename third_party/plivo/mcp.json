@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "plivo": {
+      "type": "http",
+      "url": "https://mcp.plivo.com/mcp",
+      "placement": "server"
+    }
+  }
+}
