@@ -856,7 +856,7 @@
     {
       "name": "apero",
       "source": "third_party/apero",
-      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Qu\u00e9bec, through Apero's official MCP server."
     },
     {
       "name": "bill",
@@ -1262,6 +1262,11 @@
       "name": "dealmachine",
       "source": "third_party/dealmachine",
       "description": "Search properties, research owners, and build real estate lead lists with DealMachine."
+    },
+    {
+      "name": "coldmemory",
+      "source": "third_party/coldmemory",
+      "description": "Local-first Markdown and git repo memory with live file:line citations and a Keyed Decision Ledger."
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "name": "coldmemory",
+  "displayName": "ColdMemory",
+  "version": "0.3.6",
+  "description": "Local-first Markdown and git repo memory with live file:line citations and a Keyed Decision Ledger.",
+  "author": {
+    "name": "ColdStack"
+  },
+  "homepage": "https://coldstack.dev",
+  "repository": "https://github.com/coldstack-dev/coldstack",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "coldmemory",
+    "memory",
+    "markdown",
+    "local-first",
+    "citations",
+    "mcp"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "memory",
+    "markdown",
+    "local-first",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
