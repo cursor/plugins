@@ -20,9 +20,7 @@ Generate Happy Horse videos and retrieve the finished clip. 插件复用 [Ace Da
 
 ![复制已有服务Token或进入Manage Keys](../assets/tutorial/get-api-key-en.png)
 
-4. 可选新Key命名为 **Cursor Happy Horse**，按需设置有效期、用量/API限制，创建后复制。截图里的 **Dify tutorial** 是历史示例名称，实际请填自己的Cursor名称。启用 Allowed APIs 时允许所需接口：`/happyhorse/videos`, `/happyhorse/tasks`。
-
-![可选的独立API Token创建窗口](../assets/tutorial/create-api-key-en.png)
+4. 可选新Key命名为 **Cursor Happy Horse**，按需设置有效期、用量/API限制，创建后复制。启用 Allowed APIs 时允许所需接口：`/happyhorse/videos`, `/happyhorse/tasks`。
 
 以上是复用[原Suno Dify教程](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md)的真实Ace应用管理截图，**2026-10-18核验**，原拍摄日期未记录；Key、应用ID和余额均已遮蔽。它展示Ace凭据管理，不要求为Cursor使用Dify。
 
