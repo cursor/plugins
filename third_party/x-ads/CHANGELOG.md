@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.1 — media scope
+
+- Switched OAuth 2.0 scope request from `media.write` to `media`.
+
 ## 1.0.0 — initial release
 
 - Added the `x-ads` MCP server pointing at `https://ads-api.x.com/mcp`.

@@ -25,7 +25,7 @@
           "calls.write",
           "broadcast.read",
           "broadcast.write",
-          "media.write",
+          "media",
           "developer.billing.write",
           "developer.write",
           "offline.access"
