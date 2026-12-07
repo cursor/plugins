@@ -43,7 +43,7 @@ The plugin ships the server URL only. Morpho documents that the server needs no 
 | Docs | Search the official Morpho docs (`morpho_doc_search`) |
 | Transactions | Prepare unsigned deposit, withdraw, supply, borrow, and repay transactions (`morpho_prepare_*`) |
 
-This list comes from Morpho's [plugin README](https://github.com/morpho-org/morpho-skills/tree/main/plugins/morpho-mcp). The hosted runtime is the source of truth for tool names and schemas.
+Morpho documents these tools. The hosted server is the source of truth for tool names and schemas; see [Morpho's plugin README](https://github.com/morpho-org/morpho-skills/tree/main/plugins/morpho-mcp) for the current list.
 
 ## Skills
 

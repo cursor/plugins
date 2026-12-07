@@ -44,7 +44,7 @@ The plugin ships the server URL only, with no API key or client ID. When this pl
 | Tutorials | Find tutorials and posts from the Vonage Developer blog (`vonage_tutorial_finder`) |
 | Use cases | Explore use cases and customer stories (`vonage_use_case_examples`) |
 
-This list comes from Vonage's [server README](https://github.com/Vonage/vonage-mcp-server-documentation). The hosted runtime is the source of truth for tool names and schemas.
+Vonage documents these 7 tools. The hosted server is the source of truth for tool names and schemas; see [Vonage's server README](https://github.com/Vonage/vonage-mcp-server-documentation) for the current list.
 
 ## Notes
 
