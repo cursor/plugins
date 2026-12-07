@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Transcribe audio and video, identify speakers, and summarize, translate, or redact transcripts with AssemblyAI.",
+  "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -20,7 +20,11 @@
     "speech to text",
     "audio",
     "speaker diarization",
-    "redaction",
+    "translation",
+    "summarization",
+    "pii redaction",
+    "content moderation",
+    "text to speech",
     "mcp"
   ],
   "category": "integrations",

@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Manage your Google, Meta, LinkedIn, and TikTok ads with the PaidSync.ai agent.",
+  "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -20,7 +20,11 @@
     "paid ads",
     "google ads",
     "meta ads",
+    "linkedin ads",
     "tiktok ads",
+    "microsoft ads",
+    "ad audits",
+    "google analytics",
     "mcp"
   ],
   "category": "integrations",
