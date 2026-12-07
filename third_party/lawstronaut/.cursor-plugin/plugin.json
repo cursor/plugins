@@ -1,0 +1,39 @@
+{
+  "name": "lawstronaut",
+  "displayName": "Lawstronaut",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Search laws, regulations, and court cases across 150+ jurisdictions, run horizon scans, and retrieve full text, Markdown, and citation bundles in Lawstronaut. Read-only.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://lawstronaut.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "lawstronaut",
+    "legal",
+    "laws",
+    "legislation",
+    "regulations",
+    "case-law",
+    "court-cases",
+    "compliance",
+    "legal-research",
+    "horizon-scan",
+    "citations",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "lawstronaut",
+    "legal",
+    "compliance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

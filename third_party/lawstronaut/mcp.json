@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lawstronaut": {
+      "type": "http",
+      "url": "https://mcp.lawstronaut.com",
+      "placement": "server"
+    }
+  }
+}

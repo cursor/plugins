@@ -1267,6 +1267,11 @@
       "name": "pylon",
       "source": "third_party/pylon",
       "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon."
+    },
+    {
+      "name": "lawstronaut",
+      "source": "third_party/lawstronaut",
+      "description": "Search laws, regulations, and court cases across 150+ jurisdictions, run horizon scans, and retrieve full text, Markdown, and citation bundles in Lawstronaut. Read-only."
     }
   ]
 }

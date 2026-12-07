@@ -241,6 +241,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `dealmachine` | [DealMachine](third_party/dealmachine/) | Cursor | Integrations | Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine. |
 | `relay` | [Relay](third_party/relay/) | Cursor | Integrations | Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices. |
 | `pylon` | [Pylon](third_party/pylon/) | Cursor | Integrations | Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon. |
+| `lawstronaut` | [Lawstronaut](third_party/lawstronaut/) | Cursor | Integrations | Search laws, regulations, and court cases across 150+ jurisdictions, run horizon scans, and retrieve full text, Markdown, and citation bundles in Lawstronaut. Read-only. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
