@@ -1257,6 +1257,11 @@
       "name": "dealmachine",
       "source": "third_party/dealmachine",
       "description": "Search properties, research owners, and build real estate lead lists with DealMachine."
+    },
+    {
+      "name": "pylon",
+      "source": "third_party/pylon",
+      "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon."
     }
   ]
 }
