@@ -58,7 +58,8 @@ The hosted runtime is the source of truth for tool names and schemas.
 
 - Send the full editing goal in one `autonomous_edit` or `queue_edit` call rather than splitting captions, 9:16 reframing, B-roll, and export across separate calls.
 - Full edits and cloud MP4 exports can take several minutes; poll `check_task_status`, `check_job_status`, or `get_active_task` rather than re-invoking `autonomous_edit`.
-- Set `requirePlanApproval: true` on `autonomous_edit` to pause after planning and confirm before executing destructive or multi-step edits.
+- Pass `dry_run: true` on `execute_batch` to validate every action parameter before executing; every call is saved as a version (`UNDO` / `restore_version`).
+- Supports the full After Effects 6-Pillar Suite (shape layers with Trim Paths, Repeaters & Merge Paths, roving/hold/C1/easy-ease/loop keyframes, 180° shutter motion blur at 60 fps, 3D Null parenting rigs, 3D scene lights & camera DOF, stacked 3D text animators, optical-flow `pixel_motion` retime, Keylight keying, Matte Choker, Light Wrap, AE distort & fractal noise, and 10-bit HEVC / ProRes 4444 alpha export).
 - `delete_project`, `delete_asset`, `delete_brand_kit`, and `delete_caption_template` are irreversible.
 
 ## Docs
