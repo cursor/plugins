@@ -979,11 +979,6 @@
       "description": "Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps."
     },
     {
-      "name": "expo",
-      "source": "third_party/expo",
-      "description": "Develop, verify, deploy, and monitor mobile apps with Expo and React Native."
-    },
-    {
       "name": "canny",
       "source": "third_party/canny",
       "description": "See what customers ask for in Canny, what each request is worth, and what to build next."
