@@ -806,7 +806,7 @@
     {
       "name": "lmty",
       "source": "third_party/lmty",
-      "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public Markets, event timelines, and company, product, and person profiles."
+      "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public company, product, and person profiles, with their event calendars and connections."
     },
     {
       "name": "sabre-developer-hub",
