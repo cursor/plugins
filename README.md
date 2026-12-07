@@ -239,6 +239,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `creative-claw` | [Creative Claw](third_party/creative-claw/) | Cursor | Integrations | Generate and edit on-brand images, videos, speech, and branded graphics with Creative Claw. |
 | `paidsync` | [PaidSync.ai](third_party/paidsync/) | Cursor | Integrations | Manage your Google, Meta, LinkedIn, and TikTok ads with the PaidSync.ai agent. |
 | `dealmachine` | [DealMachine](third_party/dealmachine/) | Cursor | Integrations | Search properties, research owners, and build real estate lead lists with DealMachine. |
+| `relay` | [Relay](third_party/relay/) | Cursor | Integrations | Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices. |
 | `beacons` | [Beacons](third_party/beacons/) | Cursor | Integrations | Work with your Beacons creator account: link in bio, store, media kit, email, affiliate links, analytics, and brand deals. |
 | `parcellab` | [parcelLab](third_party/parcellab/) | Cursor | Integrations | Configure parcelLab journeys, tracking pages, returns portals, and campaigns, look into orders, and query delivery analytics. |
 | `anydo` | [Any.do](third_party/anydo/) | Cursor | Integrations | Find and create Any.do tasks, lists, and boards, set reminders, and check your connected calendars. |

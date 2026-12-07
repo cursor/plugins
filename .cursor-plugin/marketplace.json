@@ -1259,6 +1259,11 @@
       "description": "Search properties, research owners, and build real estate lead lists with DealMachine."
     },
     {
+      "name": "relay",
+      "source": "third_party/relay",
+      "description": "Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices."
+    },
+    {
       "name": "beacons",
       "source": "third_party/beacons",
       "description": "Work with your Beacons creator account: link in bio, store, media kit, email, affiliate links, analytics, and brand deals."
