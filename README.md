@@ -240,6 +240,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `paidsync` | [PaidSync.ai](third_party/paidsync/) | Cursor | Integrations | Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai. |
 | `dealmachine` | [DealMachine](third_party/dealmachine/) | Cursor | Integrations | Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine. |
 | `relay` | [Relay](third_party/relay/) | Cursor | Integrations | Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices. |
+| `pylon` | [Pylon](third_party/pylon/) | Cursor | Integrations | Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

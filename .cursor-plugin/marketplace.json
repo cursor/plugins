@@ -1262,6 +1262,11 @@
       "name": "relay",
       "source": "third_party/relay",
       "description": "Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices."
+    },
+    {
+      "name": "pylon",
+      "source": "third_party/pylon",
+      "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon."
     }
   ]
 }
