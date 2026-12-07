@@ -1257,6 +1257,11 @@
       "name": "dealmachine",
       "source": "third_party/dealmachine",
       "description": "Search properties, research owners, and build real estate lead lists with DealMachine."
+    },
+    {
+      "name": "sndwich",
+      "source": "third_party/sndwich",
+      "description": "Write, plan, schedule, and publish social posts to X, Instagram, Telegram, Threads, and Facebook in your personas' voices, and see how posts performed."
     }
   ]
 }
