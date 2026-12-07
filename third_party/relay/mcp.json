@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "expo": {
+    "relay": {
       "type": "http",
-      "url": "https://mcp.expo.dev/mcp",
+      "url": "https://mcp.relayfi.com/mcp",
       "placement": "server"
     }
   }
