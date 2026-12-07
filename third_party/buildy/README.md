@@ -42,7 +42,7 @@ The server asks you to sign in. Buildy uses OAuth with dynamic client registrati
 | Preview and publish | `wake_preview`, `publish_project` |
 | Product info | `get_buildy_capabilities` |
 
-This list comes from the skill in Buildy's official [Claude plugin](https://github.com/buildyai/buildy-claude-plugin). The hosted server listed 14 tools when this plugin was added.
+This list comes from the skill Buildy publishes on GitHub. The hosted server listed 14 tools when this plugin was added.
 
 ## Notes
 
@@ -58,7 +58,7 @@ This list comes from the skill in Buildy's official [Claude plugin](https://gith
 - Buildy for agents (llms.txt): https://www.buildy.ai/llms.txt
 - Server URL: https://www.buildy.ai/api/mcp
 
-Logo is Buildy's official icon, published in Buildy's `buildyai/buildy-claude-plugin` repository on GitHub (`.claude-plugin/icon.png`), resized to 256×256.
+Logo is Buildy's official icon, from Buildy's `buildyai` GitHub organization, resized to 256×256.
 
 ## License
 

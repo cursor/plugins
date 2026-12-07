@@ -56,7 +56,6 @@ These areas come from Reachkit's [AI assistants page](https://reachkit.ai/ai-ass
 ## Docs
 
 - Reachkit for AI assistants: https://reachkit.ai/ai-assistants
-- Connect ChatGPT and Claude: https://reachkit.ai/help/articles/chatgpt-and-claude
 - Reachkit API: https://reachkit.ai/help/articles/api-documentation
 - Server URL: https://reachkit.ai/mcp
 

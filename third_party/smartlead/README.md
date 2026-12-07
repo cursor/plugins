@@ -63,7 +63,6 @@ These areas come from Smartlead's MCP registry entry and the Smartlead API the s
 ## Docs
 
 - Smartlead MCP: https://api.smartlead.ai/mcp/overview
-- Connect Smartlead with Claude: https://helpcenter.smartlead.ai/en/articles/468-how-to-connect-smartlead-with-claude
 - Smartlead API: https://api.smartlead.ai/introduction
 - Server URL: https://mcp.smartlead.ai/mcp
 

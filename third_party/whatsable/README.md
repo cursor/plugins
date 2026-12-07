@@ -65,7 +65,7 @@ This list comes from Whatsable's [agent skill](https://github.com/Whatsable/what
 - Manage access: https://docs.whatsable.app/mcp/manage-access
 - Server URL: https://api.whatsable.app/mcp
 
-Logo is Whatsable's official icon, published in Whatsable's `Whatsable/whatsapp-business-agent-skills` repository on GitHub (`.claude-plugin/icon.png`), resized to 256×256.
+Logo is Whatsable's official icon, from Whatsable's `Whatsable` GitHub organization, resized to 256×256.
 
 ## License
 

@@ -42,7 +42,7 @@ The server asks you to sign in. Cobl uses OAuth with dynamic client registration
 | Follow-up | Write the deck, proposal, or follow-up email from the deal context, update the CRM, and create the next task |
 | Deal watching | Watch a deal, flag risks and new decision-makers, and send a brief before each meeting |
 
-These areas come from Cobl's own descriptions of its MCP server and its Claude and ChatGPT launch posts. The hosted server listed 126 tools when this plugin was added.
+These areas come from Cobl's own descriptions of its MCP server and its launch posts. The hosted server listed 126 tools when this plugin was added.
 
 ## Notes
 
