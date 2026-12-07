@@ -1267,6 +1267,106 @@
       "name": "pylon",
       "source": "third_party/pylon",
       "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon."
+    },
+    {
+      "name": "beacons",
+      "source": "third_party/beacons",
+      "description": "Work with your Beacons creator account: link in bio, store, media kit, email, affiliate links, analytics, and brand deals."
+    },
+    {
+      "name": "parcellab",
+      "source": "third_party/parcellab",
+      "description": "Configure parcelLab journeys, tracking pages, returns portals, and campaigns, look into orders, and query delivery analytics."
+    },
+    {
+      "name": "anydo",
+      "source": "third_party/anydo",
+      "description": "Find and create Any.do tasks, lists, and boards, set reminders, and check your connected calendars."
+    },
+    {
+      "name": "leadpages",
+      "source": "third_party/leadpages",
+      "description": "Create, edit, and publish Leadpages landing pages, sites, blogs, and ad campaigns."
+    },
+    {
+      "name": "reap",
+      "source": "third_party/reap",
+      "description": "Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap."
+    },
+    {
+      "name": "raygun",
+      "source": "third_party/raygun",
+      "description": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions."
+    },
+    {
+      "name": "takeprofit",
+      "source": "third_party/takeprofit",
+      "description": "Write and validate Indie indicator scripts, manage alerts and watchlists, and run strategy backtests on TakeProfit (Charting.com)."
+    },
+    {
+      "name": "officina",
+      "source": "third_party/officina",
+      "description": "Read your officina.it workshop data: customers, vehicles, worksheets, quotes, invoices, and the calendar. Read-only."
+    },
+    {
+      "name": "buildy",
+      "source": "third_party/buildy",
+      "description": "Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy."
+    },
+    {
+      "name": "reachkit",
+      "source": "third_party/reachkit",
+      "description": "Find B2B leads with verified emails, write sequences, launch and track cold email campaigns, and answer replies with Reachkit."
+    },
+    {
+      "name": "getimg",
+      "source": "third_party/getimg",
+      "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account."
+    },
+    {
+      "name": "bilance",
+      "source": "third_party/bilance",
+      "description": "Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money."
+    },
+    {
+      "name": "apogee",
+      "source": "third_party/apogee",
+      "description": "Bulk-launch, manage, and analyze ads across many Meta, TikTok, and Snapchat ad accounts with Apogee."
+    },
+    {
+      "name": "cobl",
+      "source": "third_party/cobl",
+      "description": "Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl."
+    },
+    {
+      "name": "loot",
+      "source": "third_party/loot",
+      "description": "See your Loot line of credit: available credit, upcoming payments, and recent activity. Read-only."
+    },
+    {
+      "name": "smartlead",
+      "source": "third_party/smartlead",
+      "description": "Manage Smartlead cold email campaigns, leads, mailboxes, inbox replies, and analytics."
+    },
+    {
+      "name": "whatsable",
+      "source": "third_party/whatsable",
+      "description": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts, and AI agents, and read analytics with Whatsable."
+    },
+    {
+      "name": "acquisity",
+      "source": "third_party/acquisity",
+      "description": "Run Acquisity cold email campaigns, the AI SDR inbox, lead search, and CRM."
+    },
+    {
+      "name": "premierecopilot",
+      "source": "third_party/premierecopilot",
+      "description": "Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips."
+    },
+    {
+      "name": "planoly",
+      "source": "third_party/planoly",
+      "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly."
     }
   ]
 }
