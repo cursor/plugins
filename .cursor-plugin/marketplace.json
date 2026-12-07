@@ -1061,7 +1061,7 @@
     {
       "name": "tolstoy",
       "source": "third_party/tolstoy",
-      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy."
+      "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder."
     },
     {
       "name": "fish-audio",
