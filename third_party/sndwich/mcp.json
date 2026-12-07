@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sndwich": {
+      "type": "http",
+      "url": "https://sndwich.app/api/mcp",
+      "placement": "server"
+    }
+  }
+}
