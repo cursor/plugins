@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Send email, verify domains, and manage campaigns and webhooks in Emailit.",
+  "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,14 @@
     "emailit",
     "email",
     "transactional email",
-    "deliverability",
+    "email marketing",
     "campaigns",
+    "automations",
+    "contacts",
+    "deliverability",
+    "dmarc",
     "webhooks",
+    "email verification",
     "mcp"
   ],
   "category": "integrations",
