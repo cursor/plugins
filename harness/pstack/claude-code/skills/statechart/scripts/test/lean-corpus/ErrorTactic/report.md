@@ -1,13 +1,17 @@
 # ErrorTactic.main
 
-Audit findings: 2 unproven paths, failing steps.
+Audit findings: 2 unproven paths, failing steps, the file does not build with Lake.
 
-File: `ErrorTactic.lean` · Module: `ErrorTactic` · Lean: `v4.34.1`
+File: `ErrorTactic.lean` · Module: `ErrorTactic` · Lean: `v4.36.0`
 Lemmas: 1 drawn of 1 · Proof blocks: 3 drawn of 3.
 
 ## Doubt paths
 1. failing step in ErrorTactic.main (5:9): ErrorTactic.main
 2. failing step in ErrorTactic.main (6:10): ErrorTactic.main
+
+## Lake comparator
+`lake comparator --paranoid` rejects the theorem, in its sandbox: the file does not build with Lake.
+Statement: not pinned. The file states the theorem itself; pass `--challenge` to hold it to the statement you asked for.
 
 ## Axioms
 - `sorryAx` (unproven gap (sorry))

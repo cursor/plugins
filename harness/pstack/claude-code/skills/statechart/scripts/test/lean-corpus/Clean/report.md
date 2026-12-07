@@ -2,8 +2,12 @@
 
 Clean. Closed proof resting on standard axioms at most (Quot.sound, propext).
 
-File: `Clean.lean` · Module: `Clean` · Lean: `v4.34.1`
+File: `Clean.lean` · Module: `Clean` · Lean: `v4.36.0`
 Lemmas: 3 drawn of 3 · Proof blocks: 3 drawn of 3.
+
+## Lake comparator
+`lake comparator --paranoid` accepts the theorem with every kernel bundled with Lean, in its sandbox.
+Statement: not pinned. The file states the theorem itself; pass `--challenge` to hold it to the statement you asked for.
 
 ## Axioms
 - `Quot.sound` (standard)
