@@ -1257,6 +1257,11 @@
       "name": "dealmachine",
       "source": "third_party/dealmachine",
       "description": "Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine."
+    },
+    {
+      "name": "relay",
+      "source": "third_party/relay",
+      "description": "Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices."
     }
   ]
 }
