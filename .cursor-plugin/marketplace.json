@@ -579,6 +579,11 @@
       "description": "Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud."
     },
     {
+      "name": "dynamics-365-sales",
+      "source": "third_party/dynamics-365-sales",
+      "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -872,6 +877,11 @@
       "name": "artlist",
       "source": "third_party/artlist",
       "description": "Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog."
+    },
+    {
+      "name": "ace-music",
+      "source": "third_party/ace-music",
+      "description": "Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task."
     },
     {
       "name": "capital-one-shopping",
@@ -1374,9 +1384,9 @@
       "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
     },
     {
-      "name": "ace-music",
-      "source": "third_party/ace-music",
-      "description": "Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task."
+      "name": "zendesk",
+      "source": "third_party/zendesk",
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
     }
   ]
 }
