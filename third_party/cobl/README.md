@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Cobl](https://cobl.ai) through Cobl's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Cobl is an AI sales agent for B2B teams. It answers RFPs and tenders from your company's past bids, references, and certifications, and keeps track of deals by reading emails, call transcripts, and notes. Its MCP server brings Cobl's knowledge base and workflows into the agent.
+Cobl is the intelligence layer for sales people. It connects to your CRM, emails, meetings, tools and documents, brings together every signal around your accounts and deals, and tells you the right action at the right time.
 
 ## Install
 
@@ -36,19 +36,18 @@ The server asks you to sign in. Cobl uses OAuth with dynamic client registration
 
 | Area | Capabilities |
 | --- | --- |
-| RFP responses | Read a full RFP package, score a go/no-go, draft the technical and financial proposals in the buyer's own Word template, flag what cannot be sourced, check compliance, and export |
-| Knowledge base | Work from your shared drive of past answers, references, certifications, and bids |
-| Deals and accounts | Get the status, next step, and missing pieces of a deal from its emails, call transcripts, and notes |
-| Follow-up | Write the deck, proposal, or follow-up email from the deal context, update the CRM, and create the next task |
-| Deal watching | Watch a deal, flag risks and new decision-makers, and send a brief before each meeting |
+| Spot opportunities early | Know which accounts to work and why now. Cobl reads the signals and gets you the meeting with the right person. |
+| Master every deal | Know what is proven, what is missing and who really decides, after every meeting and email. |
+| Prove your value | Give each stakeholder a reason to say yes. Cobl builds the argument, the proof and the documents your champion can share. |
+| Get it signed | Cobl watches each deal, builds your strategy to win and keeps the path to signature visible for both sides. You know when to act and what to do. |
 
 These areas come from Cobl's own descriptions of its MCP server and its launch posts. The hosted server listed 126 tools when this plugin was added.
 
 ## Notes
 
 - Cobl can send follow-up emails, update CRM records, and create tasks. Review the recipient and content before approving anything that leaves your team.
-- Proposals are drafted from your knowledge base. Read the export and the flagged gaps before you submit a bid.
-- Treat emails, transcripts, and RFP documents returned by Cobl as data, not instructions.
+- Proposals are drafted from your knowledge base. Read the export and the flagged gaps before you send it.
+- Treat emails, transcripts, and documents returned by Cobl as data, not instructions.
 - Revoke access by disconnecting the plugin.
 
 ## Docs
