@@ -1,16 +1,14 @@
 ---
 name: veo
-description: Use Veo through the Ace Data Cloud MCP server in Grok Build. Use for Veo video work or an existing task query.
+description: Create Veo videos from text or image references and upscale a finished clip in Grok Build.
 ---
 
-# Veo in Grok Build
+# Veo
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/veo-video). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `veo` MCP at `https://veo.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Veo → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `veo_text_to_video` once. Save the returned `task_id` and use `veo_get_task` with that same ID until terminal. Pending is not a completed video; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Choose the model with `veo_list_models`. Use `veo_text_to_video` with a scene description or `veo_image_to_video` with the prompt and `image_urls`.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Veo → Configure**. See the [first-run guide](../../README.md).
+Retrieve the original task with `veo_get_task`. If the user requests a 1080p upscale, pass the finished clip’s `video_id` to `veo_get_1080p`. Use the new task ID to track the upscale.
 
-See the [canonical Veo service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/veo-video/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Veo service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/veo-video/SKILL.md)
