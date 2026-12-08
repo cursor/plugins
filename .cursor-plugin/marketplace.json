@@ -579,6 +579,11 @@
       "description": "Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud."
     },
     {
+      "name": "dynamics-365-sales",
+      "source": "third_party/dynamics-365-sales",
+      "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -1069,6 +1074,11 @@
       "description": "Generate speech, clone and design voices, transcribe audio, make sound effects, images, and video, and build Story Studio audiobooks and podcasts with Fish Audio."
     },
     {
+      "name": "fish",
+      "source": "third_party/fish",
+      "description": "Generate Fish Audio speech and retrieve the finished audio."
+    },
+    {
       "name": "gleap",
       "source": "third_party/gleap",
       "description": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound messages in Gleap."
@@ -1374,9 +1384,9 @@
       "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
     },
     {
-      "name": "fish",
-      "source": "third_party/fish",
-      "description": "Generate Fish Audio speech and retrieve the finished audio."
+      "name": "zendesk",
+      "source": "third_party/zendesk",
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
     }
   ]
 }

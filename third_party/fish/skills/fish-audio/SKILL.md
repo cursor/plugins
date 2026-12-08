@@ -1,16 +1,14 @@
 ---
 name: fish-audio
-description: Use Fish Audio through the Ace Data Cloud MCP server in Grok Build. Use for Fish Audio audio work or an existing task query.
+description: Synthesize speech from text with a saved voice or an authorized audio reference and retrieve the resulting Fish Audio file in Grok Build.
 ---
 
-# Fish Audio in Grok Build
+# Fish Audio
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/fish-audio). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `fish` MCP at `https://fish.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Fish Audio → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `fish_generate_audio` once. Save the returned `task_id` and use `fish_get_task` with that same ID until terminal. Pending is not a completed audio; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Check available speech models with `fish_list_models`. Pass the script as `text` to `fish_generate_audio`. For a saved voice use `reference_id`. For a one-shot voice reference, provide `reference_audio_url` and the matching verbatim `reference_text` together, and omit the saved voice ID.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Fish Audio → Configure**. See the [first-run guide](../../README.md).
+If the call returns a task ID, use `fish_get_task` with the same ID. Follow `mcp_task_polling.should_poll`. When `is_complete` is true, share the returned audio link. When `is_failed` is true, report the task error.
 
-See the [canonical Fish Audio service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/fish-audio/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Fish Audio service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/fish-audio/SKILL.md)
