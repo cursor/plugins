@@ -1,85 +1,23 @@
-# Seedance for Grok Build
+# Seedance
 
-This independent **Seedance** integration brings text-to-video, image-to-video and task retrieval into Grok Build Agent. It is maintained by Ace Data Cloud, not an official plugin from the model brand or Grok Build. The hosted MCP connection avoids running a local server; your service API token is entered once in Configure.
+Generate Seedance text-to-video or image-to-video with Ace Data Cloud and retrieve completed videos by task ID.
 
-Generate Seedance videos and retrieve the finished clip. This standalone plugin reuses the [Ace Data Cloud seedance MCP](https://github.com/AceDataCloud/MCPs/tree/main/seedance) and includes a focused Agent skill. Available tools and limits come from the live MCP schema.
+[简体中文](readme/README_zh_Hans.md)
 
-[简体中文教程](readme/README_zh_Hans.md) · [Copyable first-run prompt](examples/first-run.md) · [Current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedance_cursor_shared_readme_pricing_en)
+## Install and configure
 
-## 1. Find the independent Seedance plugin
+1. In Grok Build, open **Customize → Browse Marketplace**, search for **Seedance**, select the plugin published by **Ace Data Cloud Dev**, and click **Install**.
+2. Open [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen). Copy an API key from your General Application or an application with access to this service. To create a separate key, select **Manage Keys → Create**.
+3. In **Customize → Plugins → Seedance → Configure**, paste the raw key in **Ace Data Cloud API token** and save.
 
-Download the [plugin ZIP](https://github.com/AceDataCloud/Skills/releases/download/grok-build-seedance-v1.0.4/seedance-1.0.4.zip), extract it and move the entire `seedance` folder into `~/.cursor/plugins/local/`. Enable local plugin imports, reload the window and configure the key under **Customize → Plugins**.
+You can also run `/add-plugin seedance` in chat. API operations use your application’s credits at the [service rate](https://platform.acedata.cloud/services/762c5fd0-a81e-4c59-b9fe-16bcffad7d4a?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen).
 
-In [Grok Build Marketplace](https://cursor.com/marketplace) or **Customize**, search for **Seedance**. If the entry from **Ace Data Cloud Dev** is available, select **Install**.
+## Example
 
+> Use the seedance MCP tool seedance_generate_video for one video request. I checked the current Ace Data Cloud price and balance. Use model doubao-seedance-2-0-mini-260615 if this account offers it. Set duration 4 seconds, resolution 480p, ratio 16:9, generate_audio false. Set prompt to A teal paper cube slowly rotates on a cream studio background. Static camera, no text.. Submit at most once, keep the task ID, query it using seedance_get_task until terminal, and open the completed result. If pending, report the ID so I can resume without a second generation.
 
-## 2. Register or sign in and get a service API token
+## MCP
 
-1. [Open Ace Data Cloud](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedance_cursor_shared_readme_register_signin_en) and register or sign in. Then open [Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedance_cursor_shared_readme_api_key_en). Open **General Application**.
-2. Open **General application** or an application enabled for **Seedance**. Confirm service access, balance and [current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedance_cursor_shared_readme_pricing_en) before any generation.
-3. Copy an existing API Key with the copy button marked **1** below, or open **Manage Keys** marked **2**, then **Create** for a dedicated Grok Build token.
+Hosted endpoint `https://seedance.mcp.acedata.cloud/mcp`. The plugin uses the application key saved in Configure.
 
-![Copy an existing service API token or open Manage Keys](assets/tutorial/get-api-key-en.png)
-
-4. Name the optional key, for example **Grok Build Seedance**. Set expiry and usage/API limits as needed; create it and copy the token. Use your Grok Build-specific name. If Allowed APIs is enabled, allow the actions needed here: `/seedance/videos`, `/seedance/tasks`.
-
-This is a real Ace Applications screenshot reused from the [Suno Dify tutorial](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md), checked on **2026-10-18**; original capture date is not recorded. Key, application ID and balance are obscured. It shows Ace credential management, not a Dify step required for Grok Build.
-
-Copy only the service token string: no `Bearer ` prefix, quotation marks or redacted screenshot characters. This is not a platform management token. Never put a token in prompts, source, screenshots or exported examples.
-
-## 3. Paste the token in Grok Build Configure
-
-Open **Customize → Plugins → Seedance → Configure** (older versions may show **Seedance**). Paste the token in **Ace Data Cloud API token**, choose **Save**, wait for completion, then reopen Configure to confirm a masked value. Grok Build substitutes `ACEDATACLOUD_API_TOKEN`; the plugin adds `Bearer ` and connects to its hosted HTTP MCP. No Python or Node server needs to be started. Reconnect if tools have not loaded.
-
-The Configure path and variable behavior follow the [official Grok Build plugin reference](https://docs.grok.com/build/agents-window/plugins#variables), checked **2026-10-18**. The screenshots below show Grok Build’s tool approval and result views.
-
-```json
-{
-  "mcpServers": {
-    "seedance": {
-      "type": "http",
-      "url": "https://seedance.mcp.acedata.cloud/mcp",
-      "headers": {
-        "Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"
-      }
-    }
-  }
-}
-```
-
-## 4. Run the first example
-
-Open Grok Build Agent and paste the [first-run prompt](examples/first-run.md). It asks for `seedance_generate_video`, model `doubao-seedance-2-0-mini-260615` and duration 4 seconds, resolution 480p, ratio 16:9, generate_audio false. The sample prompt is `A teal paper cube slowly rotates on a cream studio background. Static camera, no text.`. Verify live model access and price before running.
-
-Submit with `seedance_generate_video` once. Save the returned `task_id` and use `seedance_get_task` with that same ID until terminal. Pending is not a completed video; open the returned result URL on success. Never regenerate merely to poll.
-
-Open the returned video and inspect it. In **Ace Data Cloud → Usage/Billing**, match this call to its deducted Credits record. The plugin is free; API calls follow current service pricing.
-
-## 5. Confirm one tool call and inspect the result
-
-For a free first connection check, open Agent and ask **“List this plugin's tools without generating anything.”** Then use `seedance_list_models` to inspect available models. Confirm model access and current price before explicitly approving a new generation. Keep generation retries off; if a request times out, inspect the existing task and usage before deciding whether to pay again.
-
-The following are **unaltered official Cursor screenshots**, downloaded/checked **2026-10-17**. The original example queries PostgreSQL, not Ace; the official page does not state its client version or capture date. They illustrate where to inspect the tool name/arguments and click **Run tool**, then inspect a returned result. They do not prove this plugin has been installed or run.
-
-![Official Cursor tool approval screenshot; PostgreSQL reference, not an Ace run](assets/tutorial/tool-confirm.png)
-
-![Official Cursor tool result screenshot; PostgreSQL reference, not an Ace run](assets/tutorial/tool-call.png)
-
-After an approved generation, query `seedance_get_task` with **`task_id` set to the original task ID**. For example: “Only call `seedance_get_task` with `task_id=<my_task_id>`; do not generate again.” Check completion and open your actual returned media URL. An accepted/pending task, a green tool indicator or an example link is not a finished, playable result. Check the corresponding single generation record in Ace Usage/Billing; Cursor/model auxiliary charges are separate.
-
-Screenshot sources, checksums and reuse boundaries: [image provenance](assets/tutorial/SOURCES.json).
-
-## Troubleshooting
-
-| Symptom | Action |
-| --- | --- |
-| Plugin or tools are missing | Check the Seedance listing, configure the key, and reconnect MCP. |
-| 401 or 403 | Check key validity, service access, balance, and Allowed APIs; do not include `Bearer ` in the configured value. |
-| Invalid model or argument | Use the live tool schema and a model this account can access. |
-| Pending task | Query the original task ID; do not regenerate to poll. |
-| 429, timeout, or 5xx | Inspect the original task and usage history before another paid submission. |
-| Result URL will not open | Confirm a terminal success and use the URL returned by that call. |
-
-[Source](https://github.com/AceDataCloud/Skills/tree/main/platforms/grok-build/seedance) · [Report a problem](https://github.com/AceDataCloud/Skills/issues) · dev@acedata.cloud. The logo reuses an existing Ace Data Cloud integration asset. This tool plugin does not register a Grok Build chat-model provider.
-
-[Register / sign in](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedance_cursor_shared_readme_register_signin_en) · [Applications / API token](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedance_cursor_shared_readme_api_key_en) · [Current Seedance pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=seedance_cursor_shared_readme_pricing_en)
+[Service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/seedance-video/SKILL.md) · [Pricing](https://platform.acedata.cloud/services/762c5fd0-a81e-4c59-b9fe-16bcffad7d4a?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)
