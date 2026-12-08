@@ -579,6 +579,11 @@
       "description": "Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud."
     },
     {
+      "name": "dynamics-365-sales",
+      "source": "third_party/dynamics-365-sales",
+      "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -1199,6 +1204,11 @@
       "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat."
     },
     {
+      "name": "qwen-image",
+      "source": "third_party/qwen-image",
+      "description": "Generate or edit Qwen Image pictures through Ace Data Cloud and retrieve completed results."
+    },
+    {
       "name": "zarla",
       "source": "third_party/zarla",
       "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos."
@@ -1374,9 +1384,9 @@
       "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
     },
     {
-      "name": "qwen-image",
-      "source": "third_party/qwen-image",
-      "description": "Generate or edit Qwen Image pictures through Ace Data Cloud and retrieve completed results."
+      "name": "zendesk",
+      "source": "third_party/zendesk",
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
     }
   ]
 }
