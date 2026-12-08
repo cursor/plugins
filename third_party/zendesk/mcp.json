@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "zendesk": {
+      "type": "http",
+      "url": "https://mcp.zendesk.com/integrations/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -1,16 +1,14 @@
 ---
 name: seedance
-description: Use Seedance through the Ace Data Cloud MCP server in Grok Build. Use for Seedance video work or an existing task query.
+description: Create Seedance videos from text, first and last frames, or reference media in Grok Build.
 ---
 
-# Seedance in Grok Build
+# Seedance
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/seedance-video). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `seedance` MCP at `https://seedance.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Seedance → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `seedance_generate_video` once. Save the returned `task_id` and use `seedance_get_task` with that same ID until terminal. Pending is not a completed video; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Use `seedance_list_models` to select a compatible model. Use `seedance_generate_video` for a text prompt. For frame-guided generation, use `seedance_generate_video_from_image` with `first_frame_url` and an optional `last_frame_url`. For reference-image mode, supply `reference_image_urls` separately from the frame inputs.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Seedance → Configure**. See the [first-run guide](../../README.md).
+Use `seedance_get_task` with the original task ID to resume or retrieve the finished clip.
 
-See the [canonical Seedance service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/seedance-video/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Seedance service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/seedance-video/SKILL.md)
