@@ -13,4 +13,4 @@ MIDI and video are available as references in v1.1 idea mode. Image imports and 
 
 Save the original task ID and call `acemusic_get_task` until that task finishes. Batch lookup and history are available through `acemusic_get_tasks_batch` and `acemusic_list_tasks`. Authenticated task queries are free. For `succeeded`, return completed tracks and their URLs. For `partial_failed`, identify surviving tracks and report the partial result. For `failed`, report the error. For `submission_unknown`, keep the same task ID for reconciliation. Avoid paying for a duplicate request after a timeout.
 
-See the [canonical ACE Music by Ace Data Cloud service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/ace-music/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+See the [canonical ACE Music service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/ace-music/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.

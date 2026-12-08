@@ -1,14 +1,23 @@
-# 在 Grok Build 中使用 ACE Music
+# ACE Music
+
+创作歌曲和歌词，管理参考音轨并取回完成的作品。
 
 [English](../README.md)
 
-此插件连接 [ACE Music MCP](https://platform.acedata.cloud/documents/mcp-acemusic)。可按描述或自定义歌词创作歌曲、上传参考音频、翻唱一条自己的音轨、融合两条不同的兼容音轨，并查询原任务。
+## 安装与配置
 
-## 安装
+1. 在 Grok Build 打开 **Customize → Browse Marketplace**，搜索 **ACE Music**，选择发布者为 **Ace Data Cloud Dev** 的插件，点击 **Install**。
+2. 打开 [Ace 应用控制台](https://platform.acedata.cloud/console/applications?utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)，在通用应用或已开通该服务的应用中复制 API Key。需要新密钥时，选择 **Manage Keys → Create**。
+3. 在 **Customize → Plugins → ACE Music → Configure** 中将 Key 填入 **Ace Data Cloud API token** 并保存。只填 Key 原值。
 
-在[安装包](https://github.com/AceDataCloud/Skills/releases/download/grok-build-ace-music-v0.1.2/ace-music-0.1.2.zip)下载 ZIP，解压后把整个 `ace-music` 文件夹放到 `~/.cursor/plugins/local/`。在设置中启用本地插件导入，重载窗口，然后到 **Customize → Plugins** 配置密钥。
+也可以在对话中运行 `/add-plugin ace-music`。生成、搜索等 API 操作按应用的[服务价格](https://platform.acedata.cloud/services/024e09b4-52cf-5e98-a91a-efedf43104c4?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)计费。
 
+## 使用示例
 
-重载 Grok Build，在 Customize 中启用本地插件并为 ACE Music 填入服务 Key。企业版的本地导入设置可能由管理员管理。 在[应用管理](https://platform.acedata.cloud/console/applications)创建允许访问 ACE Music 的通用或服务 API Key。将原始 Key 提供给客户端的凭据配置，避免粘贴到对话或代码中。
+先问“ACE Music 支持哪些模型和操作？”要创作歌曲，可描述想法或提供标题、歌词和风格。保存返回的任务 ID，使用同一个 ID 查询完成的音轨。
 
-先问“ACE Music 支持哪些模型和操作？”即可免费查看。输入主题或提供标题、歌词和风格可以创作歌曲，成功后交付两首候选。生成歌词与导入参考音频分别计费。保留返回的任务 ID，断线后查询同一任务；部分失败时可取回已完成的音轨。[服务价格](https://platform.acedata.cloud/services/acemusic) · [工具说明](https://platform.acedata.cloud/documents/mcp-acemusic)
+## MCP
+
+托管服务地址 `https://acemusic.mcp.acedata.cloud/mcp`. 插件使用配置中保存的应用 Key 连接。
+
+[服务指南](https://github.com/AceDataCloud/Skills/blob/main/skills/ace-music/SKILL.md) · [服务价格](https://platform.acedata.cloud/services/024e09b4-52cf-5e98-a91a-efedf43104c4?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)

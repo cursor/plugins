@@ -1,16 +1,23 @@
-# ACE Music for Grok Build
+# ACE Music
+
+Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task.
 
 [简体中文](readme/README_zh_Hans.md)
 
-Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task. This Grok Build integration connects to the [hosted ACE Music MCP](https://platform.acedata.cloud/documents/mcp-acemusic). You can use the plugin independently of other music integrations.
+## Install and configure
 
-## Install
+1. In Grok Build, open **Customize → Browse Marketplace**, search for **ACE Music**, select the plugin published by **Ace Data Cloud Dev**, and click **Install**.
+2. Open [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen). Copy an API key from your General Application or an application with access to this service. To create a separate key, select **Manage Keys → Create**.
+3. In **Customize → Plugins → ACE Music → Configure**, paste the raw key in **Ace Data Cloud API token** and save.
 
-Download the [plugin ZIP](https://github.com/AceDataCloud/Skills/releases/download/grok-build-ace-music-v0.1.2/ace-music-0.1.2.zip), extract it and move the entire `ace-music` folder into `~/.cursor/plugins/local/`. Enable local plugin imports, reload the window and configure the key under **Customize → Plugins**.
+You can also run `/add-plugin ace-music` in chat. API operations use your application’s credits at the [service rate](https://platform.acedata.cloud/services/024e09b4-52cf-5e98-a91a-efedf43104c4?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen).
 
+## Example
 
-Reload Grok Build, enable local plugin imports and open the ACE Music plugin settings in Customize to enter the raw API token. An organization administrator may manage the local import setting. Get a general or service API key with ACE Music access from [Applications](https://platform.acedata.cloud/console/applications). Enter the raw key through the client configuration. Keep it out of prompts and repositories.
+> Ask “Which ACE Music models and operations are available?” To create a song, describe your idea or supply a title, lyrics and style. Save the task ID and check the same task for the finished tracks.
 
-## First use
+## MCP
 
-Ask “List the ACE Music models and capabilities.” This only reads service information. To make a song, describe the idea or provide the title, lyrics and style. A successful song task returns two candidates. Uploading a reference and generating lyrics are separate billable actions. For a cover, supply one owned audio ID; for a mashup, two different compatible IDs. Keep the returned task ID and query it after reconnecting. [Pricing](https://platform.acedata.cloud/services/acemusic) · [MCP tool reference](https://platform.acedata.cloud/documents/mcp-acemusic)
+Hosted endpoint `https://acemusic.mcp.acedata.cloud/mcp`. The plugin uses the application key saved in Configure.
+
+[Service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/ace-music/SKILL.md) · [Pricing](https://platform.acedata.cloud/services/024e09b4-52cf-5e98-a91a-efedf43104c4?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)
