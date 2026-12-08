@@ -1369,6 +1369,11 @@
       "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly."
     },
     {
+      "name": "parloa",
+      "source": "third_party/parloa",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
+    },
+    {
       "name": "nano-banana",
       "source": "third_party/nano-banana",
       "description": "Generate or edit Nano Banana images with Ace Data Cloud and retrieve completed images by the original task ID."

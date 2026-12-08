@@ -11,7 +11,7 @@
     "email": "dev@acedata.cloud"
   },
   "homepage": "https://platform.acedata.cloud/models?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=nano_banana_cursor_shared_manifest_pricing",
-  "repository": "https://github.com/AceDataCloud/Skills",
+  "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "logo": "assets/logo.jpg",
   "keywords": [
