@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "deliverect": {
+      "type": "http",
+      "url": "https://mcp.deliverect.com/mcp",
+      "placement": "server"
+    }
+  }
+}

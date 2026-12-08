@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "newegg": {
+      "type": "http",
+      "url": "https://commerce-api.newegg.com/openai/mcp/chatgpt-newegg-app",
+      "placement": "server"
+    }
+  }
+}

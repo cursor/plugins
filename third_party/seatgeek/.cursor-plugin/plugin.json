@@ -1,0 +1,36 @@
+{
+  "name": "seatgeek",
+  "displayName": "SeatGeek",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Search SeatGeek for concerts, sports, theater, and other live events, browse dates, venues, and starting prices, and see ticket listings by section and row.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://seatgeek.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "seatgeek",
+    "tickets",
+    "events",
+    "concerts",
+    "sports",
+    "theater",
+    "live events",
+    "ticket listings",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "seatgeek",
+    "tickets",
+    "events",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
