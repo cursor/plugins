@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scalable-capital": {
+      "type": "http",
+      "url": "https://mcp.scalable.capital/mcp"
+    }
+  }
+}

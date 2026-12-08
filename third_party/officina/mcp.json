@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "officina": {
+      "type": "http",
+      "url": "https://mcp.officina.it/mcp",
+      "placement": "server"
+    }
+  }
+}

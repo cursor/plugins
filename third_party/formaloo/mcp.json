@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "formaloo": {
+      "type": "http",
+      "url": "https://mcp.formaloo.com/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -1,40 +1,41 @@
-# GPT Image：Cursor 接入教程
+# GPT Image：Grok Build 接入教程
 
-这是由 **Ace Data Cloud** 维护的独立 **GPT Image** 工具插件，提供图片生成、图片编辑与任务查询；不冒充服务品牌或 Cursor 官方插件。通过托管 MCP 连接，在 Configure 中保存自己的服务 API Token 后，可在 Cursor Agent 里使用，无需启动本地服务。
+这是由 **Ace Data Cloud** 维护的独立 **GPT Image** 工具插件，提供图片生成、图片编辑与任务查询；不冒充服务品牌或 Grok Build 官方插件。通过托管 MCP 连接，在 Configure 中保存自己的服务 API Token 后，可在 Grok Build Agent 里使用，无需启动本地服务。
 
 Generate GPT Image pictures and retrieve the finished image. 插件复用 [Ace Data Cloud openai MCP](https://github.com/AceDataCloud/MCPs/tree/main/openai)，并提供专用 Agent skill。实际工具参数和限制以在线 MCP schema 为准。
 
-[English guide](../README.md) · [可复制的首跑提示词](../examples/first-run.md) · [当前价格](https://platform.acedata.cloud/models?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_pricing_zh_hans)
+[English guide](../README.md) · [可复制的首跑提示词](../examples/first-run.md) · [当前价格](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_pricing_zh_hans)
 
 ## 1. 搜索并安装独立 GPT Image 插件
 
-在 [Cursor 插件市场](https://cursor.com/marketplace)或 **Customize** 中搜索 **GPT Image**。如果显示由 **Ace Data Cloud Dev** 发布的条目，可选择 **Install**。
+在[安装包](https://github.com/AceDataCloud/Skills/releases/download/grok-build-gpt-image-v1.0.4/gpt-image-1.0.4.zip)下载 ZIP，解压后把整个 `gpt-image` 文件夹放到 `~/.cursor/plugins/local/`。在设置中启用本地插件导入，重载窗口，然后到 **Customize → Plugins** 配置密钥。
 
-也可从[独立插件 v1.0.2 发布页](https://github.com/AceDataCloud/GPTImageCursor/releases/tag/v1.0.2)下载 **Source code (zip)**。将解压目录中的插件文件（包括隐藏的 `.cursor-plugin` 目录）复制到 `~/.cursor/plugins/local/gpt-image/`，然后运行 **Developer: Reload Window**。本地加载需要允许插件导入；如果编辑器已经安装市场版本，请只保留一份以免工具重复。[Cursor 本地安装说明](https://cursor.com/docs/plugins#test-plugins-locally)
+在 [Grok Build 插件市场](https://cursor.com/marketplace)或 **Customize** 中搜索 **GPT Image**。如果显示由 **Ace Data Cloud Dev** 发布的条目，可选择 **Install**。
+
 
 ## 2. 注册/登录并取得服务 API Token
 
-1. 打开 [Ace Data Cloud](https://platform.acedata.cloud/?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_register_signin_zh_hans)注册或登录，再进入 [Applications 应用管理](https://platform.acedata.cloud/console/applications?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_api_key_zh_hans)；若尚无通用应用，先点 **Initialize General Application**。
-2. 打开 **General application**，或已开通 **GPT Image** 的专用应用；生成前确认权限、余额及[当前价格](https://platform.acedata.cloud/models?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_pricing_zh_hans)。
-3. 使用下图标记 **1** 的复制按钮取已有 API Key；需要独立 Cursor 凭据时，点标记 **2** 的 **Manage Keys → Create**。
+1. 打开 [Ace Data Cloud](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_register_signin_zh_hans)注册或登录，再进入 [Applications 应用管理](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_api_key_zh_hans)，打开**通用应用**。
+2. 打开 **General application**，或已开通 **GPT Image** 的专用应用；生成前确认权限、余额及[当前价格](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_pricing_zh_hans)。
+3. 使用下图标记 **1** 的复制按钮取已有 API Key；需要独立 Grok Build 凭据时，点标记 **2** 的 **Manage Keys → Create**。
 
 ![复制已有服务Token或进入Manage Keys](../assets/tutorial/get-api-key-en.png)
 
-4. 可选新Key命名为 **Cursor GPT Image**，按需设置有效期、用量/API限制，创建后复制。启用 Allowed APIs 时允许所需接口：`/openai/images/generations`, `/openai/images/edits`, `/openai/tasks`。
+4. 可选新Key命名为 **Grok Build GPT Image**，按需设置有效期、用量/API限制，创建后复制。启用 Allowed APIs 时允许所需接口：`/openai/images/generations`, `/openai/images/edits`, `/openai/tasks`。
 
 以上是复用[原Suno Dify教程](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md)的真实Ace应用管理截图，**2026-10-18核验**，原拍摄日期未记录；Key、应用ID和余额均已遮蔽。它展示Ace凭据管理，不要求为Cursor使用Dify。
 
 只复制Token原文，不加`Bearer `、引号或图中遮蔽字符；不要使用平台管理token。不要把Key写进提示词、源码、截图或导出样例。
 
-## 3. 粘贴到 Cursor Configure
+## 3. 粘贴到 Grok Build Configure
 
-打开 **Customize → Plugins → GPT Image → Configure**（旧版本可能只显示 **GPT Image**），将Token填到 **Ace Data Cloud API token**，点 **Save**，等保存完成后重开确认遮蔽值。Cursor替换`ACEDATACLOUD_API_TOKEN`，插件自行添加`Bearer `并连接托管HTTP MCP，无需启动本地Python/Node服务。工具未加载时重新连接。
+打开 **Customize → Plugins → GPT Image → Configure**（旧版本可能只显示 **GPT Image**），将Token填到 **Ace Data Cloud API token**，点 **Save**，等保存完成后重开确认遮蔽值。Grok Build替换`ACEDATACLOUD_API_TOKEN`，插件自行添加`Bearer `并连接托管HTTP MCP，无需启动本地Python/Node服务。工具未加载时重新连接。
 
-路径和变量行为依据 **2026-10-18**读取的[Cursor官方插件说明](https://cursor.com/docs/reference/plugins#variables)。下方官方截图展示后续的工具确认和结果界面。
+路径和变量行为依据 **2026-10-18**读取的[Grok Build官方插件说明](https://docs.grok.com/build/agents-window/plugins#variables)。下方官方截图展示后续的工具确认和结果界面。
 
 ## 4. 首次调用
 
-在 Cursor Agent 中复制[首跑提示词](../examples/first-run.md)。它使用 `openai_generate_image`，模型 `gpt-image-2`，参数为 size 1024x1024, quality low, n 1, async true，prompt 为 `A single blue paper sphere on a cream background, studio photograph, no text.`。执行前核对当前模型权限和价格；字段变化时以在线工具 schema 为准。
+在 Grok Build Agent 中复制[首跑提示词](../examples/first-run.md)。它使用 `openai_generate_image`，模型 `gpt-image-2`，参数为 size 1024x1024, quality low, n 1, async true，prompt 为 `A single blue paper sphere on a cream background, studio photograph, no text.`。执行前核对当前模型权限和价格；字段变化时以在线工具 schema 为准。
 
 只用 `openai_generate_image` 提交一次，保存返回的 `task_id`，随后用同一 ID 调用 `openai_get_task` 直到终态。pending 不代表已完成；成功后打开结果地址。不要为轮询重新生成。
 
@@ -46,11 +47,11 @@ Generate GPT Image pictures and retrieve the finished image. 插件复用 [Ace D
 
 以下为**未经改动的Cursor官方真实截图**，于**2026-10-17**下载核验；原示例查询PostgreSQL，并非Ace，官方未注明截图版本/拍摄日期。它说明检查工具名/参数、点 **Run tool** 及查看返回值的位置，不证明本插件已安装或实测。
 
-![Cursor官方工具确认图：PostgreSQL参考，非Ace运行](../assets/tutorial/tool-confirm.png)
+![Grok Build官方工具确认图：PostgreSQL参考，非Ace运行](../assets/tutorial/tool-confirm.png)
 
-![Cursor官方工具结果图：PostgreSQL参考，非Ace运行](../assets/tutorial/tool-call.png)
+![Grok Build官方工具结果图：PostgreSQL参考，非Ace运行](../assets/tutorial/tool-call.png)
 
-一次已批准生成后，仅用`openai_get_task`的 **`id`参数传原任务ID**。例如：“只调用`openai_get_task`，`id=<我的任务ID>`，不要再次生成。”确认成功终态，再打开自己实际返回的媒体URL。任务受理/pending、绿色工具标记或示例链接均不等于最终可播放结果。到Ace Usage/Billing核同一次生成的账单；Cursor和辅助模型费用另计。
+一次已批准生成后，仅用`openai_get_task`的 **`id`参数传原任务ID**。例如：“只调用`openai_get_task`，`id=<我的任务ID>`，不要再次生成。”确认成功终态，再打开自己实际返回的媒体URL。任务受理/pending、绿色工具标记或示例链接均不等于最终可播放结果。到Ace Usage/Billing核同一次生成的账单；Grok Build和辅助模型费用另计。
 
 [截图来源、校验值及复用边界](../assets/tutorial/SOURCES.json)。
 
@@ -65,6 +66,6 @@ Generate GPT Image pictures and retrieve the finished image. 插件复用 [Ace D
 | 429、超时或 5xx | 先检查原任务和用量记录，再决定是否再次付费提交。 |
 | 结果无法打开 | 确认终态成功，打开该次调用返回的地址。 |
 
-[源码](https://github.com/AceDataCloud/GPTImageCursor) · [问题反馈](https://github.com/AceDataCloud/GPTImageCursor/issues) · dev@acedata.cloud。图标复用 Ace Data Cloud 现有集成资源。本插件提供工具，不注册 Cursor 聊天模型 Provider。
+[源码](https://github.com/AceDataCloud/Skills/tree/main/platforms/grok-build/gpt-image) · [问题反馈](https://github.com/AceDataCloud/Skills/issues) · dev@acedata.cloud。图标复用 Ace Data Cloud 现有集成资源。本插件提供工具，不注册 Grok Build 聊天模型 Provider。
 
-[注册/登录](https://platform.acedata.cloud/?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_register_signin_zh_hans) · [Applications / API Token](https://platform.acedata.cloud/console/applications?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_api_key_zh_hans) · [当前GPT Image价格](https://platform.acedata.cloud/models?utm_source=cursor&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_pricing_zh_hans)
+[注册/登录](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_register_signin_zh_hans) · [Applications / API Token](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_api_key_zh_hans) · [当前GPT Image价格](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gpt_image_cursor_shared_readme_pricing_zh_hans)
