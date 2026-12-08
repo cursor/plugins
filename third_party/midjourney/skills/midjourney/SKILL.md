@@ -1,16 +1,14 @@
 ---
 name: midjourney
-description: Use Midjourney through the Ace Data Cloud MCP server in Grok Build. Use for Midjourney image work or an existing task query.
+description: Create Midjourney images, upscale or vary an existing result, and resume an image task in Grok Build.
 ---
 
-# Midjourney in Grok Build
+# Midjourney
 
-This skill adapts the existing Ace Data Cloud MCP guidance. The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `midjourney` MCP at `https://midjourney.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Midjourney → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `midjourney_imagine` once. Save the returned `task_id` and use `midjourney_get_task` with that same ID until terminal. Pending is not a completed image; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+For a new image call `midjourney_imagine` with the prompt. To upscale or vary an existing result, inspect `midjourney_list_transform_actions` and use `midjourney_transform` with the returned image ID and chosen action.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Midjourney → Configure**. See the [first-run guide](../../README.md).
+Use `midjourney_get_task` to retrieve a submitted task by its task ID. Return the completed image and retain its image ID for follow-up edits.
 
-See the [canonical Midjourney service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/midjourney-image/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Midjourney service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/midjourney-image/SKILL.md)
