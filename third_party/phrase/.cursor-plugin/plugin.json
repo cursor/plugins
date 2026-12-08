@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Work with the Phrase language platform for translation, terminology, and quality checks.",
+  "description": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides and knowledge base articles in Phrase.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,13 @@
     "phrase",
     "translation",
     "localization",
-    "terminology",
     "i18n",
-    "language",
+    "strings",
+    "tms",
+    "translation memory",
+    "term bases",
+    "quality evaluation",
+    "style guides",
     "mcp"
   ],
   "category": "integrations",

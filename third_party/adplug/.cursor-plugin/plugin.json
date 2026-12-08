@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Check Google, LinkedIn, Microsoft, and Meta ad campaigns, flag what needs attention, and make changes you approve with AdPlug.",
+  "description": "Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes with AdPlug.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -21,6 +21,10 @@
     "meta ads",
     "linkedin ads",
     "microsoft ads",
+    "campaigns",
+    "ad reporting",
+    "keyword research",
+    "ad library",
     "mcp"
   ],
   "category": "integrations",

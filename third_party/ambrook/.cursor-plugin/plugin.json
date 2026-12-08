@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Read your Ambrook transactions, invoices, bills, and financial reports.",
+  "description": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. Read-only.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -17,10 +17,15 @@
   "keywords": [
     "ambrook",
     "accounting",
+    "bookkeeping",
     "agriculture",
     "farm finance",
     "financial reports",
-    "bookkeeping",
+    "profit and loss",
+    "balance sheet",
+    "invoices",
+    "bills",
+    "transactions",
     "mcp"
   ],
   "category": "integrations",

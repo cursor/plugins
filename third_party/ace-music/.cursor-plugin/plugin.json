@@ -1,7 +1,7 @@
 {
   "name": "ace-music",
   "displayName": "ACE Music by Ace Data Cloud",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
@@ -11,7 +11,7 @@
     "email": "dev@acedata.cloud"
   },
   "homepage": "https://platform.acedata.cloud/services/acemusic",
-  "repository": "https://github.com/AceDataCloud/ACEMusicCursor",
+  "repository": "https://github.com/AceDataCloud/Skills",
   "license": "MIT",
   "logo": "assets/icon.png",
   "keywords": [
