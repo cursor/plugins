@@ -107,6 +107,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `zoho-books` | [Zoho Books](third_party/zoho-books/) | Cursor | Integrations | Work with contacts, invoices, estimates, and items in Zoho Books. |
 | `business-central` | [Microsoft Dynamics 365 Business Central](third_party/business-central/) | Cursor | Integrations | Work with customers, vendors, items, sales and purchase documents, and the general ledger in Business Central. |
 | `sap-s4hana-cloud` | [SAP S/4HANA Cloud](third_party/sap-s4hana-cloud/) | Cursor | Integrations | Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud. |
+| `dynamics-365-sales` | [Microsoft Dynamics 365 Sales](third_party/dynamics-365-sales/) | Cursor | Integrations | Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales. |
 | `square` | [Square](third_party/square/) | Cursor | Integrations | Work with payments, orders, catalog, customers, and invoices. |
 | `tailscale` | [Tailscale](third_party/tailscale/) | Cursor | Integrations | Let Grok Bot reach MCP servers on your private Tailscale network: connect your own tailnet, or your team's company tailnets turned on by a team admin, with each member using their own device. |
 | `highlevel` | [HighLevel](third_party/highlevel/) | Cursor | Integrations | Work with contacts, conversations, opportunities, calendars, and payments. |
@@ -252,6 +253,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `buildy` | [Buildy](third_party/buildy/) | Cursor | Integrations | Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy. |
 | `reachkit` | [Reachkit](third_party/reachkit/) | Cursor | Integrations | Find B2B leads with verified emails, write sequences, launch and track cold email campaigns, and answer replies with Reachkit. |
 | `getimg` | [getimg.ai](third_party/getimg/) | Cursor | Integrations | Generate and edit images, video, music, speech, and sound effects with your getimg.ai account. |
+| `flux` | [Flux](third_party/flux/) | Ace Data Cloud Dev | Integrations | Generate Flux images and retrieve the finished image. |
 | `bilance` | [Bilance](third_party/bilance/) | Cursor | Integrations | Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money. |
 | `apogee` | [Apogee](third_party/apogee/) | Cursor | Integrations | Bulk-launch, manage, and analyze ads across many Meta, TikTok, and Snapchat ad accounts with Apogee. |
 | `cobl` | [Cobl](third_party/cobl/) | Cursor | Integrations | Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl. |
@@ -262,7 +264,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `premierecopilot` | [PremiereCopilot](third_party/premierecopilot/) | Cursor | Integrations | Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips. |
 | `planoly` | [Planoly](third_party/planoly/) | Cursor | Integrations | Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly. |
 | `parloa` | [Parloa](third_party/parloa/) | Cursor | Integrations | Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge. |
-| `flux` | [Flux](third_party/flux/) | Ace Data Cloud Dev | Integrations | Generate Flux images and retrieve the finished image. |
+| `zendesk` | [Zendesk](third_party/zendesk/) | Cursor | Integrations | Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

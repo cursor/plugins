@@ -579,6 +579,11 @@
       "description": "Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud."
     },
     {
+      "name": "dynamics-365-sales",
+      "source": "third_party/dynamics-365-sales",
+      "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -1324,6 +1329,11 @@
       "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account."
     },
     {
+      "name": "flux",
+      "source": "third_party/flux",
+      "description": "Generate Flux images and retrieve the finished image."
+    },
+    {
       "name": "bilance",
       "source": "third_party/bilance",
       "description": "Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money."
@@ -1374,9 +1384,9 @@
       "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
     },
     {
-      "name": "flux",
-      "source": "third_party/flux",
-      "description": "Generate Flux images and retrieve the finished image."
+      "name": "zendesk",
+      "source": "third_party/zendesk",
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
     }
   ]
 }

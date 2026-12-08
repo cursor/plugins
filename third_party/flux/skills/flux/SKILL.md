@@ -1,16 +1,14 @@
 ---
 name: flux
-description: Use Flux through the Ace Data Cloud MCP server in Grok Build. Use for Flux image work or an existing task query.
+description: Generate Flux images or edit a supplied image with a text instruction in Grok Build.
 ---
 
-# Flux in Grok Build
+# Flux
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/flux-image). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `flux` MCP at `https://flux.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Flux → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `flux_generate_image` once. Save the returned `task_id` and use `flux_get_task` with that same ID until terminal. Pending is not a completed image; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Use `flux_list_models` to choose a generation or editing model. Call `flux_generate_image` with `prompt` and a supported `size` (for example, `1024x1024` with `flux-dev`). For an edit, pass the original `image_url`, edit prompt and size to `flux_edit_image`.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Flux → Configure**. See the [first-run guide](../../README.md).
+Keep the task ID returned by the requested operation. Query it with `flux_get_task` and return the finished image links.
 
-See the [canonical Flux service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/flux-image/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Flux service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/flux-image/SKILL.md)
