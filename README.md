@@ -107,6 +107,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `zoho-books` | [Zoho Books](third_party/zoho-books/) | Cursor | Integrations | Work with contacts, invoices, estimates, and items in Zoho Books. |
 | `business-central` | [Microsoft Dynamics 365 Business Central](third_party/business-central/) | Cursor | Integrations | Work with customers, vendors, items, sales and purchase documents, and the general ledger in Business Central. |
 | `sap-s4hana-cloud` | [SAP S/4HANA Cloud](third_party/sap-s4hana-cloud/) | Cursor | Integrations | Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud. |
+| `dynamics-365-sales` | [Microsoft Dynamics 365 Sales](third_party/dynamics-365-sales/) | Cursor | Integrations | Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales. |
 | `square` | [Square](third_party/square/) | Cursor | Integrations | Work with payments, orders, catalog, customers, and invoices. |
 | `tailscale` | [Tailscale](third_party/tailscale/) | Cursor | Integrations | Let Grok Bot reach MCP servers on your private Tailscale network: connect your own tailnet, or your team's company tailnets turned on by a team admin, with each member using their own device. |
 | `highlevel` | [HighLevel](third_party/highlevel/) | Cursor | Integrations | Work with contacts, conversations, opportunities, calendars, and payments. |
@@ -185,6 +186,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `alchemy` | [Alchemy](third_party/alchemy/) | Cursor | Integrations | Read balances, prices, NFTs, transfers, and other on-chain data across 100+ chains, simulate and trace transactions, and manage apps and gas policies with Alchemy. |
 | `canny` | [Canny](third_party/canny/) | Cursor | Integrations | Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny. |
 | `assemblyai` | [AssemblyAI](third_party/assemblyai/) | Cursor | Integrations | Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI. |
+| `suno` | [Suno](third_party/suno/) | Ace Data Cloud Dev | Integrations | Generate Suno music and lyrics with Ace Data Cloud; query the original task ID for completed audio. |
 | `quantum-metric` | [Quantum Metric](third_party/quantum-metric/) | Cursor | Integrations | Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric. |
 | `taskade` | [Taskade](third_party/taskade/) | Cursor | Integrations | Manage projects, tasks, AI agents, and automations, edit and build Taskade Genesis apps, and copy App Kits in Taskade. |
 | `axiom` | [Axiom](third_party/axiom/) | Cursor | Integrations | Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom. |
@@ -262,7 +264,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `premierecopilot` | [PremiereCopilot](third_party/premierecopilot/) | Cursor | Integrations | Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips. |
 | `planoly` | [Planoly](third_party/planoly/) | Cursor | Integrations | Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly. |
 | `parloa` | [Parloa](third_party/parloa/) | Cursor | Integrations | Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge. |
-| `suno` | [Suno](third_party/suno/) | Ace Data Cloud Dev | Integrations | Generate Suno music and lyrics with Ace Data Cloud; query the original task ID for completed audio. |
+| `zendesk` | [Zendesk](third_party/zendesk/) | Cursor | Integrations | Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

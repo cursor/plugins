@@ -1,17 +1,14 @@
 ---
 name: suno-music
-description: Generate music, lyrics, covers, or audio variations with the Suno MCP server through Ace Data Cloud. Use when the user asks for a Suno song or wants to check an existing Suno task.
+description: Use the Suno MCP in Grok Build to create a song from a prompt or retrieve the tracks from an existing Suno task.
 ---
 
-# Suno music in Grok Build
+# Suno
 
-Use the `suno` MCP tools supplied by this plugin. The hosted server is the source of truth for available actions, models, and argument schemas.
+Use the plugin’s `suno` MCP at `https://suno.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Suno → Configure**.
 
-1. Check current [pricing and balance](https://platform.acedata.cloud/models) and use `suno_list_models` when the requested model is unclear.
-2. For a first instrumental song, call `suno_generate_music` once with a short prompt, `instrumental: true`, and a currently available model. The response may contain only a `task_id`.
-3. Call `suno_get_task` with that same `task_id` until the task is terminal. `pending` and `processing` are not finished songs. If the chat is interrupted, ask for the original task ID and continue querying it.
-4. On success, return the audio links and open the completed file when possible. On failure, report the task error and ID. Never submit a second paid generation just to check progress.
+If the user already has a task ID, pass it directly to `suno_get_task`. For a new song, call `suno_generate_music` once with the user's prompt. Set `instrumental` to `true` for music without vocals. Use `suno_list_models` when you need the available model names. Generation uses Ace credits.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Suno → Configure**; do not put it in chat, source files, or example prompts. For the exact first-run prompt and access steps, see the [README](../../README.md).
+Keep the returned `task_id`. Query that same ID with `suno_get_task` while `mcp_task_polling.should_poll` is true, including after an interrupted chat. On success, return the completed tracks’ titles and audio links. On failure, report the error and the original task ID.
 
-See the [canonical Suno service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/suno-music/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Suno service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/suno-music/SKILL.md)
