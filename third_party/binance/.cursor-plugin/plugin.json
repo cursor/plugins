@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Read live Binance market data, such as futures price tickers.",
+  "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -21,6 +21,10 @@
     "market data",
     "futures",
     "prices",
+    "tickers",
+    "order book",
+    "candlesticks",
+    "funding rates",
     "bitcoin",
     "mcp"
   ],

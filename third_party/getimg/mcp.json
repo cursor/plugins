@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "getimg": {
+      "type": "http",
+      "url": "https://getimg.ai/mcp",
+      "placement": "server"
+    }
+  }
+}

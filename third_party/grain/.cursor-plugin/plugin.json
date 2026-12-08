@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Search your Grain meeting recordings and transcripts for cited answers, follow-ups, and meeting prep.",
+  "description": "Search meetings, notes, action items, and transcripts, pull company dossiers, deals, and coaching feedback, and create clips and stories in Grain.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,12 @@
     "grain",
     "meetings",
     "meeting recordings",
-    "transcripts",
-    "follow-ups",
     "meeting notes",
+    "transcripts",
+    "action items",
+    "deals",
+    "coaching",
+    "clips",
     "mcp"
   ],
   "category": "integrations",

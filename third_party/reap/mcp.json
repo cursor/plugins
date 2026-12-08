@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "reap": {
+      "type": "http",
+      "url": "https://mcp.reap.video/mcp",
+      "placement": "server"
+    }
+  }
+}
