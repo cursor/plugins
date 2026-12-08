@@ -1377,6 +1377,11 @@
       "name": "parloa",
       "source": "third_party/parloa",
       "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
+    },
+    {
+      "name": "zendesk",
+      "source": "third_party/zendesk",
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
     }
   ]
 }
