@@ -1369,8 +1369,13 @@
       "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly."
     },
     {
-      "name": "fish-audio-acedatacloud",
-      "source": "third_party/fish-audio-acedatacloud",
+      "name": "parloa",
+      "source": "third_party/parloa",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
+    },
+    {
+      "name": "fish",
+      "source": "third_party/fish",
       "description": "Generate Fish Audio speech and retrieve the finished audio."
     }
   ]
