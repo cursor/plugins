@@ -107,6 +107,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `zoho-books` | [Zoho Books](third_party/zoho-books/) | Cursor | Integrations | Work with contacts, invoices, estimates, and items in Zoho Books. |
 | `business-central` | [Microsoft Dynamics 365 Business Central](third_party/business-central/) | Cursor | Integrations | Work with customers, vendors, items, sales and purchase documents, and the general ledger in Business Central. |
 | `sap-s4hana-cloud` | [SAP S/4HANA Cloud](third_party/sap-s4hana-cloud/) | Cursor | Integrations | Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud. |
+| `dynamics-365-sales` | [Microsoft Dynamics 365 Sales](third_party/dynamics-365-sales/) | Cursor | Integrations | Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales. |
 | `square` | [Square](third_party/square/) | Cursor | Integrations | Work with payments, orders, catalog, customers, and invoices. |
 | `tailscale` | [Tailscale](third_party/tailscale/) | Cursor | Integrations | Let Grok Bot reach MCP servers on your private Tailscale network: connect your own tailnet, or your team's company tailnets turned on by a team admin, with each member using their own device. |
 | `highlevel` | [HighLevel](third_party/highlevel/) | Cursor | Integrations | Work with contacts, conversations, opportunities, calendars, and payments. |
@@ -192,6 +193,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `pinata` | [Pinata](third_party/pinata/) | Cursor | Integrations | Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata. |
 | `artificial-analysis` | [Artificial Analysis](third_party/artificial-analysis/) | Cursor | Integrations | Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks. |
 | `magic-hour` | [Magic Hour](third_party/magic-hour/) | Cursor | Integrations | Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour. |
+| `grok-video` | [Grok Video](third_party/grok-video/) | Ace Data Cloud Dev | Integrations | Generate Grok Video clips and retrieve the finished video. |
 | `pixverse` | [PixVerse](third_party/pixverse/) | Cursor | Integrations | Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse. |
 | `ipinfo` | [IPinfo](third_party/ipinfo/) | Cursor | Integrations | Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo. |
 | `deliverect` | [Deliverect](third_party/deliverect/) | Cursor | Integrations | Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and failed orders in Deliverect. |
@@ -262,7 +264,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `premierecopilot` | [PremiereCopilot](third_party/premierecopilot/) | Cursor | Integrations | Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips. |
 | `planoly` | [Planoly](third_party/planoly/) | Cursor | Integrations | Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly. |
 | `parloa` | [Parloa](third_party/parloa/) | Cursor | Integrations | Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge. |
-| `grok-video` | [Grok Video](third_party/grok-video/) | Ace Data Cloud Dev | Integrations | Generate Grok Video clips and retrieve the finished video. |
+| `zendesk` | [Zendesk](third_party/zendesk/) | Cursor | Integrations | Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

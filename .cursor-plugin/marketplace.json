@@ -579,6 +579,11 @@
       "description": "Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud."
     },
     {
+      "name": "dynamics-365-sales",
+      "source": "third_party/dynamics-365-sales",
+      "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -1024,6 +1029,11 @@
       "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour."
     },
     {
+      "name": "grok-video",
+      "source": "third_party/grok-video",
+      "description": "Generate Grok Video clips and retrieve the finished video."
+    },
+    {
       "name": "pixverse",
       "source": "third_party/pixverse",
       "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse."
@@ -1374,9 +1384,9 @@
       "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
     },
     {
-      "name": "grok-video",
-      "source": "third_party/grok-video",
-      "description": "Generate Grok Video clips and retrieve the finished video."
+      "name": "zendesk",
+      "source": "third_party/zendesk",
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
     }
   ]
 }
