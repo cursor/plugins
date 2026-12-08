@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy.",
+  "description": "Read Instagram stats, comments, and DMs, research what goes viral in your niche, and publish, schedule, and reply after you approve, with Buzzfy.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -19,7 +19,12 @@
     "instagram",
     "social media",
     "reels",
+    "analytics",
+    "comments",
+    "dms",
+    "publishing",
     "content scheduling",
+    "youtube",
     "mcp"
   ],
   "category": "integrations",
