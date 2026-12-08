@@ -1,57 +1,23 @@
-# Google Search for Grok Build
+# Google Search
 
-Search Google web results in Grok Build Agent. This standalone plugin reuses the [Ace Data Cloud serp MCP](https://github.com/AceDataCloud/MCPs/tree/main/serp) and includes a focused Agent skill. Available tools and limits come from the live MCP schema.
+Search Google web results in Cursor Agent.
 
-[简体中文教程](readme/README_zh_Hans.md) · [Copyable first-run prompt](examples/first-run.md) · [Current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=google_search_cursor_shared_readme_pricing_en)
+[简体中文](readme/README_zh_Hans.md)
 
-## 1. Search and install
+## Install and configure
 
-Download the [plugin ZIP](https://github.com/AceDataCloud/Skills/releases/download/grok-build-google-search-v1.0.1/google-search-1.0.1.zip), extract it and move the entire `google-search` folder into `~/.cursor/plugins/local/`. Enable local plugin imports, reload the window and configure the key under **Customize → Plugins**.
+1. In Grok Build, open **Customize → Browse Marketplace**, search for **Google Search**, select the plugin published by **Ace Data Cloud Dev**, and click **Install**.
+2. Open [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen). Copy an API key from your General Application or an application with access to this service. To create a separate key, select **Manage Keys → Create**.
+3. In **Customize → Plugins → Google Search → Configure**, paste the raw key in **Ace Data Cloud API token** and save.
 
-In Cursor 3.24, open **Customize → Browse Marketplace**, search for **Google Search**, confirm **Ace Data Cloud Dev** and the service logo, then click **Add**. Older releases may put Plugins under Settings. You can also use `/add-plugin google-search` in chat. If the official listing is not live, review this source under `~/.cursor/plugins/local/google-search/`; local installation does not prove Marketplace publication.
+You can also run `/add-plugin google-search` in chat. API operations use your application’s credits at the [service rate](https://platform.acedata.cloud/services/a9af5926-e8d8-4c5e-bdef-bbebf19cdbc3?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen).
 
-## 2. Get a service API key
+## Example
 
-1. Sign in at [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=google_search_cursor_shared_readme_api_key_en).
-2. Open **General application** or a service-specific application. Copy an existing API key, or use **Manage Keys → Create** for a separate Grok Build key.
-3. Confirm Google Search access, [current price](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=google_search_cursor_shared_readme_pricing_en), and balance. If **Allowed APIs** restrictions are enabled, include /serp/google.
+> Use the serp MCP tool serp_google_search for one search results request. I checked the current Ace Data Cloud price and balance. Set number 3, page 1, search_type search. Set query to site:cursor.com plugin marketplace. Run once, inspect the returned result or error, and do not repeat the call automatically.
 
-Use a service API key, not a platform management token. Do not put it in chat or source files.
+## MCP
 
-## 3. Configure the plugin
+Hosted endpoint `https://serp.mcp.acedata.cloud/mcp`. The plugin uses the application key saved in Configure.
 
-Open **Customize → Plugins → Google Search → Configure**, paste the key string into **Ace Data Cloud API token**, and click **Save**. Grok Build uses it as `ACEDATACLOUD_API_TOKEN`; the plugin adds `Bearer `. Reconnect the MCP server if tools are missing. The hosted endpoint needs no local Python installation.
-
-```json
-{
-  "mcpServers": {
-    "serp": {
-      "type": "http",
-      "url": "https://serp.mcp.acedata.cloud/mcp",
-      "headers": {
-        "Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"
-      }
-    }
-  }
-}
-```
-
-## 4. Run the first example
-
-Open Grok Build Agent and paste the [first-run prompt](examples/first-run.md). It asks for `serp_google_search`, number 3, page 1, search_type search. The sample query is `site:cursor.com plugin marketplace`. Verify service access and price before running.
-
-Call `serp_google_search` once and inspect the returned search results. This synchronous operation has no task ID to poll.
-
-Inspect the returned results and open a relevant source link. In **Ace Data Cloud → Usage/Billing**, match this call to its deducted Credits record. The plugin is free; API calls follow current service pricing.
-
-## Troubleshooting
-
-| Symptom | Action |
-| --- | --- |
-| Plugin or tools are missing | Check the Google Search listing, configure the key, and reconnect MCP. |
-| 401 or 403 | Check key validity, service access, balance, and Allowed APIs; do not include `Bearer ` in the configured value. |
-| Invalid model or argument | Use the live tool schema and a model this account can access. |
-| 429, timeout, or 5xx | Inspect the original task and usage history before another paid submission. |
-| Result URL will not open | Confirm a terminal success and use the URL returned by that call. |
-
-[Source](https://github.com/AceDataCloud/Skills/tree/main/platforms/grok-build/google-search) · [Report a problem](https://github.com/AceDataCloud/Skills/issues) · dev@acedata.cloud. The logo reuses an existing Ace Data Cloud integration asset. This tool plugin does not register a Grok Build chat-model provider.
+[Service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/google-search/SKILL.md) · [Pricing](https://platform.acedata.cloud/services/a9af5926-e8d8-4c5e-bdef-bbebf19cdbc3?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)
