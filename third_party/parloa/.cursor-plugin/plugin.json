@@ -1,0 +1,31 @@
+{
+  "name": "parloa",
+  "displayName": "Parloa",
+  "version": "1.0.0",
+  "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.parloa.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "parloa",
+    "mcp",
+    "ai-agents",
+    "voice-agents",
+    "customer-service",
+    "contact-center",
+    "evaluations"
+  ],
+  "category": "integrations",
+  "tags": [
+    "parloa",
+    "agents",
+    "mcp",
+    "customer-service"
+  ],
+  "mcpServers": "./mcp.json"
+}
