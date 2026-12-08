@@ -1,16 +1,14 @@
 ---
 name: happy-horse
-description: Use HappyHorse through the Ace Data Cloud MCP server in Grok Build. Use for HappyHorse video work or an existing task query.
+description: Generate HappyHorse video from a scene, animate a first frame, or edit a supplied clip in Grok Build.
 ---
 
-# HappyHorse in Grok Build
+# HappyHorse
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/happyhorse-video). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `happyhorse` MCP at `https://happyhorse.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → HappyHorse → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `happyhorse_generate_video` once. Save the returned `task_id` and use `happyhorse_get_task` with that same ID until terminal. Pending is not a completed video; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Check capabilities with `happyhorse_list_models`. Use `happyhorse_generate_video` with a text prompt, `happyhorse_generate_video_from_image` with `image_url` for a first frame, or `happyhorse_edit_video` with `video_url` and the edit instruction.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → HappyHorse → Configure**. See the [first-run guide](../../README.md).
+Save the task ID from the selected operation. Query it with `happyhorse_get_task` and return the delivered video link on success.
 
-See the [canonical HappyHorse service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/happyhorse-video/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[HappyHorse service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/happyhorse-video/SKILL.md)
