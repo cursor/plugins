@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+Moved the plugin source and installable ZIP to AceDataCloud/Skills for Grok Build.
+
 ## 1.0.2
 
 - Use Qwen product artwork in the plugin card.

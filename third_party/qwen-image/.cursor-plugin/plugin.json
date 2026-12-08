@@ -1,7 +1,7 @@
 {
   "name": "qwen-image",
   "displayName": "Qwen Image",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
@@ -11,12 +11,22 @@
     "email": "dev@acedata.cloud"
   },
   "homepage": "https://platform.acedata.cloud/models",
-  "repository": "https://github.com/AceDataCloud/QwenImageCursor",
+  "repository": "https://github.com/AceDataCloud/Skills",
   "license": "MIT",
   "logo": "assets/logo.png",
-  "keywords": ["qwen image", "qwen", "image generation", "acedatacloud", "mcp"],
+  "keywords": [
+    "qwen image",
+    "qwen",
+    "image generation",
+    "acedatacloud",
+    "mcp"
+  ],
   "category": "integrations",
-  "tags": ["qwen", "image", "mcp"],
+  "tags": [
+    "qwen",
+    "image",
+    "mcp"
+  ],
   "variables": {
     "type": "object",
     "properties": {
@@ -26,7 +36,9 @@
         "description": "Service API key from https://platform.acedata.cloud/console/applications with Qwen Image access."
       }
     },
-    "required": ["ACEDATACLOUD_API_TOKEN"]
+    "required": [
+      "ACEDATACLOUD_API_TOKEN"
+    ]
   },
   "mcpServers": "./mcp.json"
 }
