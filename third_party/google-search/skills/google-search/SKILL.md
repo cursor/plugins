@@ -1,16 +1,14 @@
 ---
 name: google-search
-description: Use Google Search through the Ace Data Cloud MCP server in Grok Build. Use for Google Search search results work or an existing task query.
+description: Search the web with the Google Search MCP in Grok Build when the user needs current information or sources for a claim.
 ---
 
-# Google Search in Grok Build
+# Google Search
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/google-search). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `serp` MCP at `https://serp.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Google Search → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Call `serp_google_search` once and inspect the returned search results. This synchronous operation has no task ID to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Call `serp_google_search` with the user's query. For example, `{"query":"site:docs.python.org tomllib","number":3}` requests three web results. Use `serp_list_search_types` if you need to choose a different result type. Searches use Ace credits.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Google Search → Configure**. See the [first-run guide](../../README.md).
+The search returns results immediately. Cite the relevant titles and links from the response. If the tool returns an error or the results do not support the requested claim, tell the user.
 
-See the [canonical Google Search service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/google-search/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Google Search service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/google-search/SKILL.md)
