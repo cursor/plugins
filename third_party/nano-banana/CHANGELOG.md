@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+Moved the plugin source and installable ZIP to AceDataCloud/Skills for Grok Build.
+
 ## 1.0.2 — 2026-11-28
 
 - Show Nano Banana as the plugin display name in Cursor.

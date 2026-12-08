@@ -1,0 +1,36 @@
+{
+  "name": "templated",
+  "displayName": "Templated",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Render images, PDFs, and MP4 videos from Templated templates, and manage templates, folders, uploads, and fonts.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://templated.io/docs/integrations/mcp/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "templated",
+    "image generation",
+    "pdf generation",
+    "video rendering",
+    "templates",
+    "open graph",
+    "social media images",
+    "certificates",
+    "fonts",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "templated",
+    "images",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

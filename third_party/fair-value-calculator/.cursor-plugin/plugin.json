@@ -1,0 +1,36 @@
+{
+  "name": "fair-value-calculator",
+  "displayName": "Fair Value Calculator",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, and manage a watchlist.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.fairvalue-calculator.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "fair value calculator",
+    "stocks",
+    "valuation",
+    "fair value",
+    "investing",
+    "stock screener",
+    "portfolio",
+    "market valuation",
+    "watchlist",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "fair-value-calculator",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
