@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vonage": {
+      "type": "http",
+      "url": "https://documentation-mcp.vonage.dev/mcp",
+      "placement": "server"
+    }
+  }
+}
