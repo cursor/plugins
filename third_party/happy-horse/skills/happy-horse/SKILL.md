@@ -1,9 +1,9 @@
 ---
 name: happy-horse
-description: Use Happy Horse through the Ace Data Cloud MCP server in Cursor. Use for Happy Horse video work or an existing task query.
+description: Use Happy Horse through the Ace Data Cloud MCP server in Grok Build. Use for Happy Horse video work or an existing task query.
 ---
 
-# Happy Horse in Cursor
+# Happy Horse in Grok Build
 
 This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/happyhorse-video). The live MCP schema is the source of truth for arguments and models.
 
@@ -12,3 +12,5 @@ This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceData
 3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
 
 Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Happy Horse → Configure**. See the [first-run guide](../../README.md).
+
+See the [canonical Happy Horse service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/happyhorse-video/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.

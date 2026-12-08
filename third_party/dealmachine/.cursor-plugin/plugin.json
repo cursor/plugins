@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Search properties, research owners, and build real estate lead lists with DealMachine.",
+  "description": "Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,7 +18,12 @@
     "dealmachine",
     "real estate",
     "property search",
-    "lead lists",
+    "property owners",
+    "comps",
+    "people search",
+    "contact enrichment",
+    "owner contacts",
+    "lead generation",
     "investors",
     "mcp"
   ],

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+Moved the plugin source and installable ZIP to AceDataCloud/Skills for Grok Build.
+
 ## 1.0.3
 
 - Use the HappyHorse website's original product icon.

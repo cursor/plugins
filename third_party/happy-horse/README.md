@@ -1,6 +1,6 @@
-# Happy Horse for Cursor
+# Happy Horse for Grok Build
 
-This independent **Happy Horse** integration brings video generation, reference/image inputs, video editing and task retrieval into Cursor Agent. It is maintained by Ace Data Cloud, not an official plugin from the model brand or Cursor. The hosted MCP connection avoids running a local server; your service API token is entered once in Configure.
+This independent **Happy Horse** integration brings video generation, reference/image inputs, video editing and task retrieval into Grok Build Agent. It is maintained by Ace Data Cloud, not an official plugin from the model brand or Grok Build. The hosted MCP connection avoids running a local server; your service API token is entered once in Configure.
 
 Generate Happy Horse videos and retrieve the finished clip. This standalone plugin reuses the [Ace Data Cloud happyhorse MCP](https://github.com/AceDataCloud/MCPs/tree/main/happyhorse) and includes a focused Agent skill. Available tools and limits come from the live MCP schema.
 
@@ -8,29 +8,30 @@ Generate Happy Horse videos and retrieve the finished clip. This standalone plug
 
 ## 1. Find the independent Happy Horse plugin
 
-In [Cursor Marketplace](https://cursor.com/marketplace) or **Customize**, search for **Happy Horse**. If the entry from **Ace Data Cloud Dev** is available, select **Install**.
+Download the [plugin ZIP](https://github.com/AceDataCloud/Skills/releases/download/grok-build-happy-horse-v1.0.5/happy-horse-1.0.5.zip), extract it and move the entire `happy-horse` folder into `~/.cursor/plugins/local/`. Enable local plugin imports, reload the window and configure the key under **Customize → Plugins**.
 
-To load a standalone copy, download **Source code (zip)** from the [latest release](https://github.com/AceDataCloud/HappyHorseCursor/releases/latest). Copy the contents of the extracted plugin folder, including its hidden `.cursor-plugin` directory, into `~/.cursor/plugins/local/happy-horse/`. Run **Developer: Reload Window**. Local imports must be allowed. Use one copy in the editor to avoid duplicate tools. [Cursor local installation instructions](https://cursor.com/docs/plugins#test-plugins-locally)
+In [Grok Build Marketplace](https://cursor.com/marketplace) or **Customize**, search for **Happy Horse**. If the entry from **Ace Data Cloud Dev** is available, select **Install**.
+
 
 ## 2. Register or sign in and get a service API token
 
 1. [Open Ace Data Cloud](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_en) and register or sign in. Then open [Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_en). Open **General Application**.
 2. Open **General application** or an application enabled for **Happy Horse**. Confirm service access, balance and [current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_pricing_en) before any generation.
-3. Copy an existing API Key with the copy button marked **1** below, or open **Manage Keys** marked **2**, then **Create** for a dedicated Cursor token.
+3. Copy an existing API Key with the copy button marked **1** below, or open **Manage Keys** marked **2**, then **Create** for a dedicated Grok Build token.
 
 ![Copy an existing service API token or open Manage Keys](assets/tutorial/get-api-key-en.png)
 
-4. Name the optional key, for example **Cursor Happy Horse**. Set expiry and usage/API limits as needed; create it and copy the token. Use your Cursor-specific name. If Allowed APIs is enabled, allow the actions needed here: `/happyhorse/videos`, `/happyhorse/tasks`.
+4. Name the optional key, for example **Grok Build Happy Horse**. Set expiry and usage/API limits as needed; create it and copy the token. Use your Grok Build-specific name. If Allowed APIs is enabled, allow the actions needed here: `/happyhorse/videos`, `/happyhorse/tasks`.
 
-This is a real Ace Applications screenshot reused from the [Suno Dify tutorial](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md), checked on **2026-10-18**; original capture date is not recorded. Key, application ID and balance are obscured. It shows Ace credential management, not a Dify step required for Cursor.
+This is a real Ace Applications screenshot reused from the [Suno Dify tutorial](https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md), checked on **2026-10-18**; original capture date is not recorded. Key, application ID and balance are obscured. It shows Ace credential management, not a Dify step required for Grok Build.
 
 Copy only the service token string: no `Bearer ` prefix, quotation marks or redacted screenshot characters. This is not a platform management token. Never put a token in prompts, source, screenshots or exported examples.
 
-## 3. Paste the token in Cursor Configure
+## 3. Paste the token in Grok Build Configure
 
-Open **Customize → Plugins → Happy Horse → Configure**. Paste the token in **Ace Data Cloud API token**, choose **Save**, wait for completion, then reopen Configure to confirm a masked value. Cursor substitutes `ACEDATACLOUD_API_TOKEN`; the plugin adds `Bearer ` and connects to its hosted HTTP MCP. No Python or Node server needs to be started. Reconnect if tools have not loaded.
+Open **Customize → Plugins → Happy Horse → Configure**. Paste the token in **Ace Data Cloud API token**, choose **Save**, wait for completion, then reopen Configure to confirm a masked value. Grok Build substitutes `ACEDATACLOUD_API_TOKEN`; the plugin adds `Bearer ` and connects to its hosted HTTP MCP. No Python or Node server needs to be started. Reconnect if tools have not loaded.
 
-The Configure path and variable behavior follow the [official Cursor plugin reference](https://cursor.com/docs/reference/plugins#variables), checked **2026-10-18**. The screenshots below show Cursor’s tool approval and result views.
+The Configure path and variable behavior follow the [official Grok Build plugin reference](https://docs.grok.com/build/agents-window/plugins#variables), checked **2026-10-18**. The screenshots below show Grok Build’s tool approval and result views.
 
 ```json
 {
@@ -48,7 +49,7 @@ The Configure path and variable behavior follow the [official Cursor plugin refe
 
 ## 4. Run the first example
 
-Open Cursor Agent and paste the [first-run prompt](examples/first-run.md). It asks for `happyhorse_generate_video`, model `happyhorse-1.1-t2v` and duration 3 seconds, resolution 720P, ratio 16:9, watermark false. The sample prompt is `A teal cube on a cream table, slow camera orbit, simple studio lighting, no text.`. Verify live model access and price before running.
+Open Grok Build Agent and paste the [first-run prompt](examples/first-run.md). It asks for `happyhorse_generate_video`, model `happyhorse-1.1-t2v` and duration 3 seconds, resolution 720P, ratio 16:9, watermark false. The sample prompt is `A teal cube on a cream table, slow camera orbit, simple studio lighting, no text.`. Verify live model access and price before running.
 
 Submit with `happyhorse_generate_video` once. Save the returned `task_id` and use `happyhorse_get_task` with that same ID until terminal. Pending is not a completed video; open the returned result URL on success. Never regenerate merely to poll.
 
@@ -79,6 +80,6 @@ Screenshot sources, checksums and reuse boundaries: [image provenance](assets/tu
 | 429, timeout, or 5xx | Inspect the original task and usage history before another paid submission. |
 | Result URL will not open | Confirm a terminal success and use the URL returned by that call. |
 
-[Source](https://github.com/AceDataCloud/HappyHorseCursor) · [Report a problem](https://github.com/AceDataCloud/HappyHorseCursor/issues) · dev@acedata.cloud. The logo uses the [HappyHorse website icon](https://happyhorse.com/favicon.ico). This tool plugin does not register a Cursor chat-model provider.
+[Source](https://github.com/AceDataCloud/Skills/tree/main/platforms/grok-build/happy-horse) · [Report a problem](https://github.com/AceDataCloud/Skills/issues) · dev@acedata.cloud. The logo uses the [HappyHorse website icon](https://happyhorse.com/favicon.ico). This tool plugin does not register a Grok Build chat-model provider.
 
 [Register / sign in](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_register_signin_en) · [Applications / API token](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_api_key_en) · [Current Happy Horse pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=happy_horse_cursor_shared_readme_pricing_en)

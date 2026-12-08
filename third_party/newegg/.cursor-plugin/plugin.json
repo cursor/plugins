@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices.",
+  "description": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on newegg.com.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -16,11 +16,13 @@
   "logo": "assets/logo.png",
   "keywords": [
     "newegg",
-    "deals",
     "shopping",
+    "products",
+    "deals",
     "computer hardware",
     "electronics",
     "pc parts",
+    "prices",
     "mcp"
   ],
   "category": "integrations",
