@@ -12,6 +12,13 @@
 - The judge can know it's judging but sees outputs by sanitized label only, never by model name.
 - Comparing two variants: one judge scores both sets in a single pass on one scale, blind to which set each output came from. For pairwise judging, swap A/B order across two passes (count order flips as ties) to cancel position bias, and check whether winners are simply longer (verbosity bias).
 
+**Before you trust the delta** (`principle-explain-the-number`):
+
+- **Count the floor per task.** A task at 0 in every arm contributes a contrast of exactly 0, so the pooled effect is the responsive-task effect x `r/n`. Report `r`, and state the promote margin in responsive units: a 5 pp pooled margin at `r/n` = 1/2 is a 10 pp margin where the work can move.
+- **Log why each run ended.** Report the stop-reason mix (submit / turn cap / error) beside every rate, and split the rate into `P(submit) x P(pass | submit)`. A capped run is not a failed attempt. An arm that shifts the submit rate is partly scored on reaching an answer at all.
+- **Oversample the shared baseline.** In a `2^k` factorial or leave-one-out, the all-off cell enters every contrast at weight `1/2^(k-1)`. If it lands low by `d`, every main effect rises by `d/2^(k-1)`, all-on vs none rises by `d`, and the dose curve looks saturating. Give that cell 4x the per-cell runs (halves its SE), or report the fit without it.
+- **Fresh seeds or it is not a replication.** Re-running the same `(task, arm, seed)` keys mostly reproduces individual outcomes, not the effect. Replicate on new seed indices, ideally a new task set.
+
 **Steps:**
 
 1. **Frame and preregister.** Freeze the variants, tasks, grading checks, exclusion rule, and promote threshold before running. Pair the variant against an unmodified control arm on identical `(task, model)` cells. Add a negative-control task when the edit could over-trigger or bloat unrelated work. For multi-part edits, run an ablation (minimal subset or leave-one-out) so dead clauses do not ride along. Define deterministic behavioral checks first; write a 3-6 criterion rubric only for subjective dimensions a judge must score, and hold both back from candidates.
