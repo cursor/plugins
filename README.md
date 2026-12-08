@@ -107,6 +107,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `zoho-books` | [Zoho Books](third_party/zoho-books/) | Cursor | Integrations | Work with contacts, invoices, estimates, and items in Zoho Books. |
 | `business-central` | [Microsoft Dynamics 365 Business Central](third_party/business-central/) | Cursor | Integrations | Work with customers, vendors, items, sales and purchase documents, and the general ledger in Business Central. |
 | `sap-s4hana-cloud` | [SAP S/4HANA Cloud](third_party/sap-s4hana-cloud/) | Cursor | Integrations | Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud. |
+| `dynamics-365-sales` | [Microsoft Dynamics 365 Sales](third_party/dynamics-365-sales/) | Cursor | Integrations | Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales. |
 | `square` | [Square](third_party/square/) | Cursor | Integrations | Work with payments, orders, catalog, customers, and invoices. |
 | `tailscale` | [Tailscale](third_party/tailscale/) | Cursor | Integrations | Let Grok Bot reach MCP servers on your private Tailscale network: connect your own tailnet, or your team's company tailnets turned on by a team admin, with each member using their own device. |
 | `highlevel` | [HighLevel](third_party/highlevel/) | Cursor | Integrations | Work with contacts, conversations, opportunities, calendars, and payments. |
@@ -220,6 +221,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `windsor-ai` | [Windsor.ai](third_party/windsor-ai/) | Cursor | Integrations | Query data from Google, Meta, TikTok, LinkedIn, and Microsoft ads, GA4, CRMs, and 350+ sources, run confirmed ad and social changes, and schedule exports with Windsor.ai. |
 | `adplug` | [AdPlug](third_party/adplug/) | Cursor | Integrations | Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes with AdPlug. |
 | `the-drive-ai` | [The Drive AI](third_party/the-drive-ai/) | Cursor | Integrations | Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox with undoable changesets, and share, request, and sign files in The Drive AI. |
+| `nano-banana` | [Nano Banana](third_party/nano-banana/) | Ace Data Cloud Dev | Integrations | Generate or edit Nano Banana images with Ace Data Cloud and retrieve completed images by the original task ID. |
 | `easypdf` | [easyPDF](third_party/easypdf/) | Cursor | Integrations | Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF. |
 | `keboola` | [Keboola](third_party/keboola/) | Cursor | Integrations | Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola. |
 | `phare` | [Phare](third_party/phare/) | Cursor | Integrations | Check and manage uptime monitors, heartbeats, incidents, maintenance windows, status pages, and alert rules in Phare. |
@@ -262,7 +264,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `premierecopilot` | [PremiereCopilot](third_party/premierecopilot/) | Cursor | Integrations | Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips. |
 | `planoly` | [Planoly](third_party/planoly/) | Cursor | Integrations | Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly. |
 | `parloa` | [Parloa](third_party/parloa/) | Cursor | Integrations | Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge. |
-| `nano-banana` | [Nano Banana](third_party/nano-banana/) | Ace Data Cloud Dev | Integrations | Generate or edit Nano Banana images with Ace Data Cloud and retrieve completed images by the original task ID. |
+| `zendesk` | [Zendesk](third_party/zendesk/) | Cursor | Integrations | Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

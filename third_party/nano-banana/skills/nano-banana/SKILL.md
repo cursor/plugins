@@ -1,16 +1,14 @@
 ---
 name: nano-banana
-description: Use Nano Banana through the Ace Data Cloud MCP server in Grok Build. Use for Nano Banana image work or an existing task query.
+description: Generate Nano Banana images or edit and combine reference images in Grok Build.
 ---
 
-# Nano Banana in Grok Build
+# Nano Banana
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/nano-banana-image). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `nanobanana` MCP at `https://nanobanana.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Nano Banana → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `nanobanana_generate_image` once. Save the returned `task_id` and use `nanobanana_get_task` with that same ID until terminal. Pending is not a completed image; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Use `nanobanana_list_models` to choose a model for the requested output. Call `nanobanana_generate_image` for text-to-image. For edits or composites, pass the instructions and the reference images in `image_urls` to `nanobanana_edit_image`.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Nano Banana → Configure**. See the [first-run guide](../../README.md).
+If a task is pending, pass its original ID to `nanobanana_get_task`. On success, return the image links from that result.
 
-See the [canonical Nano Banana service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/nano-banana-image/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Nano Banana service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/nano-banana-image/SKILL.md)
