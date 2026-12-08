@@ -39,7 +39,7 @@ The plugin ships the server URL only, with no API key or client ID. A read-only 
 | Docs | Search and read the current Redocly documentation. `discover` lists the functions in Redocly's docs sandbox, and `execute` runs a short read-only script against them on Redocly's side. |
 | Feedback | Send a report about a wrong or incomplete docs page to the Redocly docs team (`submit-feedback`) |
 
-Redocly says the server only reads data, except when it sends a feedback report. The hosted runtime is the source of truth for tool names and schemas.
+Redocly says the server only reads data, except when it sends a feedback report. The hosted server is the source of truth for tool names and schemas; see [Redocly's MCP server docs](https://redocly.com/docs/realm/customization/mcp-server/redocly-mcp) for the current list.
 
 ## Skills
 
