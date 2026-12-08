@@ -1,16 +1,14 @@
 ---
 name: wan
-description: Use Wan through the Ace Data Cloud MCP server in Grok Build. Use for Wan video work or an existing task query.
+description: Create Wan video from a scene description or animate a supplied first frame in Grok Build.
 ---
 
-# Wan in Grok Build
+# Wan
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/wan-video). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `wan` MCP at `https://wan.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Wan → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `wan_generate_video` once. Save the returned `task_id` and use `wan_get_task` with that same ID until terminal. Pending is not a completed video; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Check `wan_list_models` for supported inputs and resolutions. Use `wan_generate_video` for a scene description. For a first-frame image, use `wan_generate_video_from_image` with `image_url` and a prompt describing the motion.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Wan → Configure**. See the [first-run guide](../../README.md).
+If the tool returns a task ID, keep it and query `wan_get_task` until the operation finishes. Return the resulting video link or the task error.
 
-See the [canonical Wan service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/wan-video/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Wan service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/wan-video/SKILL.md)
