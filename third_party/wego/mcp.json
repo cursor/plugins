@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "wego": {
+      "type": "http",
+      "url": "https://mcp.wego.com/public-app/v1/mcp",
+      "placement": "server"
+    }
+  }
+}
