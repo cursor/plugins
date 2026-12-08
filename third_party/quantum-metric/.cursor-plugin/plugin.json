@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Analyze funnels, errors, friction, and session replays in Quantum Metric to fix digital experience issues.",
+  "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -19,6 +19,8 @@
     "analytics",
     "session replay",
     "funnels",
+    "dashboards",
+    "conversion",
     "digital experience",
     "errors",
     "mcp"

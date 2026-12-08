@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1
+
+Moved the plugin source and installable ZIP to AceDataCloud/Skills for Grok Build.
+
 ## 2.0.0
 
 - Rename the plugin identifier to `fish-audio-acedatacloud` to distinguish it from Cursor's Fish Audio integration.

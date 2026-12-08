@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account.",
+  "description": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, and reports in FacturaDirecta.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,14 @@
     "facturadirecta",
     "invoicing",
     "accounting",
+    "invoices",
+    "estimates",
+    "expenses",
+    "payments",
+    "bank reconciliation",
+    "tax forms",
     "spain",
     "freelancers",
-    "small business",
     "mcp"
   ],
   "category": "integrations",
