@@ -11,7 +11,7 @@
     "email": "dev@acedata.cloud"
   },
   "homepage": "https://platform.acedata.cloud/models",
-  "repository": "https://github.com/AceDataCloud/Skills",
+  "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "logo": "assets/logo.svg",
   "keywords": [

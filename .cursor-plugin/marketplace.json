@@ -1369,6 +1369,11 @@
       "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly."
     },
     {
+      "name": "parloa",
+      "source": "third_party/parloa",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
+    },
+    {
       "name": "face-transform",
       "source": "third_party/face-transform",
       "description": "Analyze and transform faces through Ace Data Cloud."
