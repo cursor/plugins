@@ -1,16 +1,14 @@
 ---
 name: gpt-image
-description: Use GPT Image through the Ace Data Cloud MCP server in Grok Build. Use for GPT Image image work or an existing task query.
+description: Create or edit images with GPT Image, or retrieve an existing image request in Grok Build.
 ---
 
-# GPT Image in Grok Build
+# GPT Image
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/gpt-image-2). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `openai` MCP at `https://openai.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → GPT Image → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `openai_generate_image` once. Save the returned `task_id` and use `openai_get_task` with that same ID until terminal. Pending is not a completed image; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Use `openai_list_image_models` to select an available image model. Call `openai_generate_image` for a new picture. Call `openai_edit_image` with `image` and `prompt` to edit a supplied picture.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → GPT Image → Configure**. See the [first-run guide](../../README.md).
+If the tool returns a `task_id`, pass its value as `id` to `openai_get_task`. Use `trace_id` when recovering by trace instead. If `finished_at` is null, continue with the same request. Once finished, return the image data or report the error.
 
-See the [canonical GPT Image service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/gpt-image-2/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[GPT Image service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/gpt-image-2/SKILL.md)
