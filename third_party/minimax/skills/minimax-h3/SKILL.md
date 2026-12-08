@@ -3,7 +3,7 @@ name: minimax-h3
 description: Use MiniMax H3 through the Ace Data Cloud MCP server in Grok Build. Use for MiniMax H3 video work or an existing task query.
 ---
 
-# MiniMax H3 in Grok Build
+# MiniMax in Grok Build
 
 This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/minimax-video). The live MCP schema is the source of truth for arguments and models.
 

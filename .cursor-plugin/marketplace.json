@@ -1369,8 +1369,13 @@
       "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly."
     },
     {
-      "name": "minimax-h3",
-      "source": "third_party/minimax-h3",
+      "name": "parloa",
+      "source": "third_party/parloa",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
+    },
+    {
+      "name": "minimax",
+      "source": "third_party/minimax",
       "description": "Generate MiniMax H3 videos and retrieve the finished clip."
     }
   ]
