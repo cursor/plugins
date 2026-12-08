@@ -1,59 +1,23 @@
-# Qwen Image for Grok Build
+# Qwen Image
 
-Generate and edit Qwen Image pictures through [Ace Data Cloud](https://platform.acedata.cloud?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=qwen_image_cursor_shared_readme_platform_en) in Grok Build. This focused plugin reuses the existing hosted Qwen Image MCP for generation, editing, model listing, and same-task retrieval. The live MCP schemas define available actions and arguments.
+Generate or edit Qwen Image pictures through Ace Data Cloud and retrieve completed results.
 
-[简体中文教程](readme/README_zh_Hans.md) · [Copyable first-run prompt](examples/first-image.md) · [Current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=qwen_image_cursor_shared_readme_pricing_en)
+[简体中文](readme/README_zh_Hans.md)
 
-## 1. Install
+## Install and configure
 
-Download the [plugin ZIP](https://github.com/AceDataCloud/Skills/releases/download/grok-build-qwen-image-v1.0.3/qwen-image-1.0.3.zip), extract it and move the entire `qwen-image` folder into `~/.cursor/plugins/local/`. Enable local plugin imports, reload the window and configure the key under **Customize → Plugins**.
+1. In Grok Build, open **Customize → Browse Marketplace**, search for **Qwen Image**, select the plugin published by **Ace Data Cloud Dev**, and click **Install**.
+2. Open [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen). Copy an API key from your General Application or an application with access to this service. To create a separate key, select **Manage Keys → Create**.
+3. In **Customize → Plugins → Qwen Image → Configure**, paste the raw key in **Ace Data Cloud API token** and save.
 
-In Cursor 3.24, open **Customize → Browse Marketplace**, search for **Qwen Image**, confirm the **Ace Data Cloud Dev** author and Qwen Image logo, then click **Add**. Earlier Grok Build versions may put Plugins under Settings. If the official listing is not live, copy this directory to `~/.cursor/plugins/local/qwen-image/`, then open **Customize → Plugins** and confirm the **Local** label. Local installation does not prove Marketplace publication.
+You can also run `/add-plugin qwen-image` in chat. API operations use your application’s credits at the [service rate](https://platform.acedata.cloud/services/9a33d10b-9f5d-438f-9701-c34906a2d891?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen).
 
-## 2. Get the right API key
+## Example
 
-1. Sign in at [Ace Data Cloud Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=qwen_image_cursor_shared_readme_api_key_en).
-2. Open **General application** or a Qwen Image-specific application. Copy an existing service API key, or use **Manage Keys → Create** for a separate Grok Build key.
-3. Check Qwen Image access, [current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=qwen_image_cursor_shared_readme_pricing_en), and balance. If **Allowed APIs** restrictions are enabled, include both `/qwen-image/images` and `/qwen-image/tasks`.
+> Use the Qwen Image plugin to make one 1024×1024 image of a single blue paper sphere on a cream background, as a clean studio product photograph with no text. Check `qwen_image_list_models`; use `qwen-image-3.0`, `n: 1`, and `watermark: false` if available to this account. Call `qwen_image_generate` only once, save its task ID, then use `qwen_image_get_task` with the same ID until `finished_at` is non-null. A `response.success: false` while `finished_at` is null is still pending; do not generate again to poll. On completion, open the returned HTTPS image URL and tell me the original task ID. If it is still pending, give me that ID so I can resume.
 
-Use a service API key, not a platform management token. Do not put it in prompts or repository files.
+## MCP
 
-## 3. Configure the plugin
+Hosted endpoint `https://qwen-image.mcp.acedata.cloud/mcp`. The plugin uses the application key saved in Configure.
 
-Open **Customize → Plugins → Qwen Image → Configure**, paste the key string into **Ace Data Cloud API token**, and click **Save**. Wait for Save to finish, then reopen Configure to confirm a masked value. Team administrators can configure the same variable in **Dashboard → Plugins → Configure**. Grok Build uses `ACEDATACLOUD_API_TOKEN` in the hosted MCP Authorization header; the plugin adds `Bearer ` itself.
-
-The transport is hosted HTTP; no local Node server is required:
-
-```json
-{
-  "mcpServers": {
-    "qwen-image": {
-      "type": "http",
-      "url": "https://qwen-image.mcp.acedata.cloud/mcp",
-      "headers": {"Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"}
-    }
-  }
-}
-```
-
-## 4. Make and retrieve the first image
-
-Paste the [first-image prompt](examples/first-image.md) into Grok Build Agent. It checks `qwen_image_list_models`, then requests one `qwen_image_generate` call with model `qwen-image-3.0` when available, size `1024*1024`, count `1`, and no watermark. Use the live tool schema for supported values.
-
-The paid generation returns a task ID while work may still be pending. Keep it. Call `qwen_image_get_task` with that **same** ID until `finished_at` is non-null. While `finished_at` is null, continue querying even if `response.success` is false. Once finished, `response.success: true` includes `response.data[].image_url`; `false` is a terminal failure. If the chat is interrupted, begin a new chat with “Query Qwen Image task <task_id>; do not generate again.” Open the returned HTTPS image and check it.
-
-In **Ace Data Cloud → Usage/Billing**, match the one generation to its deducted Credits record. Task queries do not submit another generation. The plugin is free; API calls follow current service pricing.
-
-## Troubleshooting
-
-| Symptom | Action |
-| --- | --- |
-| Plugin not listed | Check the exact Qwen Image entry and author. A local plugin is separate from the public Marketplace. |
-| MCP is not connected | Check the saved key and hosted endpoint, then reconnect the plugin. The plugin needs no local runtime. |
-| 401 or 403 | Check the service key, expiration, Qwen Image access, balance, and both Allowed APIs. Paste only the key, without `Bearer `. If the same key works through the Ace API but Grok Build reports an invalid token, confirm Save finished and restart Grok Build before retrying a read-only task query. |
-| Invalid model or size | Use a currently supported model and `WIDTH*HEIGHT` size such as `1024*1024`. |
-| Pending or interrupted task | Query the original task ID; do not regenerate to poll. |
-| Timeout or 5xx | Check the task and usage history before deciding whether another paid request is needed. |
-| Image URL fails | Check terminal success and use the URL returned by that task. |
-
-[Source](https://github.com/AceDataCloud/Skills/tree/main/platforms/grok-build/qwen-image) · [Report a problem](https://github.com/AceDataCloud/Skills/issues) · dev@acedata.cloud. The logo reuses the existing Ace Data Cloud Qwen Image integration asset. This is a tool plugin; it does not register a Grok Build chat-model provider.
+[Service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/qwen-image/SKILL.md) · [Pricing](https://platform.acedata.cloud/services/9a33d10b-9f5d-438f-9701-c34906a2d891?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)
