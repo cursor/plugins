@@ -1369,8 +1369,13 @@
       "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly."
     },
     {
-      "name": "happy-horse",
-      "source": "third_party/happy-horse",
+      "name": "parloa",
+      "source": "third_party/parloa",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
+    },
+    {
+      "name": "happyhorse",
+      "source": "third_party/happyhorse",
       "description": "Generate or edit Happy Horse videos with Ace Data Cloud; retrieve the completed result using the same task ID."
     }
   ]

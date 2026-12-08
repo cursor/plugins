@@ -261,7 +261,8 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `acquisity` | [Acquisity](third_party/acquisity/) | Cursor | Integrations | Run Acquisity cold email campaigns, the AI SDR inbox, lead search, and CRM. |
 | `premierecopilot` | [PremiereCopilot](third_party/premierecopilot/) | Cursor | Integrations | Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips. |
 | `planoly` | [Planoly](third_party/planoly/) | Cursor | Integrations | Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly. |
-| `happy-horse` | [Happy Horse](third_party/happy-horse/) | Ace Data Cloud Dev | Integrations | Generate or edit Happy Horse videos with Ace Data Cloud; retrieve the completed result using the same task ID. |
+| `parloa` | [Parloa](third_party/parloa/) | Cursor | Integrations | Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge. |
+| `happyhorse` | [HappyHorse](third_party/happyhorse/) | Ace Data Cloud Dev | Integrations | Generate or edit Happy Horse videos with Ace Data Cloud; retrieve the completed result using the same task ID. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

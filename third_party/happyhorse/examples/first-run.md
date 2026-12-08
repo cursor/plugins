@@ -1,4 +1,4 @@
-# First Happy Horse run
+# First HappyHorse run
 
 Copy this into Grok Build Agent after installing and configuring the plugin. No key is included.
 
