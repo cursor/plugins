@@ -1,16 +1,14 @@
 ---
 name: kling
-description: Use Kling through the Ace Data Cloud MCP server in Grok Build. Use for Kling video work or an existing task query.
+description: Generate a Kling video from a prompt or reference frame, or extend an existing Kling clip in Grok Build.
 ---
 
-# Kling in Grok Build
+# Kling
 
-This skill adapts the [existing Ace Data Cloud skill](https://github.com/AceDataCloud/Skills/tree/main/skills/kling-video). The live MCP schema is the source of truth for arguments and models.
+Use the plugin’s `kling` MCP at `https://kling.mcp.acedata.cloud/mcp`. It uses the Ace application key saved in **Customize → Plugins → Kling → Configure**.
 
-1. Check [current price, balance, and service access](https://platform.acedata.cloud/models) before a paid call.
-2. Submit with `kling_generate_video` once. Save the returned `task_id` and use `kling_get_task` with that same ID until terminal. Pending is not a completed video; open the returned result URL on success. Never regenerate merely to poll.
-3. Return the result, task ID if present, and any service error. Keep the API token out of chat and files.
+Use `kling_list_models` to check available models. For a scene description use `kling_generate_video`; for a starting frame, supply `start_image_url` and the prompt to `kling_generate_video_from_image`.
 
-Configure `ACEDATACLOUD_API_TOKEN` in **Customize → Plugins → Kling → Configure**. See the [first-run guide](../../README.md).
+Follow the original task ID with `kling_get_task`. For a requested extension, take the `video_id` from the finished video and pass it with the new prompt to `kling_extend_video`. Track the extension using its own task ID.
 
-See the [canonical Kling service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/kling-video/SKILL.md) for service operations and parameters. Use the MCP tools configured by this plugin for the request.
+[Kling service guide](https://github.com/AceDataCloud/Skills/blob/main/skills/kling-video/SKILL.md)
