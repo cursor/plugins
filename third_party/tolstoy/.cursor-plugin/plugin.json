@@ -1,0 +1,36 @@
+{
+  "name": "tolstoy",
+  "displayName": "Tolstoy",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.gotolstoy.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "tolstoy",
+    "ecommerce",
+    "shoppable video",
+    "product images",
+    "media library",
+    "ai video",
+    "shopify",
+    "store analytics",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "tolstoy",
+    "ecommerce",
+    "video",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

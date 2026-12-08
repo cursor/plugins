@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "premierecopilot": {
+      "type": "http",
+      "url": "https://mcp.premierecopilot.com/mcp",
+      "placement": "server"
+    }
+  }
+}
