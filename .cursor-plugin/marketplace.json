@@ -1477,6 +1477,21 @@
       "name": "leanscaper",
       "source": "third_party/leanscaper",
       "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards."
+    },
+    {
+      "name": "aiapply",
+      "source": "third_party/aiapply",
+      "description": "Job search with AiApply: find jobs, review matches, track applications, and set up Auto Apply from chat."
+    },
+    {
+      "name": "snippet",
+      "source": "third_party/snippet",
+      "description": "Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account."
+    },
+    {
+      "name": "oneup",
+      "source": "third_party/oneup",
+      "description": "OneUp is a social media scheduling tool."
     }
   ]
 }
