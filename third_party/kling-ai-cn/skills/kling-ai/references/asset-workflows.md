@@ -28,6 +28,13 @@ Use this reference for library operations and media preparation. The live `tools
 - Call `who_am_i` for the selected `motion_control` model and use only its declared `motionDirection`, `resolution`, and `keepOriginalSound` names and values. When `motionDirection=image_direction`, the motion source must satisfy the live 3–10 second constraint; do not pass the library duration as an undeclared `duration` argument.
 - Continue with the [video Skill](../../kling-ai-generate-video/SKILL.md). Credit checks, confirmation, one submission, and querying by `generationId` still apply.
 
+## 音色库与个人音色
+
+- 通过 `voice_list` 查个人音色 `userVoices` 与官方音色 `ttsVoices`，展示返回的名称、ID 和需要的试听信息。交互界面可用时交由界面选取。同名时请用户指定具体音色。官方音色只读。
+- 用户明确要求新建个人音色时，采用清晰的单人音频或视频，按当前工具声明核验时长、大小和名称限制。本地文件先按下方上传流程取得媒体 URL，再调用 `voice_create`（`url` 和可选的 `name`）。
+- 用户要求改名时，用 `voice_update` 传入选定个人音色的 `id` 和新名称。删除前确认目标音色，再调用 `voice_delete`。
+- 生成时按实际模型槽位的 `allowedInputTypes` 绑定 `{name, inputType: "VOICE_ID", voiceId}`。全能参考视频的同一音频槽位若同时支持 `URL` 与 `VOICE_ID`，二选一，两者均计入音频和总参考数量上限。文生音频与音频编辑的槽位命名不同，见[音频 Skill](../../kling-ai-generate-audio/SKILL.md)。
+
 ## Local media uploads
 
 - Prefer media already attached in Cursor and accepted by the selected model. If a public URL is accepted by the live tool, use it directly; do not download it unnecessarily. A historical Kling result must be refreshed by `generationId` immediately before reuse, never reused from an old URL in conversation history.

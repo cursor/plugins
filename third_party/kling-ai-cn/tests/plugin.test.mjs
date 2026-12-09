@@ -10,7 +10,7 @@ test("the China Cursor plugin satisfies its package contract", () => {
   assert.deepEqual(result, {
     name: "kling-ai",
     endpoint: "https://klingai.com/mcp/plugin",
-    version: "1.4.2"
+    version: "1.5.0"
   });
 });
 
@@ -42,5 +42,16 @@ test("suggested prompts cover Image 4.0, both 4.0 video models, HDR, motions, an
       assert.match(prompt, expected[index]);
       assert.doesNotMatch(prompt, /最新|latest|V4/i);
     }
+  }
+});
+
+test("Cursor routes audio requests from the Rule and core Skill", () => {
+  for (const path of ["rules/kling-ai.mdc", "skills/kling-ai/SKILL.md"]) {
+    const entry = readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
+    assert.ok(entry.includes("kling-ai-generate-audio"), `Missing audio route in ${path}`);
+  }
+  const audio = readFileSync(new URL("../skills/kling-ai-generate-audio/SKILL.md", import.meta.url), "utf8");
+  for (const field of ["workflow-routing.md", "text_to_audio", "audio_edit", "canEdit", "source_work", "VOICE_ID", "voice_11", "query_membership_and_credits"]) {
+    assert.ok(audio.includes(field), `Missing audio contract: ${field}`);
   }
 });

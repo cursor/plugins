@@ -1,10 +1,22 @@
 # Kling AI for Cursor
 
-Generate images and videos, reuse Elements, and track Kling tasks from Cursor
-Agent chat. This is the **Global** plugin on the `main` branch, version **1.4.2**.
+Generate images, videos, and audio, reuse Elements, and track Kling tasks from Cursor
+Agent chat. This is the **Global** plugin on the `main` branch, version **1.5.0**.
 Using a China account? See the [China plugin on the `cn` branch](https://github.com/klingai-tech/cursor-plugin/tree/cn).
 
+Creative requests first discover the complete tool declarations and remote workflow catalog, including text-only plans. Search misses, truncated results and incomplete declarations pause routing instead of enabling local fallback.
+
 ## Quick start
+
+### Connect the Global MCP directly
+
+[Add Kling AI Global MCP to Cursor](https://cursor.com/install-mcp?name=kling-ai-global&config=eyJ1cmwiOiJodHRwczovL2tsaW5nLmFpL21jcC9wbHVnaW4ifQ%3D%3D)
+
+Open the link on a device with Cursor desktop, review the server configuration,
+and choose **Install**. In **Customize**, click **Connect** and sign in to your
+Kling AI Global account. In Agent chat, ask to check the connection and available
+credits before generating. Follow the plugin steps below for bundled Rules and
+the `/kling-ai` Skill. Keep one Kling MCP connection enabled at a time.
 
 ### 1. Install the plugin
 
@@ -93,6 +105,7 @@ or [中文](skills/kling-ai/references/prompt-examples.md#推荐提示词).
 - [Kling Image 4.0](https://kling.ai/quickstart/kling-image-4-user-guide) supports native 8K and Series Mode for up to 10 coherent images in one generation. Available settings follow the connected account's MCP capabilities.
 - Kling 4.0: text-to-video, first/last/intermediate keyframes, and Omni-Ref with images, videos, audio, and Elements. Outputs are 3–30 seconds and default to 720p. Accounts with access to 1080p or 4K can enable HDR output in text-to-video, image-to-video, and Omni-Ref.
 - Kling 4.0 Flash: text-to-video, single first-frame image-to-video, and Omni-Ref with images, videos, and Elements. Outputs are 3–20 seconds at 720p.
+- Kling Audio 1.0: use fast mode for a mixed track or professional mode for editable audio and four stems. Ask for MP3 or WAV downloads from a completed task. Availability depends on the connected account.
 - Both Omni-Ref models support smart shot splitting. Synchronized sound generation and source audio retention are mutually exclusive. Model availability and settings follow the connected account.
 - Live account-scoped model discovery, reference limits, and billing disclosures
 - Media upload, Element management, motion library, credit checks, and task status
@@ -110,6 +123,7 @@ or [中文](skills/kling-ai/references/prompt-examples.md#推荐提示词).
 | Core Skill | `skills/kling-ai/` | `/kling-ai` entrypoint, OAuth, account, media, Elements, status, and shared contract |
 | Image Skill | `skills/kling-ai-generate-image/` | Image workflows, prompting, and quality gates |
 | Video Skill | `skills/kling-ai-generate-video/` | Video, motion control, duration, and shot planning |
+| Audio Skill | `skills/kling-ai-generate-audio/` | Speech, sound effects, music, voice binding, edits, and stem downloads |
 
 ## Generation contract
 

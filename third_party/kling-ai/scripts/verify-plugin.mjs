@@ -46,7 +46,9 @@ export function verifyPlugin() {
     "rules/kling-ai.mdc",
     "skills/kling-ai/SKILL.md",
     "skills/kling-ai-generate-image/SKILL.md",
-    "skills/kling-ai-generate-video/SKILL.md"
+    "skills/kling-ai-generate-video/SKILL.md",
+    "skills/kling-ai-generate-audio/SKILL.md",
+    "skills/kling-ai-generate-audio/references/audio-prompting-and-modes.md"
   ]) {
     check(existsSync(join(repoRoot, path)), `${path} is missing`);
   }

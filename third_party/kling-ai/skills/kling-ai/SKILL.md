@@ -1,6 +1,6 @@
 ---
 name: kling-ai
-description: Coordinate Kling AI creation requests and manage reusable subjects (Elements), the motion library, uploads, credits, task status, and account switching through the remote MCP in Cursor. Route image and video generation to their dedicated Skills.
+description: Coordinate Kling AI image, video and audio requests in Cursor. Manage Elements, motion and voice libraries, uploads, credits, existing tasks and account switching on the configured MCP.
 license: MIT
 ---
 
@@ -10,10 +10,18 @@ Use only the remote Global MCP configured by this plugin: `https://kling.ai/mcp/
 
 ## Request routing
 
-- Identify the current deliverable first. Prompt or storyboard work ends with the requested text and needs no MCP call. If a required generation asset is missing, ask for it, explain its role, and stop before discovery or upload. If the user asks for final settings, discover compatible live capabilities, present the settings, and wait for approval.
+Before applying creative guidance, follow [creative workflow routing](references/workflow-routing.md) for every new objective, including prompt-only writing, storyboards, and advertising plans. First check submission state: query a known `generationId` on its original connection; an attempted submission without a confirmed ID remains blocked. Reuse an existing `direct`, `bundled`, or `remote` route and its package/version and stage for continuation. Only an explicit request to preserve a completed plan and skip creative workflows selects direct execution; a detailed prompt alone does not.
+
+Obtain the configured connection's complete tool declarations, including all pagination. A search miss, similar-tool result, truncated result, or incomplete declaration does not prove that `skill_catalog` is absent. If complete declarations cannot be obtained, preserve the request and report the limitation, then pause routing before bundled creative steps. For text-only work, use currently accessible discovery without initiating login or querying models/credits.
+
+A loaded remote package owns creative instructions and required file reads; stop applying bundled creative guidance and defaults for that objective. Direct execution preserves the original prompt and confirmed settings and performs only necessary execution checks. The creative steps and defaults below apply only to the bundled route. Routing does not authorize generation, uploads, or extra deliverables.
+
+- Identify the current deliverable first. Prompt or storyboard work first completes read-only workflow discovery and routing, then ends with the requested text without model/credit queries, uploads or generation. If a required generation asset is missing, ask for it, explain its role, and stop before discovery or upload. If the user asks for final settings, discover compatible live capabilities, present the settings, and wait for approval.
 - For image prompts, creation, or editing, follow [kling-ai-generate-image](../kling-ai-generate-image/SKILL.md).
 - For video prompts, storyboards, generation, model selection, or motion transfer, follow [kling-ai-generate-video](../kling-ai-generate-video/SKILL.md). Include `omni_ref_video` (全能参考) in generation discovery when available, including for text-only video.
-- Keep uploads, Elements, motion-library browsing, account operations, credit checks, and task status in this Skill. It also supplies the shared connection, billing, submission, and result rules for both generation Skills.
+- For speech, sound effects, ambience, music, professional audio edits or MP3/WAV downloads, follow the [audio Skill](../kling-ai-generate-audio/SKILL.md). Manage personal and official voices through [asset workflows](references/asset-workflows.md).
+
+- Keep uploads, Elements, motion-library browsing, account operations, credit checks, and task status in this Skill. It also supplies the shared connection, billing, submission, and result rules for all generation Skills.
 - Motion library: browse with `motion_library_list`. Resolve the selected motion, then follow the video Skill for `motion_control` with a subject image and exactly one motion source.
 - Subject library / Elements: use `element_list`, `element_get`, `element_create`, `element_update`, or `element_delete` for the requested operation. Resolve real IDs before reuse.
 - Account and credits: use `query_membership_and_credits`; model capabilities come from `who_am_i`.
@@ -35,7 +43,7 @@ Read [asset workflows](references/asset-workflows.md) for Elements, the motion l
 
 ## Billing and single submission
 
-- Image, video, and motion generation consume credits. Call `who_am_i` during preparation and select only models returned in the current account's `availableModels` for the chosen tool, with their declared arguments, inputs, and combination limits. Follow capability discovery for cross-tool selection and refresh stale definitions before proceeding. Do not infer model access from a tool's existence, membership tier, or static examples.
+- Image, video, motion and audio generation, including audio edits, consume credits. Call `who_am_i` during preparation and select only models returned in the current account's `availableModels` for the chosen tool, with their declared arguments, inputs, and combination limits. Follow capability discovery for cross-tool selection and refresh stale definitions before proceeding. Do not infer model access from a tool's existence, membership tier, or static examples.
 - Show the final workflow, model, prompt summary, duration/resolution, aspect ratio, output count, and reference roles. Honor explicit authorization already given for the same unsubmitted intent and unchanged final settings. Otherwise, obtain confirmation before submission. An upload, library operation, or credit check is not generation approval.
 - Include any billing disclosure required by the live model/tool in those final settings. For omni reference that declares per-second billing with input video duration included, explain both facts before submission; output duration alone is not the total billed duration. Do not invent a rate or total credit estimate.
 - Immediately before each generation call, check the balance with `query_membership_and_credits` on the same connection. Pause when the current balance is unavailable, non-positive, or clearly insufficient, following [credit recovery](references/tool-workflows.md#resuming-after-a-credit-pause).
@@ -55,12 +63,12 @@ Read [asset workflows](references/asset-workflows.md) for Elements, the motion l
 
 ## Quality defaults
 
-Apply only when the user has not specified another choice and the live model supports it:
+For image and video, apply the following defaults only when the user has not specified another choice and the live model supports it:
 
 - Prefer full-quality models. Use Turbo, fast, or low-cost modes when the user prioritizes drafts, speed, or credit savings.
 - Images: prefer `2k` for normal delivery and `4k` for commercial or crop-heavy work; use `1k` for drafts or speed. Never lower a higher live default.
 - Videos: prefer `1080p` for normal delivery and supported `4k` for commercial or post-production work; use `720p` for drafts, cost, speed, or model limitations.
-- Generate one result unless more are requested. Use about 5 seconds for one action, about 10 seconds for two connected beats, and longer only when supported and needed. Motion-control duration comes from the selected source and live constraints.
+- Generate one result unless more are requested. For video, use about 5 seconds for one action, about 10 seconds for two connected beats, and longer only when supported and needed. Motion-control duration comes from the selected source and live constraints.
 - Pass a requested ratio when supported, including with a first frame. If unspecified, infer it from the destination or preserve the first-frame composition for image-to-video when the live schema allows it.
 
 ## Failure behavior

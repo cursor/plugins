@@ -62,6 +62,10 @@ Element reuse:
 
 > Use my "Blue sneaker" Element in a product image. Check its resource type and model compatibility first, and tell me if another source image is required.
 
+音频生成、编辑与下载示例：
+
+> 用我已保存的旁白音色准备一段专业模式音频，让柔和的钢琴声衬托旁白。先给我看设置。后续编辑旁白时保留钢琴，并按我的要求下载四轨 WAV 压缩包。
+
 ## Prompt construction
 
 Prefer concrete direction in this order:

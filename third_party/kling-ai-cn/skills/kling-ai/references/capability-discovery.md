@@ -14,6 +14,10 @@ Read this before choosing a model for generation or a model recommendation. Stat
 
 For text-driven video, query the discovered `text_to_video` and `omni_ref_video` models together. For image-driven video, compare `image_to_video` and `omni_ref_video`. Include omni for text-only requests and check its live media requirements. Include other discovered tools that could satisfy the request, with `motion_control` for motion transfer. Follow [video model routing](../../kling-ai-generate-video/references/model-routing.md) for eligibility and ranking.
 
+## 音频候选
+
+新作品发现 `text_to_audio`，已有专业作品的编辑发现 `audio_edit`。通过 `who_am_i` 核对模型、模式、数量、提示词上限与音色槽位。独立音频使用音频工具；视频模型的声音能力只适用于视频。
+
 ## Selection and visibility
 
 - A user-specified model takes precedence when an eligible pair is returned. Match model names and families, including V4 and V4 Flash, using live canonical names and declared aliases. Identify the selected model by its returned name and recommend only models returned by the current account.

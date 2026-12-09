@@ -62,6 +62,10 @@ Element reuse:
 
 > Use my "Blue sneaker" Element in a product image. Check its resource type and model compatibility first, and tell me if another source image is required.
 
+Audio prompt, edit, and export:
+
+> Prepare a professional audio track with my saved narrator voice over quiet piano. After I approve the settings, generate it. When I ask to replace the narration, preserve the music and export the edited work as a four-track WAV ZIP.
+
 ## Prompt construction
 
 Prefer concrete direction in this order:

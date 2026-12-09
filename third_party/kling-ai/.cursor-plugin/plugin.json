@@ -1,7 +1,8 @@
 {
   "name": "kling-ai",
-  "description": "Generate and edit images with Kling Image 4.0, create videos with Kling 4.0 (including HDR) and Kling 4.0 Flash, and reuse Elements through Kling MCP.",
-  "version": "1.4.2",
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "description": "Create images, videos, and Audio 1.0 works with Kling AI in Cursor. Use saved voices, edit professional audio, and download mixes or stems.",
+  "version": "1.5.0",
   "author": {
     "name": "KLING AI"
   },
@@ -13,6 +14,7 @@
     "kling-ai",
     "image-generation",
     "video-generation",
+    "audio-generation",
     "mcp",
     "oauth"
   ],
@@ -25,6 +27,7 @@
     "creative",
     "ai-generation",
     "video",
+    "audio",
     "image",
     "mcp",
     "oauth"

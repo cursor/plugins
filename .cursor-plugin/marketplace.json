@@ -816,12 +816,12 @@
     {
       "name": "kling-ai",
       "source": "third_party/kling-ai",
-      "description": "Generate and edit images with Kling Image 4.0, create videos with Kling 4.0 and Kling 4.0 Flash, and reuse Elements through Kling MCP."
+      "description": "Create images, videos, and Audio 1.0 works with Kling AI in Cursor. Use saved voices, edit professional audio, and download mixes or stems."
     },
     {
       "name": "kling-ai-cn",
       "source": "third_party/kling-ai-cn",
-      "description": "Generate and edit images with Kling Image 4.0, create videos with Kling 4.0 and Kling 4.0 Flash, and reuse Elements through the China-region Kling MCP."
+      "description": "在 Cursor 使用可灵 AI 生成图片、视频和音频。可灵 Audio 1.0 支持音色绑定、专业音频编辑、混音与分轨下载。"
     },
     {
       "name": "sabre-developer-hub",
