@@ -1477,6 +1477,11 @@
       "name": "leanscaper",
       "source": "third_party/leanscaper",
       "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards."
+    },
+    {
+      "name": "readshore",
+      "source": "third_party/readshore",
+      "description": "Find the articles, videos and posts you saved in ReadShore, read their text and summaries, and save new links to read later."
     }
   ]
 }
