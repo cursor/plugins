@@ -1462,6 +1462,21 @@
       "name": "masonry",
       "source": "third_party/masonry",
       "description": "Make AI videos in your own Masonry workspace: short reels, UGC-style product ads, captioned shorts, voiceovers and music, plus images."
+    },
+    {
+      "name": "instafill",
+      "source": "third_party/instafill",
+      "description": "Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document."
+    },
+    {
+      "name": "perigon",
+      "source": "third_party/perigon",
+      "description": "Search, monitor, and analyze the world's news in real time."
+    },
+    {
+      "name": "leanscaper",
+      "source": "third_party/leanscaper",
+      "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards."
     }
   ]
 }
