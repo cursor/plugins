@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "repslog": {
+      "type": "http",
+      "url": "https://api.reps-log.com/api/mcp"
+    }
+  }
+}
