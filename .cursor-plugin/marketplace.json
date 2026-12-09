@@ -1477,6 +1477,11 @@
       "name": "leanscaper",
       "source": "third_party/leanscaper",
       "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards."
+    },
+    {
+      "name": "upload-post",
+      "source": "third_party/upload-post",
+      "description": "Publish and schedule social posts to TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, and more, reply to comments and DMs, manage the posting queue, and pull analytics with Upload-Post."
     }
   ]
 }
