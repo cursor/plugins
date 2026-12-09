@@ -287,6 +287,9 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `tripsy` | [Tripsy LLC](third_party/tripsy/) | Cursor | Integrations | Tripsy connects AI assistants to your travel plans. |
 | `proofsource` | [Proofsource](third_party/proofsource/) | Cursor | Integrations | Proofsource shows how AI answer engines (ChatGPT, Claude, Perplexity, Google AI Overviews and more) answer your buyers' questions: whether they name your brand, which competitors they recommend instead, which sources they cite, and whether the fixes you ship move those numbers. |
 | `sleek` | [Sleek](third_party/sleek/) | Cursor | Integrations | Sleek designs real, editable mobile app screens from a plain-language brief. |
+| `nonito` | [Nonito](third_party/nonito/) | Cursor | Integrations | Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email). |
+| `noticed` | [noticed](third_party/noticed/) | Cursor | Integrations | noticed brings together who you know, your relationship history, and who on your team can make an introduction. |
+| `versatly` | [Versatly](third_party/versatly/) | Cursor | Integrations | Trustline Sign is e-signature for AI agents and people. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
