@@ -1507,6 +1507,16 @@
       "name": "sleek",
       "source": "third_party/sleek",
       "description": "Sleek designs real, editable mobile app screens from a plain-language brief."
+    },
+    {
+      "name": "checkmyads",
+      "source": "third_party/checkmyads",
+      "description": "Audit Google Ads accounts, find wasted spend and make changes from chat."
+    },
+    {
+      "name": "hexby",
+      "source": "third_party/hexby",
+      "description": "Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine."
     }
   ]
 }
