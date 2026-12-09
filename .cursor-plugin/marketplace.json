@@ -1512,6 +1512,11 @@
       "name": "gloriads",
       "source": "third_party/gloriads",
       "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace."
+    },
+    {
+      "name": "trendwidget",
+      "source": "third_party/trendwidget",
+      "description": "Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines."
     }
   ]
 }
