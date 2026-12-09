@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "humetric": {
+      "type": "http",
+      "url": "https://humetric.net/api/mcp"
+    }
+  }
+}
