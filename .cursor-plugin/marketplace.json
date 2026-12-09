@@ -1477,6 +1477,16 @@
       "name": "leanscaper",
       "source": "third_party/leanscaper",
       "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards."
+    },
+    {
+      "name": "dotsy",
+      "source": "third_party/dotsy",
+      "description": "Build and publish websites from chat."
+    },
+    {
+      "name": "leapio",
+      "source": "third_party/leapio",
+      "description": "Go-to-market analytics that drive revenue and action, not just insights."
     }
   ]
 }
