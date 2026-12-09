@@ -281,6 +281,13 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `instafill` | [Instafill.ai](third_party/instafill/) | Cursor | Integrations | Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document. |
 | `perigon` | [Perigon](third_party/perigon/) | Cursor | Integrations | Search, monitor, and analyze the world's news in real time. |
 | `leanscaper` | [LeanScaper](third_party/leanscaper/) | Cursor | Integrations | Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards. |
+| `helpdesky` | [Helpdesky](third_party/helpdesky/) | Cursor | Integrations | A helpdesk app for customer support and software documentation for apps and sites. |
+| `revensi` | [Revensi LLC](third_party/revensi/) | Cursor | Integrations | Build your next AI agent from a blueprint. |
+| `agentmash` | [AgentMash](third_party/agentmash/) | Cursor | Integrations | AgentMash lets a person search the posts they saved on X, LinkedIn, Instagram, Reddit, YouTube, and Facebook. |
+| `memoket` | [Memoket](third_party/memoket/) | Cursor | Integrations | Memoket is an AI voice recorder and companion app that turns meetings and conversations into transcripts, summaries, briefs, and action items. |
+| `daydream` | [Daydream](third_party/daydream/) | Cursor | Integrations | Describe a song and Daydream makes it: an original instrumental, up to two minutes, in the genre, mood, tempo and key you ask for, or a seamless loop for a game level. |
+| `section-store` | [Section Store](third_party/section-store/) | Cursor | Integrations | Build Shopify bundles and cart drawers in Section Store from chat. |
+| `morel` | [Morel](third_party/morel/) | Cursor | Integrations | Morel is a social food app (morel.app). |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
