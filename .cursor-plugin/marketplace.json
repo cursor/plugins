@@ -861,7 +861,7 @@
     {
       "name": "apero",
       "source": "third_party/apero",
-      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Qu\u00e9bec, through Apero's official MCP server."
     },
     {
       "name": "bill",
@@ -921,7 +921,7 @@
     {
       "name": "binance",
       "source": "third_party/binance",
-      "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates."
+      "description": "Read live Binance market data with no sign-in, including USD\u24c8-M futures prices, price tickers, order books, candlesticks, and funding rates."
     },
     {
       "name": "glassnode",
@@ -1512,6 +1512,11 @@
       "name": "gloriads",
       "source": "third_party/gloriads",
       "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace."
+    },
+    {
+      "name": "coldmemory",
+      "source": "third_party/coldmemory",
+      "description": "Markdown and git repo memory with live file:line citations and a Keyed Decision Ledger."
     }
   ]
 }
