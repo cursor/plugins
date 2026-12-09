@@ -1397,6 +1397,71 @@
       "name": "prosocial",
       "source": "third_party/prosocial",
       "description": "Check and rewrite messages for warmth and competence, audit first impressions, and pull people skills tactics."
+    },
+    {
+      "name": "usercall",
+      "source": "third_party/usercall",
+      "description": "Run voice and text interviews with real users from Cursor, and get themes and real quotes back."
+    },
+    {
+      "name": "twelfth",
+      "source": "third_party/twelfth",
+      "description": "Ask about the products, suppliers, sales, inventory, pricing, projects and actions you are allowed to see in your Twelfth workspace."
+    },
+    {
+      "name": "fyn",
+      "source": "third_party/fyn",
+      "description": "Read-only personal finance for AI agents: budgets, receipts, net worth, and bills."
+    },
+    {
+      "name": "sitewarming",
+      "source": "third_party/sitewarming",
+      "description": "Manage your SiteWarming domain portfolio in plain language: domain reports, warming status, guided launches, tracked domains, and DNS setup."
+    },
+    {
+      "name": "veriacta",
+      "source": "third_party/veriacta",
+      "description": "Get the official text of EU and national law, read from each government's own source, quoted in full with its citation."
+    },
+    {
+      "name": "spiderlook",
+      "source": "third_party/spiderlook",
+      "description": "Research rivals using your Spiderlook projects, stored posts, ads, website evidence, metrics, signals, and sales battlecards."
+    },
+    {
+      "name": "lufthaven",
+      "source": "third_party/lufthaven",
+      "description": "Live flight status, airport security wait times, Starlink Wi-Fi checks, and Google Flights fare search."
+    },
+    {
+      "name": "planewx",
+      "source": "third_party/planewx",
+      "description": "Weather decision support for general aviation pilots: WX Scores and briefings for your flights, scored against your own aircraft and personal minimums."
+    },
+    {
+      "name": "repslog",
+      "source": "third_party/repslog",
+      "description": "Log and review work hours for Real Estate Professional Status (REPS) and short-term rental material participation."
+    },
+    {
+      "name": "publora",
+      "source": "third_party/publora",
+      "description": "Draft, schedule and publish social media posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram."
+    },
+    {
+      "name": "fitnito",
+      "source": "third_party/fitnito",
+      "description": "Gym software for independent gyms and studios. Run your schedule, members and bookings from chat."
+    },
+    {
+      "name": "juicer",
+      "source": "third_party/juicer",
+      "description": "Find social posts across networks, create and moderate social feeds, read feed analytics, and schedule posts on your connected channels."
+    },
+    {
+      "name": "masonry",
+      "source": "third_party/masonry",
+      "description": "Make AI videos in your own Masonry workspace: short reels, UGC-style product ads, captioned shorts, voiceovers and music, plus images."
     }
   ]
 }
