@@ -1,0 +1,169 @@
+name: Auto-merge new plugins
+
+# Merges a pull request without a human reviewer when all of these hold for its head commit:
+#   - it only adds one new third_party/<name>/ folder, its marketplace.json entry, and its README row
+#     (scripts/check-new-plugin-pr.mjs)
+#   - the Validate plugins workflow passed
+#   - the review bot posted a green plugin-review/tests commit status from an account in PLUGIN_REVIEW_BOT_LOGINS
+# Anything else is left for a person. See "Auto-merging new third-party plugins" in README.md.
+#
+# This workflow never checks out or runs code from the pull request. It runs the copy of the check script on main
+# and reads the pull request's commits as git objects.
+
+on:
+  workflow_run:
+    workflows: ["Validate plugins"]
+    types: [completed]
+  status:
+  pull_request_target:
+    types: [reopened, ready_for_review]
+    paths:
+      - "third_party/**"
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Pull request number
+        required: true
+      merge:
+        description: Merge it if it qualifies. Leave off to only report.
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: auto-merge-new-plugins-${{ github.event.workflow_run.head_sha || github.event.sha || github.event.pull_request.head.sha || inputs.pr }}
+
+jobs:
+  auto-merge:
+    if: >-
+      (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success')) &&
+      (github.event_name != 'status' || (github.event.context == 'plugin-review/tests' && github.event.state == 'success'))
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+      pull-requests: write
+      statuses: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      REVIEW_CONTEXT: plugin-review/tests
+      REVIEW_BOT_LOGINS: ${{ vars.PLUGIN_REVIEW_BOT_LOGINS }}
+    steps:
+      - name: Find the pull request
+        id: pr
+        env:
+          PR_NUMBER: ${{ inputs.pr || github.event.pull_request.number }}
+          EVENT_SHA: ${{ github.event.workflow_run.head_sha || github.event.sha }}
+        run: |
+          if [ -z "$PR_NUMBER" ]; then
+            # workflow_run and status events from forks don't say which pull request they belong to.
+            PR_NUMBER=$(gh api --paginate "repos/$REPO/pulls?state=open&base=main&per_page=100" \
+              --jq ".[] | select(.head.sha == \"$EVENT_SHA\") | .number" | sort -u)
+            if [ "$(printf '%s' "$PR_NUMBER" | grep -c .)" != 1 ]; then
+              echo "No single open pull request into main has head $EVENT_SHA. Nothing to do."
+              exit 0
+            fi
+          fi
+          if ! [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]; then
+            echo "::error::Pull request number must be a number: $PR_NUMBER"
+            exit 1
+          fi
+
+          gh api "repos/$REPO/pulls/$PR_NUMBER" > pr.json
+          read -r state draft base sha < <(jq -r '"\(.state) \(.draft) \(.base.ref) \(.head.sha)"' pr.json)
+          echo "## Pull request #$PR_NUMBER at \`$sha\`" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$state" != open ] || [ "$draft" != false ] || [ "$base" != main ]; then
+            echo "Not an open, ready pull request into main (state $state, draft $draft, base $base). Nothing to do." \
+              | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [ -n "$EVENT_SHA" ] && [ "$EVENT_SHA" != "$sha" ]; then
+            echo "The event is for $EVENT_SHA but the pull request head is now $sha. Nothing to do." \
+              | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Check Validate plugins
+        id: validate
+        if: steps.pr.outputs.sha
+        env:
+          SHA: ${{ steps.pr.outputs.sha }}
+        run: |
+          result=$(gh api "repos/$REPO/actions/workflows/validate-plugins.yml/runs?head_sha=$SHA&event=pull_request&per_page=1" \
+            --jq '.workflow_runs[0] | "\(.status) \(.conclusion)"')
+          if [ "$result" = "completed success" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "- Validate plugins: passed" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "- Validate plugins: not passed (latest run: $result)" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Check the review bot status
+        id: review
+        if: steps.pr.outputs.sha
+        env:
+          SHA: ${{ steps.pr.outputs.sha }}
+        run: |
+          # Only the newest status for the context counts, so a later failure from the bot overrides an earlier pass.
+          read -r state creator < <(gh api "repos/$REPO/commits/$SHA/statuses?per_page=100" \
+            --jq "[.[] | select(.context == \"$REVIEW_CONTEXT\")][0] | \"\(.state) \(.creator.login)\"")
+          trusted=false
+          for login in ${REVIEW_BOT_LOGINS//,/ }; do
+            if [ "$creator" = "$login" ]; then trusted=true; fi
+          done
+          if [ -z "$REVIEW_BOT_LOGINS" ]; then
+            echo "- $REVIEW_CONTEXT: the PLUGIN_REVIEW_BOT_LOGINS repository variable is not set, so no status is trusted" \
+              | tee -a "$GITHUB_STEP_SUMMARY"
+          elif [ "$state" != success ]; then
+            echo "- $REVIEW_CONTEXT: not green (state $state)" | tee -a "$GITHUB_STEP_SUMMARY"
+          elif [ "$trusted" != true ]; then
+            echo "- $REVIEW_CONTEXT: posted by $creator, who is not in PLUGIN_REVIEW_BOT_LOGINS" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "- $REVIEW_CONTEXT: green, posted by $creator" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Check out main
+        if: steps.pr.outputs.sha
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the diff
+        id: diff
+        if: steps.pr.outputs.sha
+        env:
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          SHA: ${{ steps.pr.outputs.sha }}
+        run: |
+          git fetch --no-tags --quiet origin "+refs/pull/$PR_NUMBER/head:refs/pr/head"
+          if [ "$(git rev-parse refs/pr/head)" != "$SHA" ]; then
+            echo "- Diff: the pull request head moved while this ran" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          code=0
+          node scripts/check-new-plugin-pr.mjs HEAD "$SHA" > diff.txt || code=$?
+          cat diff.txt
+          { echo "- Diff:"; echo '```'; cat diff.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # Exit 1 means "not eligible". Anything else is a crash and should fail the job.
+          if [ "$code" -gt 1 ]; then exit "$code"; fi
+
+      - name: Merge
+        if: >-
+          steps.validate.outputs.ok == 'true' &&
+          steps.review.outputs.ok == 'true' &&
+          steps.diff.outputs.eligible == 'true' &&
+          (github.event_name != 'workflow_dispatch' || inputs.merge)
+        env:
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          SHA: ${{ steps.pr.outputs.sha }}
+        run: |
+          # Passing sha makes GitHub refuse the merge if anything was pushed after these checks ran.
+          gh api -X PUT "repos/$REPO/pulls/$PR_NUMBER/merge" -f sha="$SHA" -f merge_method=merge
+          echo "Merged #$PR_NUMBER at \`$SHA\`." | tee -a "$GITHUB_STEP_SUMMARY"
