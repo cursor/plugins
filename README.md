@@ -287,6 +287,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `tripsy` | [Tripsy LLC](third_party/tripsy/) | Cursor | Integrations | Tripsy connects AI assistants to your travel plans. |
 | `proofsource` | [Proofsource](third_party/proofsource/) | Cursor | Integrations | Proofsource shows how AI answer engines (ChatGPT, Claude, Perplexity, Google AI Overviews and more) answer your buyers' questions: whether they name your brand, which competitors they recommend instead, which sources they cite, and whether the fixes you ship move those numbers. |
 | `sleek` | [Sleek](third_party/sleek/) | Cursor | Integrations | Sleek designs real, editable mobile app screens from a plain-language brief. |
+| `gloriads` | [Gloriads](third_party/gloriads/) | Cursor | Integrations | Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

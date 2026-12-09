@@ -1507,6 +1507,11 @@
       "name": "sleek",
       "source": "third_party/sleek",
       "description": "Sleek designs real, editable mobile app screens from a plain-language brief."
+    },
+    {
+      "name": "gloriads",
+      "source": "third_party/gloriads",
+      "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace."
     }
   ]
 }
