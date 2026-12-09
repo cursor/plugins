@@ -19,7 +19,7 @@ Or run `/add-plugin bill` in chat.
   "mcpServers": {
     "bill": {
       "type": "http",
-      "url": "https://gateway.preprod.bill.com/ai-mcp-server/v1"
+      "url": "https://gateway.prod.bill.com/ai-mcp-server/v1"
     }
   }
 }
@@ -38,7 +38,7 @@ The server is the source of truth for tool names and schemas.
 
 - BILL: https://www.bill.com
 - BILL OAuth: https://developer.bill.com/docs/oauth
-- Server URL: https://gateway.preprod.bill.com/ai-mcp-server/v1
+- Server URL: https://gateway.prod.bill.com/ai-mcp-server/v1
 
 Logo is BILL's "b" mark, the 256×256 apple-touch icon published on bill.com.
 
