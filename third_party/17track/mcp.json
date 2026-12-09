@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "17track": {
+      "type": "http",
+      "url": "https://agents.17track.net/mcp"
+    }
+  }
+}
