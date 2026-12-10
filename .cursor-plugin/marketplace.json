@@ -1522,6 +1522,11 @@
       "name": "jet",
       "source": "third_party/jet",
       "description": "JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price."
+    },
+    {
+      "name": "trendwidget",
+      "source": "third_party/trendwidget",
+      "description": "Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines."
     }
   ]
 }
