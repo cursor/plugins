@@ -108,6 +108,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `business-central` | [Microsoft Dynamics 365 Business Central](third_party/business-central/) | Cursor | Integrations | Work with customers, vendors, items, sales and purchase documents, and the general ledger in Business Central. |
 | `sap-s4hana-cloud` | [SAP S/4HANA Cloud](third_party/sap-s4hana-cloud/) | Cursor | Integrations | Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud. |
 | `dynamics-365-sales` | [Microsoft Dynamics 365 Sales](third_party/dynamics-365-sales/) | Cursor | Integrations | Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales. |
+| `oracle-fusion-cloud-erp` | [Oracle Fusion Cloud ERP](third_party/oracle-fusion-cloud-erp/) | Cursor | Integrations | Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials. |
 | `square` | [Square](third_party/square/) | Cursor | Integrations | Work with payments, orders, catalog, customers, and invoices. |
 | `tailscale` | [Tailscale](third_party/tailscale/) | Cursor | Integrations | Let Grok Bot reach MCP servers on your private Tailscale network: connect your own tailnet, or your team's company tailnets turned on by a team admin, with each member using their own device. |
 | `highlevel` | [HighLevel](third_party/highlevel/) | Cursor | Integrations | Work with contacts, conversations, opportunities, calendars, and payments. |
@@ -281,6 +282,14 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `instafill` | [Instafill.ai](third_party/instafill/) | Cursor | Integrations | Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document. |
 | `perigon` | [Perigon](third_party/perigon/) | Cursor | Integrations | Search, monitor, and analyze the world's news in real time. |
 | `leanscaper` | [LeanScaper](third_party/leanscaper/) | Cursor | Integrations | Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards. |
+| `17track` | [17TRACK](third_party/17track/) | Cursor | Integrations | Track a package by number and see its latest carrier scan, including the time and location when available. |
+| `receiptor-ai` | [Receiptor AI](third_party/receiptor-ai/) | Cursor | Integrations | Get your receipts and invoices ready for your accountant. |
+| `ppc-io` | [PPC.io](third_party/ppc-io/) | Cursor | Integrations | Postclick audits the landing page your ads send people to and tells you what to change on it. |
+| `tripsy` | [Tripsy LLC](third_party/tripsy/) | Cursor | Integrations | Tripsy connects AI assistants to your travel plans. |
+| `proofsource` | [Proofsource](third_party/proofsource/) | Cursor | Integrations | Proofsource shows how AI answer engines (ChatGPT, Claude, Perplexity, Google AI Overviews and more) answer your buyers' questions: whether they name your brand, which competitors they recommend instead, which sources they cite, and whether the fixes you ship move those numbers. |
+| `sleek` | [Sleek](third_party/sleek/) | Cursor | Integrations | Sleek designs real, editable mobile app screens from a plain-language brief. |
+| `gloriads` | [Gloriads](third_party/gloriads/) | Cursor | Integrations | Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace. |
+| `jet` | [JET](third_party/jet/) | Cursor | Integrations | JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price. |
 | `iflytek-skills` | [iFLYTEK Skills](third_party/iflytek-skills/) | iFLYTEK | Integrations | Speech, OCR, translation, proofreading, and multimodal workflows powered by iFLYTEK APIs. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 

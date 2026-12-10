@@ -584,6 +584,11 @@
       "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
     },
     {
+      "name": "oracle-fusion-cloud-erp",
+      "source": "third_party/oracle-fusion-cloud-erp",
+      "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -1477,6 +1482,46 @@
       "name": "leanscaper",
       "source": "third_party/leanscaper",
       "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards."
+    },
+    {
+      "name": "17track",
+      "source": "third_party/17track",
+      "description": "Track a package by number and see its latest carrier scan, including the time and location when available."
+    },
+    {
+      "name": "receiptor-ai",
+      "source": "third_party/receiptor-ai",
+      "description": "Get your receipts and invoices ready for your accountant."
+    },
+    {
+      "name": "ppc-io",
+      "source": "third_party/ppc-io",
+      "description": "Postclick audits the landing page your ads send people to and tells you what to change on it."
+    },
+    {
+      "name": "tripsy",
+      "source": "third_party/tripsy",
+      "description": "Tripsy connects AI assistants to your travel plans."
+    },
+    {
+      "name": "proofsource",
+      "source": "third_party/proofsource",
+      "description": "Proofsource shows how AI answer engines (ChatGPT, Claude, Perplexity, Google AI Overviews and more) answer your buyers' questions: whether they name your brand, which competitors they recommend instead, which sources they cite, and whether the fixes you ship move those numbers."
+    },
+    {
+      "name": "sleek",
+      "source": "third_party/sleek",
+      "description": "Sleek designs real, editable mobile app screens from a plain-language brief."
+    },
+    {
+      "name": "gloriads",
+      "source": "third_party/gloriads",
+      "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace."
+    },
+    {
+      "name": "jet",
+      "source": "third_party/jet",
+      "description": "JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price."
     },
     {
       "name": "iflytek-skills",
