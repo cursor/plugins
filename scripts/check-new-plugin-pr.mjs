@@ -20,9 +20,10 @@ const MARKETPLACE = ".cursor-plugin/marketplace.json";
 const README = "README.md";
 const NAME = /^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$/;
 const ENTRY_KEYS = new Set(["name", "source", "description", "minClientVersions"]);
-// No third-party plugin ships hooks, commands, or agents today, and hooks run shell commands on the user's machine,
-// so a person reviews any plugin that declares them.
-const BLOCKED_MANIFEST_KEYS = ["hooks", "commands", "agents"];
+// Hooks run shell commands on the user's machine, and skills, rules, commands, and agents are instructions the agent
+// follows, so a person reviews any plugin that declares or ships them.
+const BLOCKED_MANIFEST_KEYS = ["hooks", "commands", "agents", "skills", "rules"];
+const BLOCKED_FOLDERS = ["hooks", "commands", "agents", "skills", "rules"];
 const PLUGIN_FILES = [
   /^README\.md$/,
   /^CHANGELOG\.md$/,
@@ -30,8 +31,6 @@ const PLUGIN_FILES = [
   /^mcp\.json$/,
   /^\.cursor-plugin\/plugin\.json$/,
   /^assets\/[^/]+\.(png|svg|jpe?g|webp)$/,
-  /^skills\/([^/]+\/)+[^/]+\.md$/,
-  /^rules\/[^/]+\.mdc$/,
 ];
 
 function git(cwd, args) {
@@ -169,7 +168,7 @@ function checkManifest({ cwd, head, name, added, problems }) {
   for (const key of BLOCKED_MANIFEST_KEYS) {
     if (key in manifest) problems.push(`${manifestPath}: declares "${key}", which needs a human review`);
   }
-  for (const key of ["logo", "skills", "rules", "mcpServers"]) {
+  for (const key of ["logo", "mcpServers"]) {
     for (const path of stringsIn(manifest[key])) {
       if (path.startsWith("/") || path.split(/[\\/]/).includes("..")) {
         problems.push(`${manifestPath}: "${key}" points outside the plugin folder: ${path}`);
@@ -238,7 +237,10 @@ export function checkNewPluginPr({ cwd = process.cwd(), base, head }) {
     if (newMode !== "100644") {
       problems.push(`${path}: must be a regular, non-executable file (mode ${newMode})`);
     }
-    if (!PLUGIN_FILES.some((pattern) => pattern.test(match[2]))) {
+    const folder = match[2].split("/")[0];
+    if (BLOCKED_FOLDERS.includes(folder)) {
+      problems.push(`${path}: adds ${folder}, which needs a human review`);
+    } else if (!PLUGIN_FILES.some((pattern) => pattern.test(match[2]))) {
       problems.push(`${path}: not a file type new plugins are allowed to add automatically`);
     }
   }

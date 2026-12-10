@@ -292,8 +292,8 @@ plugins/
 The [Auto-merge new plugins](.github/workflows/auto-merge-new-plugins.yml) workflow merges a pull request without a human reviewer when all of these are true for its head commit:
 
 - It only adds files inside one new `third_party/<name>/` folder, adds that plugin's entry to `.cursor-plugin/marketplace.json`, and adds its row to the table above. It doesn't edit or remove anything, and it doesn't touch any other plugin, workflow, or file.
-- The new folder holds only `.cursor-plugin/plugin.json`, `mcp.json`, `README.md`, `CHANGELOG.md`, `LICENSE`, images in `assets/`, Markdown in `skills/`, and `.mdc` files in `rules/`. No symlinks or executable files.
-- The plugin declares no hooks, commands, or agents, and every MCP server is a fixed `https://` URL rather than a local command.
+- The new folder holds only `.cursor-plugin/plugin.json`, `mcp.json`, `README.md`, `CHANGELOG.md`, `LICENSE`, and images in `assets/`. No symlinks or executable files.
+- The plugin has no skills, rules, hooks, commands, or agents, and every MCP server is a fixed `https://` URL rather than a local command.
 - The README row's description matches the marketplace entry.
 - The [Validate plugins](.github/workflows/validate-plugins.yml) workflow passed.
 - The review bot posted a `success` commit status with the context `plugin-review/tests`, and that is the newest status with that context.

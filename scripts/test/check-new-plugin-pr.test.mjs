@@ -91,14 +91,29 @@ test("accepts a pull request that only adds one new plugin", () => {
   assert.deepEqual(check(setup()), { name: "acme", problems: [] });
 });
 
-test("accepts an entry inserted mid-list and a plugin with skills and rules", () => {
+test("accepts an entry inserted mid-list", () => {
   const cwd = setup({
     entries: [NEW, EXISTING],
     rows: [row("acme", NEW.description), row("existing", EXISTING.description)],
   });
+  assert.deepEqual(check(cwd).problems, []);
+});
+
+test("rejects a plugin that adds skills or rules", () => {
+  const cwd = setup();
   write(cwd, "third_party/acme/skills/acme/SKILL.md", "---\nname: acme\n---\n");
   write(cwd, "third_party/acme/rules/acme.mdc", "rule\n");
-  assert.deepEqual(check(cwd).problems, []);
+  const result = check(cwd);
+  assertRejected(result, /skills\/acme\/SKILL\.md: adds skills, which needs a human review/);
+  assertRejected(result, /rules\/acme\.mdc: adds rules, which needs a human review/);
+});
+
+test("rejects a manifest that declares skills or rules", () => {
+  const cwd = setup();
+  addPluginFolder(cwd, "acme", { skills: "./docs/", rules: ["./docs/acme.mdc"] });
+  const result = check(cwd);
+  assertRejected(result, /declares "skills", which needs a human review/);
+  assertRejected(result, /declares "rules", which needs a human review/);
 });
 
 test("rejects edits to an existing plugin", () => {
@@ -180,8 +195,10 @@ test("rejects hooks and local MCP commands", () => {
 
 test("rejects manifest paths that leave the plugin folder", () => {
   const cwd = setup();
-  addPluginFolder(cwd, "acme", { skills: "../existing/skills" });
-  assertRejected(check(cwd), /"skills" points outside the plugin folder/);
+  addPluginFolder(cwd, "acme", { logo: "../existing/assets/logo.png", mcpServers: "../existing/mcp.json" });
+  const result = check(cwd);
+  assertRejected(result, /"logo" points outside the plugin folder/);
+  assertRejected(result, /"mcpServers" points outside the plugin folder/);
 });
 
 test("rejects a plugin that main gained after the pull request branched", () => {
