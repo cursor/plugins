@@ -2,6 +2,11 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.2
+
+- Updated the description to cover read-only visibility into payables, receivables, and spend, including card transactions.
+- Replaced the logo with BILL's "bill" wordmark (512×512).
+
 ## 1.0.1
 
 - Pointed the `bill` MCP server at BILL's production endpoint (`https://gateway.prod.bill.com/ai-mcp-server/v1`) instead of the preprod gateway (`https://gateway.preprod.bill.com/ai-mcp-server/v1`).

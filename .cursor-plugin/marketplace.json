@@ -584,6 +584,11 @@
       "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
     },
     {
+      "name": "oracle-fusion-cloud-erp",
+      "source": "third_party/oracle-fusion-cloud-erp",
+      "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -866,7 +871,7 @@
     {
       "name": "bill",
       "source": "third_party/bill",
-      "description": "Work with bills, vendors, invoices, customers, and payments in BILL."
+      "description": "Connect BILL to Grok for instant visibility into your company’s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what’s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself."
     },
     {
       "name": "publer",
@@ -1512,6 +1517,11 @@
       "name": "gloriads",
       "source": "third_party/gloriads",
       "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace."
+    },
+    {
+      "name": "jet",
+      "source": "third_party/jet",
+      "description": "JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price."
     },
     {
       "name": "trendwidget",
