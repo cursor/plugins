@@ -1577,6 +1577,21 @@
       "name": "minds",
       "source": "third_party/minds",
       "description": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds."
+    },
+    {
+      "name": "aiapply",
+      "source": "third_party/aiapply",
+      "description": "Job search with AiApply: find jobs, review matches, track applications, and set up Auto Apply from chat."
+    },
+    {
+      "name": "snippet",
+      "source": "third_party/snippet",
+      "description": "Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account."
+    },
+    {
+      "name": "oneup",
+      "source": "third_party/oneup",
+      "description": "OneUp is a social media scheduling tool."
     }
   ]
 }
