@@ -312,6 +312,37 @@ plugins/
 └── ...
 ```
 
+## Auto-merging new third-party plugins
+
+The [Auto-merge new plugins](.github/workflows/auto-merge-new-plugins.yml) workflow merges a pull request without a human reviewer when all of these are true for its head commit:
+
+- It only adds files inside one new `third_party/<name>/` folder, adds that plugin's entry to `.cursor-plugin/marketplace.json`, and adds its row to the table above. It doesn't edit or remove anything, and it doesn't touch any other plugin, workflow, or file.
+- The new folder holds only `.cursor-plugin/plugin.json`, `mcp.json`, `README.md`, `CHANGELOG.md`, `LICENSE`, and images in `assets/`. No symlinks or executable files.
+- The plugin has no skills, rules, hooks, commands, or agents, and every MCP server is a fixed `https://` URL rather than a local command.
+- The README row's description matches the marketplace entry.
+- The [Validate plugins](.github/workflows/validate-plugins.yml) workflow passed.
+- The review bot posted a `success` commit status with the context `plugin-review/tests`, and that is the newest status with that context.
+
+Everything else, including drafts, waits for a person. [`scripts/check-new-plugin-pr.mjs`](scripts/check-new-plugin-pr.mjs) does the diff check, and you can run it locally with `node scripts/check-new-plugin-pr.mjs origin/main <head>`.
+
+### Posting the review status
+
+After the review bot has tested a submission (connected to its MCP server, listed tools, and made a read-only call), it posts a commit status on the pull request's head commit:
+
+```bash
+gh api repos/cursor/plugins/statuses/<head-sha> \
+  -f state=success \
+  -f context=plugin-review/tests \
+  -f description="Connected, listed 12 tools, read-only call passed" \
+  -f target_url=<link to the test log>
+```
+
+If the tests fail, it posts `state=failure` with the same context. A status belongs to one commit, so any new push needs a new status.
+
+Only accounts with write access to this repository, or GitHub Apps installed on it with the commit statuses permission, can post statuses here, so contributors and workflows running from forks can't. The workflow also ignores the status unless its creator is listed in the `PLUGIN_REVIEW_BOT_LOGINS` repository variable (comma-separated logins, for example `plugin-review[bot]`). Until that variable is set, nothing is merged automatically.
+
+To see what the workflow would decide for a pull request without merging it, run the workflow manually from the Actions tab with the pull request number and leave **merge** off.
+
 ## License
 
 MIT
