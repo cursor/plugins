@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ordalie": {
+      "type": "http",
+      "url": "https://folio.ordalie.com/mcp"
+    }
+  }
+}
