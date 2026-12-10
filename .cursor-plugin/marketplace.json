@@ -584,6 +584,11 @@
       "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
     },
     {
+      "name": "oracle-fusion-cloud-erp",
+      "source": "third_party/oracle-fusion-cloud-erp",
+      "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
