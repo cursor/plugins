@@ -291,6 +291,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `gloriads` | [Gloriads](third_party/gloriads/) | Cursor | Integrations | Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace. |
 | `jet` | [JET](third_party/jet/) | Cursor | Integrations | JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price. |
 | `trendwidget` | [TrendWidget](third_party/trendwidget/) | Cursor | Integrations | Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines. |
+| `wechat-account-guard` | [WeChat Account Guard](third_party/wechat-account-guard/) | zhuchenyan212 | Productivity | Personal WeChat account health checks and ban-recovery guidance: risk triage, appeal checklists, a 7-day recovery SOP, and post-incident reviews, plus 27 companion skills covering WeChat content ops, private-domain customers, groups, leads, and compliance. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

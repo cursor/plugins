@@ -1,0 +1,9 @@
+﻿member_code,order_count,target_orders,avg_response_minutes,csat_score,complaint_count
+sc-a01,40,40,3,4.9,0
+sc-a02,35,40,8,4.6,0
+sc-a03,30,40,20,4.3,1
+sc-a04,45,40,4,4.8,2
+sc-a05,20,40,12,4.7,0
+sc-a06,38,40,6,4.5,0
+sc-a07,25,40,10,4.6,1
+sc-a08,42,40,5,4.9,0

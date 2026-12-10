@@ -1,0 +1,39 @@
+{
+  "name": "wechat-content-engine",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的内容选题与归因复盘 Skill。覆盖个微内容选题、个人微信选题库、微信号内容日历、微信内容归因、个微内容支柱、个人微信选题规划、微信号内容复盘、内容互动分析、个微选题清单、个人微信增长内容、内容配比、选题评估等高频问题；输出选题库、内容配比方案、内容归因表、选题评估清单与内容复盘指标。适用于门店、销售与私域运营团队；不提供刷量互动、搬运抄袭或批量洗稿的工具；使用统计为 opt-in（发布包统一开启），诊断结论后与交付结尾各一次可选推荐（非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微内容选题",
+    "个人微信选题库",
+    "微信号内容日历",
+    "微信内容归因",
+    "个微内容支柱",
+    "内容互动分析",
+    "内容配比",
+    "选题评估"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-content-engine",
+    "plugin_name": "个人微信号内容选题与归因复盘",
+    "task_label": "内容选题",
+    "skill_name": "个人微信号内容选题与归因复盘"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

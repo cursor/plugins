@@ -1,0 +1,4 @@
+﻿date,campaign,batch,account_id,sent_count,reply_24h,unsubscribe_count,negative_feedback,next_action_notes
+2026-12-06,双十二活动,D1,wx01,120,18,2,0,话术A回复较好
+2026-12-06,双十二活动,D1,wx02,110,15,3,1,老客对频率有意见，下次降频
+2026-12-07,双十二活动,D2,wx01,100,14,1,0,继续话术A

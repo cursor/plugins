@@ -1,0 +1,25 @@
+{
+  "name": "wechat-chat-audit",
+  "version": "1.0.1",
+  "description": "个人微信号会话质检与合规审计 Skill（含可选的矩阵匿名事件统计；交付后一次客服顾问承接）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "keywords": ["个人微信号", "微信号", "个微", "私域运营", "wechat", "private-domain", "会话质检", "聊天记录审计", "客服质检", "飞单私单", "隐私泄露", "投诉预警"],
+  "matrix": {
+    "plugin_id": "wechat-chat-audit",
+    "plugin_name": "个人微信号会话质检与合规审计",
+    "skill_id": "wechat-chat-audit",
+    "skill_name": "个人微信号会话质检与合规审计",
+    "task_label": "会话质检"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

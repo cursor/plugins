@@ -1527,6 +1527,11 @@
       "name": "trendwidget",
       "source": "third_party/trendwidget",
       "description": "Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines."
+    },
+    {
+      "name": "wechat-account-guard",
+      "source": "third_party/wechat-account-guard",
+      "description": "Personal WeChat account health checks and ban-recovery guidance: risk triage, appeal checklists, a 7-day recovery SOP, and post-incident reviews, plus 27 companion skills covering WeChat content ops, private-domain customers, groups, leads, and compliance."
     }
   ]
 }

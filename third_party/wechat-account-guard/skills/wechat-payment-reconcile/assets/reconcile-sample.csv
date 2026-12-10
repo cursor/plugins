@@ -1,0 +1,10 @@
+﻿order_code,channel,order_amount,paid_amount,refund_amount,fee_amount
+ord-a001,wechat,199.00,199.00,0,0
+ord-a002,merchant_qr,299.00,299.00,0,1.50
+ord-a003,cash,150.00,160.00,0,0
+ord-a004,wechat,500.00,500.00,100.00,0
+ord-a005,bank,1000.00,1000.00,0,5.00
+ord-a006,other,80.00,80.00,0,0
+ord-b001,wechat,88.00,50.00,60.00,0
+ord-b002,wechat,120.00,120.00,0,130.00
+ord-b003,cash,60.00,60.00,0,0

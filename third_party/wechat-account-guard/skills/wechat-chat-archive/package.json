@@ -1,0 +1,39 @@
+{
+  "name": "wechat-chat-archive",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的聊天记录备份与恢复 Skill。覆盖个微聊天记录备份、个人微信聊天记录迁移、微信号聊天记录恢复、微信聊天记录保存、个微聊天证据保存、个人微信换机记录迁移、微信聊天记录导出、聊天记录备份频率、微信记录恢复演练、个人微信数据安全、聊天记录台账、微信备份检查表等高频问题；输出备份健康分级、备份计划表、恢复演练清单、聊天证据包模板与迁移操作卡。适用于门店、销售与私域团队；不提供恢复已删除记录、破解备份或绕过官方渠道的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微聊天记录备份",
+    "个人微信聊天记录迁移",
+    "微信号聊天记录恢复",
+    "个微聊天证据保存",
+    "个人微信换机记录迁移",
+    "微信记录恢复演练",
+    "个人微信数据安全"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wechat-chat-archive",
+    "plugin_name": "个人微信号聊天记录备份与恢复",
+    "skill_id": "wechat-chat-archive",
+    "skill_name": "个人微信号聊天记录备份与恢复",
+    "task_label": "聊天记录备份"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

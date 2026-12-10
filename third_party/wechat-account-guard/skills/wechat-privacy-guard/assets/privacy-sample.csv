@@ -1,0 +1,9 @@
+﻿item_code,category,setting_state,last_review_days,incident_count
+pv-a01,settings,on,30,0
+pv-a02,authorization,off,20,0
+pv-a03,settings,off,200,2
+pv-a04,chat,on,100,0
+pv-a05,device,partial,60,0
+pv-a06,report,on,220,0
+pv-a07,authorization,off,45,1
+pv-a08,chat,on,10,0

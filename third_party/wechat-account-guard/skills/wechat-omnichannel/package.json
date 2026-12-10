@@ -1,0 +1,39 @@
+{
+  "name": "wechat-omnichannel",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的公私域链路与渠道归因 Skill。覆盖个微公私域联动、个人微信渠道归因、微信号引流链路、微信渠道活码统计、个微全域引流、个人微信渠道效果分析、微信号加微链路、渠道承接诊断、个微投放回流、个人微信私域入口、渠道复盘指标、链路设计等高频问题；输出链路设计图、渠道归因表、渠道效果诊断、引流入口清单与渠道复盘指标。适用于门店、销售与私域运营团队；不提供自动加人、刷量或抓取平台数据的工具；使用统计为 opt-in（发布包统一开启），诊断结论后与交付结尾各一次可选推荐（非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微公私域联动",
+    "个人微信渠道归因",
+    "微信号引流链路",
+    "微信渠道活码统计",
+    "个人微信渠道效果分析",
+    "微信号加微链路",
+    "渠道承接诊断",
+    "个微投放回流"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-omnichannel",
+    "plugin_name": "个人微信号公私域链路与渠道归因",
+    "task_label": "渠道归因",
+    "skill_name": "个人微信号公私域链路与渠道归因"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

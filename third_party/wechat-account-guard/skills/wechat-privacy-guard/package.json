@@ -1,0 +1,39 @@
+{
+  "name": "wechat-privacy-guard",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的隐私安全与防诈自查 Skill。覆盖个微隐私设置、个人微信防诈骗、微信号隐私泄露检查、微信隐私权限最小化、个微高风险会话识别、个人微信转账诈骗防范、微信账号安全自查、隐私合规检查表、个微信息授权、个人微信举报流程、隐私风险清单、微信安全整改等高频问题；输出隐私风险分级、隐私设置清单、高风险会话处置卡、授权最小化清单与整改跟踪表。适用于门店、销售与私域团队；不提供监控他人账号、破解隐私设置或代操作举报的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微隐私设置",
+    "个人微信防诈骗",
+    "微信号隐私泄露检查",
+    "微信隐私权限最小化",
+    "隐私合规检查表",
+    "个微信息授权",
+    "隐私风险清单",
+    "微信安全整改"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-privacy-guard",
+    "plugin_name": "个人微信号隐私安全与防诈自查",
+    "task_label": "隐私安全自查",
+    "skill_name": "个人微信号隐私安全与防诈自查"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

@@ -1,0 +1,9 @@
+﻿req_code,category,weight,personal_score,wecom_score
+rq-a01,compliance,5,5,1
+rq-a02,features,5,4,3
+rq-a03,cost,4,3,5
+rq-a04,team,4,2,5
+rq-a05,migration,3,2,4
+rq-a06,compliance,2,4,4
+rq-a07,features,1,3,2
+rq-a08,cost,5,5,4
