@@ -103,7 +103,9 @@ for (const name of fs.readdirSync(corpus)) {
 }
 
 function asTlcPrintsOnWindows(text: string) {
-  const lines = text.split("\n");
+  // Fixtures may carry CRLF ends from a Windows checkout; start from LF text so
+  // the marker regexes match and no line gains a second CR.
+  const lines = text.replaceAll("\r\n", "\n").split("\n");
   let depth = 0;
   for (let i = 0; i < lines.length - 1; i++) {
     if (/@!@!@STARTMSG \d+:\d+ @!@!@$/.test(lines[i])) depth++;

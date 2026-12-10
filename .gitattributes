@@ -1,1 +1,4 @@
 harness/pstack/** linguist-generated=true
+# Corpus fixtures are recorded TLC output; keep their LF ends in every checkout
+# so the CRLF-replay tests build Windows variants from LF text.
+pstack/skills/statechart/scripts/test/corpus/** text eol=lf

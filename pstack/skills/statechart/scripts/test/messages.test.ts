@@ -15,7 +15,11 @@ const tool = (code: number, level: number, ...lines: string[]) =>
 const plain = (text: string) => [...plainText(readMessages(text))].join("");
 
 test("TLC output with Windows line ends names the rule that breaks and prints as with Unix ones", () => {
-  const unix = fs.readFileSync(path.join(here, "corpus", "FirstRule", "verdict-1.out"), "utf8");
+  // A Windows checkout may store the fixture with CRLF ends, so normalize to LF
+  // before deriving the Windows variant; otherwise each end gains a second CR.
+  const unix = fs
+    .readFileSync(path.join(here, "corpus", "FirstRule", "verdict-1.out"), "utf8")
+    .replaceAll("\r\n", "\n");
   const windows = unix.replaceAll("\n", "\r\n");
   assert.deepEqual(readVerdict(readMessages(windows)).broke, { kind: "invariant", name: "NotOne" });
   assert.deepEqual(readVerdict(readMessages(windows)), readVerdict(readMessages(unix)));
