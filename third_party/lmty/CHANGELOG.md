@@ -2,6 +2,12 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.1
+
+- Pointed the `lmty` MCP server at LMTY's production endpoint (`https://mcp.lmty.com/mcp`) instead of the development server (`https://mcp.lmty.dev/mcp`).
+- Homepage is now https://lmty.com/market-analyst. README links, OAuth metadata, and the authorization server (`https://lmty.com/auth`) use the production URLs.
+- Dropped the public Markets tools (`list_markets`, `get_market`, `get_market_analytics`, `get_public_feed`, `get_public_event`) from the README and description, since the production server does not offer them. `get_calendar` and `get_connections` are now listed with the public profile tools.
+
 ## 1.0.0 — initial release
 
 - Added the `lmty` MCP server pointing at LMTY's hosted Streamable HTTP endpoint (`https://mcp.lmty.dev/mcp`).
