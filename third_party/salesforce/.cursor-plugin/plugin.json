@@ -1,7 +1,7 @@
 {
   "name": "salesforce",
   "displayName": "Salesforce",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Cursor to Salesforce via Salesforce Hosted MCP — query, search, create, update, and traverse records in your org.",
   "author": {
     "name": "Cursor",
@@ -33,7 +33,7 @@
         "title": "Salesforce MCP server URL",
         "description": "Server URL from Setup → MCP Servers. Production: https://api.salesforce.com/platform/mcp/v1/platform/sobject-all — Sandbox or scratch: https://api.salesforce.com/platform/mcp/v1/sandbox/platform/sobject-all — custom servers replace platform/ with custom/."
       },
-      "CLIENT_ID": {
+      "SALESFORCE_CLIENT_ID": {
         "type": "string",
         "title": "Salesforce Consumer Key",
         "description": "Consumer Key of the External Client App you created for Cursor (Setup → External Client App Manager → your app → Settings → Consumer Key and Secret)."
@@ -41,7 +41,7 @@
     },
     "required": [
       "SALESFORCE_MCP_URL",
-      "CLIENT_ID"
+      "SALESFORCE_CLIENT_ID"
     ]
   },
   "mcpServers": "./mcp.json"
