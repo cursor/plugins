@@ -304,6 +304,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `aiapply` | [AiApply](third_party/aiapply/) | Cursor | Integrations | Job search with AiApply: find jobs, review matches, track applications, and set up Auto Apply from chat. |
 | `snippet` | [Snippet](third_party/snippet/) | Cursor | Integrations | Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account. |
 | `oneup` | [OneUp](third_party/oneup/) | Cursor | Integrations | OneUp is a social media scheduling tool. |
+| `rho` | [Rho](third_party/rho/) | Cursor | Integrations | Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server. |
 | `sota2` | [SOTA2](third_party/sota2/) | Cursor | Integrations | Find and compare AI solutions by industry and task. |
 | `asinrating` | [ASINRating](third_party/asinrating/) | Cursor | Integrations | ASINRating is a read-only MCP connector that gives AI agents structured Amazon shopping intelligence: Top-100 BSR rankings, product profiles, price and price-change history, category briefs, and side-by-side comparisons across core subcategories. |
 | `grocerypulse` | [GroceryPulse](third_party/grocerypulse/) | Cursor | Integrations | Compares a grocery list across Canadian chains in 16 cities (all 10 provincial capitals), with dated prices, coverage and links to each store's own product pages. |
