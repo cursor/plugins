@@ -304,6 +304,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `aiapply` | [AiApply](third_party/aiapply/) | Cursor | Integrations | Job search with AiApply: find jobs, review matches, track applications, and set up Auto Apply from chat. |
 | `snippet` | [Snippet](third_party/snippet/) | Cursor | Integrations | Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account. |
 | `oneup` | [OneUp](third_party/oneup/) | Cursor | Integrations | OneUp is a social media scheduling tool. |
+| `rho` | [Rho](third_party/rho/) | Cursor | Integrations | Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

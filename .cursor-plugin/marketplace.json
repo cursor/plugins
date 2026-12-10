@@ -1592,6 +1592,11 @@
       "name": "oneup",
       "source": "third_party/oneup",
       "description": "OneUp is a social media scheduling tool."
+    },
+    {
+      "name": "rho",
+      "source": "third_party/rho",
+      "description": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server."
     }
   ]
 }
