@@ -73,15 +73,15 @@ jobs:
 
           gh api "repos/$REPO/pulls/$PR_NUMBER" > pr.json
           read -r state draft base sha < <(jq -r '"\(.state) \(.draft) \(.base.ref) \(.head.sha)"' pr.json)
-          echo "## Pull request #$PR_NUMBER at \`$sha\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "Pull request #$PR_NUMBER at $sha" >> "$RUNNER_TEMP/summary.txt"
           if [ "$state" != open ] || [ "$draft" != false ] || [ "$base" != main ]; then
             echo "Not an open, ready pull request into main (state $state, draft $draft, base $base). Nothing to do." \
-              | tee -a "$GITHUB_STEP_SUMMARY"
+              | tee -a "$RUNNER_TEMP/summary.txt"
             exit 0
           fi
           if [ -n "$EVENT_SHA" ] && [ "$EVENT_SHA" != "$sha" ]; then
             echo "The event is for $EVENT_SHA but the pull request head is now $sha. Nothing to do." \
-              | tee -a "$GITHUB_STEP_SUMMARY"
+              | tee -a "$RUNNER_TEMP/summary.txt"
             exit 0
           fi
           echo "number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
@@ -97,9 +97,9 @@ jobs:
             --jq '.workflow_runs[0] | "\(.status) \(.conclusion)"')
           if [ "$result" = "completed success" ]; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
-            echo "- Validate plugins: passed" >> "$GITHUB_STEP_SUMMARY"
+            echo "- Validate plugins: passed" >> "$RUNNER_TEMP/summary.txt"
           else
-            echo "- Validate plugins: not passed (latest run: $result)" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "- Validate plugins: not passed (latest run: $result)" | tee -a "$RUNNER_TEMP/summary.txt"
           fi
 
       - name: Check the review bot status
@@ -117,14 +117,14 @@ jobs:
           done
           if [ -z "$REVIEW_BOT_LOGINS" ]; then
             echo "- $REVIEW_CONTEXT: the PLUGIN_REVIEW_BOT_LOGINS repository variable is not set, so no status is trusted" \
-              | tee -a "$GITHUB_STEP_SUMMARY"
+              | tee -a "$RUNNER_TEMP/summary.txt"
           elif [ "$state" != success ]; then
-            echo "- $REVIEW_CONTEXT: not green (state $state)" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "- $REVIEW_CONTEXT: not green (state $state)" | tee -a "$RUNNER_TEMP/summary.txt"
           elif [ "$trusted" != true ]; then
-            echo "- $REVIEW_CONTEXT: posted by $creator, who is not in PLUGIN_REVIEW_BOT_LOGINS" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "- $REVIEW_CONTEXT: posted by $creator, who is not in PLUGIN_REVIEW_BOT_LOGINS" | tee -a "$RUNNER_TEMP/summary.txt"
           else
             echo "ok=true" >> "$GITHUB_OUTPUT"
-            echo "- $REVIEW_CONTEXT: green, posted by $creator" >> "$GITHUB_STEP_SUMMARY"
+            echo "- $REVIEW_CONTEXT: green, posted by $creator" >> "$RUNNER_TEMP/summary.txt"
           fi
 
       - name: Check out main
@@ -144,13 +144,13 @@ jobs:
         run: |
           git fetch --no-tags --quiet origin "+refs/pull/$PR_NUMBER/head:refs/pr/head"
           if [ "$(git rev-parse refs/pr/head)" != "$SHA" ]; then
-            echo "- Diff: the pull request head moved while this ran" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "- Diff: the pull request head moved while this ran" | tee -a "$RUNNER_TEMP/summary.txt"
             exit 0
           fi
           code=0
           node scripts/check-new-plugin-pr.mjs HEAD "$SHA" > diff.txt || code=$?
           cat diff.txt
-          { echo "- Diff:"; echo '```'; cat diff.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "- Diff:"; cat diff.txt; } >> "$RUNNER_TEMP/summary.txt"
           # Exit 1 means "not eligible". Anything else is a crash and should fail the job.
           if [ "$code" -gt 1 ]; then exit "$code"; fi
 
@@ -166,4 +166,18 @@ jobs:
         run: |
           # Passing sha makes GitHub refuse the merge if anything was pushed after these checks ran.
           gh api -X PUT "repos/$REPO/pulls/$PR_NUMBER/merge" -f sha="$SHA" -f merge_method=merge
-          echo "Merged #$PR_NUMBER at \`$SHA\`." | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "Merged #$PR_NUMBER at $SHA." | tee -a "$RUNNER_TEMP/summary.txt"
+
+      - name: Write the job summary
+        if: always()
+        run: |
+          [ -s "$RUNNER_TEMP/summary.txt" ] || exit 0
+          # The notes hold text from the pull request, such as file paths and descriptions. Escaping it as HTML inside
+          # <pre> means it shows as plain text: it can't close the block or add Markdown, links, or HTML.
+          {
+            echo "## Auto-merge new plugins"
+            echo
+            echo "<pre>"
+            jq -Rrs 'rtrimstr("\n") | @html' "$RUNNER_TEMP/summary.txt"
+            echo "</pre>"
+          } >> "$GITHUB_STEP_SUMMARY"

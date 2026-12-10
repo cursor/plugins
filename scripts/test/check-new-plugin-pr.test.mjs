@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
 
-import { checkNewPluginPr } from "../check-new-plugin-pr.mjs";
+import { checkNewPluginPr, printable } from "../check-new-plugin-pr.mjs";
 
 const repos = [];
 
@@ -181,6 +181,15 @@ test("rejects symlinks, executable files, and unexpected file types", () => {
   assertRejected(result, /assets\/link\.png: must be a regular, non-executable file \(mode 120000\)/);
   assertRejected(result, /install\.sh: must be a regular, non-executable file \(mode 100755\)/);
   assertRejected(result, /install\.sh: not a file type/);
+});
+
+test("prints a path with a newline on one line", () => {
+  const cwd = setup();
+  write(cwd, "third_party/acme/notes\n::error::fake.txt", "x\n");
+  const problem = check(cwd).problems.find((item) => item.includes("notes"));
+  assert.match(problem, /\n::error::/);
+  assert.equal(printable(problem).includes("\n"), false);
+  assert.match(printable(problem), /notes\\u000a::error::fake\.txt/);
 });
 
 test("rejects hooks and local MCP commands", () => {

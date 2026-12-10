@@ -268,6 +268,12 @@ export function checkNewPluginPr({ cwd = process.cwd(), base, head }) {
   return { name, problems };
 }
 
+// Paths and file contents come from the pull request. Escaping control characters keeps each problem on one line, so
+// the text can't start a line of its own in the log, such as a "::" workflow command.
+export function printable(text) {
+  return text.replace(/[\u0000-\u001f\u007f]/g, (char) => `\\u${char.charCodeAt(0).toString(16).padStart(4, "0")}`);
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const [base, head] = process.argv.slice(2);
   if (!base || !head) {
@@ -283,7 +289,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log(`Adds only the new third-party plugin "${name}".`);
   } else {
     console.log("Not a new-plugin-only pull request:");
-    for (const problem of problems) console.log(`  - ${problem}`);
+    for (const problem of problems) console.log(`  - ${printable(problem)}`);
   }
   process.exit(eligible ? 0 : 1);
 }
