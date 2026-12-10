@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grocerypulse": {
+      "type": "http",
+      "url": "https://grocerypulse.ca/api/shopper/mcp"
+    }
+  }
+}

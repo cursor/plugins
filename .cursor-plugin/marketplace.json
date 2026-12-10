@@ -1647,6 +1647,26 @@
       "name": "versatly",
       "source": "third_party/versatly",
       "description": "Trustline Sign is e-signature for AI agents and people."
+    },
+    {
+      "name": "sota2",
+      "source": "third_party/sota2",
+      "description": "Find and compare AI solutions by industry and task."
+    },
+    {
+      "name": "asinrating",
+      "source": "third_party/asinrating",
+      "description": "ASINRating is a read-only MCP connector that gives AI agents structured Amazon shopping intelligence: Top-100 BSR rankings, product profiles, price and price-change history, category briefs, and side-by-side comparisons across core subcategories."
+    },
+    {
+      "name": "grocerypulse",
+      "source": "third_party/grocerypulse",
+      "description": "Compares a grocery list across Canadian chains in 16 cities (all 10 provincial capitals), with dated prices, coverage and links to each store's own product pages."
+    },
+    {
+      "name": "salsmart",
+      "source": "third_party/salsmart",
+      "description": "Search Israeli supermarket prices by Hebrew or English name, manufacturer or exact barcode."
     }
   ]
 }
