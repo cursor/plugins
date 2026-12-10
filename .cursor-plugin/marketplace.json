@@ -1537,6 +1537,16 @@
       "name": "ordalie",
       "source": "third_party/ordalie",
       "description": "Free global legal-entity, person, IP and real-estate KYC/KYB intelligence across 28 national company registries (24 instant-search + 4 on-demand) and global GLEIF LEI (200+ countries), 8 global sanctions and cross-debarment lists (including World Bank & Canada SEMA), EU ESMA financial licenses and sanctions, US SEC EDGAR/Form D/FDA recalls, EU TED & FR BOAMP procurement, official PEPs and ICIJ Offshore Leaks."
+    },
+    {
+      "name": "checkmyads",
+      "source": "third_party/checkmyads",
+      "description": "Audit Google Ads accounts, find wasted spend and make changes from chat."
+    },
+    {
+      "name": "hexby",
+      "source": "third_party/hexby",
+      "description": "Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine."
     }
   ]
 }
