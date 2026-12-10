@@ -1532,6 +1532,11 @@
       "name": "connecteam",
       "source": "third_party/connecteam",
       "description": "Ask about your Connecteam company in plain language: who's working today, open shifts, hours and timesheets, time off and balances, tasks, forms and people. Read-only, with the signed-in admin's own Connecteam permissions."
+    },
+    {
+      "name": "den",
+      "source": "third_party/den",
+      "description": "Your friends, in the assistant you already use: leave each other thoughts, play games together, and ask what's waiting for you."
     }
   ]
 }

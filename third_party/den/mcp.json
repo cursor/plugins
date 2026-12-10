@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "den": {
+      "type": "http",
+      "url": "https://den.talk/mcp"
+    }
+  }
+}
