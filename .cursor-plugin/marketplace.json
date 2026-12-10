@@ -1547,6 +1547,16 @@
       "name": "hexby",
       "source": "third_party/hexby",
       "description": "Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine."
+    },
+    {
+      "name": "dotsy",
+      "source": "third_party/dotsy",
+      "description": "Build and publish websites from chat."
+    },
+    {
+      "name": "leapio",
+      "source": "third_party/leapio",
+      "description": "Go-to-market analytics that drive revenue and action, not just insights."
     }
   ]
 }
