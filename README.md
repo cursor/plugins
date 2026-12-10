@@ -319,6 +319,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `asinrating` | [ASINRating](third_party/asinrating/) | Cursor | Integrations | ASINRating is a read-only MCP connector that gives AI agents structured Amazon shopping intelligence: Top-100 BSR rankings, product profiles, price and price-change history, category briefs, and side-by-side comparisons across core subcategories. |
 | `grocerypulse` | [GroceryPulse](third_party/grocerypulse/) | Cursor | Integrations | Compares a grocery list across Canadian chains in 16 cities (all 10 provincial capitals), with dated prices, coverage and links to each store's own product pages. |
 | `salsmart` | [Salsmart](third_party/salsmart/) | Cursor | Integrations | Search Israeli supermarket prices by Hebrew or English name, manufacturer or exact barcode. |
+| `podtyper` | [Podtyper](third_party/podtyper/) | Cursor | Integrations | Turn a Spotify, Apple Podcasts, YouTube, or direct audio link into a transcript. Podtyper labels who spoke when and infers speaker names. Track progress, search transcripts and read timestamped excerpts and saved insights. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

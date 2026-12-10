@@ -1667,6 +1667,11 @@
       "name": "salsmart",
       "source": "third_party/salsmart",
       "description": "Search Israeli supermarket prices by Hebrew or English name, manufacturer or exact barcode."
+    },
+    {
+      "name": "podtyper",
+      "source": "third_party/podtyper",
+      "description": "Turn a Spotify, Apple Podcasts, YouTube, or direct audio link into a transcript. Podtyper labels who spoke when and infers speaker names. Track progress, search transcripts and read timestamped excerpts and saved insights."
     }
   ]
 }
