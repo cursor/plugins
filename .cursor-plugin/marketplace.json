@@ -1599,6 +1599,41 @@
       "description": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server."
     },
     {
+      "name": "helpdesky",
+      "source": "third_party/helpdesky",
+      "description": "A helpdesk app for customer support and software documentation for apps and sites."
+    },
+    {
+      "name": "revensi",
+      "source": "third_party/revensi",
+      "description": "Build your next AI agent from a blueprint."
+    },
+    {
+      "name": "agentmash",
+      "source": "third_party/agentmash",
+      "description": "AgentMash lets a person search the posts they saved on X, LinkedIn, Instagram, Reddit, YouTube, and Facebook."
+    },
+    {
+      "name": "memoket",
+      "source": "third_party/memoket",
+      "description": "Memoket is an AI voice recorder and companion app that turns meetings and conversations into transcripts, summaries, briefs, and action items."
+    },
+    {
+      "name": "daydream",
+      "source": "third_party/daydream",
+      "description": "Describe a song and Daydream makes it: an original instrumental, up to two minutes, in the genre, mood, tempo and key you ask for, or a seamless loop for a game level."
+    },
+    {
+      "name": "section-store",
+      "source": "third_party/section-store",
+      "description": "Build Shopify bundles and cart drawers in Section Store from chat."
+    },
+    {
+      "name": "morel",
+      "source": "third_party/morel",
+      "description": "Morel is a social food app (morel.app)."
+    },
+    {
       "name": "sota2",
       "source": "third_party/sota2",
       "description": "Find and compare AI solutions by industry and task."
