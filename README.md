@@ -312,6 +312,9 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `daydream` | [Daydream](third_party/daydream/) | Cursor | Integrations | Describe a song and Daydream makes it: an original instrumental, up to two minutes, in the genre, mood, tempo and key you ask for, or a seamless loop for a game level. |
 | `section-store` | [Section Store](third_party/section-store/) | Cursor | Integrations | Build Shopify bundles and cart drawers in Section Store from chat. |
 | `morel` | [Morel](third_party/morel/) | Cursor | Integrations | Morel is a social food app (morel.app). |
+| `nonito` | [Nonito](third_party/nonito/) | Cursor | Integrations | Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email). |
+| `noticed` | [noticed](third_party/noticed/) | Cursor | Integrations | noticed brings together who you know, your relationship history, and who on your team can make an introduction. |
+| `versatly` | [Versatly](third_party/versatly/) | Cursor | Integrations | Trustline Sign is e-signature for AI agents and people. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
