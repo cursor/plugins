@@ -1527,6 +1527,11 @@
       "name": "trendwidget",
       "source": "third_party/trendwidget",
       "description": "Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines."
+    },
+    {
+      "name": "connecteam",
+      "source": "third_party/connecteam",
+      "description": "Ask about your Connecteam company in plain language: who's working today, open shifts, hours and timesheets, time off and balances, tasks, forms and people. Read-only, with the signed-in admin's own Connecteam permissions."
     }
   ]
 }
