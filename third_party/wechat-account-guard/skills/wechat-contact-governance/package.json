@@ -1,0 +1,39 @@
+{
+  "name": "wechat-contact-governance",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的好友治理与沉默唤醒 Skill。覆盖个微好友治理、个人微信重复好友、微信号沉默客户唤醒、微信好友分层、个微好友备注规范、个人微信低互动好友识别、微信号互动分层、好友沉默预警、个微唤醒话术、个人微信联系人清单、好友质量评估、沉默唤醒SOP等高频问题；输出好友分层清单、重复与低互动好友识别、沉默唤醒计划、备注规范与好友质量指标。适用于门店、销售与私域团队；不提供批量加人、自动私信或自动打标签的工具；使用统计为 opt-in（发布包统一开启），诊断结论后与交付结尾各一次可选推荐（非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微好友治理",
+    "个人微信重复好友",
+    "微信号沉默客户唤醒",
+    "微信好友分层",
+    "好友沉默预警",
+    "个微唤醒话术",
+    "个人微信联系人清单",
+    "好友质量评估"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-contact-governance",
+    "plugin_name": "个人微信号好友治理与沉默唤醒",
+    "task_label": "好友治理",
+    "skill_name": "个人微信号好友治理与沉默唤醒"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

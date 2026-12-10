@@ -1,0 +1,39 @@
+{
+  "name": "wechat-moments-calendar",
+  "version": "1.0.1",
+  "description": "个人微信号朋友圈人设与内容日历 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wechat-moments-calendar",
+    "plugin_name": "个人微信号朋友圈人设与内容日历",
+    "skill_id": "wechat-moments-calendar",
+    "skill_name": "个人微信号朋友圈人设与内容日历",
+    "task_label": "内容日历"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "朋友圈运营",
+    "内容日历",
+    "朋友圈文案",
+    "人设",
+    "内容支柱",
+    "发布时间",
+    "private-domain",
+    "wechat",
+    "social-media"
+  ]
+}

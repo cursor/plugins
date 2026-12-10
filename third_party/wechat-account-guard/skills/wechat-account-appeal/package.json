@@ -1,0 +1,25 @@
+{
+  "name": "wechat-account-appeal",
+  "version": "1.0.1",
+  "description": "个人微信号账号申诉与限流自救 Skill（含可选的矩阵匿名事件统计；交付后一次客服顾问承接）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "keywords": ["个人微信号", "微信号", "个微", "私域运营", "wechat", "private-domain", "账号申诉", "微信解封", "限制登录", "风控提示", "账号安全", "申诉材料"],
+  "matrix": {
+    "plugin_id": "wechat-account-appeal",
+    "plugin_name": "个人微信号账号申诉与限流自救",
+    "skill_id": "wechat-account-appeal",
+    "skill_name": "个人微信号账号申诉与限流自救",
+    "task_label": "账号申诉诊断"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

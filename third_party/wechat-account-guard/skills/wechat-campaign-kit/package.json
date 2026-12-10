@@ -1,0 +1,39 @@
+{
+  "name": "wechat-campaign-kit",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的活动策划与复盘 Skill。覆盖个微活动策划、个人微信活动方案、微信号促销活动、微信活动复盘、个微活动预算、个人微信裂变合规、微信号活动排期、活动防刷、个微活动话术、个人微信活动通知、活动转化率、活动清单等高频问题；输出活动方案模板、活动排期表、预算分配表、合规检查清单与活动复盘指标。适用于门店、销售与私域运营团队；不提供诱导裂变、刷量防刷对抗或虚假宣传的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微活动策划",
+    "个人微信活动方案",
+    "微信号促销活动",
+    "微信活动复盘",
+    "个微活动预算",
+    "个人微信裂变合规",
+    "微信号活动排期",
+    "活动转化率"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-campaign-kit",
+    "plugin_name": "个人微信号活动策划与复盘",
+    "task_label": "活动策划",
+    "skill_name": "个人微信号活动策划与复盘"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

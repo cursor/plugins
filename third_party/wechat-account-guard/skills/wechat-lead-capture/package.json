@@ -1,0 +1,39 @@
+{
+  "name": "wechat-lead-capture",
+  "version": "1.0.1",
+  "description": "个人微信号加人承接与活码分流 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wechat-lead-capture",
+    "plugin_name": "个人微信号加人承接与活码分流",
+    "skill_id": "wechat-lead-capture",
+    "skill_name": "个人微信号加人承接与活码分流",
+    "task_label": "加人承接诊断"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "加人承接",
+    "活码分流",
+    "加好友通过率",
+    "验证语",
+    "欢迎语",
+    "微信营销",
+    "private-domain",
+    "wechat",
+    "lead-generation"
+  ]
+}

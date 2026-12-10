@@ -1,0 +1,4 @@
+conversation_code,risk_type,owner,action,deadline,recheck_result
+conv-c03,站外交易,店长A,冻结订单并财务核对,2026-12-08,待复检
+conv-d04,隐私泄露,负责人B,停止会话并上报,2026-12-07,待复检
+conv-b02,响应超时,客服C,调整排班与首响SOP,2026-12-10,待复检

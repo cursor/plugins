@@ -1,0 +1,9 @@
+﻿batch_code,leads,contacted,within_5min,qualified,material_check
+ad-a01,200,160,130,20,pass
+ad-a02,300,150,120,15,pass
+ad-a03,100,90,60,8,pass
+ad-a04,150,120,96,18,fail
+ad-a05,80,40,20,2,pass
+ad-a06,250,250,230,30,pending
+ad-a07,120,90,72,10,pass
+ad-a08,180,100,90,15,pass

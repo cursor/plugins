@@ -1,0 +1,39 @@
+{
+  "name": "wechat-member-ops",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的会员积分与复购运营 Skill。覆盖个微会员运营、个人微信会员体系、微信号积分规则、微信会员分层、个微复购提醒、个人微信会员权益、微信号流失挽回、会员等级设计、个微储值合规、个人微信复购率、积分兑换、流失预警等高频问题；输出会员等级方案、积分规则表、复购提醒计划、流失预警清单与复购复盘指标。适用于门店、销售与私域运营团队；不提供自动扣款、代管储值资金或绕过预付卡监管的工具；使用统计为 opt-in（发布包统一开启），诊断结论后与交付结尾各一次可选推荐（非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微会员运营",
+    "微信号积分规则",
+    "微信会员分层",
+    "个微复购提醒",
+    "个人微信会员权益",
+    "微信号流失挽回",
+    "个人微信复购率",
+    "积分兑换"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-member-ops",
+    "plugin_name": "个人微信号会员积分与复购运营",
+    "task_label": "会员复购",
+    "skill_name": "个人微信号会员积分与复购运营"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

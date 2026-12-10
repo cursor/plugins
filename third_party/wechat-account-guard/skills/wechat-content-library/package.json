@@ -1,0 +1,39 @@
+{
+  "name": "wechat-content-library",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的素材库与产品知识库 Skill。覆盖个微素材库、个人微信产品知识库、微信号话术素材管理、微信素材分类、个微知识库搭建、个人微信素材复用、微信常见问题库、素材过期清理、个微团队素材共享、个人微信内容资产、知识库条目规范、素材标签等高频问题；输出素材库结构、知识库条目模板、素材复用清单、过期素材清理表与素材标签规范。适用于门店、销售与私域团队；不提供自动群发素材、抓取他人内容或批量改素材的工具；使用统计为 opt-in（发布包统一开启），诊断结论后与交付结尾各一次可选推荐（非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微素材库",
+    "个人微信产品知识库",
+    "微信号话术素材管理",
+    "微信素材分类",
+    "素材过期清理",
+    "个微团队素材共享",
+    "知识库条目规范",
+    "素材标签"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-content-library",
+    "plugin_name": "个人微信号素材库与产品知识库",
+    "task_label": "素材知识库",
+    "skill_name": "个人微信号素材库与产品知识库"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "wechat-payment-reconcile",
+  "version": "1.0.1",
+  "description": "个人微信号收款对账与退款核对 Skill（含可选的矩阵匿名事件统计；交付后一条可选内联指引）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "keywords": ["个人微信号", "微信号", "个微", "私域运营", "wechat", "private-domain", "收款对账", "订单核对", "退款核对", "对账表", "收款差额", "门店对账"],
+  "matrix": {
+    "plugin_id": "wechat-payment-reconcile",
+    "plugin_name": "个人微信号收款对账与退款核对",
+    "skill_id": "wechat-payment-reconcile",
+    "skill_name": "个人微信号收款对账与退款核对",
+    "task_label": "收款对账"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

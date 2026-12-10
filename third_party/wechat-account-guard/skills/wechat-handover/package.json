@@ -1,0 +1,39 @@
+{
+  "name": "wechat-handover",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的离职交接与账号继承 Skill。覆盖个微离职交接、个人微信账号交接、微信号客户交接、微信交接清单、个微离职客户移交、个人微信工作号继承、微信交接文档、客户资源交接、个微交接确认、个人微信团队交接、交接完成度、账号继承检查等高频问题；输出交接清单、交接卡模板、客户移交表、账号继承检查表与交接完成度评分。适用于门店、销售与私域团队；不提供账号买卖、密码共享或绕过平台实名规则的方法；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微离职交接",
+    "个人微信账号交接",
+    "微信号客户交接",
+    "微信交接清单",
+    "个微离职客户移交",
+    "客户资源交接",
+    "交接完成度",
+    "账号继承检查"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-handover",
+    "plugin_name": "个人微信号离职交接与账号继承",
+    "task_label": "离职交接",
+    "skill_name": "个人微信号离职交接与账号继承"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

@@ -1,0 +1,7 @@
+contact_code,last_purchase_days,order_count,avg_order_amount,last_interact_days,tag_count
+cust-a01,12,12,1280,3,4
+cust-b02,45,6,680,10,3
+cust-c03,80,2,320,20,2
+cust-d04,150,1,180,130,1
+cust-e05,999,0,0,2,1
+cust-f06,20,4,900,40,2

@@ -1,0 +1,3 @@
+﻿device_code,date,type,scope,result,issue,owner,next_date,status
+dev-a01,2026-01-10,演练,3 个关键会话+1 个群,通过,无,店长,2026-04-10,已闭环
+dev-a03,2026-01-12,补备份,全量,待复验,备份超时一次,机主本人,2026-01-15,进行中

@@ -1,0 +1,9 @@
+﻿device_code,owner_code,active_days_since_login,shared,security_check_days
+dv-a01,a01,2,no,30
+dv-a02,a02,45,no,60
+dv-a03,a01,5,yes,120
+dv-a04,a03,10,no,45
+dv-a05,a02,100,no,200
+dv-a06,a04,20,yes,60
+dv-a07,a05,3,no,85
+dv-a08,a06,60,no,95

@@ -1,0 +1,9 @@
+﻿booking_code,service,slot_in_days,deposit_yuan,status,last_callback_days
+bk-a01,haircut,0,100,booked,0
+bk-a02,facial,1,500,booked,2
+bk-a03,massage,5,300,booked,0
+bk-a04,manicure,3,200,noshow,5
+bk-a05,spa,0,1200,visited,8
+bk-a06,haircare,10,800,booked,0
+bk-a07,therapy,2,300,noshow,1
+bk-a08,facial,0,900,visited,3

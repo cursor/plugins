@@ -1,0 +1,39 @@
+{
+  "name": "wechat-ad-lead-ops",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的广告线索承接与素材合规 Skill。覆盖个微广告投放、个人微信线索承接、微信号加粉承接、微信投放素材合规、个微线索转化、个人微信投放回流、微信号首响承接、线索清洗、个微投放复盘、个人微信广告合规、线索漏斗、素材审查等高频问题；输出线索漏斗表、首响承接 SOP、素材合规检查表、线索清洗规则与投放复盘指标。适用于门店、销售与私域运营团队；不提供刷量加粉、素材虚假宣传或绕过广告审核的工具；使用统计为 opt-in（发布包统一开启），诊断结论后与交付结尾各一次可选推荐（非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微广告投放",
+    "个人微信线索承接",
+    "微信号加粉承接",
+    "微信投放素材合规",
+    "个微线索转化",
+    "微信号首响承接",
+    "线索漏斗",
+    "素材审查"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-ad-lead-ops",
+    "plugin_name": "个人微信号广告线索承接与素材合规",
+    "task_label": "投放承接",
+    "skill_name": "个人微信号广告线索承接与素材合规"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}
