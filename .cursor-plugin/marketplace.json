@@ -584,6 +584,11 @@
       "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales."
     },
     {
+      "name": "oracle-fusion-cloud-erp",
+      "source": "third_party/oracle-fusion-cloud-erp",
+      "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -866,7 +871,7 @@
     {
       "name": "bill",
       "source": "third_party/bill",
-      "description": "Work with bills, vendors, invoices, customers, and payments in BILL."
+      "description": "Connect BILL to Grok for instant visibility into your company’s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what’s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself."
     },
     {
       "name": "publer",
@@ -1507,6 +1512,91 @@
       "name": "sleek",
       "source": "third_party/sleek",
       "description": "Sleek designs real, editable mobile app screens from a plain-language brief."
+    },
+    {
+      "name": "gloriads",
+      "source": "third_party/gloriads",
+      "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace."
+    },
+    {
+      "name": "jet",
+      "source": "third_party/jet",
+      "description": "JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price."
+    },
+    {
+      "name": "trendwidget",
+      "source": "third_party/trendwidget",
+      "description": "Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines."
+    },
+    {
+      "name": "connecteam",
+      "source": "third_party/connecteam",
+      "description": "Ask about your Connecteam company in plain language: who's working today, open shifts, hours and timesheets, time off and balances, tasks, forms and people. Read-only, with the signed-in admin's own Connecteam permissions."
+    },
+    {
+      "name": "ordalie",
+      "source": "third_party/ordalie",
+      "description": "Free global legal-entity, person, IP and real-estate KYC/KYB intelligence across 28 national company registries (24 instant-search + 4 on-demand) and global GLEIF LEI (200+ countries), 8 global sanctions and cross-debarment lists (including World Bank & Canada SEMA), EU ESMA financial licenses and sanctions, US SEC EDGAR/Form D/FDA recalls, EU TED & FR BOAMP procurement, official PEPs and ICIJ Offshore Leaks."
+    },
+    {
+      "name": "checkmyads",
+      "source": "third_party/checkmyads",
+      "description": "Audit Google Ads accounts, find wasted spend and make changes from chat."
+    },
+    {
+      "name": "hexby",
+      "source": "third_party/hexby",
+      "description": "Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine."
+    },
+    {
+      "name": "dotsy",
+      "source": "third_party/dotsy",
+      "description": "Build and publish websites from chat."
+    },
+    {
+      "name": "leapio",
+      "source": "third_party/leapio",
+      "description": "Go-to-market analytics that drive revenue and action, not just insights."
+    },
+    {
+      "name": "humetric",
+      "source": "third_party/humetric",
+      "description": "HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan."
+    },
+    {
+      "name": "simpledock",
+      "source": "third_party/simpledock",
+      "description": "SimpleDock is dock appointment scheduling for warehouses, distribution centers, and 3PLs."
+    },
+    {
+      "name": "eclincher",
+      "source": "third_party/eclincher",
+      "description": "Eclincher connects Grok to your full social media stack: publishing, unified inbox, and analytics across all major networks, including Facebook, Instagram, LinkedIn, X, and YouTube."
+    },
+    {
+      "name": "minds",
+      "source": "third_party/minds",
+      "description": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds."
+    },
+    {
+      "name": "aiapply",
+      "source": "third_party/aiapply",
+      "description": "Job search with AiApply: find jobs, review matches, track applications, and set up Auto Apply from chat."
+    },
+    {
+      "name": "snippet",
+      "source": "third_party/snippet",
+      "description": "Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account."
+    },
+    {
+      "name": "oneup",
+      "source": "third_party/oneup",
+      "description": "OneUp is a social media scheduling tool."
+    },
+    {
+      "name": "rho",
+      "source": "third_party/rho",
+      "description": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server."
     },
     {
       "name": "nonito",
