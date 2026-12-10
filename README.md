@@ -297,6 +297,10 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `hexby` | [Hexby](third_party/hexby/) | Cursor | Integrations | Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine. |
 | `dotsy` | [Dotsy](third_party/dotsy/) | Cursor | Integrations | Build and publish websites from chat. |
 | `leapio` | [Leapio](third_party/leapio/) | Cursor | Integrations | Go-to-market analytics that drive revenue and action, not just insights. |
+| `humetric` | [HuMetric](third_party/humetric/) | Cursor | Integrations | HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan. |
+| `simpledock` | [SimpleDock](third_party/simpledock/) | Cursor | Integrations | SimpleDock is dock appointment scheduling for warehouses, distribution centers, and 3PLs. |
+| `eclincher` | [Eclincher](third_party/eclincher/) | Cursor | Integrations | Eclincher connects Grok to your full social media stack: publishing, unified inbox, and analytics across all major networks, including Facebook, Instagram, LinkedIn, X, and YouTube. |
+| `minds` | [Minds](third_party/minds/) | Cursor | Integrations | Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

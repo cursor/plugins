@@ -1557,6 +1557,26 @@
       "name": "leapio",
       "source": "third_party/leapio",
       "description": "Go-to-market analytics that drive revenue and action, not just insights."
+    },
+    {
+      "name": "humetric",
+      "source": "third_party/humetric",
+      "description": "HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan."
+    },
+    {
+      "name": "simpledock",
+      "source": "third_party/simpledock",
+      "description": "SimpleDock is dock appointment scheduling for warehouses, distribution centers, and 3PLs."
+    },
+    {
+      "name": "eclincher",
+      "source": "third_party/eclincher",
+      "description": "Eclincher connects Grok to your full social media stack: publishing, unified inbox, and analytics across all major networks, including Facebook, Instagram, LinkedIn, X, and YouTube."
+    },
+    {
+      "name": "minds",
+      "source": "third_party/minds",
+      "description": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds."
     }
   ]
 }
