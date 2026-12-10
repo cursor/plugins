@@ -305,6 +305,13 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `snippet` | [Snippet](third_party/snippet/) | Cursor | Integrations | Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account. |
 | `oneup` | [OneUp](third_party/oneup/) | Cursor | Integrations | OneUp is a social media scheduling tool. |
 | `rho` | [Rho](third_party/rho/) | Cursor | Integrations | Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server. |
+| `helpdesky` | [Helpdesky](third_party/helpdesky/) | Cursor | Integrations | A helpdesk app for customer support and software documentation for apps and sites. |
+| `revensi` | [Revensi LLC](third_party/revensi/) | Cursor | Integrations | Build your next AI agent from a blueprint. |
+| `agentmash` | [AgentMash](third_party/agentmash/) | Cursor | Integrations | AgentMash lets a person search the posts they saved on X, LinkedIn, Instagram, Reddit, YouTube, and Facebook. |
+| `memoket` | [Memoket](third_party/memoket/) | Cursor | Integrations | Memoket is an AI voice recorder and companion app that turns meetings and conversations into transcripts, summaries, briefs, and action items. |
+| `daydream` | [Daydream](third_party/daydream/) | Cursor | Integrations | Describe a song and Daydream makes it: an original instrumental, up to two minutes, in the genre, mood, tempo and key you ask for, or a seamless loop for a game level. |
+| `section-store` | [Section Store](third_party/section-store/) | Cursor | Integrations | Build Shopify bundles and cart drawers in Section Store from chat. |
+| `morel` | [Morel](third_party/morel/) | Cursor | Integrations | Morel is a social food app (morel.app). |
 | `nonito` | [Nonito](third_party/nonito/) | Cursor | Integrations | Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email). |
 | `noticed` | [noticed](third_party/noticed/) | Cursor | Integrations | noticed brings together who you know, your relationship history, and who on your team can make an introduction. |
 | `versatly` | [Versatly](third_party/versatly/) | Cursor | Integrations | Trustline Sign is e-signature for AI agents and people. |

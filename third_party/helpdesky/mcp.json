@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "helpdesky": {
+      "type": "http",
+      "url": "https://helpdesky.io/mcp"
+    }
+  }
+}
