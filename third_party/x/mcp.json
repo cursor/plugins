@@ -7,6 +7,7 @@
         "CLIENT_ID": "NGdZYmo4VVp2T1BnRG55NlExOGQ6MTpjaQ",
         "scopes": [
           "tweet.read",
+          "tweet.write",
           "users.read",
           "follows.read",
           "space.read",
@@ -24,7 +25,7 @@
           "calls.write",
           "broadcast.read",
           "broadcast.write",
-          "media.write",
+          "media",
           "developer.billing.write",
           "developer.write",
           "offline.access"

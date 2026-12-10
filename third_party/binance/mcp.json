@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "binance": {
+      "type": "http",
+      "url": "https://mcp.binance.com/mcp_server/mcp",
+      "placement": "server"
+    }
+  }
+}

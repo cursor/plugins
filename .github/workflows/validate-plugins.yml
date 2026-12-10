@@ -20,16 +20,19 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
-        run: npm install --no-save ajv ajv-formats
+        run: npm install --no-save ajv ajv-formats fast-check@4.5.3
 
       - name: Validate plugin definitions
         run: node scripts/validate-plugins.mjs
 
-      - name: Test marketplace name validation
-        run: node --test scripts/validate-marketplace-names.test.mjs
+      - name: Test the new plugin auto-merge check
+        run: node --test scripts/test/*.test.mjs scripts/validate-marketplace-names.test.mjs
 
       - name: Check generated pstack harness trees
         run: node scripts/generate-pstack-harness-trees.mjs --check
+
+      - name: Test pstack skill scripts
+        run: node --disable-warning=ExperimentalWarning --test pstack/skills/*/scripts/test/*.test.ts

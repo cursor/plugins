@@ -1,0 +1,36 @@
+{
+  "name": "ipinfo",
+  "displayName": "IPinfo",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://ipinfo.io/developers/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "ipinfo",
+    "ip address",
+    "ip lookup",
+    "geolocation",
+    "asn",
+    "vpn detection",
+    "proxy detection",
+    "residential proxy",
+    "tor",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "ipinfo",
+    "network",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
