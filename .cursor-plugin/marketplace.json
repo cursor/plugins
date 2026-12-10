@@ -1634,6 +1634,21 @@
       "description": "Morel is a social food app (morel.app)."
     },
     {
+      "name": "nonito",
+      "source": "third_party/nonito",
+      "description": "Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email)."
+    },
+    {
+      "name": "noticed",
+      "source": "third_party/noticed",
+      "description": "noticed brings together who you know, your relationship history, and who on your team can make an introduction."
+    },
+    {
+      "name": "versatly",
+      "source": "third_party/versatly",
+      "description": "Trustline Sign is e-signature for AI agents and people."
+    },
+    {
       "name": "sota2",
       "source": "third_party/sota2",
       "description": "Find and compare AI solutions by industry and task."
