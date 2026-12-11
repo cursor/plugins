@@ -1334,6 +1334,11 @@
       "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account."
     },
     {
+      "name": "flux",
+      "source": "third_party/flux",
+      "description": "Generate Flux images and retrieve the finished image."
+    },
+    {
       "name": "bilance",
       "source": "third_party/bilance",
       "description": "Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money."
