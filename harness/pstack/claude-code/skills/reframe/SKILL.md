@@ -13,4 +13,4 @@ If their description could name more than one problem, first list the two or thr
 3. Name what they didn't mention but should care about.
 4. Rewrite their description with the new words.
 
-Open every link and confirm it uses the term that way. Cut any citation you can't confirm. No padding.
+Open every link and confirm it uses the term that way. If a link won't open, find another source that states the same thing: the original paper, an official mirror, or another authoritative page. Cut a citation only when no source you can open confirms it, and keep the term when another source does. No padding.
