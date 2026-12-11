@@ -139,6 +139,11 @@
       "description": "Query search performance, inspect URLs, and manage sitemaps."
     },
     {
+      "name": "google-search",
+      "source": "third_party/google-search",
+      "description": "Search Google web results in Cursor Agent."
+    },
+    {
       "name": "gong",
       "source": "third_party/gong",
       "description": "Pull account summaries, deal insights, and call briefs."
