@@ -1124,6 +1124,11 @@
       "description": "Render images, PDFs, and MP4 videos from Templated templates, and manage templates, folders, uploads, and fonts."
     },
     {
+      "name": "gpt-image",
+      "source": "third_party/gpt-image",
+      "description": "Generate or edit GPT Image pictures with Ace Data Cloud; retrieve completed images using the original task ID."
+    },
+    {
       "name": "redirhub",
       "source": "third_party/redirhub",
       "description": "Create redirects, branded short links, QR codes, and site migrations, connect domains and check DNS, and read click stats and access logs with RedirHub."
