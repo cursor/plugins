@@ -714,6 +714,11 @@
       "description": "Review Trainerize clients and check-ins, and update macros, messages, and programs."
     },
     {
+      "name": "face-transform",
+      "source": "third_party/face-transform",
+      "description": "Analyze and transform faces through Ace Data Cloud."
+    },
+    {
       "name": "mixpanel",
       "source": "third_party/mixpanel",
       "description": "Query events, funnels, flows, and retention in Mixpanel, and manage dashboards, cohorts, experiments, and feature flags."
