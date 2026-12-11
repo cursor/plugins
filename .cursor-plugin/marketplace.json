@@ -1034,6 +1034,11 @@
       "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour."
     },
     {
+      "name": "grok-video",
+      "source": "third_party/grok-video",
+      "description": "Generate Grok Video clips and retrieve the finished video."
+    },
+    {
       "name": "pixverse",
       "source": "third_party/pixverse",
       "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse."
