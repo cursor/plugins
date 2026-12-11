@@ -1,0 +1,34 @@
+{
+  "name": "pstack",
+  "version": "0.15.51",
+  "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+  "author": {
+    "name": "Lauren Tan"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "workflow",
+    "principles",
+    "agent-style",
+    "subagents",
+    "unslop"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "pstack",
+    "shortDescription": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+    "longDescription": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence. Ships 59 agent skills under `skills/`.",
+    "developerName": "Lauren Tan",
+    "category": "Coding",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://github.com/cursor/plugins/tree/main/pstack",
+    "supportURL": "https://github.com/cursor/plugins/issues",
+    "logo": "./assets/logo.png"
+  }
+}
