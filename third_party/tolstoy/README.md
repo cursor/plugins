@@ -61,7 +61,7 @@ Tolstoy documents these 25 tools. App-aware clients also get an interactive Tols
 - Tolstoy MCP on GitHub: https://github.com/GoTolstoy/mcp
 - Server URL: https://apilb.gotolstoy.com/mcp/v1/mcp
 
-Logo is the official logo published in Tolstoy's `GoTolstoy/mcp` repository on GitHub (`assets/icon.png`).
+Logo is the official logo published in Tolstoy's `GoTolstoy/mcp` repository on GitHub (`assets/icon.png`), resized to 256×256.
 
 ## License
 
