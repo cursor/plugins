@@ -31,6 +31,12 @@ claude code prefixes plugin commands and agents, so `/poteto-mode` is `/pstack:p
 
 claude code installs a generated copy of pstack, including this readme and the guide, from [`harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack) at the repository root. after you change pstack, run `node scripts/generate-pstack-harness-trees.mjs` from the repository root and commit the result. ci fails while the generated copy is out of date.
 
+### selecting poteto-mode in Codex on Windows
+
+With the skill installed, open a new local chat and type `@poteto-mode` in the composer. When **Poteto Mode** appears with its skill description, press Enter once to select it. The composer now shows **Poteto Mode**. Type your task after it.
+
+On Windows desktop version 26.1120.6357.0, typing `/poteto-mode` on the same setup found only the separately configured custom prompt, `prompts:poteto-mode`. If the skill is missing from the `@` picker, include your desktop version and install method when reporting it in [#734](https://github.com/cursor/plugins/issues/734).
+
 ## get started
 
 two steps:
