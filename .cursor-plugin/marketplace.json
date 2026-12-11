@@ -1074,6 +1074,11 @@
       "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy."
     },
     {
+      "name": "seedance",
+      "source": "third_party/seedance",
+      "description": "Generate Seedance text-to-video or image-to-video with Ace Data Cloud and retrieve completed videos by task ID."
+    },
+    {
       "name": "fish-audio",
       "source": "third_party/fish-audio",
       "description": "Generate speech, clone and design voices, transcribe audio, make sound effects, images, and video, and build Story Studio audiobooks and podcasts with Fish Audio."
