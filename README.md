@@ -376,3 +376,10 @@ To see what the workflow would decide for a pull request without merging it, run
 ## License
 
 MIT
+
+## Local Validation
+
+Run parallel validator locally:
+```bash
+python3 .github/scripts/validate.py
+```
