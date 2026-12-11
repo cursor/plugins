@@ -33,17 +33,30 @@ pstack skills use Cursor names. In Claude Code, read this file once per session,
 | Cursor | Claude Code |
 | --- | --- |
 | `claude-<family>-<version>-<effort>[-fast]`, such as `claude-opus-5-5-xhigh` | `model: "opus"` and `effort: "xhigh"`. `model` takes only `opus`, `sonnet`, `haiku`, `fable`. Drop `-fast`. |
-| A `gemini-*` or other non-Claude slug | Omit `model` so the agent runs on the session model, and say so. |
+| A `gemini-*` slug | When `agy`, the Antigravity CLI, is on the path and `agy models` lists the slug, run the seat through `agy`. See Gemini seats. Otherwise omit `model` so the agent runs on the session model, and say so. |
+| Any other non-Claude slug | Omit `model` so the agent runs on the session model, and say so. |
 | `auto` or `inherit-parent` | Omit `model`. |
 | The `pstack-models.mdc` rule, `~/.cursor/rules/pstack-models.mdc` | `~/.claude/rules/pstack-models.md`. Claude Code loads it into every new session, so its role lines are already in context. If they are not, read the file. If the file or the role's line is missing, use the skill's default slug. |
 | A role value `<model> <effort>`, such as `opus high` | `model: "opus"` and `effort: "high"`. |
+
+## Gemini seats
+
+The `Agent` tool runs only Claude models. The Antigravity CLI, `agy`, runs Gemini from the shell. A `gemini-*` seat that runs through `agy` counts as a vendor other than Claude, so it can be the arena cross-judge.
+
+- Do not spawn an `Agent` for the seat. An agent that relays the brief can also rewrite the answer.
+- Give the seat its own folder. Make it with `git worktree add` when the seat edits a repository.
+- Write the seat's whole brief to `brief.md` in that folder, with absolute paths for every file it names.
+- Start `cd <seat folder> && agy --model <slug> --output-format json --print="$(cat brief.md)" > seat.json 2> seat.err` with `Bash` in the background. `agy` takes the prompt only when it is attached to `--print` with `=`.
+- For a readonly seat, such as the arena cross-judge, add `--mode plan` after `--model <slug>`. As for `readonly: true`, the brief also says "do not edit files", and you check `git status` afterward when the seat read a repository.
+- When the command exits, the seat's report is `jq -r .response seat.json`, and the files it wrote are in its folder.
+- A failure is a non-zero exit or a `.status` other than `SUCCESS`. On a failure, skip the arena cross-judge, because the session model is the parent's vendor. Run any other seat on the session model. Say which happened.
 
 ## setup-pstack
 
 Claude Code loads every `.md` file in `~/.claude/rules/` into each new session, so `setup-pstack` writes its rule there. Follow its steps with these changes:
 
-- Detect. The detected models are the `model` values that the `Agent` tool schema lists, each with an effort from its `effort` values. Write a real model as `<model> <effort>`, such as `opus xhigh`. The effort is the last token, so the budget step works as written.
-- Defaults. Map each default slug with the rows above: `claude-opus-5-5-xhigh-fast` is `opus xhigh`, `claude-opus-5-5-high-fast` is `opus high`, `claude-fable-5-2-high` is `fable high`, and `gemini-4-neon-xhigh` is `inherit-parent`.
+- Detect. The detected models are the `model` values that the `Agent` tool schema lists, each with an effort from its `effort` values. Write a real model as `<model> <effort>`, such as `opus xhigh`. The effort is the last token, so the budget step works as written. When `agy` is on the path, each `gemini-*` slug that `agy models` prints is also a detected model. Write it as the slug, such as `gemini-4-neon-xhigh`.
+- Defaults. Map each default slug with the rows above: `claude-opus-5-5-xhigh-fast` is `opus xhigh`, `claude-opus-5-5-high-fast` is `opus high`, `claude-fable-5-2-high` is `fable high`, and `gemini-4-neon-xhigh` stays `gemini-4-neon-xhigh` when it is detected and is `inherit-parent` otherwise.
 - Write. Write `~/.claude/rules/pstack-models.md` with no frontmatter, then the comment lines, the `# budget` line, and one line per role from step 5. Overwrite the whole file. Never put the role lines in `CLAUDE.md` or `AGENTS.md`.
 
 ## Paths
