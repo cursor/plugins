@@ -9,6 +9,7 @@ import {
   buildReviewThreads,
   mapRollupNode,
   orderStack,
+  parseDiscussionSinceHead,
   parseFastCheck,
   parsePullRequest,
   parseReviewThreadPage,
@@ -495,4 +496,70 @@ printf '%s\\n' '[{"number":42,"headRefName":"feature","baseRefName":"main","isCr
     }
   });
 
+});
+
+describe("discussion posted after the head commit", () => {
+  const headCommittedDate = "2026-01-01T00:00:00Z";
+  const commits = [
+    { oid: "old", committedDate: "2025-12-31T00:00:00Z" },
+    { oid: "head", committedDate: headCommittedDate },
+  ];
+
+  it("reports a top-level comment posted after the head commit", () => {
+    const items = parseDiscussionSinceHead(
+      commits,
+      [
+        {
+          author: { login: "reviewer" },
+          body: "please also handle X",
+          createdAt: "2026-01-02T00:00:00Z",
+        },
+      ],
+      []
+    );
+    expect(items.map((item) => [item.kind, item.authorLogin, item.body])).toEqual([
+      ["comment", "reviewer", "please also handle X"],
+    ]);
+  });
+
+  it("reports the body of a review posted after the head commit", () => {
+    const items = parseDiscussionSinceHead(commits, [], [
+      {
+        author: { login: "reviewer" },
+        state: "CHANGES_REQUESTED",
+        body: "needs changes",
+        submittedAt: "2026-01-02T00:00:00Z",
+      },
+    ]);
+    expect(items.map((item) => [item.kind, item.reviewState])).toEqual([
+      ["review", "CHANGES_REQUESTED"],
+    ]);
+  });
+
+  it("ignores discussion at or before the head commit, empty bodies, and bots", () => {
+    expect(
+      parseDiscussionSinceHead(
+        commits,
+        [
+          { author: { login: "reviewer" }, body: "at head", createdAt: headCommittedDate },
+          { author: { login: "reviewer" }, body: "older", createdAt: "2025-12-30T00:00:00Z" },
+          { author: { login: "reviewer" }, body: "   ", createdAt: "2026-01-02T00:00:00Z" },
+          {
+            author: { login: "cla-bot[bot]" },
+            body: "sign the CLA",
+            createdAt: "2026-01-02T00:00:00Z",
+          },
+        ],
+        []
+      )
+    ).toEqual([]);
+  });
+
+  it("stays empty when the head commit date is unknown", () => {
+    expect(
+      parseDiscussionSinceHead(undefined, [
+        { author: { login: "reviewer" }, body: "later", createdAt: "2026-01-02T00:00:00Z" },
+      ])
+    ).toEqual([]);
+  });
 });
