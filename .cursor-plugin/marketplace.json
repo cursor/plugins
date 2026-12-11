@@ -1209,6 +1209,11 @@
       "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat."
     },
     {
+      "name": "qwen-image",
+      "source": "third_party/qwen-image",
+      "description": "Generate or edit Qwen Image pictures through Ace Data Cloud and retrieve completed results."
+    },
+    {
       "name": "zarla",
       "source": "third_party/zarla",
       "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos."
