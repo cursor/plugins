@@ -307,6 +307,25 @@ this fork adds self-hosted **GitLab** support alongside GitHub, touching only th
 
 **why REST/CLI and not MCP**: the watcher is a polling loop with a pure-function verdict policy — as a CLI it runs in the background, under `/loop`, and in any harness, and the policy stays unit-tested. an MCP tool call is one in-turn request, so polling would eat agent turns and the verdict logic would become prose. an MCP channel is still possible today through a standard MCP server wrapping REST v4 (run locally with `GITLAB_URL` + `GITLAB_TOKEN`); ad-hoc browsing can prefer such session MCP tools when configured, while the watcher stays the CLI. the **native** GitLab `/api/v4/mcp` endpoint does not exist on 17.8.x (checked: 404).
 
+**MCP channel, verified config** (reference implementation `@modelcontextprotocol/server-gitlab`, stdio): for a self-signed instance, extract the server cert into a pem file and point `NODE_EXTRA_CA_CERTS` at it; the token lives in the server env, not in argv:
+
+```json
+{
+  "mcpServers": {
+    "gitlab": {
+      "command": "mcp-server-gitlab",
+      "env": {
+        "GITLAB_PERSONAL_ACCESS_TOKEN": "glpat-...",
+        "GITLAB_API_URL": "https://gitlab.example.com/api/v4",
+        "NODE_EXTRA_CA_CERTS": "/path/to/gitlab-ca.pem"
+      }
+    }
+  }
+}
+```
+
+this surface is 9 tools (file read/write, repo search/create/fork, branch, issue, create-MR) — no MR-state, discussion, or pipeline reads, so it complements the watcher for ad-hoc file/issue work and never replaces it. prefer a `read_api`-scoped token here; the delivery flow stays on git + the watcher, not on `push_files`.
+
 planned upstream: a `GlabGitLabReader` beside `GhGitHubReader` in `watch-pr/`, once this stabilizes.
 
 ## license
