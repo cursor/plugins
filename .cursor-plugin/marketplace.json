@@ -1259,6 +1259,11 @@
       "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw."
     },
     {
+      "name": "midjourney",
+      "source": "third_party/midjourney",
+      "description": "Generate Midjourney images and retrieve the finished image."
+    },
+    {
       "name": "paidsync",
       "source": "third_party/paidsync",
       "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai."
