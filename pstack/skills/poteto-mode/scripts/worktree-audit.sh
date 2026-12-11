@@ -59,6 +59,7 @@ fi
 # state. Origin when its CLI can read this repo's PRs, otherwise gh. Empty when
 # neither can.
 prs=$(mktemp)
+trap 'rm -f "$prs"' EXIT INT TERM
 if command -v origin >/dev/null 2>&1 \
 	&& raw=$(origin pr list --author "@me" --state all --limit 1000 \
 		--json number,status,headRef 2>/dev/null); then
