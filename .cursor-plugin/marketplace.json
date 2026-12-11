@@ -866,12 +866,12 @@
     {
       "name": "apero",
       "source": "third_party/apero",
-      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Qu\u00e9bec, through Apero's official MCP server."
     },
     {
       "name": "bill",
       "source": "third_party/bill",
-      "description": "Connect BILL to Grok for instant visibility into your company’s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what’s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself."
+      "description": "Connect BILL to Grok for instant visibility into your company\u2019s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what\u2019s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself."
     },
     {
       "name": "publer",
@@ -926,7 +926,7 @@
     {
       "name": "binance",
       "source": "third_party/binance",
-      "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates."
+      "description": "Read live Binance market data with no sign-in, including USD\u24c8-M futures prices, price tickers, order books, candlesticks, and funding rates."
     },
     {
       "name": "glassnode",
@@ -1537,6 +1537,146 @@
       "name": "ordalie",
       "source": "third_party/ordalie",
       "description": "Free global legal-entity, person, IP and real-estate KYC/KYB intelligence across 28 national company registries (24 instant-search + 4 on-demand) and global GLEIF LEI (200+ countries), 8 global sanctions and cross-debarment lists (including World Bank & Canada SEMA), EU ESMA financial licenses and sanctions, US SEC EDGAR/Form D/FDA recalls, EU TED & FR BOAMP procurement, official PEPs and ICIJ Offshore Leaks."
+    },
+    {
+      "name": "checkmyads",
+      "source": "third_party/checkmyads",
+      "description": "Audit Google Ads accounts, find wasted spend and make changes from chat."
+    },
+    {
+      "name": "hexby",
+      "source": "third_party/hexby",
+      "description": "Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine."
+    },
+    {
+      "name": "dotsy",
+      "source": "third_party/dotsy",
+      "description": "Build and publish websites from chat."
+    },
+    {
+      "name": "leapio",
+      "source": "third_party/leapio",
+      "description": "Go-to-market analytics that drive revenue and action, not just insights."
+    },
+    {
+      "name": "humetric",
+      "source": "third_party/humetric",
+      "description": "HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan."
+    },
+    {
+      "name": "simpledock",
+      "source": "third_party/simpledock",
+      "description": "SimpleDock is dock appointment scheduling for warehouses, distribution centers, and 3PLs."
+    },
+    {
+      "name": "eclincher",
+      "source": "third_party/eclincher",
+      "description": "Eclincher connects Grok to your full social media stack: publishing, unified inbox, and analytics across all major networks, including Facebook, Instagram, LinkedIn, X, and YouTube."
+    },
+    {
+      "name": "minds",
+      "source": "third_party/minds",
+      "description": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds."
+    },
+    {
+      "name": "aiapply",
+      "source": "third_party/aiapply",
+      "description": "Job search with AiApply: find jobs, review matches, track applications, and set up Auto Apply from chat."
+    },
+    {
+      "name": "snippet",
+      "source": "third_party/snippet",
+      "description": "Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account."
+    },
+    {
+      "name": "oneup",
+      "source": "third_party/oneup",
+      "description": "OneUp is a social media scheduling tool."
+    },
+    {
+      "name": "rho",
+      "source": "third_party/rho",
+      "description": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server."
+    },
+    {
+      "name": "helpdesky",
+      "source": "third_party/helpdesky",
+      "description": "A helpdesk app for customer support and software documentation for apps and sites."
+    },
+    {
+      "name": "revensi",
+      "source": "third_party/revensi",
+      "description": "Build your next AI agent from a blueprint."
+    },
+    {
+      "name": "agentmash",
+      "source": "third_party/agentmash",
+      "description": "AgentMash lets a person search the posts they saved on X, LinkedIn, Instagram, Reddit, YouTube, and Facebook."
+    },
+    {
+      "name": "memoket",
+      "source": "third_party/memoket",
+      "description": "Memoket is an AI voice recorder and companion app that turns meetings and conversations into transcripts, summaries, briefs, and action items."
+    },
+    {
+      "name": "daydream",
+      "source": "third_party/daydream",
+      "description": "Describe a song and Daydream makes it: an original instrumental, up to two minutes, in the genre, mood, tempo and key you ask for, or a seamless loop for a game level."
+    },
+    {
+      "name": "section-store",
+      "source": "third_party/section-store",
+      "description": "Build Shopify bundles and cart drawers in Section Store from chat."
+    },
+    {
+      "name": "morel",
+      "source": "third_party/morel",
+      "description": "Morel is a social food app (morel.app)."
+    },
+    {
+      "name": "nonito",
+      "source": "third_party/nonito",
+      "description": "Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email)."
+    },
+    {
+      "name": "noticed",
+      "source": "third_party/noticed",
+      "description": "noticed brings together who you know, your relationship history, and who on your team can make an introduction."
+    },
+    {
+      "name": "versatly",
+      "source": "third_party/versatly",
+      "description": "Trustline Sign is e-signature for AI agents and people."
+    },
+    {
+      "name": "sota2",
+      "source": "third_party/sota2",
+      "description": "Find and compare AI solutions by industry and task."
+    },
+    {
+      "name": "asinrating",
+      "source": "third_party/asinrating",
+      "description": "ASINRating is a read-only MCP connector that gives AI agents structured Amazon shopping intelligence: Top-100 BSR rankings, product profiles, price and price-change history, category briefs, and side-by-side comparisons across core subcategories."
+    },
+    {
+      "name": "grocerypulse",
+      "source": "third_party/grocerypulse",
+      "description": "Compares a grocery list across Canadian chains in 16 cities (all 10 provincial capitals), with dated prices, coverage and links to each store's own product pages."
+    },
+    {
+      "name": "salsmart",
+      "source": "third_party/salsmart",
+      "description": "Search Israeli supermarket prices by Hebrew or English name, manufacturer or exact barcode."
+    },
+    {
+      "name": "podtyper",
+      "source": "third_party/podtyper",
+      "description": "Turn a Spotify, Apple Podcasts, YouTube, or direct audio link into a transcript. Podtyper labels who spoke when and infers speaker names. Track progress, search transcripts and read timestamped excerpts and saved insights."
+    },
+    {
+      "name": "runneth",
+      "source": "third_party/runneth",
+      "description": "Runneth is Motion's creative strategy teammate. Connect it and your assistant hands off any question that depends on your brand's ads, so you get answers from your real results instead of general advice."
     },
     {
       "name": "notfair",

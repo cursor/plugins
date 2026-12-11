@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "runneth": {
+      "type": "http",
+      "url": "https://mcp.runneth.com",
+      "placement": "server"
+    }
+  }
+}

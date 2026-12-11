@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "revensi": {
+      "type": "http",
+      "url": "https://app.revensi.com/mcp"
+    }
+  }
+}
