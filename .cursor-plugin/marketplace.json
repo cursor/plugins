@@ -999,6 +999,11 @@
       "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI."
     },
     {
+      "name": "suno",
+      "source": "third_party/suno",
+      "description": "Generate Suno music and lyrics with Ace Data Cloud; query the original task ID for completed audio."
+    },
+    {
       "name": "quantum-metric",
       "source": "third_party/quantum-metric",
       "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric."
