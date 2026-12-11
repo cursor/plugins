@@ -1,0 +1,4 @@
+{
+  "sandboxed": true,
+  "rejected": "the comparator does not permit the axiom CustomAxiom.oracle"
+}

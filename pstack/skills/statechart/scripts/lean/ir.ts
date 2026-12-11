@@ -1,5 +1,5 @@
 export const FORMAT_VERSION = 1 as const;
-export const SUPPORTED_LEAN = "v4.34.1" as const;
+export const SUPPORTED_LEAN = "v4.36.0" as const;
 export const STANDARD_AXIOMS = ["propext", "Classical.choice", "Quot.sound"] as const;
 export const COMPILER_AXIOMS = [
   "Lean.ofReduceBool",
@@ -289,9 +289,30 @@ export type LemmaViewApplied = {
   hiddenCount: number;
 };
 
+export type Gate = { sandboxed: boolean; challenge?: string; rejected?: string };
+
+export function parseGate(text: string): Gate {
+  const raw: unknown = JSON.parse(text);
+  const { sandboxed, challenge, rejected } = (raw ?? {}) as Record<string, unknown>;
+  const optional = (v: unknown) => v === undefined || (typeof v === "string" && v.length > 0);
+  if (
+    Array.isArray(raw) ||
+    typeof sandboxed !== "boolean" ||
+    !optional(challenge) ||
+    !optional(rejected)
+  )
+    throw new Error("gate.json is malformed.");
+  return {
+    sandboxed,
+    challenge: challenge as string | undefined,
+    rejected: rejected as string | undefined,
+  };
+}
+
 export type LeanCompileOptions = {
   view?: CheckedLeanView;
   tactics?: boolean;
+  gate?: Gate;
 };
 
 export type FlowShape = "box" | "round" | "hexagon" | "circle" | "stub";
@@ -319,7 +340,7 @@ export type CompileOutput = {
 
 const STANDARD_SET: ReadonlySet<string> = new Set(STANDARD_AXIOMS);
 const COMPILER_SET: ReadonlySet<string> = new Set(COMPILER_AXIOMS);
-const NATIVE_AXIOM_RE = /(?:^|\.)_native\.[^.]+\.ax(?:_\d+)?$/;
+const NATIVE_AXIOM_RE = /(?:^|\.)_native\.[^.]+\.ax(?:_\d+)*$/;
 
 const STANDARD_CASE_TAGS: Readonly<Record<string, string>> = {
   mp: "Forward",

@@ -3,7 +3,16 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { parseFacts } from "./frontends/facts.ts";
-import { type Facts, shortName, SUPPORTED_LEAN } from "./ir.ts";
+import {
+  type Facts,
+  type Gate,
+  isSyntheticNativeAx,
+  list,
+  parseGate,
+  shortName,
+  STANDARD_AXIOMS,
+  SUPPORTED_LEAN,
+} from "./ir.ts";
 import {
   assertSupportedLean,
   miseLeanTool,
@@ -299,14 +308,46 @@ function bareSetup(filePath: string): string {
   });
 }
 
-export async function extractFactsBatch(input: {
-  file: string;
-  theorems: readonly string[];
-  signal?: AbortSignal;
-}): Promise<Facts[]> {
-  if (input.theorems.length === 0) return [];
-  const absFile = path.resolve(input.file);
-  if (!fs.existsSync(absFile)) throw new Error(`Cannot find Lean file ${input.file}.`);
+type Prepared = {
+  pkgDir: string;
+  hasLakefile: boolean;
+  relFile: string;
+  toolchain: Toolchain;
+  setupJson: string;
+};
+
+const userName = (name: string) => name.replace(/^_private\.(?:[^.]+\.)+\d+\./, "");
+
+export function resolveTheorem(names: readonly string[], query: string): string | undefined {
+  const exact = names.filter((name) => name === query || userName(name) === query);
+  const hits = exact.length > 0 ? exact : names.filter((n) => userName(n).endsWith(`.${query}`));
+  return hits.length === 1 ? hits[0] : undefined;
+}
+
+async function setupLakeFile(input: {
+  pkgDir: string;
+  absFile: string;
+  toolchain: Toolchain;
+  signal: AbortSignal | undefined;
+}): Promise<string> {
+  const rel = path.relative(input.pkgDir, input.absFile);
+  const setupRes = await runChild({
+    file: input.toolchain.lake,
+    args: ["setup-file", rel],
+    cwd: input.pkgDir,
+    env: input.toolchain.env,
+    signal: input.signal,
+  });
+  if (setupRes.status !== 0) {
+    const detail = setupRes.stderr.trim() || setupRes.stdout.trim() || setupRes.error?.message;
+    throw new Error(`lake setup-file failed for ${rel} (exit ${setupRes.status}):\n${detail}`);
+  }
+  return setupRes.stdout.trim();
+}
+
+async function prepare(file: string, signal: AbortSignal | undefined): Promise<Prepared> {
+  const absFile = path.resolve(file);
+  if (!fs.existsSync(absFile)) throw new Error(`Cannot find Lean file ${file}.`);
 
   const pkg = findPackageRoot(absFile);
   const pinnedVersion = pkg.toolchainFile
@@ -314,44 +355,42 @@ export async function extractFactsBatch(input: {
     : undefined;
   if (pinnedVersion) assertSupportedLean(pinnedVersion);
 
-  const toolchain = await resolveToolchain({
-    pkgDir: pkg.dir,
-    pinnedVersion,
-    signal: input.signal,
-  });
+  const toolchain = await resolveToolchain({ pkgDir: pkg.dir, pinnedVersion, signal });
 
-  let setupJson: string;
-  if (pkg.hasLakefile) {
-    const rel = path.relative(pkg.dir, absFile);
-    const setupRes = await runChild({
-      file: toolchain.lake,
-      args: ["setup-file", rel],
-      cwd: pkg.dir,
-      env: toolchain.env,
-      signal: input.signal,
-    });
-    if (setupRes.status !== 0) {
-      const detail = setupRes.stderr.trim() || setupRes.stdout.trim() || setupRes.error?.message;
-      throw new Error(`lake setup-file failed for ${rel} (exit ${setupRes.status}):\n${detail}`);
-    }
-    setupJson = setupRes.stdout.trim();
-  } else {
-    setupJson = bareSetup(absFile);
-  }
+  const setupJson = pkg.hasLakefile
+    ? await setupLakeFile({ pkgDir: pkg.dir, absFile, toolchain, signal })
+    : bareSetup(absFile);
+  const relFile = path.relative(pkg.dir, absFile) || path.basename(absFile);
+  return { pkgDir: pkg.dir, hasLakefile: pkg.hasLakefile, relFile, toolchain, setupJson };
+}
 
+export async function extractFactsBatch(input: {
+  file: string;
+  theorems: readonly string[];
+  signal?: AbortSignal;
+}): Promise<Facts[]> {
+  if (input.theorems.length === 0) return [];
+  return extractPrepared(await prepare(input.file, input.signal), input.theorems, input.signal);
+}
+
+async function extractPrepared(
+  prepared: Prepared,
+  theorems: readonly string[],
+  signal: AbortSignal | undefined,
+): Promise<Facts[]> {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-lean-"));
   try {
     const setupPath = path.join(tmpDir, "setup.json");
     const outPath = path.join(tmpDir, "facts.ndjson");
-    fs.writeFileSync(setupPath, setupJson, "utf8");
+    fs.writeFileSync(setupPath, prepared.setupJson, "utf8");
     const extractor = path.join(import.meta.dirname, "Extract.lean");
-    const relFile = path.relative(pkg.dir, absFile) || path.basename(absFile);
+    const { relFile } = prepared;
     const res = await runChild({
-      file: toolchain.lean,
-      args: ["--run", extractor, setupPath, outPath, relFile, ...input.theorems],
-      cwd: pkg.dir,
-      env: toolchain.env,
-      signal: input.signal,
+      file: prepared.toolchain.lean,
+      args: ["--run", extractor, setupPath, outPath, relFile, ...theorems],
+      cwd: prepared.pkgDir,
+      env: prepared.toolchain.env,
+      signal,
     });
     if (res.status !== 0) {
       const detail = res.stderr.trim() || res.stdout.trim() || res.error?.message;
@@ -362,14 +401,179 @@ export async function extractFactsBatch(input: {
       .split(/\r?\n/)
       .map((line) => line.trim())
       .filter((line) => line.length > 0);
-    if (lines.length !== input.theorems.length) {
+    if (lines.length !== theorems.length) {
       throw new Error(
-        `Extract.lean returned ${lines.length} results for ${input.theorems.length} theorems in ${relFile}.`,
+        `Extract.lean returned ${lines.length} results for ${theorems.length} theorems in ${relFile}.`,
       );
     }
     return lines.map(parseFacts);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+}
+
+const moduleOf = (setupJson: string): string => (JSON.parse(setupJson) as { name: string }).name;
+
+async function comparatorProject(
+  prepared: Prepared,
+  file: string,
+  challenge: { module?: string; file?: string },
+  scratch: string,
+  signal: AbortSignal | undefined,
+): Promise<{ dir: string; solution: string; challenge: string }> {
+  const solution = moduleOf(prepared.setupJson);
+  if (prepared.hasLakefile)
+    return { dir: prepared.pkgDir, solution, challenge: challenge.module ?? solution };
+  const dir = path.join(scratch, "project");
+  fs.mkdirSync(dir);
+  const libs = [solution];
+  fs.copyFileSync(path.resolve(file), path.join(dir, `${solution}.lean`));
+  if (challenge.file) {
+    libs.push("StatechartChallenge");
+    fs.copyFileSync(path.resolve(challenge.file), path.join(dir, "StatechartChallenge.lean"));
+  }
+  fs.writeFileSync(path.join(dir, "lean-toolchain"), `leanprover/lean4:${SUPPORTED_LEAN}\n`);
+  fs.writeFileSync(
+    path.join(dir, "lakefile.lean"),
+    `import Lake\nopen Lake DSL\npackage «statechart_proof»\n${libs.map((l) => `lean_lib «${l}»\n`).join("")}`,
+  );
+  const updated = await runChild({
+    file: prepared.toolchain.lake,
+    args: ["update"],
+    cwd: dir,
+    env: prepared.toolchain.env,
+    signal,
+  });
+  if (updated.status !== 0)
+    throw new Error(`lake update failed in a scratch package: ${updated.stderr.trim()}`);
+  return { dir, solution, challenge: libs.at(-1)! };
+}
+
+export function comparatorRejection(output: string, challenge = "the challenge"): string {
+  const differs = /Const does not match between challenge and target '(.+?)'/.exec(output);
+  if (differs) return `statement differs from ${challenge} (${differs[1]} differs)`;
+  const restated = /theorem statement do not match: '(.+?)'/.exec(output);
+  if (restated) return `statement differs from ${challenge} (${restated[1]} states something else)`;
+  const axiom = /Illegal axiom detected: '(.+?)'/.exec(output);
+  if (axiom)
+    return isSyntheticNativeAx(axiom[1])
+      ? "the comparator does not permit unchecked native code"
+      : `the comparator does not permit the axiom ${axiom[1]}`;
+  const kernels = [...new Set(output.match(/^.+?(?= kernel rejected the solution$)/gm) ?? [])];
+  const declined = new Set(output.match(/^.+?(?=: (?:declined|not implemented yet)\b)/gm) ?? []);
+  const rejecting = kernels.filter((k) => !declined.has(k));
+  if (rejecting.length > 0) return `the kernel rejects the proof (${rejecting.join(", ")})`;
+  if (/build failed/.test(output)) return "the file does not build with Lake";
+  if (kernels.length > 0)
+    return `the ${list(kernels)} kernels decline to check it, as it rests on axioms beyond the standard ones`;
+  return `Lake's comparator rejects it (${/^error: (.+)$/m.exec(output)?.[1] ?? "no reason given"})`;
+}
+
+async function challengeModule(
+  prepared: Prepared,
+  file: string,
+  challenge: string,
+  signal: AbortSignal | undefined,
+): Promise<string | undefined> {
+  const abs = path.resolve(challenge);
+  if (!fs.existsSync(abs)) throw new Error(`Cannot find the challenge file ${challenge}.`);
+  const pkg = findPackageRoot(abs);
+  if (!prepared.hasLakefile) {
+    if (pkg.hasLakefile)
+      throw new Error(`--challenge must also be a file with no package when ${file} has none.`);
+    if (pkg.toolchainFile)
+      assertSupportedLean(parseLeanToolchain(fs.readFileSync(pkg.toolchainFile, "utf8")));
+    return undefined;
+  }
+  if (!pkg.hasLakefile || fs.realpathSync(pkg.dir) !== fs.realpathSync(prepared.pkgDir))
+    throw new Error(
+      `--challenge must be a module of ${file}'s package, at ${prepared.pkgDir}; Lake's comparator sees only that folder.`,
+    );
+  const setup = await setupLakeFile({
+    pkgDir: prepared.pkgDir,
+    absFile: abs,
+    toolchain: prepared.toolchain,
+    signal,
+  });
+  return moduleOf(setup);
+}
+
+export async function auditLean(input: {
+  file: string;
+  theorem: string;
+  challenge?: string;
+  signal?: AbortSignal;
+}): Promise<{ facts: Facts; gate: Gate | undefined }> {
+  const { signal } = input;
+  const replay = process.env.STATECHART_LEAN_REPLAY;
+  if (replay || process.env.STATECHART_LEAN_EXTRACT_CMD) {
+    const saved = replay ? path.join(replay, "gate.json") : "";
+    const gate = fs.existsSync(saved) ? parseGate(fs.readFileSync(saved, "utf8")) : undefined;
+    return { facts: await extractFacts(input), gate };
+  }
+
+  const prepared = await prepare(input.file, signal);
+  const challenge = input.challenge
+    ? {
+        file: input.challenge,
+        module: await challengeModule(prepared, input.file, input.challenge, signal),
+      }
+    : {};
+  const [facts] = await extractPrepared(prepared, [input.theorem], signal);
+  const challengeName = input.challenge ? path.basename(input.challenge) : undefined;
+  const scratch = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-gate-"));
+  try {
+    const project = await comparatorProject(prepared, input.file, challenge, scratch, signal);
+    const run = (file: string, args: string[], cwd = project.dir) =>
+      runChild({ file, args, cwd, env: prepared.toolchain.env, signal });
+    const config = path.join(scratch, "comparator.json");
+    fs.writeFileSync(
+      config,
+      JSON.stringify({
+        challenge_module: project.challenge,
+        solution_module: project.solution,
+        theorem_names: [facts.target],
+        permitted_axioms: [...STANDARD_AXIOMS],
+      }),
+    );
+    const sandboxed =
+      process.platform === "linux" &&
+      (await run(process.env.COMPARATOR_BWRAP || "bwrap", ["--version"])).status === 0;
+    const res = await run(prepared.toolchain.lake, [
+      "comparator",
+      `--config=${config}`,
+      "--paranoid",
+      ...(sandboxed ? [] : ["--inadvisably-no-sandbox"]),
+    ]);
+    const output = `${res.stdout}\n${res.stderr}`;
+    const sandboxFailed = sandboxed && !output.includes("Building ") && /^bwrap:/m.test(output);
+    if ((res.status !== 0 && res.status !== 1) || sandboxFailed)
+      throw new Error(
+        `lake comparator could not check ${prepared.relFile} (exit ${res.status}):\n${output.trim() || res.error?.message}`,
+      );
+    if (res.status === 1) {
+      const rejected = comparatorRejection(output, challengeName);
+      return { facts, gate: { sandboxed, challenge: challengeName, rejected } };
+    }
+    const names = await run(prepared.toolchain.lake, [
+      "env",
+      "lean",
+      "--run",
+      path.join(import.meta.dirname, "Names.lean"),
+      project.solution,
+    ]);
+    if (names.status !== 0)
+      throw new Error(`Names.lean could not read ${project.solution}:\n${names.stderr.trim()}`);
+    const named = resolveTheorem(names.stdout.split(/\r?\n/).filter(Boolean), input.theorem);
+    const rejected =
+      named === facts.target
+        ? undefined
+        : named === undefined
+          ? `the module Lake built has no one theorem named ${input.theorem}`
+          : `${input.theorem} names ${named} in the module Lake built, not ${facts.target}`;
+    return { facts, gate: { sandboxed, challenge: challengeName, rejected } };
+  } finally {
+    fs.rmSync(scratch, { recursive: true, force: true });
   }
 }
 

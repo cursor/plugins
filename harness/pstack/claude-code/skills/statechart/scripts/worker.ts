@@ -6,7 +6,7 @@ import { inspect } from "node:util";
 import { checkView } from "./frontends/view.ts";
 import { checkLeanView } from "./lean/frontends/view.ts";
 import { compileLean } from "./lean/pipeline.ts";
-import { extractFacts } from "./lean/run.ts";
+import { auditLean } from "./lean/run.ts";
 import { compile } from "./pipeline.ts";
 import { check, messageOf } from "./run.ts";
 
@@ -17,13 +17,17 @@ try {
   let exit: number;
 
   if (mode === "lean") {
-    const [leanFile, theorem, tacticsFlag, viewFile] = rest;
+    const [leanFile, theorem, tacticsFlag, challengeFile, viewFile] = rest;
     const view = checkLeanView(
       viewFile ? await import(pathToFileURL(path.resolve(viewFile)).href) : {},
       inspect,
     );
-    const facts = await extractFacts({ file: leanFile, theorem });
-    const compiled = compileLean(facts, { view, tactics: tacticsFlag === "1" });
+    const { facts, gate } = await auditLean({
+      file: leanFile,
+      theorem,
+      challenge: challengeFile || undefined,
+    });
+    const compiled = compileLean(facts, { view, tactics: tacticsFlag === "1", gate });
     exit = compiled.exit;
     fs.mkdirSync(draft);
     for (const [name, content] of compiled.files) {
