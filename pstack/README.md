@@ -31,6 +31,8 @@ claude code prefixes plugin commands and agents, so `/poteto-mode` is `/pstack:p
 
 claude code installs a generated copy of pstack, including this readme and the guide, from [`harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack) at the repository root. after you change pstack, run `node scripts/generate-pstack-harness-trees.mjs` from the repository root and commit the result. ci fails while the generated copy is out of date.
 
+if you manually load pstack's skill folders in a tool without plugin namespaces, names like `tdd` and `teach` can collide with other skill collections. the tool may load only one copy, and which copy wins depends on its discovery rules. avoid loading colliding folders together: use pstack on its own or configure separate skill sources for each workflow, then check the loaded skill's path before relying on it. pstack skills also call other pstack skills by name, so make sure those resolve to pstack too. the claude code plugin install above provides the `pstack:` namespace and does not need this workaround.
+
 ## get started
 
 two steps:
