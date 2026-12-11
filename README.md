@@ -320,6 +320,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `grocerypulse` | [GroceryPulse](third_party/grocerypulse/) | Cursor | Integrations | Compares a grocery list across Canadian chains in 16 cities (all 10 provincial capitals), with dated prices, coverage and links to each store's own product pages. |
 | `salsmart` | [Salsmart](third_party/salsmart/) | Cursor | Integrations | Search Israeli supermarket prices by Hebrew or English name, manufacturer or exact barcode. |
 | `podtyper` | [Podtyper](third_party/podtyper/) | Cursor | Integrations | Turn a Spotify, Apple Podcasts, YouTube, or direct audio link into a transcript. Podtyper labels who spoke when and infers speaker names. Track progress, search transcripts and read timestamped excerpts and saved insights. |
+| `zebracat` | [Zebracat](third_party/zebracat/) | Zebracat | Integrations | Create, automate and publish AI videos: text, scripts, photos or blogs to finished videos with voiceover and captions. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

@@ -1672,6 +1672,11 @@
       "name": "podtyper",
       "source": "third_party/podtyper",
       "description": "Turn a Spotify, Apple Podcasts, YouTube, or direct audio link into a transcript. Podtyper labels who spoke when and infers speaker names. Track progress, search transcripts and read timestamped excerpts and saved insights."
+    },
+    {
+      "name": "zebracat",
+      "source": "third_party/zebracat",
+      "description": "Create, automate and publish AI videos: text, scripts, photos or blogs to finished videos with voiceover and captions."
     }
   ]
 }
