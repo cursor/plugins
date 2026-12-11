@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snippet": {
+      "type": "http",
+      "url": "https://usesnippet.app/api/mcp"
+    }
+  }
+}
