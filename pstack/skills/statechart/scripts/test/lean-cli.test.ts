@@ -332,6 +332,18 @@ test("lean CLI supports --tactics and --view and exits 2 when a view tries to hi
     assert.match(proofMmd, /title: "Proof by induction"/);
     assert.match(proofMmd, /Every double is even/);
     assert.match(proofMmd, /Start at zero/);
+    assert.doesNotMatch(proofMmd, /induction n with/);
+
+    const combinedOut = path.join(tmp, "combined");
+    const rCombined = runCli({
+      args: [cleanLean, "main", "--view", viewFile, "--tactics", "--out", combinedOut],
+      env: { STATECHART_LEAN_REPLAY: path.join(corpus, "Clean") },
+    });
+    assert.equal(rCombined.stderr, "");
+    assert.equal(rCombined.status, 0);
+    const combinedMmd = read(path.join(combinedOut, "proof.mmd"));
+    assert.match(combinedMmd, /Every double is even<br\/>────────<br\/>induction n with/);
+    assert.match(combinedMmd, /Start at zero/);
 
     const badView = path.join(tmp, "bad-view.mjs");
     fs.writeFileSync(
