@@ -1069,6 +1069,11 @@
       "description": "Generate and edit images, video, speech, and music with many models, estimate credits, transcribe and translate video, and assemble cuts in Pollo AI."
     },
     {
+      "name": "happyhorse",
+      "source": "third_party/happyhorse",
+      "description": "Generate or edit Happy Horse videos with Ace Data Cloud; retrieve the completed result using the same task ID."
+    },
+    {
       "name": "tolstoy",
       "source": "third_party/tolstoy",
       "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy."
