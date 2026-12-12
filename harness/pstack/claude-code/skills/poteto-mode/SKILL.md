@@ -93,7 +93,7 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 - Trivial mechanical edits: `claude-opus-5-5-high-fast`.
 - Diverse review and design panels: one runner each on `claude-fable-5-2-high`, `claude-opus-5-5-high-fast`, and `gemini-4-neon-xhigh`.
 
-**Never end your turn while a subagent you started is still running.** Keep it in the background only while you have other work to do. When all that's left is waiting for it, pass `run_in_background: false`. A headless run, such as a CLI print mode, CI, or an automation, ends with your turn and kills every subagent still running, so their work is lost.
+**Never end your turn while a subagent you started is still running.** Keep it in the background only while you have other work to do. When all that's left is waiting for it, pass `run_in_background: false`. A headless run, such as a CLI print mode, CI, or an automation, can stop a subagent that outlives your turn and drop its work.
 
 **Fable 5.2 is an exception.** It runs outside a panel only when the user named it for this task or two Opus 5.5 xhigh runs of the same brief failed its check. Say which. Difficulty alone never qualifies.
 
