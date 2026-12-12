@@ -14,10 +14,10 @@
 
 **Before you trust the delta** (`principle-explain-the-number`):
 
-- **Count the floor per task.** A task at 0 in every arm contributes a contrast of exactly 0, so the pooled effect is the responsive-task effect x `r/n`. Report `r`, and state the promote margin in responsive units: a 5 pp pooled margin at `r/n` = 1/2 is a 10 pp margin where the work can move.
-- **Log why each run ended.** Report the stop-reason mix (submit / turn cap / error) beside every rate, and split the rate into `P(submit) x P(pass | submit)`. A capped run is not a failed attempt. An arm that shifts the submit rate is partly scored on reaching an answer at all.
-- **Oversample the shared baseline.** In a `2^k` factorial or leave-one-out, the all-off cell enters every contrast at weight `1/2^(k-1)`. If it lands low by `d`, every main effect rises by `d/2^(k-1)`, all-on vs none rises by `d`, and the dose curve looks saturating. Give that cell 4x the per-cell runs (halves its SE), or report the fit without it.
-- **Fresh seeds or it is not a replication.** Re-running the same `(task, arm, seed)` keys mostly reproduces individual outcomes, not the effect. Replicate on new seed indices, ideally a new task set.
+- **Report floor and ceiling by task.** With equal task weights, a task with the same observed pass rate in every arm contributes zero to the observed contrast. Report how many tasks were at the floor or ceiling. If you want to use a responsive-task subset for a promotion decision, define it using independent calibration before the eval; a subset selected from these outcomes is descriptive.
+- **Keep submission and grading separate.** Report assigned counts and stop reasons per arm (submit, turn cap, context cap, other error). Grade the final workspace when available. With fully observed grades, `P(pass) = P(submit and pass) + P(no submit and pass)`; a run can pass without submitting. Report unknown grades separately, with sensitivity bounds if missingness could change the decision.
+- **Check shared baseline leverage.** Show each contrast's weights. In a balanced `2^k` factorial, an all-off underestimate of `d` raises each marginal main effect by `d/2^(k-1)` and all-on versus all-off by `d`. If the same noisy cell drives several conclusions, preplan fresh repeats at the anchor cells and report sensitivity. Dropping a cell can change the estimand.
+- **Separate replay from replication.** Use identical `(task, arm, seed)` keys to check reproducibility, not as extra independent observations. Check that the backend actually honors seeds; use fresh independent runs to replicate and a held-out task set to assess transfer.
 
 **Steps:**
 
