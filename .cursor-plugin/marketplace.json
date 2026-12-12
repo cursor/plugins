@@ -1687,6 +1687,11 @@
       "name": "nansen",
       "source": "third_party/nansen",
       "description": "Nansen brings onchain analytics into Grok Bot and Cursor. Ask about a token, a wallet, or what Smart Money is doing, and get answers from Nansen's labeled data across 30+ chains, including Ethereum, Solana, Base, Hyperliquid and Bitcoin: token info and holders, who bought or sold, Smart Money flows, a token screener, wallet portfolios, PnL and counterparties. Sign in with a Nansen account over OAuth. The 13 data tools are read-only and use Nansen API credits. Three zero-credit feedback tools let users report a bad answer to Nansen. Nothing trades, signs or moves funds."
+    },
+    {
+      "name": "kling-ai",
+      "source": "third_party/kling-ai",
+      "description": "Create videos, images, and audio in Cursor and Grok Bot through Kling AI's official Global remote MCP server (https://kling.ai/mcp/plugin) with OAuth 2.1 sign-in. Generate and edit images, create videos (text-to-video, image-to-video, omni-reference, motion control), generate and edit audio, manage Elements and saved voices, and track async jobs."
     }
   ]
 }
