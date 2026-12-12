@@ -1682,6 +1682,11 @@
       "name": "polymarket",
       "source": "third_party/polymarket",
       "description": "Live Polymarket data in your agent: search markets and events, check current odds, order books, price history, trades, top holders, leaderboards and comments. Read-only, no account needed, and it never places trades."
+    },
+    {
+      "name": "nansen",
+      "source": "third_party/nansen",
+      "description": "Nansen brings onchain analytics into Grok Bot and Cursor. Ask about a token, a wallet, or what Smart Money is doing, and get answers from Nansen's labeled data across 30+ chains, including Ethereum, Solana, Base, Hyperliquid and Bitcoin: token info and holders, who bought or sold, Smart Money flows, a token screener, wallet portfolios, PnL and counterparties. Sign in with a Nansen account over OAuth. The 13 data tools are read-only and use Nansen API credits. Three zero-credit feedback tools let users report a bad answer to Nansen. Nothing trades, signs or moves funds."
     }
   ]
 }
