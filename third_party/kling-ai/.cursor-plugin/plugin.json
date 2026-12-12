@@ -1,0 +1,36 @@
+{
+  "name": "kling-ai",
+  "displayName": "Kling AI",
+  "version": "1.5.2",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Create videos, images, and audio in Cursor and Grok Bot through Kling AI's official Global remote MCP server (https://kling.ai/mcp/plugin) with OAuth 2.1 sign-in. Generate and edit images, create videos (text-to-video, image-to-video, omni-reference, motion control), generate and edit audio, manage Elements and saved voices, and track async jobs.",
+  "author": {
+    "name": "KLING AI Pte Ltd",
+    "email": "chenweibiao@kling.ai"
+  },
+  "homepage": "https://kling.ai/app/mcp/guide",
+  "repository": "https://github.com/klingai-tech/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "kling",
+    "kling-ai",
+    "video-generation",
+    "image-generation",
+    "audio-generation",
+    "mcp",
+    "oauth"
+  ],
+  "category": "integrations",
+  "tags": [
+    "kling",
+    "video",
+    "image",
+    "audio",
+    "generative-ai",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
