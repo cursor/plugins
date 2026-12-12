@@ -1687,6 +1687,11 @@
       "name": "nansen",
       "source": "third_party/nansen",
       "description": "Nansen brings onchain analytics into Grok Bot and Cursor. Ask about a token, a wallet, or what Smart Money is doing, and get answers from Nansen's labeled data across 30+ chains, including Ethereum, Solana, Base, Hyperliquid and Bitcoin: token info and holders, who bought or sold, Smart Money flows, a token screener, wallet portfolios, PnL and counterparties. Sign in with a Nansen account over OAuth. The 13 data tools are read-only and use Nansen API credits. Three zero-credit feedback tools let users report a bad answer to Nansen. Nothing trades, signs or moves funds."
+    },
+    {
+      "name": "snaplii",
+      "source": "third_party/snaplii",
+      "description": "Pay and save with Snaplii, a pre-funded account with user-controlled permissions and spending limits. Authorize AI spending without sharing your credit card and save an extra 5-10% through gift cards from 500+ brands in Canada and the US."
     }
   ]
 }
