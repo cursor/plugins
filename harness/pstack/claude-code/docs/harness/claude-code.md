@@ -24,7 +24,8 @@ pstack skills use Cursor names. In Claude Code, read this file once per session,
 | `environment: "cloud"` | `isolation: "worktree"`. Name the branch or commit the worker checks out. |
 | `environment: "local"` | Omit. |
 | `cloud_base_branch: <b>` | Tell the worker to check out `<b>` first. |
-| `run_in_background: true` | Omit. Subagents run in the background by default and notify you when they finish. |
+| `run_in_background: true` | Omit. Subagents run in the background by default and notify you when they finish. Under `claude -p`, the session ends with your turn and kills any still running. |
+| `run_in_background: false` | Pass `run_in_background: false`. The call returns when the subagent finishes. |
 | `resume` | Spawn a new agent and paste the earlier result into its brief. |
 | `file_attachments` | List the paths in the brief. |
 
