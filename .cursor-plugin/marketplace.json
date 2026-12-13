@@ -1692,6 +1692,16 @@
       "name": "snaplii",
       "source": "third_party/snaplii",
       "description": "Pay and save with Snaplii, a pre-funded account with user-controlled permissions and spending limits. Authorize AI spending without sharing your credit card and save an extra 5-10% through gift cards from 500+ brands in Canada and the US."
+    },
+    {
+      "name": "agentline",
+      "source": "third_party/agentline",
+      "description": "AgentLine gives your AI agent a real phone number. From Grok Bot or Cursor, the agent can create voice agents with custom prompts and voices, buy and release numbers, place outbound calls, answer inbound calls automatically, read transcripts and inbound SMS, and receive call events by webhook or polling. Docs: https://docs.agentline.cloud"
+    },
+    {
+      "name": "askedith",
+      "source": "third_party/askedith",
+      "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up."
     }
   ]
 }
