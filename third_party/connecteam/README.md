@@ -2,7 +2,19 @@
 
 Cursor plugin that connects agents to [Connecteam](https://connecteam.com) through Connecteam's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Ask about your Connecteam company in plain language: who's working today, open shifts, hours and timesheets, time off and balances, tasks, forms and people. Read-only, with the signed-in admin's own Connecteam permissions.
+Connecteam is the employee management app built for deskless teams. More than 100,000 businesses of all sizes worldwide use it to schedule shifts, track hours, communicate with employees, and much more, all in one app.
+
+Connect your account and ask Grok about your team in your own words. See who's off next week, get a breakdown of hours by employee, or find out who clocked out today without submitting their daily checklist. Grok can combine several reads in one answer.
+
+Only Connecteam account owners can connect the plugin. It's read-only and can't create, change, or delete anything in Connecteam. It uses your existing Connecteam permissions, so it can only access information you already see.
+
+Sign in with your Connecteam account and approve access. You can disconnect at any time.
+
+## Example prompts
+
+- Is anyone scheduled to work next week while they're on approved time off?
+- Who worked overtime last week, and how many extra hours did each person work?
+- Which tasks are overdue, and who are they assigned to?
 
 ## Install
 
@@ -41,9 +53,10 @@ This summary comes from Connecteam's plugin submission; the server is the source
 ## Docs
 
 - Website: https://connecteam.com
+- Support: support@connecteam.com
 - Server URL: https://mcp.connecteam.com/mcp
 
-Logo is Connecteam's mark, the favicon published on `connecteam.com`, at 256×256.
+Logo is the Connecteam logo provided by Connecteam.
 
 ## License
 
