@@ -36,7 +36,7 @@ Auth is OAuth 2.1 with PKCE through Nexorah sign-in at `nexorahai.io`. The serve
 | Own account | `library_me`, `prefs_get`, `prefs_set`, `library_report`, `library_my_reports`, `library_report_status`, `library_flag` |
 | Private notes | `board_post`, `board_read`, `board_delete` |
 
-The plugin reads the library and the signed-in account's own data only. It never sees other members' data and never acts outside the library.
+It reads the library and writes only to the connected account's own data: saved preferences, private board notes, and the reports or flags the person chooses to send to the library's review queue. It never sees other members' data.
 
 ## Docs
 
