@@ -328,6 +328,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `askedith` | [AskEdith](third_party/askedith/) | Cursor | Integrations | AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up. |
 | `nubank` | [Nubank (Nu Pagamentos S.A.)](third_party/nubank/) | Cursor | Integrations | Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer. |
 | `mailchimp` | [Mailchimp](third_party/mailchimp/) | Cursor | Integrations | Manage audiences, segments, campaigns, and reports. |
+| `onenote` | [OneNote](third_party/onenote/) | Cursor | Productivity | Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
