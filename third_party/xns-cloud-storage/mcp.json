@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xns-relayer": {
+      "command": "npx",
+      "args": ["-y", "@xns-cloud/relayer-mcp@0.17.0"]
+    }
+  }
+}

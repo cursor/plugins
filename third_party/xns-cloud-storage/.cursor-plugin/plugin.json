@@ -1,0 +1,36 @@
+{
+  "name": "xns-cloud-storage",
+  "displayName": "XNS Cloud Storage",
+  "version": "0.1.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "S3-compatible cloud object storage for agents. Set up the XNS Relayer gateway in Docker, then move data with the xns command line, the AWS CLI, rclone, and boto3.",
+  "author": {
+    "name": "SCP Corp",
+    "email": "support@xns.tech"
+  },
+  "homepage": "https://xns.tech/ai-agent-storage",
+  "repository": "https://github.com/xns-cloud/xns-agent-plugin",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "xns",
+    "s3",
+    "s3-compatible",
+    "object-storage",
+    "cloud-storage",
+    "backup",
+    "rag",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "xns",
+    "storage",
+    "s3",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
