@@ -1702,6 +1702,11 @@
       "name": "askedith",
       "source": "third_party/askedith",
       "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up."
+    },
+    {
+      "name": "nexorah-library",
+      "source": "third_party/nexorah-library",
+      "description": "Search verified cards for software tools and working methods, with sources, licences and confidence labels."
     }
   ]
 }

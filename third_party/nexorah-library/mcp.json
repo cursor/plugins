@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nexorah-library": {
+      "type": "http",
+      "url": "https://nexorahai.io/mcp"
+    }
+  }
+}
