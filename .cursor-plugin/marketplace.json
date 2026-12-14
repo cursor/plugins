@@ -1712,6 +1712,11 @@
       "name": "mailchimp",
       "source": "third_party/mailchimp",
       "description": "Manage audiences, segments, campaigns, and reports."
+    },
+    {
+      "name": "onenote",
+      "source": "third_party/onenote",
+      "description": "Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages."
     }
   ]
 }
