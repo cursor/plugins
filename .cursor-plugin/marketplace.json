@@ -1702,6 +1702,11 @@
       "name": "askedith",
       "source": "third_party/askedith",
       "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up."
+    },
+    {
+      "name": "nubank",
+      "source": "third_party/nubank",
+      "description": "Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer."
     }
   ]
 }
