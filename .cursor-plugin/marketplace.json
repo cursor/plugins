@@ -1702,6 +1702,11 @@
       "name": "askedith",
       "source": "third_party/askedith",
       "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up."
+    },
+    {
+      "name": "epsilo",
+      "source": "third_party/epsilo",
+      "description": "Ask about your ads across every ad network you connect to Epsilo: spend, ROAS, campaigns and products on Meta, TikTok, ChatGPT Ads, Shopee, Lazada and more. Read-only."
     }
   ]
 }
