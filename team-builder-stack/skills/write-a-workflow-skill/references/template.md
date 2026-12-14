@@ -8,7 +8,7 @@ Every workflow skill has a template for what it produces, with the templates its
 
 The load step reads the template fresh before every run, so every run starts from the same shape, and edits made in Notion or Docs are picked up.
 
-When the skill is plan-first, the plan page Plan the work shows follows this same template before anything is built: each section heading, the content planned for it, the sources it will use, and the open questions. The deliverable is built from the template only after the person approves that plan, on a scheduled run too. A skill not marked plan-first builds from the template straight away.
+When the skill is plan-first, the plan Plan the work shows, as [When a Page can't be made](../../explain-how-it-works/references/principles.md#when-a-page-cant-be-made) says, follows this same template before anything is built: each section heading, the content planned for it, the sources it will use, and the open questions. The deliverable is built from the template only after the person approves that plan, on a scheduled run too. A skill not marked plan-first builds from the template straight away.
 
 ```markdown
 # <What the workflow produces>, for <the unit>

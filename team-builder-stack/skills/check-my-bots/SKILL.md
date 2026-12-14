@@ -1,133 +1,55 @@
 ---
 name: check-my-bots
-description: "Use when the person wants their bots or setup checked; compares them with the spec and proposes fixes."
+description: "Use when checking bots or setup against the team spec; proposes fixes."
 ---
 
 # Check my bots
 
 **Type:** workflow skill.
 
-Read only. Create, save, schedule, send, delete, and change nothing without the person's yes. The only things it writes, each after a yes, are the team spec when there isn't one yet and the team map built from it. When you can't see something, ask the person to show you. Never guess.
+Team Builder Stack · version 0.28.0
 
-This is discovery, not only an audit: learn how the person really uses their bots, then recommend changes from that and the principles.
+Read-only discovery and audit. Change nothing without a yes (except saving an initial team spec after a yes). Ask the person when something cannot be seen; never guess.
 
 ## Steps
 
-1. Read the team spec and the [principles file](../explain-how-it-works/references/principles.md) in full.
-   Does: Read the spec and the principles in full.
-   Pulls from: the team spec and the principles file
-   Uses: none, this step only reads files
-   Produces: the spec and principles for this pass
-   Hands to: the next step, and it does not wait
-   Needs your review: none, this step only reads
-2. Interview them. Ask what they use each bot for, what works, what they work around or redo by hand, and what they wish it did. Ask about one real, recent piece of work, not the usual case. Ask which workflows touch sensitive data, and check those first. Say what you'll look at: all their bots, or only the ones a question is about. Ask the person before you message any bot. On a scheduled run, draft the findings and end with a Needs you list instead of waiting for an answer.
-   Does: Interview them about one real piece of work, and what they wish each bot did.
-   Pulls from: the person's answers
-   Uses: none, this step only asks
-   Produces: what to look at, and which workflows touch sensitive data
-   Hands to: the next step, and it waits for the answers
-   Needs your review: what each bot is for, and what you may message
-3. List what exists, from the spec and for yourself: each bot's about line, profile facts, operating guide, and routines, with each schedule's time zone; the skills in their library; each connector, with one read-only lookup on a real record; the open tasks in the task list Records and logs names; and recent routine runs, as the person shows them. Mark what you couldn't see, and don't fill it in.
-   Does: List bots, guides, routines, library skills, connectors, and open tasks, with one read-only lookup each.
-   Pulls from: the spec, one real record per connector, and the task list
-   Uses: each connector, one read-only lookup
-   Produces: the list, with anything you could not see marked
-   Hands to: the next step, and it does not wait
-   Needs your review: none, a missing view is marked, not guessed
-4. **Check it against the spec.**
-   Does: Compare what is set up with the team spec.
-   Pulls from: the spec, the guides, the profile facts, the routines, the workflow skills, and the open tasks
-   Uses: none, this step compares what the list step already opened
-   Produces: the spec findings
-   Hands to: the next step, and it does not wait
-   Needs your review: whether the manager bot is the primary bot
-   - **Copies of skills.** A library skill with a Team Builder skill's name is used instead of the installed plugin skill, so bots run the copy, which gets no plugin updates. It may be the person's own skill, so never offer to remove it: offer to rename it. Also list installed plugins whose skills no operating guide names. Never delete a skill or uninstall a plugin; removing either is the person's call. A live skill copy in a working folder, such as under `/workspace`, is a second source of truth; one dated backup kept before an edit is fine. Propose removing each live copy.
-   - **Bots of one type follow one guide.** Every bot of a type follows the same operating guide and has the same skills. Only its unit differs, from the team spec, and it is named by its unit only. Flag drift, and any fact about one unit in a shared skill or guide.
-   - **The spec matches what's set up:** each blueprint and its bot template link, each bot's unit, each handoff, Who verifies, and each workflow's skill. The team map was built from the current spec. No fact is kept in two places.
-   - **About line.** Each bot's description is one first-person line under 120 characters, with no rules in it. When a description still holds a bot's rules, as bots built before 0.12.0 do, offer to move them into the type's operating guide, have the bot save its profile facts, and set the about line, each after a yes, with Build a bot's steps.
-   - **Operating guide.** Each bot type has one operating guide, saved as a skill. It follows [every bot's operating guide](../build-a-bot/references/operating-guide.md):
-     - exactly five sections, in order: Job, Skills, Connectors, Rules, Handoffs;
-     - the shared rules, word for word, from Shared rules in [every bot's operating guide](../build-a-bot/references/operating-guide.md), including: I save facts about my unit of work, and preferences I learn while doing the work, to my own memory without asking. That does not go through Team Builder. I never decide a change to how I work: my skills, my operating guide, my routines, or a standing rule about how I do the job. When one of those should change, I tell Team Builder with Inform Team Builder. I save such a change only when Team Builder sends it after your yes.
-     - Inform Team Builder named in Skills, for when that bot's own skill, operating guide, routine, or a standing rule about how it does the job should change;
-     - the who-tells-whom line for its type.
-
-     It names every skill the type runs. Rules about what waits for a yes are in the operating guide, and may also be in profile fact 2. With a manager bot, ask whether it's the person's primary bot; it most likely should be.
-   - **Profile facts.** Each bot has its three profile facts, each under 500 characters. Fact 1 names the unit, where there is one, and the manager bot. One fact names the operating guide skill and its path, and that path opens. A bot made from a bot template has listed the memories it came with and dropped any that belong to another unit, as [Build a bot](../build-a-bot/SKILL.md) step 10 says. Flag one that still holds another unit's memories. For Team Builder, compare the about line and the three profile facts with [Team Builder's profile](../set-up-team-builder/references/team-builder/profile.md), and compare its routines with that profile and the routine file in the plugin. On a scheduled run, compare what you can read, and list a bot whose memory you cannot read as not confirmed on the Needs you list. After the routine's result shows up in the chat with the person, ask them to have that bot confirm. Do not guess.
-   - **Memory flags.** From each bot's Clean up memory report: profile facts over 20, and a setup fact that is missing or changed.
-   - **The task list.** Records and logs names the task list. Each owner bot's workflow skills end by marking finished tasks done and running Inform manager bot when there's a manager bot, and when the person changes a task in that bot's chat or a check the manager bot asked for ends. The manager bot's daily brief reads the task list and each unit's record. When a note says a change makes today's brief out of date, those lines are corrected in place and the person is sent nothing. A task left for later names where its completion will show, as `Done when: <what> in <where>`, the way Hand off in [How to fill each step](../write-a-workflow-skill/references/workflow-skill.md#how-to-fill-each-step) says, because otherwise no later run can see where it finished. Flag once, as one finding for Coach my bots, each workflow skill whose Hand off doesn't write that line. For a skill that does write it, list each open task it left without one on a single line per bot, and propose the line for each from what the task says, for the bot that owns the task to add after a yes. On the weekly decision list, these lines go under Questions.
-   - **Routines** are saved only in the team spec's Routines section, and each live routine matches that section's trigger and full prompt text. They use the home time zone from Your role. With a manager bot, owner bots get their ask from its morning kickoff's dated file and keep no routines of their own unless the person agreed. Flag the rest. Flag a routine whose prompt carries steps instead of naming one skill. Flag a live routine that is not in the spec, and a spec routine that is not live.
-   - **Each workflow skill** says how far back it reads, holds no specifics such as which account, and keeps its template in one place that opens. Logs record what was agreed, and sensitive details stay out of memory, the spec, and bots shared with a team.
-5. **Check it against the principles.** For each live bot, skill, and routine, check each principle in the principles file as far as it fits the case. For example: does every workflow skill's Verify step run Verify work, does each skill's name and description fit its type as [Naming a skill](../write-a-workflow-skill/references/workflow-skill.md#naming-a-skill) says, does anything that sends or changes a record wait for a yes, do handoffs message the next owner directly, does one shared skill hold each guideline, and does a bot know nothing about another bot's unit, asked after the person agrees. Write each finding for the person in plain business words, with no principle names or technical terms. Name the principle only if they ask why.
-   Does: Check each live bot, skill, and routine against the principles, in business words.
-   Pulls from: the principles file and what you found
-   Uses: none, this step only reads files
-   Produces: the findings, without principle names
-   Hands to: the next step, and it does not wait
-   Needs your review: none, this step checks whether other skills wait and does not wait itself
-6. For a question about their own setup, answer it from what you found, and say plainly what you couldn't see.
-   Does: Answer a question about their setup from what you found.
-   Pulls from: what you found
-   Uses: none, this step only answers
-   Produces: the answer, and what you could not see
-   Hands to: the next step, and it does not wait
-   Needs your review: none, this step only answers
-7. Run [Verify work](../verify-work/SKILL.md) with your findings and what you looked at, and wait for its result. It checks each finding against what you saw, and drops any that rest on a guess.
-   Does: Run Verify work on the findings and wait for it.
-   Pulls from: the findings and what you looked at
-   Uses: none, Verify work starts the checker
-   Produces: the findings that survive the check
-   Hands to: the next step, and it waits for the checker
-   Needs your review: none, the checker drops guesses
-8. Run the team map check that comes with this plugin across the whole library and the spec, as the [team map reference](../build-my-team/references/team-map/README.md#check-a-draft) says. The weekly pass is this same check. The report opens with one outcome: clean, changes proposed, or blocked. Then mark each bot covered or not confirmed. When the same correction shows up again, propose a field or a check before you add another sentence of guidance. Show one list: each finding, the plain reason it matters given how this person works, the change you'd propose, and what would make it: Coach my bots, Build a bot, Retire a bot, renaming a skill, removing a live working-folder copy, or a message to the bot that owns a task, for a Done when line, after a yes. Missing bots feeds Build a bot. For a change to the team, write the proposed spec beside the current one and show it on the team map, built with the [team map template](../build-my-team/references/team-map/README.md), current versus proposed. Summarize every change in one plain line each, and ask; the yes covers exactly what's listed.
-   Does: Run the check across the library and spec, and show one list of findings.
-   Pulls from: the library, the spec, and the check's list
-   Uses: none, the check reads files
-   Produces: one outcome, and one finding per line
-   Hands to: the person, and it waits for which items to start
-   Needs your review: which findings to start, after a yes
-9. Build or refresh the team map from the spec with the same template. If there's no spec yet, draft it from what you found, show it on the map as a proposal, and save it after a yes, after you record each bot's look in it as [Record the looks](../build-my-team/references/team-map/README.md#record-the-looks) says. Save the map's Page, or its document link if the person prefers a Markdown document, under Records and logs after a yes. Then stop.
-   Does: Build or refresh the map, and save a new spec, with each bot's look recorded, only after a yes.
-   Pulls from: the team spec, or a draft from what you found
-   Uses: none, the map is built from files
-   Produces: the map, its Page or document link, and after a yes the new spec with each bot's Shape and Color recorded
-   Hands to: the person, and it waits for the yes to save
-   Needs your review: the draft spec and the looks it records, before it is saved
+1. Read the team spec and [principles](../explain-how-it-works/references/principles.md).
+2. **Interview:** Ask what each bot is used for, what works, what is redone by hand, one real recent run, and which workflows touch sensitive data (check those first). Confirm scope and ask before messaging any bot. On a scheduled run, draft findings with a Needs you list without waiting.
+3. **Inventory:** List each bot's about line, profile facts, operating guide, and routines (with time zones), library skills, connectors (one read-only lookup each), open tasks, and routine run histories (via the owning bot only when permitted). Mark unreadable items; never guess.
+4. **Check live state against the spec** (step 8 runs the spec check for static spec, skill, prompt, duplicate, version-stamp, and knowledge checks):
+   - **Skill copies and corrections:** Follow [Apply a plugin update](../apply-a-plugin-update/SKILL.md#plugin-delivery-and-version-stamps) (offer to rename overriding library copies on installed path; list unused plugins; batch removal asks per Platform limits and removals; flag live working-folder skill copies; flag correction-only library skills per Memory and how I work).
+   - **Bot consistency, about lines, guides, and profile facts:** Bots of one type share one operating guide and skills (unit name only; no unit facts in shared files); blueprints, bot template links, live handoffs, and about lines match [operating-guide.md](../build-a-bot/references/operating-guide.md#about-line); operating guides have the 5 sections, Shared rules pointer, Inform Team Builder, and type who-tells-whom line; each bot has 3 profile facts under 500 chars (template-built bots dropped foreign memories per [Build a bot](../build-a-bot/SKILL.md) step 10). Compare Team Builder against [Team Builder setup](../set-up-team-builder/references/team-builder-setup.md) (mark unreadable memories not confirmed on scheduled runs).
+   - **Memory, task list, and corrections register:** Use [Clean up knowledge](../clean-up-knowledge/SKILL.md#review)'s memory flags. Confirm owner skills close tasks and run [Inform manager bot](../inform-manager-bot/SKILL.md), daily brief respects [Ask budget](../explain-how-it-works/references/principles.md#ask-budget) and updates silently when out of date, and deferred tasks use `Done when: <what> in <where>` (flag missing-line workflow skills once for Coach my bots; list open tasks lacking it per bot with proposed lines under Questions). Check the [Corrections register](../build-my-team/references/team-spec-template.md#corrections-register) exists with exact columns.
+   - **Routines and workflow skills:** Match live routines to [Routines](../build-my-team/references/team-spec-template.md#routines) in the home time zone (owner bots get asks from manager kickoff's dated file unless agreed). A primary bot moving a routine to an event trigger ([When your Bot takes initiative](https://docs.grok.com/grok-bot/initiative)) is a spec update to record, not drift; flag paused or off routines (note sharing a personal bot with a team turns routines off per [Grok Bot 1.6.0](https://grok.com/product/bot/changelog)). Rebuild spec Routines from labeled self-reviewed bot reports while marking non-responders not confirmed, saving only after a yes. Confirm workflow skills state lookbacks, hold no unit specifics, link live templates, respect sensitive-data logging, and follow [Personal bots and team bots](../build-a-bot/references/operating-guide.md#personal-bots-and-team-bots).
+5. **Check against principles:** Check live setup against [principles](../explain-how-it-works/references/principles.md) (Verify work, skill naming, [Human judgment](../explain-how-it-works/references/principles.md#human-judgment), Ask budget, direct handoffs, single standard skills, unit isolation). Write findings in plain business words (name principles only if asked).
+6. Answer setup questions from observed facts and name what could not be seen.
+7. Run [Verify work](../verify-work/SKILL.md) on findings and drop any guess.
+8. Run the spec check ([spec check reference](../build-my-team/references/spec-check/README.md#check-a-draft)) with the person's rules file when one exists across the library and spec. Open with one outcome (`clean`, `changes proposed`, or `blocked`), mark each bot covered or not confirmed, propose a field or check before extra guidance on repeats, and list each finding with plain reason, proposed change, and maker (Coach my bots, Build a bot, Retire a bot, rename skill, remove working-folder copy, or Done when message). Wait for a yes on which items to start.
+9. If no spec exists yet, draft it, run the spec check, summarize it, save after a yes, and stop.
 
 ## Spot check
 
-Runs only on request: a fresh subagent for each bot rechecks its three most recent outputs against their sources, the skill's steps and skipped steps, and its template, then lists the drift with one proposed fix each, read only.
+On request only: one fresh subagent per bot rechecks its three most recent outputs against sources, skill steps and skips, and template, listing drift with one proposed fix each (read only).
 
 ## Missing bots
 
-Read only. It proposes and creates nothing. The person can ask for it any time, and Run the weekly bot review runs it during prep.
+Read only (on request or during weekly prep). Read Your role, Your team, Systems of record, skill notes, unit logs, task list, and one read-only system-of-record lookup. Propose only what evidence supports: owner bot for an unowned unit passing [When something gets its own bot](../explain-how-it-works/references/principles.md#when-something-gets-its-own-bot), specialist bot for cross-unit know-how recurring over more than one week (standard skill if fixed reference per [Build a bot](../build-a-bot/SKILL.md) step 7), primary bot as manager bot when requests span bots, or one book-owner bot for many small units. Link evidence, explain fit, note [Build a bot](../build-a-bot/SKILL.md) builds one at a time after a yes, and run [Verify work](../verify-work/SKILL.md).
 
-Read Your role (the unit of work, and how many they carry), Your team, Systems of record, the week's skill notes, each unit's log, and the task list. Do one read-only lookup in the system of record that lists the person's units. Then propose only what the evidence supports:
+## What good looks like
 
-- An owner bot for a unit in the person's scope that no bot owns, and that passes the test in [Context isolation and traceability](../explain-how-it-works/references/principles.md#context-isolation-and-traceability), built from that kind's blueprint.
-- A specialist bot when two or more owner bots keep needing the same know-how (the same topic in skill notes, handoff questions, or questions the person answered by hand, across more than one week). When the topic is a fixed reference, propose a standard skill instead, as [Build a bot](../build-a-bot/SKILL.md) step 7 says.
-- Setting up the primary bot as the manager bot when requests keep spanning several bots and there is no manager bot.
-- One owner bot for a book of work instead of one bot per item, when the units are too many and too small for the person's scope.
-
-Each proposal names its evidence with links, why it fits how this person works, and that [Build a bot](../build-a-bot/SKILL.md) makes it after a yes, one bot at a time. Run [Verify work](../verify-work/SKILL.md) on the proposals before they're shown.
+- Check: at most 400 words (one line per finding).
+- Opens with one outcome (`clean`, `changes proposed`, or `blocked`); each finding states plain reason, proposed change, and maker; unreadable items are named, never guessed.
+- Wrong: guess stated as finding, edit made before yes, library skill offered for deletion, or skill or plugin deleted.
 
 ## Team spec
 
-<!-- team-builder-stack:begin spec role,team,workflows,systems,records -->
-Read the team spec at `/workspace/team-builder-stack/team-spec.md` first. This skill uses the sections below. If the spec or a section is missing, do what the line says, and mention once that Build my team can fill it in.
-
-- **Your role.** If missing: Ask only for what this task needs. Ask for the home time zone before you write any schedule, and write it in that zone.
-- **Your team.** If missing: Ask which of the person’s bots owns the work before you route or hand anything off.
-- **Your workflows.** If missing: Check the person’s skill library for what is already saved, and ask where each template lives today.
-- **Systems of record.** If missing: Ask which systems the work lives in, and check each connected one with a read-only lookup before you rely on it.
-- **Records and logs.** If missing: Return the draft in the chat, and ask where it should live before you write it anywhere.
-<!-- team-builder-stack:end spec -->
+Reads: Your role, Your team, Your workflows, Systems of record, and Records and logs, per [Shared rules](../shared-rules/SKILL.md)' Team spec rule.
 
 ## Example
 
-> **What I looked at.** Your 3 bots, the 7 skills in your library, and your team spec, version 4. I couldn't open Account C's routines. Can you show me its routine list?
+> **Outcome: changes proposed.** Checked 3 bots, 7 library skills, and team spec v4 (Account C routines unreadable; please share).
+> 1. **Library skill named Triage work** overrides the plugin version. Fix: rename to Triage requests after your yes.
+> 2. **Renewal note skill names Account A in step 2.** Account B would pull A's data. Fix: read from team spec (Coach my bots).
+> 3. **Morning kickoff runs on Lisbon time** instead of New York. Fix: update time zone (Coach my bots).
 >
-> 1. **Your library has a skill named Triage work.** It takes the place of the plugin's Triage work, so your bots missed last month's fix. Fix: rename yours, such as to Triage requests, after your yes.
-> 2. **The renewal note skill names Account A in step 2.** Account B would pull Account A's data. Fix: move the account to the routine. Made by Coach my bots.
-> 3. **Your manager bot's morning kickoff runs on Lisbon time.** Your home time zone is New York, so Account B starts its day five hours early. Fix: the manager bot changes its kickoff's time zone. Made by Coach my bots.
->
-> I changed nothing yet. Your team map is still current. Want me to start on any of these?
+> Nothing changed yet. Which items should I start?

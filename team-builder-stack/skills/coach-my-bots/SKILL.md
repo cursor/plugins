@@ -1,88 +1,50 @@
 ---
 name: coach-my-bots
-description: "Use when a bot got something wrong or the work changed; fixes the one skill, guide, or spec line that holds it."
+description: "Use when a bot got something wrong or work changed; updates the skill, guide, or spec."
 ---
 
 # Coach my bots
 
 **Type:** workflow skill.
 
-Change the one place that holds what changed, then the skills that depend on it.
+Team Builder Stack · version 0.28.0
+
+Update the single home that holds what changed, then any skill depending on it.
 
 ## Steps
 
-1. Read the team spec and the [principles file](../explain-how-it-works/references/principles.md) in full.
-   Does: Read the spec and the principles in full.
-   Pulls from: the team spec and the principles file
-   Uses: none, this step only reads files
-   Produces: the spec and principles for this change
-   Hands to: the next step, and it does not wait
-   Needs your review: none, this step only reads
-2. Ask what changed, as a short multiple-choice question, unless the person already said: a bot got something wrong, add a skill, a system or tool changed, a rule every bot should follow, the voice changed, a unit started or ended, a new specialist or manager bot, put a workflow on a routine, or find work worth a skill.
-   Does: Ask what changed, unless they already said.
-   Pulls from: the person's answer
-   Uses: none, this step only asks
-   Produces: which kind of change this is
-   Hands to: the next step, and it waits for the answer
-   Needs your review: what changed
-3. Look before you change anything. Run Check my bots for only the bots and skills involved.
-   Does: Run Check my bots for only the bots and skills involved.
-   Pulls from: those bots and skills
-   Uses: none, Check my bots does the lookups
-   Produces: what is already true
-   Hands to: the next step, and it does not wait
-   Needs your review: none, this step only looks
-4. Make the change. Write only a rule that holds for every bot running that item. A fact about one unit of work stays in that unit's record or that bot's memory, and a request that carries one is rewritten as a general rule or declined.
-   Does: Make the one change in the place that holds it.
-   Pulls from: the output, the source, the team spec, and the blank team spec's Routines note
-   Uses: the connector for a system that changed, one read-only lookup
-   Produces: the proposed change
-   Hands to: the next step, and it waits before anything is saved
-   Needs your review: the change, before it is saved
-   - **A bot got something wrong.** Open the output and the source it should have matched, and find the step that went wrong. First propose a field or a check before adding guidance. Next, sharpen the outcome or add a worked example that shows the right result. Add a rule only when none of these can carry it. When a skill has more than a handful of rules, offer to prune the ones the outcome or an example now covers, one at a time, after a yes. If it trusted the wrong source, fix that system's line under Systems of record. A template fix goes where the template lives. If someone else owns the template or guideline, draft the change for the person to send its owner, and don't edit it. If several workflow skills need the same fix, put it in one standard skill they all name, as [Standard, utility, or workflow-specific](../write-a-workflow-skill/references/workflow-skill.md#standard-utility-or-workflow-specific) says.
-   - **Add a skill.** Look in the library first, and reuse or extend a skill that already does it. Otherwise run Write a workflow skill. A skill you add or rename is named and described as [Naming a skill](../write-a-workflow-skill/references/workflow-skill.md#naming-a-skill) says.
-   - **A system or tool changed.** Look at it for real, with one read-only lookup. Update its line under Systems of record. Workflow skills read the spec each run, so most tool changes end there. Then find any workflow skill step that names the old system, and propose the smallest edit.
-   - **The voice changed.** Run Set my writing voice.
-   - **A rule every bot should follow.** Try it on one bot first: write it into the operating guide of that bot's type, or a skill it runs, and run it once on one bot. One guide edit reaches every bot of that type. A rule that must hold on every turn, even before the guide is read, also becomes a short profile fact, after a second yes: send it to each bot of that type, one plain line per bot. Each message names the profile fact it replaces, by its number and current text, or says it adds one, and the bot reads the saved fact back by its exact text. Keep each bot's profile facts to three or four. For a rule that must never be broken, tell the person to add it to their Auto-review rules in Settings too; you can't set those.
-   - **A unit started, or a new specialist or manager bot.** Run Build a bot.
-   - **Put a workflow on a routine.** Once it works by hand, recommend how it starts from what's actually available for the tool, and agree it with the person. Pick the widest schedule that still meets the deadline. Prefer an event trigger, or a check-back that deletes itself, to a schedule that keeps looking. Steps for a recurring job go in the skill. The routine only names that skill. Write the routine in the spec's Routines section first, with the trigger, its runs per week, and the full prompt text. Add its Delivers to line as the [blank team spec](../build-my-team/references/team-spec-template.md#routines) defines it. Routines are saved only from that section. With a manager bot, an owner bot's workflow gets its ask from the manager bot's morning kickoff, as a dated file that names it as the reader, or from a trigger. It gets its own routine only when there's no manager bot yet, or the person asks. If the kickoff also names a message hand-off, ask the person to try its first run with Test where the routine shows Test; otherwise check the first scheduled run, and say which hand-off is tested. If the message doesn't arrive, the person confirms the ask in the manager bot's chat. Routines prepare, draft, and report first. Leave sending, buying, deleting, and publishing for the person's approval. The bot that runs it first looks up a routine by that name, and changes that one rather than creating a second. It creates or changes the live routine from that text, in its own chat, paused, in the home time zone. It asks the person to choose Test on it once, since a test spends usage too. Where the routine doesn't show Test, check its first scheduled run instead. The person turns it on. Don't repeat the test for the same result. When the weekly bot review moves, move Weekly review prep with it. The schedule stays in that routine, in the home time zone from Your role. An existing workflow skill gets Load's cheap check only when the skill is rewritten, not when it is put on a routine.
-   - **A unit ended, or a bot or group chat is replaced.** Run Retire a bot.
-   - **Find work worth a skill.** Ask what you may read: your past chats with them, chats they paste in, and what they wrote in connected systems. Split it into two or three slices by date, with a fresh subagent for each, looking for work that comes back on a rhythm and corrections they made. Keep a pattern seen in two or more slices. Confirm each finding, then add it to the backlog under Your workflows. Never copy facts about one unit.
-5. Fill every field you add or edit: the step fields Does, Pulls from, Uses, Produces, Hands to, and Needs your review, and the spec fields this change touches, including Waits, Connectors, How to read, and a routine's Skill and Runs per week. A field is never blank. Write none and the reason. Run the team map check that comes with this plugin on the draft before you save, as the [team map reference](../build-my-team/references/team-map/README.md#check-a-draft) says. If it lists a missing fact, ask the person. Do not guess. When the skill you change is used by more than one bot, run the old version and the new version on one example. A fresh checker grades both and is not told which is which. Show each change and ask before you save it. Before you edit a skill or an operating guide, keep one dated backup if you want one, never a live copy in a working folder. One yes covers several changes only when you've summarized every one in one plain line each, and it covers exactly what's listed. A spec change is written first, then the skill or bot, then the team map is rebuilt. Save a changed skill yourself, through Grok Bot's own way of saving a skill; a helper only drafts. Never edit a library copy of a Team Builder skill. An approved change to a skill this plugin ships is the suggestion in the Review part of Run the weekly bot review, and no other way. Then have Verify work read the saved version back against what was agreed before you say it's done.
-   Does: Fill every field, run the check, and show each change.
-   Pulls from: the draft and the check's list
-   Uses: none, the check reads files
-   Produces: the saved change, after a yes
-   Hands to: the person, and it waits for the yes
-   Needs your review: each change, before it is saved
-6. Run each changed skill once, on a safe example, and review the result with the person. Offer Save what we learned if the session taught something a skill should hold.
-   Does: Run each changed skill once on a safe example, and review the result.
-   Pulls from: that example
-   Uses: the connectors the changed skill names
-   Produces: the example result
-   Hands to: the person, and it waits for the review
-   Needs your review: the example result
+1. Read the team spec and [principles](../explain-how-it-works/references/principles.md).
+2. Ask what changed (short multiple-choice unless stated) and wait: bot got something wrong, session review, add a skill, system or tool changed, cross-bot rule, voice changed, unit started or ended, new specialist or manager bot, put a workflow on a routine, or find work worth a skill.
+3. Run [Check my bots](../check-my-bots/SKILL.md) only on involved bots and skills before changing anything (for session reviews, only after findings name them and only if this bot saves).
+4. **Propose the change** (general rules only; unit facts stay in unit records or bot memory; every proposed fix carries `Enforced by` and `Single home` per [Verify work](../verify-work/SKILL.md#enforced-by) or is not proposed):
+   - **Bot got something wrong:** Open output and source; find the broken step. Propose fixes in order: (1) field or check, (2) sharper outcome or worked example, (3) guidance rule only when neither works. Offer to prune redundant rules one at a time. Fix wrong-source issues in `Systems of record`; edit templates where they live (draft suggestions for external owners); lift multi-skill rules into one standard skill ([workflow-skill.md](../write-a-workflow-skill/references/workflow-skill.md#standard-utility-or-workflow-specific)).
+   - **Session review:** Skip in one sentence if short, smooth, or nothing belongs in a skill. Otherwise run one fresh subagent on the chat for quoted evidence of failures, delays, or repeat corrections, sorting into **Proposed** (skill, 1-2 line edit, reason), **Dropped** (one-offs or already covered, with reason), and **Later** (new skill or bot). Note self-edits. Follow [Shared rules](../shared-rules/SKILL.md)' Memory and how I work rule (wait for yes if this bot saves; else send via Inform Team Builder and skip steps 5-6).
+   - **Add a skill, voice, unit, or retire:** Reuse library skills first or run [Write a workflow skill](../write-a-workflow-skill/SKILL.md) (named per [Naming a skill](../write-a-workflow-skill/references/workflow-skill.md#naming-a-skill)); run [Set my writing voice](../set-my-writing-voice/SKILL.md), [Build a bot](../build-a-bot/SKILL.md), or [Retire a bot](../retire-a-bot/SKILL.md).
+   - **System or tool changed:** Verify read-only, update `Systems of record`, and propose the smallest edit to any step naming the old tool.
+   - **Cross-bot rule:** Test on one bot first via its type operating guide or shared skill. Rules needed every turn before reading guides also become a short profile fact after a second yes (sent per bot naming replaced fact number and text, requesting exact read-back; keep 3-4 facts). For rules that must never be broken, draft plain-English Auto-review rule suggestions for the person to confirm on a card or add in Auto-review rules in Settings.
+   - **Put a workflow on a routine:** Once proven by hand, follow [Waiting on something](../write-a-workflow-skill/references/workflow-skill.md#waiting-on-something) (moving Weekly review prep with the weekly review if it moves; add Load's cheap check only when rewriting a skill).
+   - **Find work worth a skill:** With permission, split past chats and records into 2-3 date slices (one fresh subagent each), keep patterns seen in 2+ slices, confirm, and add to Your workflows backlog with no unit facts.
+5. Fill every touched step and spec field (never blank) and run the spec check ([spec check reference](../build-my-team/references/spec-check/README.md#check-a-draft)) with the person's rules file when one exists. Fix every line it flags before you save. Blind-grade old vs new on one example when multiple bots share the skill. Wait for a yes on a one-line summary per change, save spec first then skill or bot with a dated backup ([Write a workflow skill](../write-a-workflow-skill/SKILL.md#steps) step 9; plugin suggestions go via [Run the weekly bot review](../run-the-weekly-bot-review/SKILL.md#review-part)), update the corrections register (skipping existing audit rows per [Run the weekly bot review](../run-the-weekly-bot-review/SKILL.md#comparison)), and verify the saved version with [Verify work](../verify-work/SKILL.md).
+6. Run each changed skill once on a safe example and wait for the person's review.
 
-**Reply.** What changed, where, and what you left alone and why.
+**Reply.** What changed, where, and what was left alone and why (or Proposed/Dropped/Later lists for a session review, or one sentence when nothing belonged in a skill).
+
+## What good looks like
+
+- Check: at most 250 words (target under 150 words outside a session review, or one sentence when nothing belonged in a skill).
+- Names what changed, where, and what was left alone and why (or Proposed/Dropped/Later); every proposed fix carries `Enforced by` and `Single home`.
+- Wrong: saved before yes, bot applies an edit Shared rules says to send, one-off proposed, plugin copy edited, unit fact in shared file, blank field, or missing Enforced by / Single home.
 
 ## Team spec
 
-<!-- team-builder-stack:begin spec role,team,workflows,systems,records -->
-Read the team spec at `/workspace/team-builder-stack/team-spec.md` first. This skill uses the sections below. If the spec or a section is missing, do what the line says, and mention once that Build my team can fill it in.
-
-- **Your role.** If missing: Ask only for what this task needs. Ask for the home time zone before you write any schedule, and write it in that zone.
-- **Your team.** If missing: Ask which of the person’s bots owns the work before you route or hand anything off.
-- **Your workflows.** If missing: Check the person’s skill library for what is already saved, and ask where each template lives today.
-- **Systems of record.** If missing: Ask which systems the work lives in, and check each connected one with a read-only lookup before you rely on it.
-- **Records and logs.** If missing: Return the draft in the chat, and ask where it should live before you write it anywhere.
-<!-- team-builder-stack:end spec -->
+Reads: Your role, Your team, Your workflows, Systems of record, and Records and logs, per [Shared rules](../shared-rules/SKILL.md)' Team spec rule.
 
 ## Example
 
 The person writes: "We moved our meeting notes to a new tool last week."
 
-> I looked it up: your notes connector now reads the new tool, and I found last week's Account A notes there, by account name. One line in your team spec names the old tool, under Systems of record. Your workflow skills read the spec each run, so that's the only change most of them need.
+> I confirmed the notes connector reads the new tool and found last week's Account A notes. One line under Systems of record names the old tool, so updating it covers most skills. Enforced by: a required field, the Systems of record line. Single home: Systems of record. reuse: the team spec.
 >
-> One skill, Account research, names the old tool in its Change log step. I'd change that step to "the meeting notes, from the notes tool named in the team spec".
+> Account research also names the old tool in its Change log step; I'd update it to read the notes tool from the team spec. Enforced by: an example, that step. Single home: that step. reuse: Account research skill.
 >
 > Apply both, or change one?

@@ -1,93 +1,106 @@
 ---
 name: verify-work
-description: "Called by every Verify step before anything is saved or shown; by default a fresh checker checks each claim."
+description: "Called by Verify before saving or showing work; runs a fresh check, script check, or self-review."
 ---
 
 # Verify work
 
 **Type:** utility skill.
 
-A bot never checks its own work, as [Independent verification](../explain-how-it-works/references/principles.md#independent-verification) says. The skill that calls this one says what to check; this skill says how, so the rules live in one place.
+Team Builder Stack · version 0.28.0
+
+A bot never checks its own work ([Independent verification](../explain-how-it-works/references/principles.md#independent-verification)). The calling skill says what to check; this skill says how.
 
 ## Steps
 
-1. **Take what to check** from the calling skill: the draft, the unit's ID, the calling skill, the sources that settle each fact, and the standard from its What good looks like and its template. Pass every point of What good looks like to the checker, word for word. The team spec's Systems of record says which system settles each fact. When several separate things need checking, run one check for each. Anything [Numbers and claims](#numbers-and-claims) covers always goes on to step 2. For the rest, go on to step 2 unless [When a fresh checker isn't needed](#when-a-fresh-checker-isnt-needed) allows a script check or a labeled self-review. If it covers everything there is to check, record that result as the section says and go to step 6. If it covers only part, such as one question a script settles, record that result and go on to step 2 for the rest.
-2. **Start a fresh checker.** A new conversation with no part in the draft, told exactly what to check and against which sources, and wait for it. Give it each skill it must follow by its name. It reopens each source itself and checks each claim and the standard. It grades the draft against every point of the calling skill's What good looks like, one line each: pass or fail, with a one-line reason. It confirms every fact belongs to the unit being worked on, found by its ID, such as the right account, and fails any fact mixed in from another unit. It fails any open question or gap the sources could have answered. It fails any question put to the person that the sources could answer, and any offer to go ahead on an unchecked fact. When a guideline applies, it reads it fresh, and the result notes which version or date it checked against. Start the checker from the bot's own turn. If the work ran in a subagent, the subagent returns its results and stops, and the bot that started it starts the checker. A subagent never tries to start the check itself.
-3. **If that fails, send the check to the bot under Who verifies** in the team spec, a specialist or manager bot. Its answer arrives later as its own message: write nothing until then, and finish the check when it arrives. If Who verifies says none, or that bot can't run the check either, write nothing, and tell the manager bot (or the person, if there's no manager bot) that the check couldn't run, with the exact error text.
-4. **If a source the check needs is down,** stop and ask the person to help get it back up before going on. In a scheduled run with nobody around, go on with what you have, mark each claim that source settles as unchecked, and say what was missing in the result.
-5. **Never mark it passed when the same bot ran the check.** The one exception is a script check, where the recorded output decides. An in-line read of your own draft isn't a check, and a labeled self-review is never marked passed.
-6. **Return the result** to the calling skill: each claim passed or failed with its source, and each point of What good looks like passed or failed with its reason. For a script check, return the script and its output. For a labeled self-review, return the label and the yes or later check it rests on, never a pass. The run's checklist is the skill's steps, copied at Load. A skipped step stays on that list with its reason. A skip with no reason fails. Nothing is saved or shown until every line passes or the person decides.
+1. **Take what to check** from the calling skill: draft, claims list, unit ID, calling skill, settling sources (per Systems of record), template, and every point of What good looks like word for word. Before step 2, require a `Claims` heading next to the draft (`None` only when no sourced facts exist) and run deterministic scripts on the exact outbound text: the claims check script ([references/claims_check.py](references/claims_check.py)), the output check script ([references/output_check.py](references/output_check.py)), the voice skill's words check when a voice profile exists, and any mechanical script the calling skill names. Fix every script failure first so step 2 starts on clean zero-error output. Anything [Numbers and claims](#numbers-and-claims) covers on output that gets a fresh checker goes on to step 2. For the rest, go on to step 2 unless [When a fresh checker isn't needed](#when-a-fresh-checker-isnt-needed) allows a script check or a labeled self-review. If it covers everything there is to check, record that result as the section says and go to step 6. If it covers only part, such as one question a script settles, record that result and go to step 2 for the rest.
+2. **Start a fresh checker** from this bot's own turn (never from inside a subagent; when several separate sources or claim groups need checking, start one checker in parallel per source or group): a new conversation with no part in the draft, given each skill by name, and wait for it. The checker never edits the draft. It:
+   - Reopens each source itself (except where [Check once](#check-once) allows trusting a stamp) and grades every claim and every point of What good looks like pass or fail with a one-line reason.
+   - Labels every fail line `fact` or `wording` plus exact `Before: <exact line>` and `After: <exact replacement, "drop", or "move to Not checked">`. An optional short `Open calls` list (omitted when empty) holds non-blocking writer-decides framing or emphasis choices; it never blocks, adds a round, or holds checkable facts (fail as `fact`) or unsettleable facts (move to `Not checked`).
+   - Confirms clean step 1 output from [references/output_check.py](references/output_check.py) on any Check lines (word cap, section order, decision count) and [references/claims_check.py](references/claims_check.py) (reading extra avoided terms from the person's Writing voice skill); any listed gap or failure fails that line.
+   - Confirms unit isolation by ID, fails any open question or user ask that sources could answer, fails any offer to proceed on an unchecked fact, and reads applicable guidelines fresh (noting version and date).
+   - Fails any proposed fix (an edit to a skill, operating guide, template, or team spec, including weekly decision-list updates) missing valid [Enforced by](#enforced-by) and [Single home](#single-home) lines or restating content owned elsewhere.
+3. **If that fails, send the check to Who verifies** (a specialist or manager bot in the team spec, waking it; for a failed start, such as a timed-out or declined approval card, retry starting once first) and write nothing until its reply arrives. On a scheduled run, follow [Delegate work](../delegate-work/SKILL.md#scheduled-runs): write nothing and record the handoff or error in the run report instead of messaging another bot directly. If Who verifies says none or that bot cannot run it, write nothing and tell the manager bot (or the person if none) with the exact error text.
+4. **If a required tool is missing or a source is down,** follow [Shared rules](../shared-rules/SKILL.md)' Source down rule. In a scheduled run with nobody around, go on with what you have, reporting only what live sources confirm and listing each claim that missing tool or source settles under Not checked.
+5. **Never mark it passed when the same bot ran the check,** except a script check where recorded output decides. An inline self-read is not a check, and a labeled self-review is never marked passed.
+6. **Return the result** to the calling skill (claim-by-claim and What good looks like lines, script + output for script checks, or label + basis for self-reviews) and write it to the file [Check once](#check-once) names first. Every claim is either checked or in a standard `Not checked` section (`claim`, `not checked against`, `why`), covering four cases: facts no source can settle (go straight there without a fix round; answerable gaps still fail as `fact`), claims still failing after two `fact`-fix rounds, claims blocked by a missing tool or down source in a scheduled run, and claims skipped under a deadline with the person's explicit yes. A skipped step on the run checklist needs a reason; an excuse phrase from [references/claims_check.py](references/claims_check.py) fails unless the same note names Verify work, the step number, and quotes the allowing line. Nothing is saved or shown until every line passes or the person decides.
+
+## Enforced by
+
+Enforced by: a check, a required field, or an example, or guidance and why a check, a required field, and an example cannot hold this fix.
+
+On the corrections register, Enforcer type is the kind this line names, and Where enforced is the approved update's Lands in line. Guidance with no such reason fails.
+
+## Single home
+
+A rule, list, definition, or data set has one home. Every proposed fix carries a Single home line beside Enforced by:
+
+Single home: name the file that already holds the rule, list, definition, or data. reuse: <path>
+
+When nothing holds it yet: Single home: new home: <why this change is the first home>.
+
+The fresh checker fails any proposed fix missing Single home or restating content owned elsewhere.
 
 ## Numbers and claims
 
-Four kinds of content always get a fresh checker, as step 2 says, in any output that reports to the person or to anyone outside the team, or writes something others act on, as Full check below says, including a quick chat reply. Each one gets its own line in the check.
+On output that gets a fresh checker under [When a fresh checker isn't needed](#when-a-fresh-checker-isnt-needed), five kinds of content each get their own check line:
 
-- **A figure.** Any number the output states as a fact, such as an amount, a count, a rate, or a total. The checker traces it to its source row and its period: the row for this unit in the source it came from, for the dates the figure covers. A number the person chose in this chat, such as how many notes to read, is their choice, not a figure.
-- **A claim that something was filed, sent, or done.** The checker opens the system of record again and finds the entry itself, such as the filed note on the unit's record or the closed task in the task list. The bot's own word, or the reply its tool gave when it wrote, is not the check.
-- **A claim that something doesn't exist,** such as no open tickets or no reply yet. The output shows the search that was run: where, for what, and over which dates. The checker runs that search again. When no search is shown, or the checker's search finds something, the claim is reworded to say only what the search found, or dropped.
-- **A data pull the person asked for,** such as a list, a count, or a lookup of records. The whole reply gets the full check, even when it is a short chat reply.
+- **A figure** stated as fact: traced to its source row for this unit and period. When checking from its source (not trusting a valid stamp under [Check once](#check-once)), pass the draft by file path; the checker runs its own query or lookup from unit ID, metric, and period and records that query or lookup and value before opening the draft's. Rounding or source-drift tolerance applies only when the calling skill or Systems of record names both the tolerance and winning source; otherwise any mismatch fails. User-chosen numbers in chat are choices, not figures.
+- **A filed, sent, or done claim:** verified by reopening the system of record to find the entry itself, never by the bot's own word or tool reply.
+- **A negative claim** (e.g., no open tickets or no reply yet): shows the exact search (where, query, dates) and the checker reruns it; if missing or contradicted, reword to what the search found or drop it.
+- **A requested data pull:** when checked from its source (not a valid stamp under [Check once](#check-once)), the whole reply gets the blind check above.
+- **A date or time** stated as fact: checked against the calendar or record in the home time zone from Your role (user-chosen dates and times are choices).
 
-A labeled self-review or a script check never stands in for this check, with one exception: a bot's read-back of what only it can see, its own memory and the routines it saved in its own chat. No checker can open those, so the read-back, including its counts and what it changed, is worded as that bot's own report, such as "Account A reports it removed 3 facts", labeled as When a fresh checker isn't needed says, and never called checked. Any other output, including a quick chat reply with none of these four, keeps the rules in the steps above and in When a fresh checker isn't needed. The checker's own report isn't checked again: its result goes back to the calling skill, as step 6 says.
+Every sourced fact carries its link or query under a `Claims` heading next to the draft. Mark recommendations clearly (for example, `Recommendation:`) so the checker separates judgment from sourced facts, while factual premises inside still need sources. Run the claims check script ([references/claims_check.py](references/claims_check.py)) on the exact text to be sent, including chat summaries. It requires a `Claims` heading, lists uncovered numbers, dates, times, and not-yet claims (not covered under `Claims` or `Not checked`), flags stale freshness dates past the window, flags bot-specific terms from that bot's optional `Must not be written` list (in its setup or operating guide Rules section), and lists open phrases (plus the voice skill's Words to avoid list) and uncited excuses. Direct double-quoted text and attributed third-party reported speech pass open-wording and not-yet checks; numbers, dates, times, `Must not be written` terms, and excuses stay enforced. The script checks completeness only, never truth, and the checker still reopens sources except where [Check once](#check-once) applies.
+
+One exception: a bot's read-back of what only it can see (its own memory, saved routines in its own chat, or private-chat corrections with no accessible transcript) cannot be opened by any checker, so word it as that bot's own report (e.g., "Account A reports it removed 3 facts"), label it "Self-reviewed, not independently checked", and never call it checked.
 
 ## When a fresh checker isn't needed
 
-A fresh checker, as the steps above say, is the default and the safe choice. Use something cheaper only where this section allows it, and never for the four kinds in [Numbers and claims](#numbers-and-claims). When in doubt, start a fresh checker.
+A fresh checker runs on output that leaves the team, writes to Systems of record, or lists items to prove nothing is missing. Everything else gets a script check where a script settles it, otherwise a labeled self-review.
 
-- **Full check.** A full fresh check is required whenever the output reports to the person, or to anyone outside the team the work reaches, or writes something others act on. A write others act on means a write to a system the team spec lists under Systems of record, a skill, or the team spec. A handoff message counts too, unless the receiving bot goes back to the sources for every fact it uses. A draft or a plan shown for the person's yes may use a labeled self-review only when every fact in it is one the person set or gave in this chat, such as their own plan, a choice they made, or their own wording, and it holds none of the four kinds in Numbers and claims. A draft that states facts taken from sources, or that will go to anyone outside the team, gets a full check before the person sees it. One output can't be checked against its source: a bot's read-back of what only it can see, its own memory and the routines it saved in its own chat, reports to the person, but only that bot can see it, so no checker or script can read the source. A script may still compare the read-back with approved text, as Script check says. Whether it was saved is a labeled self-review, as [Clean up memory](../clean-up-memory/SKILL.md#apply) says.
-- **Labeled self-review.** Otherwise, a self-review is allowed only when the person's yes or a later full check covers the same facts before anyone acts on them. It is labeled "Self-reviewed, not independently checked" in exactly what the person sees, and it is never called passed or checked. A self-review isn't a check: the yes or the later full check is. For the yes, [Plan the work](../plan-the-work/SKILL.md#steps)'s Verify step already says it: the person's yes is the check. A yes covers only what the person was shown and can judge for themselves, so it never covers a fact from a source they didn't see, or something left out, such as a dropped item or a missed conflict. So an output whose point is that nothing is missing, such as a list of every open item or every conflict, gets a full check. A self-review never covers the four kinds in Numbers and claims, except the one read-back that section names.
-- **Script check.** A script check is allowed for a yes or no question a script can settle about files or exact text, for example whether exact text is present, whether a file changed beyond an approved edit, or whether a bot's read-back matches approved text byte for byte. It stands in for the full check only on that question, and never for the four kinds in Numbers and claims, except the one read-back that section names. Every other claim in the same output still gets the full check. Record the script and its output as the result. The output, not the bot's read, decides pass or fail. If the script can't run, or the question needs reading for meaning, fall back to a full check, never to a pass.
-- **Rechecks.** Every check is fresh: after a fix, a new checker reads the earlier result and the fix, plus anything that cites the same source, depends on the changed fact, or sits in the same step.
-- **No change in a scheduled run.** When a script, or one quick read per source, shows nothing changed since the last run, the scheduled run writes no dated file and delivers no summary, adds one line to its run log, and skips the check. That line names each read it ran, so the no-change call shows its search. The run log line isn't output the Full check reaches; a count later reported from it gets the Numbers and claims check. This is the cheap check that opens Load in [How to fill each step](../write-a-workflow-skill/references/workflow-skill.md#how-to-fill-each-step). The no-change call is never the bot's judgment: a change is whatever the skill names as one, including work that falls due. A source that can't be read counts as a change.
-- **Stop rule.** A failed check gets one fix, with at most two rounds of fixes in all, as Plan the work's stop rules say. Anything still failing is listed as not covered, never guessed, and nothing is written while it waits on the person. A round that starts because the person changed the ask starts the count again.
+- **Full check:** required for anything leaving the team, writing to Systems of record (except bookkeeping-only writes under Script check), or proving completeness, and for any draft citing source facts (except reworked drafts under [Check once](#check-once) and read-covered or rebuilt lines in a Quiet report below). Working notes and scratch files are excluded. A draft or plan built solely from facts the person gave in chat may use a labeled self-review; read-backs of bot-private state use a script check for text match plus labeled self-review for whether it saved ([Clean up knowledge](../clean-up-knowledge/SKILL.md#apply)).
+- **Labeled self-review:** allowed when not covered by Full check or when the person's yes or a later full check covers the same facts before action. Must carry the exact label "Self-reviewed, not independently checked" in what the person sees and never be called passed or checked. A yes covers only what the person saw, never unseen source facts or completeness lists.
+- **Script check:** allowed for deterministic file or exact-text questions (byte-for-byte match, diff outside approved edit, post-write read-back diff from a system of record against approved text, a bookkeeping-only write to a system of record, or Check lines via [references/output_check.py](references/output_check.py)). A bookkeeping-only write changes only a marker the run itself produces, such as a window end or last-checked time, with no fact from any source; its script shows a diff against the prior version where only that marker changed, plus the post-write read-back. Any other change in the same write takes the full check, and a team spec line that requires a fresh checker for such writes wins. Workflow-specific mechanical style rules live in the calling skill's own script. Record the script and its output; if it cannot run or meaning matters, fall back to a full check, never a pass.
+- **No change in a scheduled run:** covers a run a routine starts and a run started by a message or dated file from another bot's scheduled run. When a cheap check (script or one quick read per source) shows nothing changed by the skill's own change criteria (including due work when those criteria count it as a change, and anything the starting message names for this run; unreadable sources count as a change), write no dated file or summary except a Quiet report below, log one line naming each read run, and skip Verify. Write nothing to Systems of record on that path, not even a window or last-checked marker, so the next run starts from the last completed write.
+- **Quiet report:** when the team spec handoff that started a quiet run says the sender waits (`Waits: yes`), reply with one line saying nothing changed, plus each line the starter's skill reads from every report. Carry a line with its stamp while that stamp is valid; otherwise carry it marked `carried from <date>` (where `<date>` is the date of the last completed report that settled the line) when the run's reads cover every source that settles it and show no change since that date, or rebuild it from those reads. The cheap check includes one quick read of each source that settles these lines. A line that cannot be carried or rebuilt is a change; a rebuilt line with today's values is not by itself a change, since the skill's own change criteria decide what counts as a change. Read-covered and rebuilt lines list their source and read time under `Claims`, pass [references/claims_check.py](references/claims_check.py), and carry the label "Self-reviewed, not independently checked" with no new stamp, so the next stage reopens them under [Check once](#check-once); no fresh checker runs. Reply the way the handoff came: to a message, by message to its sender; to a dated file, by writing the quiet report as the run's only dated file for the starter to read, so a routine-started run still never messages another bot ([Delegate work](../delegate-work/SKILL.md#scheduled-runs)).
+- **Stop rule:** a `wording` fix that changes no number, date, name, or claim applies without a new fresh-checker round (re-run only any failed mechanical script). A `fact` fail gets at most one fix per item and two `fact`-fix rounds total; still-failing items move to `Not checked`, never guessed, and nothing is written while waiting on the person. A changed ask resets the count.
+
+## Check once
+
+Check each claim independently once; later stages check only what they add (new facts, wording, selection, completeness). Reopen any claim with a missing or expired stamp before daily briefs, status reports, handoffs (except a Quiet report under [When a fresh checker isn't needed](#when-a-fresh-checker-isnt-needed), whose unstamped lines the next stage reopens), or outputs leaving chat, showing check or read date and time in the home time zone.
+
+- **Stamp:** generated by [references/stamp.py](references/stamp.py) (never hand-written by the model): `Checked: <who checked> <date and time, home zone> against <source link> (as of <source date>[, row <id>]); result <path>` (stored beside the run's record, never inside the deleted run folder). A bot never stamps its own check.
+- **Trusting vs. rechecking:** Trust a stamp when its result opens with a pass, is within its Check windows limit (default if missing: same day for daily-changing figures and records, 14 days for product facts, 7 days for high-stakes facts), the source did not change after `<source date>`, no newer thread message bears on it, and meaning did not change. For a single-row lookup (never a multi-row count, sum, or aggregate), confirming that row has not changed since `<source date>` settles it without re-running the full query. Claims that something has not happened yet (such as not sent, no reply, or still open) never rely on a stamp: the last stage reopens their source right before send and logs that read time with [references/stamp.py](references/stamp.py). Otherwise run a full check.
+- **High stakes:** Before customer-facing output or any money, pricing, terms, legal, security, or compliance claim (or custom kinds on Check windows), reopen the source once as late as possible. Before a system-of-record write, the writer's check covers each written fact (a same-run stamp counts).
+- **Nested skills, rechecks, reworked drafts:** Nested skills name whether caller or callee runs Verify, never both. Rechecks, including each recurring refresh of the same unit such as a daily update, inspect only changed, newly written, and dependent claims, listing what changed and which dependent claims were rechecked while keeping prior passes intact. An unchanged claim keeps its stamp only when every Trusting vs. rechecking condition holds in full, including that the source did not change after `<source date>`; a claim whose source changed is rechecked, never marked "no change". On top of those conditions, the checker spot-checks one "no change" call per source against that source. Reworked drafts run labeled self-review during content iteration and one full check after content approval; post-pass style-only changes need only a visual check.
+
+Enforced by: a check, the fresh checker fails an unreadable or expired stamp, and [Delegate work](../delegate-work/SKILL.md#a-handoff-message) carries the stamp line in its handoff template.
+
+## Sent work is a different check
+
+This skill grades drafts before sending; [Run the weekly bot review](../run-the-weekly-bot-review/SKILL.md#audit-part) grades confirmed deliveries.
 
 ## What good looks like
 
-- The checker had no part in the draft, and reopened every source itself.
-- Every claim and the standard were checked, one line each, with the source.
-- Every figure is traced to its source row and period, every filed, sent, or done claim was found again in its system of record, every claim that something doesn't exist shows its search, or was reworded or dropped, and a data pull the person asked for got the full check.
-- Every fact belongs to this unit; one from another unit fails the check.
-- A failed start is reported with its exact error, never passed over.
-- Every point of the calling skill's What good looks like got its own pass or fail, with a reason.
-- A self-review is labeled in what the person sees and names the yes or later check it rests on.
+- Fresh checker had no part in the draft, never edited it, started only after deterministic scripts exited clean on exact outbound text (with a `Claims` heading present), reopened sources (except valid Check once stamps), checked unit isolation and all five Numbers and claims categories (blind-checked for figures and data pulls), ran [references/claims_check.py](references/claims_check.py) and any Check lines via [references/output_check.py](references/output_check.py), failed open, uncited-excuse, forbidden-term, stale-date, or stamp-reused not-yet gaps, and graded every point of What good looks like pass or fail (`fact` or `wording` plus `Before:`/`After:`).
+- Every claim is either checked or in `Not checked` with source and reason; every `Checked:` stamp came from [references/stamp.py](references/stamp.py); proposed fixes carry valid Enforced by and Single home lines and do not restate content owned elsewhere; failed starts report exact errors; self-reviews carry the exact label and basis; drafts are graded before sending.
 
 ## Team spec
 
-<!-- team-builder-stack:begin spec team,systems -->
-Read the team spec at `/workspace/team-builder-stack/team-spec.md` first. This skill uses the sections below. If the spec or a section is missing, do what the line says, and mention once that Build my team can fill it in.
-
-- **Your team.** If missing: Ask which of the person’s bots owns the work before you route or hand anything off.
-- **Systems of record.** If missing: Ask which systems the work lives in, and check each connected one with a read-only lookup before you rely on it.
-<!-- team-builder-stack:end spec -->
+Reads: Your team and Systems of record, per [Shared rules](../shared-rules/SKILL.md)' Team spec rule.
 
 ## Example
 
-A result returned to the renewal note skill, with made-up names:
-
-> **Check of Account A's renewal note, by a fresh checker.**
-> - Renewal date 1 April: matches the CRM (linked).
-> - 40 more seats asked for on 26 Sep: matches the call (linked).
-> - What good looks like, 'Under 200 words': fail, 240 words.
->
-> 2 of 3 lines passed. One fix before anything is saved: cut the note to 200 words or fewer.
-
-The bot cuts the note to 190 words, and a new fresh checker reads the earlier result and the fix, plus the lines that sit in the same note:
-
-> **Recheck of Account A's renewal note, by a new fresh checker.**
-> - What good looks like, 'Under 200 words': pass, 190 words.
-> - Renewal date 1 April: still in the note, and matches the CRM (linked).
-> - 40 more seats asked for on 26 Sep: still in the note, and matches the call (linked).
->
-> 3 of 3 lines passed. Nothing else to fix.
-
-A Numbers and claims check of Account A's weekly update, with made-up names:
-
 > **Numbers and claims in Account A's weekly update, by a fresh checker.**
-> - "1,240 active seats in September": fail. The usage report's row for Account A shows 1,240 for August and 1,310 for September (linked). Fix the month or the number.
-> - "Call summary filed to Account A's page": pass. The entry dated 2 October is on the page (linked).
-> - "No open support tickets": fail. The draft shows its search: Account A's ID in the ticket system, status open, any date. Run again, the search finds one ticket opened yesterday (linked). Reword the line to name that ticket, or drop it.
+> - Active seats: fail (`fact`, blind lookup for September returned 1,310, linked). `Before:` "1,240 active seats in September." `After:` "1,310 active seats in September."
+> - "Call summary filed to Account A's page": pass (2 October entry found, linked).
+> - "No open support tickets": fail (`fact`, fresh search found one opened yesterday, linked). `Before:` "No open support tickets." `After:` "One open ticket opened yesterday."
+> - What good looks like, 'Check: at most 200 words': fail (`wording`, 240 words; no new checker round, re-run output check only). `Before:` "Account A has continued to expand across four offices." `After:` "Account A expanded across four offices."
 >
-> 1 of 3 lines passed. Two fixes before anything is saved.
-
-A labeled self-review, shown with a plan for the person's yes, with made-up names:
-
-> **Self-reviewed, not independently checked.** Plan for Account A: read the 20 call notes you asked for, four at a time. You set every fact in it, so your yes on this plan is its check. Each objection it finds gets a full check against its note before anything is saved.
+> **Claims**
+> - "Call summary filed to Account A's page": Account A's page (linked).
+> - "Admins can turn the setting off": stamped via [references/stamp.py](references/stamp.py) on 20 Nov against admin docs (as of 19 Nov, row cfg-12); passed, 3 days old (inside 14).
+>
+> **Not checked**
+> - "Partner discount tier"; not checked against: partner portal; why: person approved shipping before noon deadline.

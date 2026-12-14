@@ -1,51 +1,50 @@
 ---
 name: triage-work
-description: "Called by a skill when work arrives as a stream of items; sorts each item to a skill, a bot, or the person."
+description: "Called by a skill when items arrive in a stream; sorts each to a skill, a bot, or you."
 ---
 
 # Triage work
 
 **Type:** utility skill.
 
-Work this bot owns goes to a fresh subagent on this bot, with only that item's material. Work another bot owns goes to that bot by direct message, never to a subagent here. [Delegate work](../delegate-work/SKILL.md) does both. The shape of the list is in [template.md](template.md).
+Team Builder Stack · version 0.28.0
+
+Sort incoming items so work this bot owns goes to a fresh subagent with only its own material, work another bot owns goes to that bot via [Delegate work](../delegate-work/SKILL.md) (following [Delegate work](../delegate-work/SKILL.md#scheduled-runs) on a scheduled run), and decisions go to the person in one list.
 
 ## Steps
 
-1. **Load.** Read the team spec for the person's bots and what each one owns. Open [template.md](template.md). Take the items, and look up each one's unit in the real system, by the unique ID the spec names for it. Don't place an item from its title alone.
-2. **Do the work.** Say what each item is in one line, and give it exactly one place:
-   - **A skill this bot runs.** The item belongs to a unit or topic this bot owns.
-   - **The bot that owns it.** Another bot owns its unit or topic.
-   - **The person.** It needs a decision or a relationship, or it sends, changes a record, or can't be undone. An item that only needs a fact is looked up first, not sent to the person.
-   - **Nowhere yet.** It belongs to no unit anyone owns.
+1. **Load.** Read the team spec for the person's bots and what each owns. Look up each item's unit in the real system by its unique ID; never place an item from its title alone.
+2. **Do the work.** Give each item one line and one place:
+   - **A skill this bot runs:** belongs to a unit or topic this bot owns.
+   - **The bot that owns it:** another bot owns its unit or topic.
+   - **The person:** needs a decision, relationship, or yes under [Human judgment](../explain-how-it-works/references/principles.md#human-judgment). Look up facts first instead of asking. Work that runs freely or that the person already asked for goes to the owning bot per [Shared rules](../shared-rules/SKILL.md)' Act on a clear instruction rule; decisions follow One place for decisions.
+   - **Nowhere yet:** belongs to no unit anyone owns. Note what would place it next time, and flag repeat unowned items as candidates for a new skill or bot without creating either.
+3. **Verify.** Run [Verify work](../verify-work/SKILL.md) with the list and Your team and wait for its result: each item has one place, nothing needing a decision went to a bot, and nothing owned elsewhere stayed here. Fix what it finds.
+4. **Record.** Save the list and log how many items came in and where each went.
+5. **Hand off.** Dispatch via [Delegate work](../delegate-work/SKILL.md) (following [Delegate work](../delegate-work/SKILL.md#scheduled-runs) on a scheduled run) and send the person one list using the template below.
 
-   When you can't tell, it goes to the person. Say what you'd need to know to place it next time. If the same kind of item keeps landing nowhere, say so in the list as a candidate for a new skill or bot, and create nothing.
-3. **Verify.** Run [Verify work](../verify-work/SKILL.md) with the list and the spec's Your team section, and wait for its result. It reopens each item and checks that each has exactly one place, that nothing needing a decision went to a bot, and that no item stays on this bot when another bot owns its unit. Fix what it finds.
-4. **Record.** Save the list and add a line to the log: how many items came in, and where each one went.
-5. **Hand off.** Dispatch with Delegate work: a fresh subagent on this bot for each item a skill here runs, with only that item's material, and a direct message to the bot that owns each of the others. Send the person one list, from the template, with the items that are theirs.
+## Template
+
+```markdown
+**<when>: <number> items.**
+- <item, in one line>. <Where it went: a skill on this bot, the owning bot, or for you, with the reason.>
+
+**For you.** <Items needing your decision, plus what I need to place any unowned item next time.>
+```
 
 ## What good looks like
 
-- Every item has exactly one place.
-- Work this bot owns went to a fresh subagent with only its own material. Work another bot owns went to that bot.
-- Nothing that needs a decision was sent to a bot.
-- The person reads one list, not every item.
+- Every item has one place; nothing needing a decision went to a bot; the person reads one list.
+- Work this bot owns went to a fresh subagent with only its own material; work another bot owns went to that bot (following Scheduled runs on a scheduled run).
 
 ## Team spec
 
-<!-- team-builder-stack:begin spec team,systems -->
-Read the team spec at `/workspace/team-builder-stack/team-spec.md` first. This skill uses the sections below. If the spec or a section is missing, do what the line says, and mention once that Build my team can fill it in.
-
-- **Your team.** If missing: Ask which of the person’s bots owns the work before you route or hand anything off.
-- **Systems of record.** If missing: Ask which systems the work lives in, and check each connected one with a read-only lookup before you rely on it.
-<!-- team-builder-stack:end spec -->
+Reads: Your team and Systems of record, per [Shared rules](../shared-rules/SKILL.md)' Team spec rule.
 
 ## Example
 
-A good triage list, with made-up names:
-
-> **This morning's requests, 6 items.**
+> **This morning's requests, 5 items.**
 > - Account A seat count question. Sent to Account A.
-> - Two renewal notes due this week. Each one started with the renewal note skill, in its own subagent.
+> - Two renewal notes due this week. Started with the renewal note skill, one subagent each.
 > - Pricing exception for Account D. For you: pricing stays with a person.
 > - Partner intro from a new company. For you: no bot owns this yet.
-> - Duplicate of the Account A question. Merged with the first.

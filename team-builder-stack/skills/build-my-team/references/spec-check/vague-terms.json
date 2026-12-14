@@ -1,0 +1,16 @@
+{
+  "about": "Vague words and phrases that leave a bot to choose. A hit stays only when the same line or the next line has <!-- vague-ok: reason -->, and the reason says why the bot should decide or why the words are not an instruction.",
+  "terms": [
+    {
+      "id": "vague-term",
+      "category": "vague",
+      "pattern": "\\b(?:usually|typically|generally|ideally|prefers?)\\b|\\buse(?: your)? judgment\\b|\\bwhen it makes sense\\b|\\bif appropriate\\b|\\bas appropriate\\b|\\bconsider\\b|\\bmay want to\\b|\\bas needed\\b|\\bif needed\\b|\\bwhen relevant\\b|\\bwhere possible\\b|\\bwhen in doubt\\b",
+      "flags": "i",
+      "files": ["skills/**/*.md", "README.md"],
+      "exceptionMarker": "vague-ok",
+      "reason": "This leaves the choice to the bot. State the rule it follows every time. Keep the words only when the same line or the next line has <!-- vague-ok: reason -->, and the reason says why the bot should decide or why the words are not an instruction. The match is a whole word or phrase, in any case. The changelog is not scanned: it records what each release said.",
+      "example": "Usually prefer the short one when it makes sense.",
+      "passes": "Use an event trigger when the app offers one. Use a Markdown document only when the person has asked for one."
+    }
+  ]
+}

@@ -1,55 +1,79 @@
 ---
 name: delegate-work
-description: "Called by a skill when work splits, runs long, or belongs to another bot; runs the pieces or sends them on."
+description: "Called by a skill when work splits, runs long, or belongs to another bot; hands off or runs it."
 ---
 
 # Delegate work
 
 **Type:** utility skill.
 
-Work goes one of two ways. Choose by who owns it.
+Team Builder Stack · version 0.28.0
 
-- **To a fresh subagent on this bot.** For work this bot owns: the pieces of one job that run side by side, one for each unit, source, or point of view, an item triage placed with a skill this bot runs, or a long job, as step 2 says. A subagent starts fresh, gets only its own material, and ends with its result file.
-- **To the bot that owns it, by direct message.** For work another bot owns, such as another unit or a topic a specialist bot owns. Never give it to a subagent here: another unit's work belongs with that unit's bot and its memory. Send only to the person's own bots. Work another person owns goes through a shared record or a shared channel, or through the person, because messaging another person's bot isn't something to plan on.
+Route work by who owns it:
 
-The shapes of a message to a subagent, a handoff message, and a combined result are in [template.md](template.md).
+- **Fresh subagent on this bot:** work this bot owns that splits by unit, source, or viewpoint, comes from Triage work, or takes more than a few steps or minutes, such as over three lookups or edits or a long-running task. Each subagent starts fresh with only its own material and writes one result file in the run folder.
+- **Owning bot by direct message:** work another bot owns (another unit or specialist topic). Never give another bot's work to a subagent here. Send only to the person's own bots; work another person owns goes through a shared record, shared channel, or the person. On a scheduled run, follow [Scheduled runs](#scheduled-runs).
 
 ## Steps
 
-1. **Load.** Read the team spec. Open [template.md](template.md). Find who owns the work under Your team. Gather links to each unit's record, found by its ID, rather than copies of it. Link each template where it lives, and never paste one into a message.
-2. **Do the work.** For work this bot owns under a plan the person approved from Plan the work, in a skill marked plan-first or for work no skill covers, follow that plan. In any other skill, follow the calling skill's pattern and limits and run straight through, with no plan and no stop for one; work beyond them is named in the result as left out. An item Triage work placed goes to its subagent as Triage work says. The pattern or plan says which pieces run side by side, which wait on others, and how the results combine. Give every worker in a stage the same contract from the plan, or from the pattern when there is no plan. Start them a few at a time, as [Plan the work](../plan-the-work/SKILL.md) says, and start the next as each one returns. Name the pieces, each able to stand on its own, and write one message for each from the template with only its own material. Each message names the skill this work comes from by its name, and the bot's operating guide, and the step to run, never a copy of the steps. Workers don't share the bot's memory, so the names are how they find the rules. A job of more than a few steps or minutes runs as a worker, not inline in this bot's turn. A worker writes its result file in the run folder and ends once its done test passes, a source it needs is down or a fact isn't in its material, or the next step would send, change a record, or need a yes; it never waits to be resumed. A fix worker gets the first worker's brief, result file, and stop rule, plus the earlier result and the reason. Start the subagents side by side; if one is stuck or runs overlong, stop it and give the fix to a new worker. Read only their result files, never a transcript or chat, merge by the contract's fields, and name any piece that missed its done test. For work another bot owns, write the handoff message from the template: what's done, what's next, what they need with links, and when it's needed. When the handoff asks a question the rest of the work needs, finish this turn with the result minus that item, marked as waiting on that bot, and pick it up when the answer arrives as a later message. Don't wait or check for the reply.
-3. **Verify.** Never check your own work; this holds for every bot. Run [Verify work](../verify-work/SKILL.md) and wait for its result. Run it from this bot's own turn once the subagents return, never from inside a subagent. Give it the stage's worker contract as the standard to check each result against. For subagent results, it reopens each linked source and checks each finding against it, and confirms each piece saw only its own material. For a handoff, it reopens the record and checks that the next bot can start without asking a question, that every link opens, and that nothing in the message belongs to another unit.
-4. **Record.** Add a line to the unit's log: what was sent, to whom, and who holds the work now. If that log records only real changes to the unit (the team spec's [Records and logs](../build-my-team/references/team-spec-template.md#records-and-logs) says what counts), add one entry only when the handoff changed something by that rule; otherwise add nothing.
-5. **Hand off.** Who replies depends on how the ask came in. If the person asked their manager bot and it delegated the work here, hand the result back to the manager bot, which reports back to the person; that hand-back is the manager bot's note, so don't also run Inform manager bot for that finish. A change the person makes in this bot's chat still runs it, and so does a check the manager bot asked this bot to run, whose note is the hand-back. If the person asked this bot directly, reply directly in that chat, and the calling skill's Hand off tells the manager bot with Inform manager bot. When the work waits on a person's reply or an outside event, set a check-back as [Waiting on something](../write-a-workflow-skill/references/workflow-skill.md#waiting-on-something) says; another bot's answer arrives as its own message and needs none. For subagent results, combine them from the template and hand them to the next step of the skill that called this one. Keep each finding's link, name any piece that failed without guessing its part, and where two pieces disagree, show both and the source that settles it. For another bot, message that bot directly. Don't hand off with a mention in a group chat; a message to another bot shows up in that bot's own chat. If a yes is needed, it happens in the chat of the bot doing the action. When the run's record is written, clear the run folder, as Plan the work says.
+1. **Load.** Read the team spec to find who owns the work under Your team. Gather links to each unit's record by unique ID and link templates where they live (never paste copies).
+2. **Do the work.**
+   - **Subagents (work this bot owns):** Follow the approved plan from [Plan the work](../plan-the-work/SKILL.md) (for plan-first skills or asked plans) or the calling skill's default pattern and limits (for non-plan-first skills, listing anything beyond limits as left out). Start a few workers at a time, each with the stage's shared contract, naming the skill, operating guide, [Shared rules](../shared-rules/SKILL.md), and step by name (never copying steps). A worker ends once its done test passes, a tool or source is down, a fact is missing, or a step needs a yes under [Human judgment](../explain-how-it-works/references/principles.md#human-judgment); it never waits to be resumed. Don't poll a worker; it returns when it's done. When a piece comes back for a fix, start a new worker from [Templates](#templates) and never resume the old one; give it the path to the old result file, the reason, and the same contract and stop rule, so it reads the skill and its template fresh. If a worker is stuck or runs overlong, stop it and fix it the same way. Merge only from result files by contract fields and name any piece that missed its done test.
+   - **Another bot (work owned elsewhere):** Write a handoff message using the template below. If the handoff asks a question this work needs, finish your turn with that item marked waiting and fill it in when the reply arrives later. Never hold the turn open waiting for a reply.
+3. **Verify.** Follow [Shared rules](../shared-rules/SKILL.md)' Never check your own work rule: run [Verify work](../verify-work/SKILL.md) from this bot's own turn (never inside a subagent) with the worker contract as the standard, and wait for its result. Subagent results are checked against reopened linked sources and isolation; handoffs are checked so the next bot can start without asking, every link opens, nothing belongs to another unit, and each passed-on fact carries its check stamp ([Verify work](../verify-work/SKILL.md#check-once)).
+4. **Record.** Log what was sent, to whom, and who holds the work now (only when Records and logs says handoffs count as a unit change).
+5. **Hand off.**
+   - **Who replies:** Delegated work from a manager bot returns to the manager bot (that hand-back is its note; skip a duplicate Inform manager bot call except on person chat changes, manager-asked checks, or off-chat person decisions per [Inform manager bot](../inform-manager-bot/SKILL.md#steps)'s No note bullet). Direct asks reply in chat and let the calling skill's Hand off run Inform manager bot.
+   - **Waiting:** Waiting on a person or external event uses a check-back per [Waiting on something](../write-a-workflow-skill/references/workflow-skill.md#waiting-on-something); another bot's reply arrives on its own and needs no check-back.
+   - **Delivery:** Combine subagent results for the calling skill (keeping links, naming failed pieces without guessing, showing both sides and the settling source on conflicts) and clear the run folder once Record finishes. For another bot, message it directly from this bot's own chat (never via @mention in a group chat; any yes happens in the acting bot's own chat). **Wake the receiving bot whenever you or the person is waiting on that handoff so it acts now**; notes nobody is waiting on do not wake it. On a scheduled run, follow [Scheduled runs](#scheduled-runs).
+
+## Scheduled runs
+
+A routine run never messages another bot directly. Write the handoff into the run's dated file or report and hand it off through your own bot once the person replies in your chat.
+
+## Templates
+
+### A message to a subagent
+
+```markdown
+**Read first.** <skill name, bot's operating guide, Shared rules>. Read them before starting.
+**Your piece.** <one unit, source, item, or viewpoint>
+**Your material.** <ID and links to only this piece's sources; for a fix, earlier result file and failure reason>
+**What to do.** <step name and stage brief>
+**Return.** <contract output fields, each finding linked>
+**Result file.** <run folder>/<piece>.md
+**Done when.** <done test>. If blocked, write "not covered" and why; never guess.
+```
+
+### A handoff message
+
+```markdown
+**To <owning bot>.**
+**Done.** <what is finished, with links>
+**Next.** <what to do>
+**What you need.** <links to the record>
+**Checked.** <Checked: <who> <date and time, home zone> against <source link> (as of <source date>[, row <id>]); result <path>, or "not checked" with why>
+**Needed by.** <when>
+```
+
+### A combined result
+
+```markdown
+**<unit>, <number> pieces run side by side.**
+- <piece>: <finding> (<link>)
+
+<All returned, or which piece failed and why.> <Any conflict and the settling source.>
+```
 
 ## What good looks like
 
-- Work another bot owns went to that bot, never to a subagent here.
-- Each subagent saw only its own material, and a failed piece is named, not filled in.
-- The next bot can start without asking a question.
-- The log shows who has the work now.
+- Work another bot owns went to that bot, never to a subagent here; on a scheduled run, it followed Scheduled runs; any handoff someone waits on wakes the receiving bot.
+- Each subagent saw only its own material, failed pieces are named without guessing, the next bot can start without asking, and the log shows who holds the work now.
 
 ## Team spec
 
-<!-- team-builder-stack:begin spec team,systems,records -->
-Read the team spec at `/workspace/team-builder-stack/team-spec.md` first. This skill uses the sections below. If the spec or a section is missing, do what the line says, and mention once that Build my team can fill it in.
-
-- **Your team.** If missing: Ask which of the person’s bots owns the work before you route or hand anything off.
-- **Systems of record.** If missing: Ask which systems the work lives in, and check each connected one with a read-only lookup before you rely on it.
-- **Records and logs.** If missing: Return the draft in the chat, and ask where it should live before you write it anywhere.
-<!-- team-builder-stack:end spec -->
+Reads: Your team, Systems of record, and Records and logs, per [Shared rules](../shared-rules/SKILL.md)' Team spec rule.
 
 ## Example
 
-A combined result from three subagents, one for each source, with made-up names:
-
-> **Account A, three sources checked side by side.**
-> - CRM: renewal 1 April, contract value unchanged (linked).
-> - Calls: the buyer asked about seat counts on 26 Sep (linked).
-> - Email: no reply yet to the seat count follow-up of 27 Sep (linked).
->
-> All three returned, and the check matched every finding to its source. No conflicts.
-
-A handoff message to another bot:
-
-> **To the product specialist.** Done: Account A wants 40 more seats from 1 April (call, 26 Sep, linked). Next: which plan fits 40 more seats, and is there a volume discount we can offer. Needed by Thursday, for the renewal note. The account page is linked.
+> **To the product specialist.** Done: Account A wants 40 more seats from 1 April (call, 26 Sep, linked). Next: confirm which plan fits and any volume discount. Needed by Thursday for the renewal note. Account page linked.

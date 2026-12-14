@@ -1,54 +1,49 @@
 ---
 name: run-review-panel
-description: "Called by a skill after Verify work on a high-stakes draft; reviewers advise and the person picks the changes."
+description: "Called by a skill after Verify work on a high-stakes draft; reviewers advise and you pick edits."
 ---
 
 # Run review panel
 
 **Type:** utility skill.
 
-A panel advises; it doesn't decide, and it never replaces [Verify work](../verify-work/SKILL.md), which still checks the facts. Reviewers advise, a separate judge merges what they say, and the person picks the changes, as [Procedure and perspective](../explain-how-it-works/references/principles.md#procedure-and-perspective) says.
+Team Builder Stack · version 0.28.0
+
+A panel advises; it never replaces [Verify work](../verify-work/SKILL.md), which still checks facts. Reviewers advise, a separate judge merges what they say, and the person picks the changes ([Procedure and perspective](../explain-how-it-works/references/principles.md#procedure-and-perspective)).
 
 ## Steps
 
-1. **Set it up** with the person: the draft, its purpose, a panel of 3 to 5 named people or roles with one marked as the decision maker, a rubric of 4 to 7 points, started from [the default rubrics](references/rubrics.md), and the sources, scoped to this one unit and found by its ID.
-2. **Write a card for each reviewer** only from real, dated sources, such as their notes, messages, or comments on past work: about 10 lines, with the evidence rated strong, some, or thin. A thin card falls back to the role and says so, and a card built from the role is labeled "role-based." When a reviewer's standards are written down in a standard skill, such as a manager-review standard, load it as the core of their card. Cards are working notes, never copied into a skill.
-3. **Run the reviewers:** one fresh subagent for each card, side by side, and none sees another's review. Each returns a score from 1 to 5 for each rubric point, with a reason tied to a section of the draft; its top 3 changes; the lines it would object to; what to keep; and the first question it would ask. Reviewers never rewrite the draft.
-4. **Run the judge** from this bot's own turn once the reviewers return: a separate fresh subagent, neither the drafter nor a reviewer. It weighs the reviews, the decision maker first, then the strength of each card's evidence and the purpose; settles conflicts; drops any point with no source; and checks every fact a change suggests against the sources. It returns a verdict, at most 7 changes ranked with the effort each takes, a Keep list, and open questions.
-5. **The person decides.** Show the verdict and the ranked changes, and ask which to make. Make only the changes they pick, through the skill that drafted it, then offer one rerun of the panel.
-6. **A change to a standard.** If the review suggests changing a reviewer's written standard itself, ask the person before you edit that standard skill.
+1. **Set it up** with the person: the draft, purpose, 3 to 5 named reviewers or roles (one marked decision maker), a 4 to 7 point rubric started from [Default rubrics](#default-rubrics), and unit-scoped sources found by unique ID.
+2. **Write reviewer cards** from real, dated sources only (~10 lines each, evidence rated strong, some, or thin; thin cards fall back to role and are labeled "role-based"; load any written standard skill as the card's core). Keep cards as working notes, never in a skill.
+3. **Run reviewers:** one fresh subagent per card side by side, none seeing another's review. Each scores 1 to 5 per rubric point tied to a draft section, plus top 3 changes, objections, what to keep, and first question. Reviewers never rewrite the draft.
+4. **Run the judge** from this bot's own turn: a fresh subagent (neither drafter nor reviewer) weighs reviews (decision maker first, then card strength and purpose), settles conflicts, drops unsourced points, checks suggested facts against sources, and returns a verdict, up to 7 ranked changes with effort, a Keep list, and open questions.
+5. **The person decides.** Show the verdict and ranked changes, apply only what they pick through the drafting skill, and offer one rerun. Ask before editing any reviewer's written standard skill.
+
+## Default rubrics
+
+Start from the fitting rubric and agree 4 to 7 points with the person:
+
+- **Customer deck:** value in customer terms with record numbers; clear ask the decision maker can say yes to; every claim sourced; fits meeting time; next steps have owner and date.
+- **Team brief or plan:** problem and urgency in paragraph one; one recommendation with options beaten; cost, risk, and owner stated; facts and numbers sourced; decision and cutoff explicit.
+- **Customer message:** point in first two lines; answers what was asked; tone matches relationship and writing voice; promises keepable within compliance guidelines; next step clear.
+- **Anything else:** meets its purpose; reader can act without asking; every fact sourced; nothing from another unit.
 
 ## Never
 
-- Invent a quote or a view, or put a customer's quote into the draft.
-- Let the drafter judge, or let a reviewer see another reviewer's work.
-- Contact a reviewer, or share the draft with anyone.
-- Use another unit's sources.
-- Stand in for Verify work.
+- Invent quotes or views, put customer quotes into the draft, contact reviewers, share the draft, use another unit's sources, let the drafter judge, let reviewers see each other's work, or replace Verify work.
 
 ## What good looks like
 
-- Every card says where its evidence came from and how strong it is.
-- The judge's changes each trace to a reviewer's reason and a section of the draft.
-- The person picked the changes, and nothing else in the draft moved.
+- Every card states its evidence source and strength; every judge change traces to a reviewer reason and draft section; only the person's picked changes moved.
 
 ## Team spec
 
-<!-- team-builder-stack:begin spec team,systems -->
-Read the team spec at `/workspace/team-builder-stack/team-spec.md` first. This skill uses the sections below. If the spec or a section is missing, do what the line says, and mention once that Build my team can fill it in.
-
-- **Your team.** If missing: Ask which of the person’s bots owns the work before you route or hand anything off.
-- **Systems of record.** If missing: Ask which systems the work lives in, and check each connected one with a read-only lookup before you rely on it.
-<!-- team-builder-stack:end spec -->
+Reads: Your team and Systems of record, per [Shared rules](../shared-rules/SKILL.md)' Team spec rule.
 
 ## Example
 
-The judge's verdict on a QBR deck for Account A, with made-up names:
-
-> **Verdict: nearly ready.** The decision maker, the customer's VP of Operations (card: strong, from three dated call notes), scores the value story 4 of 5 and the renewal ask 2 of 5.
->
-> 1. **Lead the ask with the usage numbers on slide 3.** Small. Three of four reviewers, the decision maker among them.
-> 2. **Drop the roadmap slide.** Small. Two reviewers object to dates the sources don't support.
-> 3. **Name an owner for each next step.** Medium. The finance reviewer's card is role-based.
->
-> **Keep:** the one-page summary and the support timeline. **Open:** does the customer want the pricing in this deck or after it?
+> **Verdict: nearly ready.** Decision maker (customer VP Ops; card: strong, 3 dated call notes) scores value 4/5 and renewal ask 2/5.
+> 1. **Lead ask with usage numbers on slide 3.** Small. 3 of 4 reviewers, including decision maker.
+> 2. **Drop roadmap slide.** Small. Two reviewers flag unsourced dates.
+> 3. **Name an owner per next step.** Medium. Finance card is role-based.
+> **Keep:** one-page summary and support timeline. **Open:** keep pricing in this deck or send after?
