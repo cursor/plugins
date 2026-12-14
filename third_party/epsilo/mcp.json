@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "epsilo": {
+      "type": "http",
+      "url": "https://mcp.epsilo.ai/ads"
+    }
+  }
+}
