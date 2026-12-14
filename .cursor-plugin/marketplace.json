@@ -1702,6 +1702,11 @@
       "name": "askedith",
       "source": "third_party/askedith",
       "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up."
+    },
+    {
+      "name": "xns-cloud-storage",
+      "source": "third_party/xns-cloud-storage",
+      "description": "S3-compatible cloud object storage for agents. Set up the XNS Relayer gateway in Docker, then move data with the xns command line, the AWS CLI, rclone, and boto3."
     }
   ]
 }
