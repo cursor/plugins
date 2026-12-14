@@ -22,7 +22,8 @@ if [ ! -s "$logfile" ]; then
 	printf 'ts\tphase\tdecision\twhy\tevidence\tresult\n' >> "$logfile"
 fi
 
-ts="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+t="$(date +%Y-%m-%dT%H:%M:%S%z)"
+ts="${t%??}:${t: -2}"
 # Strip tabs/newlines/CR so cells stay on one line, and prefix any cell
 # whose first char a spreadsheet would parse as a formula (=, +, -, @)
 # with a single quote. The skill expects this log to be read in
