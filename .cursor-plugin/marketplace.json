@@ -1712,6 +1712,11 @@
       "name": "mailchimp",
       "source": "third_party/mailchimp",
       "description": "Manage audiences, segments, campaigns, and reports."
+    },
+    {
+      "name": "promptseats",
+      "source": "third_party/promptseats",
+      "description": "Find tickets to US concerts. Promptseats looks up shows, artists and venues, searches ticket marketplaces for a short list of seats with all-in prices, refines it when you push back, and links you to the seller to buy. No sign-up in Grok Bot."
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "promptseats": {
+      "type": "http",
+      "url": "https://mcp.promptseats.com/mcp",
+      "placement": "server"
+    }
+  }
+}
