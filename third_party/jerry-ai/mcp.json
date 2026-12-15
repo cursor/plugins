@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jerry-ai": {
+      "type": "http",
+      "url": "https://mcp.jerry.ai/mcp",
+      "placement": "server",
+      "headers": {
+        "X-Jerry-Require-Sign-In": "true"
+      }
+    }
+  }
+}

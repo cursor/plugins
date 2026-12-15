@@ -1757,6 +1757,11 @@
       "name": "moneycoach",
       "source": "third_party/moneycoach",
       "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools."
+    },
+    {
+      "name": "jerry-ai",
+      "source": "third_party/jerry-ai",
+      "description": "Shop US car, home and renters insurance with Jerry, a licensed broker that compares quotes from 100+ insurers. Fill in your application, request quotes, compare them, get a confirmed rate, and open checkout on a Jerry page where only you press Buy."
     }
   ]
 }
