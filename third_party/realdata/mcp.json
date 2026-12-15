@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "realdata": {
+      "type": "http",
+      "url": "https://realdatahq.com/mcp",
+      "headers": {
+        "x-api-key": "${REALDATA_API_KEY}"
+      }
+    }
+  }
+}
