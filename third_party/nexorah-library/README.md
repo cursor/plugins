@@ -8,7 +8,7 @@ Nexorah Library is a curated library of verified cards for software tools and wo
 
 1. Open **Cursor Settings → Plugins**.
 2. Search for **Nexorah Library**.
-3. Click **Install**, then complete the Nexorah sign-in prompt.
+3. Click **Install**. Searching and opening cards work at once; sign in with Nexorah when a tool asks for it.
 
 Or run `/add-plugin nexorah-library` in chat.
 
@@ -24,6 +24,8 @@ Or run `/add-plugin nexorah-library` in chat.
   }
 }
 ```
+
+Guest mode: `library_search` and `library_card` answer without signing in, up to 5 questions a day for each network. Every other tool asks for sign-in.
 
 Auth is OAuth 2.1 with PKCE through Nexorah sign-in at `nexorahai.io`. The server supports dynamic client registration and client ID metadata documents, so there is no client ID or API key to configure. Each person signs in with their own Nexorah account.
 
