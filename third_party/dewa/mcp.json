@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dewa": {
+      "type": "http",
+      "url": "https://aios.dewa.gov.ae/v2/mcp",
+      "placement": "server"
+    }
+  }
+}
