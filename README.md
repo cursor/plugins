@@ -329,6 +329,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `nubank` | [Nubank (Nu Pagamentos S.A.)](third_party/nubank/) | Cursor | Integrations | Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer. |
 | `mailchimp` | [Mailchimp](third_party/mailchimp/) | Cursor | Integrations | Manage audiences, segments, campaigns, and reports. |
 | `onenote` | [OneNote](third_party/onenote/) | Cursor | Productivity | Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages. |
+| `leadconnector` | [LeadConnector](third_party/leadconnector/) | Cursor | Integrations | Run your CRM, marketing, and payments from GrokBot |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

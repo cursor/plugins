@@ -1717,6 +1717,11 @@
       "name": "onenote",
       "source": "third_party/onenote",
       "description": "Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages."
+    },
+    {
+      "name": "leadconnector",
+      "source": "third_party/leadconnector",
+      "description": "Run your CRM, marketing, and payments from GrokBot"
     }
   ]
 }
