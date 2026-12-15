@@ -1742,6 +1742,11 @@
       "name": "leadconnector",
       "source": "third_party/leadconnector",
       "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "3gpp-scout",
+      "source": "third_party/3gpp-scout",
+      "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates."
     }
   ]
 }

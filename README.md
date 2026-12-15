@@ -334,6 +334,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `productboard` | [Productboard](third_party/productboard/) | Cursor | Integrations | Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback. |
 | `spiking` | [Spiking](third_party/spiking/) | Cursor | Integrations | Spiking gives Grok read-only access to US stock filing data: institutional fund moves from SEC 13F filings, open-market insider trades from Form 4, the Holy Grail portfolio aggregated from top funds, a single ticker's smart-money picture, and Spiking's ticker alerts. Ask "Which funds added NVDA last quarter?" or "Show insider buys over $1M this month". The tools only read data and cannot trade or change accounts. Sign-in is OAuth with a Spiking login. Market information only, not investment advice. |
 | `leadconnector` | [LeadConnector](third_party/leadconnector/) | Cursor | Integrations | Run your CRM, marketing, and payments from GrokBot |
+| `3gpp-scout` | [3GPP Scout](third_party/3gpp-scout/) | Cursor | Integrations | Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
