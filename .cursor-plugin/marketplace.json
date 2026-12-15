@@ -1747,6 +1747,11 @@
       "name": "3gpp-scout",
       "source": "third_party/3gpp-scout",
       "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates."
+    },
+    {
+      "name": "memoring",
+      "source": "third_party/memoring",
+      "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account."
     }
   ]
 }
