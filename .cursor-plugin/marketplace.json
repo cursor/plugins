@@ -1742,6 +1742,11 @@
       "name": "leadconnector",
       "source": "third_party/leadconnector",
       "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "jotform-form-backend",
+      "source": "third_party/jotform-form-backend",
+      "description": "Connect website forms to Form Backend, store submissions, and configure response emails."
     }
   ]
 }
