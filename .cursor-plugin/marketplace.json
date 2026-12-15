@@ -1742,6 +1742,11 @@
       "name": "leadconnector",
       "source": "third_party/leadconnector",
       "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "wikivectors",
+      "source": "third_party/wikivectors",
+      "description": "Search, cite, and fact-check against current English Wikipedia (updated within the hour) with exact revision permalinks, infobox facts, wikitables, and CC BY-SA 4.0 attribution."
     }
   ]
 }
