@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "facturadirecta": {
+      "type": "http",
+      "url": "https://mcp.facturadirecta.com",
+      "placement": "server"
+    }
+  }
+}

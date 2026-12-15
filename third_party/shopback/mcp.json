@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "shopback": {
+      "type": "http",
+      "url": "https://connect.shopback.com/shopping-agent/mcp",
+      "placement": "server",
+      "auth": {
+        "CLIENT_ID": "5e6eca57-4794-427c-a7ca-620e7b88d770"
+      }
+    }
+  }
+}
