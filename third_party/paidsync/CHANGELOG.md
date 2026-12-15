@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.1
+
+- Description now uses PaidSync's wording and names each ad platform it covers.
+
 ## 1.0.0 - initial release
 
 - Added the `paidsync` MCP server pointing at PaidSync.ai's hosted MCP endpoint (`https://mcp.paidsync.ai/mcp`), with `"placement": "server"` so Grok Bot dials it through the hosted MCP path.

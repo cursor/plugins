@@ -1071,7 +1071,7 @@
     {
       "name": "tolstoy",
       "source": "third_party/tolstoy",
-      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy."
+      "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder."
     },
     {
       "name": "fish-audio",
@@ -1261,7 +1261,7 @@
     {
       "name": "paidsync",
       "source": "third_party/paidsync",
-      "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai."
+      "description": "Campaign management, keyword research, ad copy and bidding for Google Ads, Meta Ads (Facebook, Instagram), LinkedIn Ads and TikTok Ads. Also Microsoft Ads, Snapchat Ads and ChatGPT Ads, plus budgets, PPC audits, ROAS reporting, GA4 and Tag Manager, from Cursor."
     },
     {
       "name": "dealmachine",
@@ -1702,6 +1702,46 @@
       "name": "askedith",
       "source": "third_party/askedith",
       "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up."
+    },
+    {
+      "name": "nubank",
+      "source": "third_party/nubank",
+      "description": "Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer."
+    },
+    {
+      "name": "mailchimp",
+      "source": "third_party/mailchimp",
+      "description": "Manage audiences, segments, campaigns, and reports."
+    },
+    {
+      "name": "onenote",
+      "source": "third_party/onenote",
+      "description": "Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages."
+    },
+    {
+      "name": "ajel",
+      "source": "third_party/ajel",
+      "description": "Search and explore breaking Saudi, regional, and global news from Ajel in 10 languages. Access the latest headlines, search published articles, explore Saudi government service guides, and retrieve original source links. Free, read-only access with no registration or API key required."
+    },
+    {
+      "name": "find-your-great",
+      "source": "third_party/find-your-great",
+      "description": "Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: \"I was told I don't push back enough. Does my work show that?\", \"What did I do last week?\" It reads your activities, meetings, feedback and job search."
+    },
+    {
+      "name": "productboard",
+      "source": "third_party/productboard",
+      "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback."
+    },
+    {
+      "name": "spiking",
+      "source": "third_party/spiking",
+      "description": "Spiking gives Grok read-only access to US stock filing data: institutional fund moves from SEC 13F filings, open-market insider trades from Form 4, the Holy Grail portfolio aggregated from top funds, a single ticker's smart-money picture, and Spiking's ticker alerts. Ask \"Which funds added NVDA last quarter?\" or \"Show insider buys over $1M this month\". The tools only read data and cannot trade or change accounts. Sign-in is OAuth with a Spiking login. Market information only, not investment advice."
+    },
+    {
+      "name": "leadconnector",
+      "source": "third_party/leadconnector",
+      "description": "Run your CRM, marketing, and payments from GrokBot"
     },
     {
       "name": "notfair",
