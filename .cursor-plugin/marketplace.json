@@ -1752,6 +1752,11 @@
       "name": "shiftbrook",
       "source": "third_party/shiftbrook",
       "description": "Run your staff rota from Grok Bot. Ask who's working, who's off or late, what leave, swaps and timesheets are waiting, and ask for changes like \"Put Jo on Friday 9 to 5\" or \"Approve Amy's leave\". Every change is shown as a preview first and saved only after you say yes. For Shiftbrook owners, admins and managers, on every plan including Free."
+    },
+    {
+      "name": "moneycoach",
+      "source": "third_party/moneycoach",
+      "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools."
     }
   ]
 }
