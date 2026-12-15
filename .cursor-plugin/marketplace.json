@@ -1742,6 +1742,11 @@
       "name": "leadconnector",
       "source": "third_party/leadconnector",
       "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "typer-ai",
+      "source": "third_party/typer-ai",
+      "description": "Run your Typer AI DM bot (Instagram, Messenger, WhatsApp): read leads and conversations, change what the bot says and does (every change shown first, undoable), and test the bot as a lead."
     }
   ]
 }

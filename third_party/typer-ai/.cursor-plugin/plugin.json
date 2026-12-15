@@ -1,0 +1,24 @@
+{
+  "name": "typer-ai",
+  "displayName": "Typer AI",
+  "version": "1.0.0",
+  "description": "Run your Typer AI DM bot (Instagram, Messenger, WhatsApp): read leads and conversations, change what the bot says and does (every change shown first, undoable), and test the bot as a lead.",
+  "author": {
+    "name": "Typer AI"
+  },
+  "homepage": "https://dmtyper.ai",
+  "repository": "https://github.com/ShortCut2004/typer-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "typer-ai",
+    "dmtyper"
+  ],
+  "category": "integrations",
+  "mcpServers": "./mcp.json",
+  "tags": [
+    "typer-ai",
+    "dmtyper",
+    "mcp"
+  ]
+}
