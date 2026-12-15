@@ -331,6 +331,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `onenote` | [OneNote](third_party/onenote/) | Cursor | Productivity | Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages. |
 | `ajel` | [Ajel](third_party/ajel/) | Cursor | Integrations | Search and explore breaking Saudi, regional, and global news from Ajel in 10 languages. Access the latest headlines, search published articles, explore Saudi government service guides, and retrieve original source links. Free, read-only access with no registration or API key required. |
 | `find-your-great` | [Find Your Great](third_party/find-your-great/) | Cursor | Integrations | Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: "I was told I don't push back enough. Does my work show that?", "What did I do last week?" It reads your activities, meetings, feedback and job search. |
+| `productboard` | [Productboard](third_party/productboard/) | Cursor | Integrations | Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
