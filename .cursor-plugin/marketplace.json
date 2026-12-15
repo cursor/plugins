@@ -1732,6 +1732,11 @@
       "name": "productboard",
       "source": "third_party/productboard",
       "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback."
+    },
+    {
+      "name": "spiking",
+      "source": "third_party/spiking",
+      "description": "Spiking gives Grok read-only access to US stock filing data: institutional fund moves from SEC 13F filings, open-market insider trades from Form 4, the Holy Grail portfolio aggregated from top funds, a single ticker's smart-money picture, and Spiking's ticker alerts. Ask \"Which funds added NVDA last quarter?\" or \"Show insider buys over $1M this month\". The tools only read data and cannot trade or change accounts. Sign-in is OAuth with a Spiking login. Market information only, not investment advice."
     }
   ]
 }
