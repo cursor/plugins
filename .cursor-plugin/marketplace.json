@@ -957,11 +957,6 @@
       "name": "productboard",
       "source": "third_party/productboard",
       "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback."
-    },
-    {
-      "name": "pylon",
-      "source": "third_party/pylon",
-      "description": "Search, read, create, and update Pylon support issues, and look up and manage customer accounts, contacts, and knowledge base content."
     }
   ]
 }
