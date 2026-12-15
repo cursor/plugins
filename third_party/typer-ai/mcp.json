@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "typer": {
+      "type": "http",
+      "url": "https://mcp.dmtyper.ai/mcp"
+    }
+  }
+}
