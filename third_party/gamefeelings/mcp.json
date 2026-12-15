@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gamefeelings": {
+      "type": "http",
+      "url": "https://gamefeelings.web.app/mcp"
+    }
+  }
+}

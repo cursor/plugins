@@ -1732,6 +1732,11 @@
       "name": "productboard",
       "source": "third_party/productboard",
       "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback."
+    },
+    {
+      "name": "gamefeelings",
+      "source": "third_party/gamefeelings",
+      "description": "Search real game UI and gameplay clips, see their frames, and work from your saved references."
     }
   ]
 }
