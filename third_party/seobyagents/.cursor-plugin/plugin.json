@@ -1,0 +1,22 @@
+{
+  "name": "seobyagents",
+  "displayName": "SeoByAgents",
+  "version": "0.1.0",
+  "description": "Research keywords, search results, AI visibility and backlink opportunities with visible per-call costs and account spend limits.",
+  "author": {
+    "name": "SeoByAgents",
+    "email": "info@seobyagents.com"
+  },
+  "homepage": "https://seobyagents.com",
+  "repository": "https://github.com/SeoByAgents/seobyagents",
+  "license": "MIT",
+  "keywords": [
+    "seobyagents",
+    "seo",
+    "aeo",
+    "ai-visibility",
+    "mcp"
+  ],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
