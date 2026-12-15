@@ -1,11 +1,11 @@
 {
   "name": "connecteam",
   "displayName": "Connecteam",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Ask about your Connecteam company in plain language: who's working today, open shifts, hours and timesheets, time off and balances, tasks, forms and people. Read-only, with the signed-in admin's own Connecteam permissions.",
+  "description": "Connecteam is the employee management app built for deskless teams. More than 100,000 businesses of all sizes worldwide use it to schedule shifts, track hours, communicate with employees, and much more, all in one app.\n\nConnect your account and ask Grok about your team in your own words. See who's off next week, get a breakdown of hours by employee, or find out who clocked out today without submitting their daily checklist. Grok can combine several reads in one answer.\n\nOnly Connecteam account owners can connect the plugin. It's read-only and can't create, change, or delete anything in Connecteam. It uses your existing Connecteam permissions, so it can only access information you already see.\n\nSign in with your Connecteam account and approve access. You can disconnect at any time.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
