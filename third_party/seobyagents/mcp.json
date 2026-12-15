@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seobyagents": {
+      "type": "http",
+      "url": "https://seobyagents.com/mcp"
+    }
+  }
+}

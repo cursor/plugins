@@ -1742,6 +1742,11 @@
       "name": "leadconnector",
       "source": "third_party/leadconnector",
       "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "seobyagents",
+      "source": "third_party/seobyagents",
+      "description": "Research keywords, search results, AI visibility and backlink opportunities with visible per-call costs and account spend limits."
     }
   ]
 }
