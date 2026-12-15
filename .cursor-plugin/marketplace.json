@@ -1717,6 +1717,16 @@
       "name": "onenote",
       "source": "third_party/onenote",
       "description": "Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages."
+    },
+    {
+      "name": "ajel",
+      "source": "third_party/ajel",
+      "description": "Search and explore breaking Saudi, regional, and global news from Ajel in 10 languages. Access the latest headlines, search published articles, explore Saudi government service guides, and retrieve original source links. Free, read-only access with no registration or API key required."
+    },
+    {
+      "name": "find-your-great",
+      "source": "third_party/find-your-great",
+      "description": "Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: \"I was told I don't push back enough. Does my work show that?\", \"What did I do last week?\" It reads your activities, meetings, feedback and job search."
     }
   ]
 }
