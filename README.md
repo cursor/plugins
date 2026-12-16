@@ -373,7 +373,13 @@ The [Auto-merge new plugins](.github/workflows/auto-merge-new-plugins.yml) workf
 - The [Validate plugins](.github/workflows/validate-plugins.yml) workflow passed.
 - The review bot posted a `success` commit status with the context `plugin-review/tests`, and that is the newest status with that context.
 
-Everything else, including drafts, waits for a person. [`scripts/check-new-plugin-pr.mjs`](scripts/check-new-plugin-pr.mjs) does the diff check, and you can run it locally with `node scripts/check-new-plugin-pr.mjs origin/main <head>`.
+It also merges an update to one existing third-party plugin when the last three points hold and:
+
+- It only adds or edits files inside one existing `third_party/<name>/` folder, and optionally edits that plugin's own entry in `.cursor-plugin/marketplace.json` and its own row in the table above. It doesn't delete or rename files, and it doesn't change the entry's `name` or `source`, the file's formatting, or any other plugin, workflow, or file.
+- It doesn't change the plugin's MCP server: no change to its `mcp.json` or to `mcpServers` in its `plugin.json`.
+- After the update, the plugin folder still meets the rules for a new plugin above: only allowed files, no skills, rules, hooks, commands, agents, or local code, and only fixed `https://` MCP servers.
+
+Everything else, including drafts, waits for a person. Validate plugins is a `pull_request` workflow, so on a pull request from a first-time contributor's fork it waits until a maintainer clicks **Approve and run**, and nothing merges before that. [`scripts/check-new-plugin-pr.mjs`](scripts/check-new-plugin-pr.mjs) does the diff check, and you can run it locally with `node scripts/check-new-plugin-pr.mjs origin/main <head>`.
 
 ### Posting the review status
 

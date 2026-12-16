@@ -6,6 +6,7 @@ on:
       - ".cursor-plugin/marketplace.json"
       - ".claude-plugin/marketplace.json"
       - "**/plugin.json"
+      - "third_party/**"
       - "schemas/**"
       - "pstack/**"
       - "harness/**"
@@ -28,7 +29,7 @@ jobs:
       - name: Validate plugin definitions
         run: node scripts/validate-plugins.mjs
 
-      - name: Test the new plugin auto-merge check
+      - name: Test the plugin auto-merge check
         run: node --test scripts/test/*.test.mjs
 
       - name: Check generated pstack harness trees

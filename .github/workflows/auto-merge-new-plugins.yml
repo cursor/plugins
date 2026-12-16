@@ -1,8 +1,9 @@
 name: Auto-merge new plugins
 
 # Merges a pull request without a human reviewer when all of these hold for its head commit:
-#   - it only adds one new third_party/<name>/ folder, its marketplace.json entry, and its README row
-#     (scripts/check-new-plugin-pr.mjs)
+#   - it only adds one new third_party/<name>/ folder, its marketplace.json entry, and its README row, or it only makes a
+#     metadata update inside one existing third_party/<name>/ folder, plus that plugin's own marketplace.json entry
+#     and README row (scripts/check-new-plugin-pr.mjs)
 #   - the Validate plugins workflow passed
 #   - the review bot posted a green plugin-review/tests commit status from an account in PLUGIN_REVIEW_BOT_LOGINS
 # Anything else is left for a person. See "Auto-merging new third-party plugins" in README.md.
