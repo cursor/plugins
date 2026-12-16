@@ -1,0 +1,37 @@
+{
+  "name": "wecom-ai-faq",
+  "version": "1.0.0",
+  "description": "企业微信 AI 客服知识应答 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-ai-faq",
+    "plugin_name": "企业微信 AI 客服知识应答",
+    "skill_id": "wecom-ai-faq",
+    "skill_name": "企业微信 AI 客服知识应答",
+    "task_label": "AI 客服知识库"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "AI 客服",
+    "知识库",
+    "高频问答",
+    "意图识别",
+    "置信度",
+    "会话总结",
+    "知识更新"
+  ]
+}

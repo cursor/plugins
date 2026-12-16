@@ -1,8 +1,8 @@
 {
   "name": "wechat-account-guard",
   "displayName": "WeChat Account Guard",
-  "version": "1.5.1",
-  "description": "Personal WeChat account health checks and ban-recovery guidance: risk triage, appeal checklists, a 7-day recovery SOP, and post-incident reviews, plus 27 companion skills covering WeChat content ops, private-domain customers, groups, leads, and compliance.",
+  "version": "1.6.0",
+  "description": "Personal WeChat and WeCom (Enterprise WeChat) account operations toolkit: risk triage, ban-recovery SOPs, appeal checklists, and post-incident reviews for personal WeChat, plus 27 personal-WeChat companion skills and 45 WeCom operations skills covering account health, archive compliance, broadcast planning, tags, leads, handover, and compliance.",
   "author": {
     "name": "zhuchenyan212",
     "email": "zhuchenyan212@users.noreply.github.com"

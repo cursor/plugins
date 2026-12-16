@@ -1,0 +1,37 @@
+{
+  "name": "wecom-tag-system",
+  "version": "1.0.0",
+  "description": "企业微信客户标签体系设计 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-tag-system",
+    "plugin_name": "企业微信客户标签体系设计",
+    "skill_id": "wecom-tag-system",
+    "skill_name": "企业微信客户标签体系设计",
+    "task_label": "标签体系设计"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "客户标签",
+    "标签体系",
+    "打标规则",
+    "标签治理",
+    "客户分层",
+    "企微scrm",
+    "企业微信管理"
+  ]
+}

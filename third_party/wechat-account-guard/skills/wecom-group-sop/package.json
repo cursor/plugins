@@ -1,0 +1,37 @@
+{
+  "name": "wecom-group-sop",
+  "version": "1.0.0",
+  "description": "企业微信客户群 SOP 运营 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-group-sop",
+    "plugin_name": "企业微信客户群 SOP 运营",
+    "skill_id": "wecom-group-sop",
+    "skill_name": "企业微信客户群 SOP 运营",
+    "task_label": "客户群运营"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "企微客户群",
+    "群定位",
+    "群规",
+    "入群欢迎语",
+    "群内容日历",
+    "群活跃度",
+    "群转化"
+  ]
+}

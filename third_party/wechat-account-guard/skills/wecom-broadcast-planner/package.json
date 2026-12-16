@@ -1,0 +1,37 @@
+{
+  "name": "wecom-broadcast-planner",
+  "version": "1.0.0",
+  "description": "企业微信群发频控与内容排期 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-broadcast-planner",
+    "plugin_name": "企业微信群发频控与内容排期",
+    "skill_id": "wecom-broadcast-planner",
+    "skill_name": "企业微信群发频控与内容排期",
+    "task_label": "群发排期"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "企微群发",
+    "群发助手",
+    "群发频控",
+    "内容排期",
+    "触达计划",
+    "客户群发",
+    "企微营销"
+  ]
+}

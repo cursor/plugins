@@ -1,0 +1,3 @@
+﻿ticket_id,dept,status,age_hours,sla_hours,escalated
+T20261201,售后组,处理中,30,24,no
+T20261202,物流组,已完成,18,24,no

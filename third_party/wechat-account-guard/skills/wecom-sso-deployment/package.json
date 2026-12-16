@@ -1,0 +1,37 @@
+{
+  "name": "wecom-sso-deployment",
+  "version": "1.0.0",
+  "description": "企业微信 SSO 与私有化部署评估 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-sso-deployment",
+    "plugin_name": "企业微信 SSO 与私有化部署评估",
+    "skill_id": "wecom-sso-deployment",
+    "skill_name": "企业微信 SSO 与私有化部署评估",
+    "task_label": "部署评估"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "SSO",
+    "私有化部署",
+    "专属部署",
+    "统一登录",
+    "数据不出域",
+    "运维边界",
+    "多 IdP"
+  ]
+}

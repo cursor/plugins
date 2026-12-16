@@ -1,6 +1,6 @@
 # WeChat Account Guard
 
-A Cursor plugin that bundles **28 production-ready skills** for personal WeChat (个微) account operations: one main skill for account health checks and ban recovery, plus 27 companion skills covering content, customers, teams, and day-to-day ops.
+A Cursor plugin that bundles **73 production-ready skills**: one main skill for personal WeChat account health checks and ban recovery, 27 personal-WeChat companion skills covering content, customers, teams, and day-to-day ops, and 45 WeCom (Enterprise WeChat) operations skills.
 
 All skills are rule- and template-driven: they never touch your passwords, verification codes, or payment credentials, never automate appeals against platform rules, and never promise "guaranteed unban".
 
@@ -14,7 +14,7 @@ All skills are rule- and template-driven: they never touch your passwords, verif
 - Post-incident review templates to prevent recurrence
 - Optional tool recommendations shown only when you explicitly ask for them
 
-## Bundled skills (27)
+## Bundled skills (72)
 
 | Area | Skills |
 |:-----|:-------|
@@ -23,6 +23,10 @@ All skills are rule- and template-driven: they never touch your passwords, verif
 | Customers & leads | wechat-lead-capture, wechat-customer-profile, wechat-deal-copilot, wechat-followup-reminder, wechat-chat-ai-assist, wechat-chat-archive, wechat-omnichannel |
 | Groups & members | wechat-group-sop, wechat-member-ops, wechat-broadcast-orchestrator |
 | Teams & ops | wechat-contact-governance, wechat-chat-audit, wechat-handover, wechat-team-scorecard, wechat-team-training, wechat-booking-service, wechat-payment-reconcile |
+
+### WeCom (Enterprise WeChat) operations skills (45)
+
+wecom-ab-review, wecom-account-sentinel, wecom-acquisition-ops, wecom-ad-compliance, wecom-ai-faq, wecom-api-license, wecom-approval-flow, wecom-archive-strategy, wecom-ban-appeal, wecom-bi-dashboard, wecom-broadcast-planner, wecom-capacity-alert, wecom-cert-steward, wecom-channel-attribution, wecom-chat-qc, wecom-contact-dedupe, wecom-contact-quota, wecom-data-guard, wecom-deal-billing, wecom-dealer-ops, wecom-departure-inherit, wecom-evidence-kit, wecom-finance-compliance, wecom-fission-planner, wecom-group-sop, wecom-hr-lifecycle, wecom-lead-capture, wecom-lead-router, wecom-lifecycle-insight, wecom-material-codes, wecom-migration-coach, wecom-moments-ops, wecom-partner-connect, wecom-privacy-consent, wecom-retail-guide, wecom-risk-audit, wecom-sales-followup, wecom-scrm-selection, wecom-service-desk, wecom-sso-deployment, wecom-system-integration, wecom-tag-system, wecom-team-efficiency, wecom-ticket-ops, wecom-welcome-sop
 
 Each skill carries its own trigger description (in Chinese) and appears in Cursor's skill list after installation, tuned for everyday WeChat operations questions.
 

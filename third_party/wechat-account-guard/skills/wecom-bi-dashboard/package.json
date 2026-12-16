@@ -1,0 +1,37 @@
+{
+  "name": "wecom-bi-dashboard",
+  "version": "1.0.0",
+  "description": "企业微信客户经营 BI 看板 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-bi-dashboard",
+    "plugin_name": "企业微信客户经营 BI 看板",
+    "skill_id": "wecom-bi-dashboard",
+    "skill_name": "企业微信客户经营 BI 看板",
+    "task_label": "经营看板"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "经营看板",
+    "指标口径",
+    "漏斗分析",
+    "复购",
+    "瓶颈定位",
+    "经营复盘",
+    "cohort"
+  ]
+}
