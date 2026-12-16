@@ -1772,6 +1772,11 @@
       "name": "blotato",
       "source": "third_party/blotato",
       "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status."
+    },
+    {
+      "name": "levea",
+      "source": "third_party/levea",
+      "description": "Edit videos from plain-language prompts: viral clips, 200+ animated caption templates, 9:16 reframing, voiceover, and MP4 export."
     }
   ]
 }
