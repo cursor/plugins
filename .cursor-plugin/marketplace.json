@@ -1822,6 +1822,41 @@
       "name": "expandeo",
       "source": "third_party/expandeo",
       "description": "Expandeo.com is a price comparison service for e-shops in 22 countries in Europe and in the United States. Connect it to your AI assistant and ask: search products by name, model, brand or barcode (EAN), filter by price, e-shop, brand, size or color, see offers sorted from the cheapest (incl. price per kg, liter or piece), compare products, find cheaper alternatives and check the price history to see if the current price is a good deal. Prices come from e-shop feeds, usually updated daily; links lead to the e-shop. Sorted by price, never by payment from e-shops. Free, read-only, no account."
+    },
+    {
+      "name": "fastexpert",
+      "source": "third_party/fastexpert",
+      "description": "FastExpert helps home buyers and sellers find the right real estate agent and explore homes across the United States."
+    },
+    {
+      "name": "brain-memory",
+      "source": "third_party/brain-memory",
+      "description": "Long-term memory shared across your AI tools. It remembers your decisions, preferences and lessons, with your consent, and recalls them in Grok, ChatGPT, Claude and Cursor, so you never re-explain yourself."
+    },
+    {
+      "name": "secondinbox",
+      "source": "third_party/secondinbox",
+      "description": "Give your AI assistant its own temporary email (temp mail). It creates disposable inboxes, waits for new emails and reads them to you."
+    },
+    {
+      "name": "affogato-ai",
+      "source": "third_party/affogato-ai",
+      "description": "Affogato is a creative studio for AI images, video and audio. Describe what you want and Affogato makes it: images from a prompt, image edits, short videos from a prompt or an image, voiceovers in library voices, and product photos placed into ad scenes. It gives access to 120+ image, video and audio models through one account, and everything is saved to your Affogato library. Requires an Affogato account; generations use the credits of the connected workspace."
+    },
+    {
+      "name": "tovel-ai",
+      "source": "third_party/tovel-ai",
+      "description": "Connects your assistant to the meeting recordings in your Tovel account. Search recordings and transcripts, read existing summaries, decisions and risks, and review action items, with links back to the original recording. Read-only: it cannot record, upload, send messages, change tasks or delete anything. Access follows your Tovel workspace role and the permissions you approve. Requires a Tovel account with a subscription that includes assistant connections."
+    },
+    {
+      "name": "clappie",
+      "source": "third_party/clappie",
+      "description": "Clappie is a teleprompter app for iPhone and Android. Ask Grok for a script and it lands in the app split into scenes, with the lines to say and the shot notes, ready to read next to the front camera. Before a take you can share one still of a scene with Grok for 10 minutes; Grok compares the shot with the notes and can suggest a change, which you accept or ignore in the app. Clappie generates no images, video or audio, strips location data from the still and deletes it within 5 minutes after the share ends. Sign in with your email; a new email gets an account."
+    },
+    {
+      "name": "filify",
+      "source": "third_party/filify",
+      "description": "Creators on Filify ask about their own campaigns in plain language: which ones they're approved on, their tracking links and discount codes, their gift cards and what the brief asks them to post. Read-only, and each creator sees only their own data."
     }
   ]
 }
