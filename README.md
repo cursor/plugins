@@ -339,6 +339,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `moneycoach` | [MoneyCoach](third_party/moneycoach/) | Cursor | Integrations | Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools. |
 | `memoring` | [MemoRing](third_party/memoring/) | Cursor | Integrations | Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account. |
 | `everyn` | [Everyn](third_party/everyn/) | Cursor | Integrations | Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results. |
+| `opentracks` | [OpenTracks](third_party/opentracks/) | Cursor | Integrations | Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
