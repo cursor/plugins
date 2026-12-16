@@ -1,0 +1,6 @@
+account_code,symptom,days_limited,appeal_count,evidence_count,password_leak
+store-a01,login_limited,0,0,3,0
+store-b02,friend_limited,2,1,4,0
+sales-c03,message_limited,4,2,5,0
+pay-d04,payment_limited,8,3,6,1
+new-e05,unknown,1,0,1,0

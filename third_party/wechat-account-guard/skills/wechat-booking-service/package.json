@@ -1,0 +1,39 @@
+{
+  "name": "wechat-booking-service",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的预约到店与履约回访 Skill。覆盖个微预约管理、个人微信到店预约、微信号预约提醒、微信履约回访、个微到店率、个人微信次卡核销、微信号服务确认、预约排期表、个微爽约处理、个人微信回访话术、履约台账、到店提醒等高频问题；输出预约排期表、到店提醒话术、履约回访清单、次卡核销台账与到店率指标。适用于门店、销售与私域运营团队；不提供自动外呼、强制扣款或虚假排期的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微预约管理",
+    "个人微信到店预约",
+    "微信号预约提醒",
+    "个微到店率",
+    "个人微信次卡核销",
+    "预约排期表",
+    "个微爽约处理",
+    "履约台账"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-booking-service",
+    "plugin_name": "个人微信号预约到店与履约回访",
+    "task_label": "预约履约",
+    "skill_name": "个人微信号预约到店与履约回访"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

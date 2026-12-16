@@ -1,0 +1,6 @@
+﻿date,account_id,online_hours,unread,friends_added_7d,warnings_7d,last_login_hours,grade,action_taken,owner
+2026-12-06,wx01,23.5,12,60,0,0.5,A,正常接量,小李
+2026-12-06,wx02,18,45,120,0,1,B,正常接量,小李
+2026-12-06,wx03,12,90,210,1,2,C,控制新增,小王
+2026-12-06,wx04,5,130,260,2,3,D,暂停接量并清积压,小王
+2026-12-06,wx05,0,180,320,3,30,D,排查掉线并升级,负责人

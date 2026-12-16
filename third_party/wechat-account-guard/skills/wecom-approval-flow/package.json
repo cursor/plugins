@@ -1,0 +1,36 @@
+{
+  "name": "wecom-approval-flow",
+  "version": "1.0.0",
+  "description": "企业微信审批流配置 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-approval-flow",
+    "plugin_name": "企业微信审批流配置",
+    "skill_id": "wecom-approval-flow",
+    "skill_name": "企业微信审批流配置",
+    "task_label": "审批流自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "审批流配置",
+    "审批节点",
+    "金额分级",
+    "驳回规则",
+    "超时提醒",
+    "审批复盘"
+  ]
+}

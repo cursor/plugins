@@ -340,6 +340,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `memoring` | [MemoRing](third_party/memoring/) | Cursor | Integrations | Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account. |
 | `everyn` | [Everyn](third_party/everyn/) | Cursor | Integrations | Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results. |
 | `blotato` | [Blotato](third_party/blotato/) | Cursor | Integrations | Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status. |
+| `wechat-account-guard` | [WeChat Account Guard](third_party/wechat-account-guard/) | zhuchenyan212 | Productivity | Personal WeChat and WeCom (Enterprise WeChat) account operations toolkit: risk triage, ban-recovery SOPs, appeal checklists, and post-incident reviews for personal WeChat, plus 27 personal-WeChat companion skills and 45 WeCom operations skills covering account health, archive compliance, broadcast planning, tags, leads, handover, and compliance. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

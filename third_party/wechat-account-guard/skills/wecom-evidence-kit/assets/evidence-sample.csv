@@ -1,0 +1,4 @@
+﻿item_id,evidence_type,source_system,collected_date,hash,description
+EV-001,会话记录,企业微信会话存档,2026-11-03,sha256:a1b2c3,客户承诺相关沟通
+EV-002,转账截图,员工提交,2026-11-05,,付款凭证
+EV-003,合同文件,OA 系统,2026-11-08,sha256:9f8e7d,补充协议

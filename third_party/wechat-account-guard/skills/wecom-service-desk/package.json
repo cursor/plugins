@@ -1,0 +1,37 @@
+{
+  "name": "wecom-service-desk",
+  "version": "1.0.0",
+  "description": "企业微信微信客服接入与分流 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-service-desk",
+    "plugin_name": "企业微信微信客服接入与分流",
+    "skill_id": "wecom-service-desk",
+    "skill_name": "企业微信微信客服接入与分流",
+    "task_label": "微信客服接入"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "微信客服",
+    "多入口接入",
+    "排队分流",
+    "转人工规则",
+    "客服欢迎语",
+    "服务指标",
+    "首响时长"
+  ]
+}

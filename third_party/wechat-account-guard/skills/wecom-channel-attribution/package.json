@@ -1,0 +1,36 @@
+{
+  "name": "wecom-channel-attribution",
+  "version": "1.0.0",
+  "description": "企业微信渠道归因与链路分析 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-channel-attribution",
+    "plugin_name": "企业微信渠道归因与链路分析",
+    "skill_id": "wecom-channel-attribution",
+    "skill_name": "企业微信渠道归因与链路分析",
+    "task_label": "渠道归因自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "渠道归因",
+    "加微率",
+    "分渠道开口率",
+    "首单率",
+    "链路诊断",
+    "渠道复盘"
+  ]
+}

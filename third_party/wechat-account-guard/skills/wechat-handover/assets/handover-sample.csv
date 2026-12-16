@@ -1,0 +1,9 @@
+﻿item_code,category,status,remaining_days
+hv-a01,account,done,10
+hv-a02,customer,pending,2
+hv-a03,device,done,10
+hv-a04,document,pending,7
+hv-a05,customer,blocked,5
+hv-a06,other,done,10
+hv-a07,account,pending,1
+hv-a08,device,pending,9

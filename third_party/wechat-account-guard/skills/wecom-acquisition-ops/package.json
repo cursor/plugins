@@ -1,0 +1,36 @@
+{
+  "name": "wecom-acquisition-ops",
+  "version": "1.0.0",
+  "description": "企业微信获客承接与加粉运营 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-acquisition-ops",
+    "plugin_name": "企业微信获客承接与加粉运营",
+    "skill_id": "wecom-acquisition-ops",
+    "skill_name": "企业微信获客承接与加粉运营",
+    "task_label": "获客承接自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "获客承接",
+    "加粉承接",
+    "通过率",
+    "开口率",
+    "承接话术",
+    "引流承接"
+  ]
+}

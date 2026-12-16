@@ -1,0 +1,37 @@
+{
+  "name": "wecom-finance-compliance",
+  "version": "1.0.0",
+  "description": "企业微信金融展业合规自查 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-finance-compliance",
+    "plugin_name": "企业微信金融展业合规自查",
+    "skill_id": "wecom-finance-compliance",
+    "skill_name": "企业微信金融展业合规自查",
+    "task_label": "金融合规"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "金融展业",
+    "话术合规",
+    "信息披露",
+    "双录",
+    "监管对照",
+    "投诉预警",
+    "展业边界"
+  ]
+}

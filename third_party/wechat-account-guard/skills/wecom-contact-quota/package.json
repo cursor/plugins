@@ -1,0 +1,37 @@
+{
+  "name": "wecom-contact-quota",
+  "version": "1.0.0",
+  "description": "企业微信外部联系人额度规划 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-contact-quota",
+    "plugin_name": "企业微信外部联系人额度规划",
+    "skill_id": "wecom-contact-quota",
+    "skill_name": "企业微信外部联系人额度规划",
+    "task_label": "额度规划"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "外部联系人上限",
+    "客户容量",
+    "扩容方案",
+    "沉默客户清理",
+    "多主体",
+    "容量测算",
+    "预算排期"
+  ]
+}

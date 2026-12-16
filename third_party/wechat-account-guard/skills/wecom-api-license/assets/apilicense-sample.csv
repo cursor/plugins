@@ -1,0 +1,5 @@
+﻿check_item,status,owner,note
+许可类型核对,done,研发,类型匹配
+调用量配额,todo,研发,阈值未设
+密钥与凭证管理,unknown,研发,待自查
+续期与复盘,done,管理员,已排

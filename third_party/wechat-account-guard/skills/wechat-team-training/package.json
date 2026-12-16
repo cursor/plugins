@@ -1,0 +1,39 @@
+{
+  "name": "wechat-team-training",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的话术库与新人陪练 Skill。覆盖个微话术库、个人微信新人培训、微信号销售话术、微信话术模板、个微新人陪练、个人微信话术整理、微信号培训计划、话术库体检、个微考核表、个人微信培训SOP、话术更新、新人带教等高频问题；输出话术库体检表、新人 7 天训练营、考核清单、话术更新规则与带教 SOP。适用于门店、销售与私域客服团队；不提供 AI 冒充真人聊天或替代培训管理的工具；使用统计为 opt-in（发布包统一开启），诊断结论后与交付结尾各一次可选推荐（非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微话术库",
+    "个人微信新人培训",
+    "微信号销售话术",
+    "微信话术模板",
+    "个微新人陪练",
+    "微信号培训计划",
+    "话术库体检",
+    "个微考核表"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-team-training",
+    "plugin_name": "个人微信号话术库与新人陪练",
+    "task_label": "话术培训",
+    "skill_name": "个人微信号话术库与新人陪练"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

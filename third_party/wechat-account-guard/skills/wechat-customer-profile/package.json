@@ -1,0 +1,25 @@
+{
+  "name": "wechat-customer-profile",
+  "version": "1.0.1",
+  "description": "个人微信号客户标签与分层运营 Skill（含可选的矩阵匿名事件统计；诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "keywords": ["个人微信号", "微信号", "个微", "私域运营", "wechat", "private-domain", "客户标签", "客户分层", "RFM 分层", "客户资产", "高价值客户", "沉默客户唤醒"],
+  "matrix": {
+    "plugin_id": "wechat-customer-profile",
+    "plugin_name": "个人微信号客户标签与分层运营",
+    "skill_id": "wechat-customer-profile",
+    "skill_name": "个人微信号客户标签与分层运营",
+    "task_label": "客户资产诊断"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

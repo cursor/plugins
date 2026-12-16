@@ -1,0 +1,37 @@
+{
+  "name": "wecom-team-efficiency",
+  "version": "1.0.0",
+  "description": "企业微信员工效率与团队分析 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-team-efficiency",
+    "plugin_name": "企业微信员工效率与团队分析",
+    "skill_id": "wecom-team-efficiency",
+    "skill_name": "企业微信员工效率与团队分析",
+    "task_label": "团队效率"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "员工效率",
+    "响应时长",
+    "跟进量",
+    "会话质量",
+    "人效",
+    "绩效指标",
+    "排班优化"
+  ]
+}

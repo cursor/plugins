@@ -1,0 +1,9 @@
+﻿order_code,stage,quote_yuan,paid_yuan,delay_days
+dl-a01,quote,3000.00,0.00,3
+dl-a02,paid,5000.00,5000.00,10
+dl-a03,closed,2000.00,2000.00,5
+dl-a04,quote,800.00,0.00,20
+dl-a05,paid,6000.00,4500.00,8
+dl-a06,dispute,1500.00,1500.00,2
+dl-a07,closed,1200.00,1000.00,6
+dl-a08,paid,9800.00,9800.00,18

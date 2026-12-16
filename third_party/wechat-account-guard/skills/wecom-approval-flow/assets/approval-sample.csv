@@ -1,0 +1,5 @@
+﻿check_item,status,owner,note
+审批类型清单,done,行政,类型已盘
+金额分级阈值,todo,财务,阈值未定
+超时提醒,unknown,管理员,待确认
+季度复盘,done,行政,已排

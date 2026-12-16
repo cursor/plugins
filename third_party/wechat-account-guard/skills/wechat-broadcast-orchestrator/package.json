@@ -1,0 +1,39 @@
+{
+  "name": "wechat-broadcast-orchestrator",
+  "version": "1.0.1",
+  "description": "个人微信号群发与朋友圈触达编排 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wechat-broadcast-orchestrator",
+    "plugin_name": "个人微信号群发与朋友圈触达编排",
+    "skill_id": "wechat-broadcast-orchestrator",
+    "skill_name": "个人微信号群发与朋友圈触达编排",
+    "task_label": "群发编排"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "群发",
+    "触达编排",
+    "群发助手",
+    "分批群发",
+    "朋友圈群发",
+    "频控",
+    "私域触达",
+    "private-domain",
+    "wechat"
+  ]
+}

@@ -1,0 +1,4 @@
+﻿device_code,account_code,backup_at,restored_at,drill_ok,old_logged_out_at,owner
+dv-a01,a01,2026-12-01,2026-12-02,yes,2026-12-02,xiaomei
+dv-a02,a02,2026-11-20,2026-11-21,yes,2026-11-21,xiaozhou
+dv-a05,a02,2026-12-05,,no,,dianzhang

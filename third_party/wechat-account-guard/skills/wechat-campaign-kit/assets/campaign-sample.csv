@@ -1,0 +1,9 @@
+﻿campaign_code,budget_yuan,target_adds,actual_adds,cost_yuan,compliance_check
+cp-a01,3000,200,230,2800,pass
+cp-a02,5000,300,180,5600,fail
+cp-a03,2000,150,100,1900,pass
+cp-a04,1500,100,110,1600,pass
+cp-a05,800,50,60,700,pending
+cp-a06,4000,250,260,3900,pass
+cp-a07,1200,80,40,1300,pass
+cp-a08,2500,150,150,2450,fail

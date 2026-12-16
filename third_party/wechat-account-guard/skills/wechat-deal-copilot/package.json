@@ -1,0 +1,39 @@
+{
+  "name": "wechat-deal-copilot",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的报价议价与订单售后 Skill。覆盖个微报价话术、个人微信议价技巧、微信号订单跟进、微信售后处理、个微报价单模板、个人微信异议应对、微信号定金退款、售后跟进模板、个微成交复盘、个人微信订单台账、异议应对话术、报价策略等高频问题；输出报价单模板、异议应对卡、订单跟进清单、售后处理 SOP 与成交复盘指标。适用于门店、销售与私域运营团队；不提供虚假承诺、私自冲抵或绕过售后制度的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微报价话术",
+    "微信号订单跟进",
+    "微信售后处理",
+    "个微报价单模板",
+    "个人微信异议应对",
+    "微信号定金退款",
+    "个微成交复盘",
+    "个人微信订单台账"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-deal-copilot",
+    "plugin_name": "个人微信号报价议价与订单售后",
+    "task_label": "交易转化",
+    "skill_name": "个人微信号报价议价与订单售后"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

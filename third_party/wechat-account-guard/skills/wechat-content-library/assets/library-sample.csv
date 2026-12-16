@@ -1,0 +1,9 @@
+﻿item_code,type,last_used_days,use_count,has_label,owner
+lib-a01,script,5,25,yes,xiaoshoua
+lib-a02,image,40,8,no,dianzhang
+lib-a03,faq,120,12,yes,dianzhang
+lib-a04,doc,10,0,yes,yunying
+lib-a05,script,20,5,no,xiaoshoub
+lib-a06,image,60,3,yes,yunying
+lib-a07,faq,200,0,no,yunying
+lib-a08,doc,3,15,yes,dianzhang

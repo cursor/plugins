@@ -1,0 +1,39 @@
+{
+  "name": "wechat-channel-select",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的企微选型与接入顾问 Skill。覆盖个微企微选型、个人微信和企微区别、微信号选型对比、微信客户管理选型、个微接入方案、个人微信企微迁移、微信号运营工具选型、选型评估表、个微多号方案、个人微信接入清单、工具对比、接入路线等高频问题；输出选型评分表、选型对比结论、接入路线图、迁移评估清单与接入检查表。适用于门店、销售与私域运营团队；不提供虚假对比、代写评估结论或强制绑定销售的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微企微选型",
+    "个人微信和企微区别",
+    "个微接入方案",
+    "个人微信企微迁移",
+    "选型评估表",
+    "个微多号方案",
+    "个人微信接入清单",
+    "接入路线"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-channel-select",
+    "plugin_name": "个人微信号与企微选型接入顾问",
+    "task_label": "选型接入",
+    "skill_name": "个人微信号与企微选型接入顾问"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

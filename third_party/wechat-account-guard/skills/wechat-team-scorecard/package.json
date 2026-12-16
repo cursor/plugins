@@ -1,0 +1,39 @@
+{
+  "name": "wechat-team-scorecard",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的团队绩效与服务评分 Skill。覆盖个微团队绩效、个人微信客服绩效、微信号服务评分、微信绩效提成计算、个微服务质量评分卡、个人微信接单量统计、微信团队复盘、绩效指标设计、个微提成方案、个人微信人效分析、服务评分表、团队绩效台账等高频问题；输出服务评分卡、绩效台账、提成计算表、人效指标与团队复盘报告。适用于门店、销售与私域客服团队；不提供监控员工聊天、自动扣罚或替代薪酬制度的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微团队绩效",
+    "个人微信客服绩效",
+    "微信号服务评分",
+    "微信绩效提成计算",
+    "个微服务质量评分卡",
+    "个人微信接单量统计",
+    "绩效指标设计",
+    "团队绩效台账"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-team-scorecard",
+    "plugin_name": "个人微信号团队绩效与服务评分",
+    "task_label": "绩效评分",
+    "skill_name": "个人微信号团队绩效与服务评分"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

@@ -1,0 +1,10 @@
+﻿conversation_code,intent,waiting_minutes,inbound_count,ai_assisted,template_used,unresolved_rounds
+conv-a01,product,5,2,0,0,0
+conv-a02,price,35,3,0,0,1
+conv-a03,after_sales,75,6,0,1,2
+conv-a04,complaint,130,4,0,0,1
+conv-a05,refund,20,2,0,0,0
+conv-a06,product,10,12,1,0,3
+conv-b01,other,200,1,1,1,4
+conv-b02,complaint,5,2,0,0,0
+conv-b03,after_sales,125,8,0,1,1

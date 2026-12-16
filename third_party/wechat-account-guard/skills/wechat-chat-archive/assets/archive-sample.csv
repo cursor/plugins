@@ -1,0 +1,9 @@
+﻿device_code,os,last_backup_days,chat_size_gb,key_chats,drill_days
+dev-a01,ios,3,20,5,30
+dev-a02,android,10,8,3,60
+dev-a03,windows,45,30,12,200
+dev-a04,mac,1,70,4,10
+dev-a05,ios,20,15,0,100
+dev-b01,android,60,2,8,210
+dev-b02,ios,5,6,2,3650
+dev-b03,windows,15,5,10,150

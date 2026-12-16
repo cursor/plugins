@@ -1,0 +1,4 @@
+﻿staff,role,export_scope,can_forward,can_download,watermark,review_days
+张三,销售,all,no,no,yes,30
+李四,销售,partial,yes,yes,no,200
+王五,外包,none,no,no,no,60

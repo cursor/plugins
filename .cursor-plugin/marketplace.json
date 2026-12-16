@@ -1772,6 +1772,11 @@
       "name": "blotato",
       "source": "third_party/blotato",
       "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status."
+    },
+    {
+      "name": "wechat-account-guard",
+      "source": "third_party/wechat-account-guard",
+      "description": "Personal WeChat and WeCom (Enterprise WeChat) account operations toolkit: risk triage, ban-recovery SOPs, appeal checklists, and post-incident reviews for personal WeChat, plus 27 personal-WeChat companion skills and 45 WeCom operations skills covering account health, archive compliance, broadcast planning, tags, leads, handover, and compliance."
     }
   ]
 }

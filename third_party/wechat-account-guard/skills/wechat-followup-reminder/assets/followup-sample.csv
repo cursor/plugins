@@ -1,0 +1,9 @@
+﻿cust_code,stage,due_in_days,amount_yuan,last_touch_days
+fu-a01,renew,0,3200.00,2
+fu-a02,followup,5,800.00,10
+fu-a03,followup,10,1500.00,40
+fu-a04,renew,2,8800.00,1
+fu-a05,callback,7,300.00,5
+fu-a06,followup,30,600.00,60
+fu-a07,renew,3,980.00,15
+fu-a08,repeat,45,6800.00,8

@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "trackId": "zhini-skill-matrix",
+  "host": "https://us.i.posthog.com",
+  "projectToken": "phc_zvcPBbmhc8CfeQf5kBZ7RJNcfbyfaVPE7tvB6bArqwDA"
+}

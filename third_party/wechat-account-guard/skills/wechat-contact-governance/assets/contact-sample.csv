@@ -1,0 +1,9 @@
+﻿contact_code,source,last_chat_days,month_chats,tag_count,is_dup
+ct-a01,store,5,8,3,no
+ct-a02,ads,45,1,2,no
+ct-a03,live,120,0,0,no
+ct-a04,referral,200,0,1,yes
+ct-a05,organic,10,5,0,no
+ct-a06,store,60,2,3,no
+ct-a07,ads,95,0,4,yes
+ct-a08,organic,3,10,2,no

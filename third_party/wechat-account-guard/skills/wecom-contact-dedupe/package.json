@@ -1,0 +1,36 @@
+{
+  "name": "wecom-contact-dedupe",
+  "version": "1.0.0",
+  "description": "企业微信客户去重与合并治理 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-contact-dedupe",
+    "plugin_name": "企业微信客户去重与合并治理",
+    "skill_id": "wecom-contact-dedupe",
+    "skill_name": "企业微信客户去重与合并治理",
+    "task_label": "客户去重自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "客户去重",
+    "重复客户",
+    "合并规则",
+    "客户归属",
+    "数据治理",
+    "客户档案"
+  ]
+}

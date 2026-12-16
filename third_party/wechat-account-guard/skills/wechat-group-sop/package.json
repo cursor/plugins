@@ -1,0 +1,39 @@
+{
+  "name": "wechat-group-sop",
+  "version": "1.0.1",
+  "description": "个人微信号社群SOP与活跃诊断 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wechat-group-sop",
+    "plugin_name": "个人微信号社群SOP与活跃诊断",
+    "skill_id": "wechat-group-sop",
+    "skill_name": "个人微信号社群SOP与活跃诊断",
+    "task_label": "社群诊断"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "社群运营",
+    "社群SOP",
+    "群活跃度",
+    "入群欢迎语",
+    "社群日报",
+    "门店社群",
+    "private-domain",
+    "wechat",
+    "community"
+  ]
+}

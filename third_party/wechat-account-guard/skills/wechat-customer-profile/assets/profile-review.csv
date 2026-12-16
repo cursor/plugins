@@ -1,0 +1,5 @@
+contact_code,segment,priority,last_action,next_action,next_date,owner
+cust-a01,重要价值,P0,专属售后回访,转介绍邀请,2026-12-12,店长A
+cust-b02,重要保持,P0,老客权益通知,一对一唤醒,2026-12-10,销售B
+cust-c03,一般价值,P2,复购提醒,搭配推荐,2026-12-15,销售B
+cust-d04,流失预警,P0,流失原因回访,专属挽回,2026-12-09,店长A

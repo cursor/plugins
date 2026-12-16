@@ -1,0 +1,36 @@
+{
+  "name": "wecom-ab-review",
+  "version": "1.0.0",
+  "description": "企业微信群发 A/B 与触达复盘 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-ab-review",
+    "plugin_name": "企业微信群发 A/B 与触达复盘",
+    "skill_id": "wecom-ab-review",
+    "skill_name": "企业微信群发 A/B 与触达复盘",
+    "task_label": "触达复盘自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "群发AB测试",
+    "触达复盘",
+    "开口率对比",
+    "触达策略",
+    "内容测试",
+    "触达节奏"
+  ]
+}

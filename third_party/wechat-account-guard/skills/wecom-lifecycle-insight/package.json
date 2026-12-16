@@ -1,0 +1,36 @@
+{
+  "name": "wecom-lifecycle-insight",
+  "version": "1.0.0",
+  "description": "企业微信客户分层与生命周期洞察 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-lifecycle-insight",
+    "plugin_name": "企业微信客户分层与生命周期洞察",
+    "skill_id": "wecom-lifecycle-insight",
+    "skill_name": "企业微信客户分层与生命周期洞察",
+    "task_label": "生命周期自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "客户分层",
+    "生命周期",
+    "沉睡客户",
+    "流失预警",
+    "分层运营",
+    "唤醒复盘"
+  ]
+}

@@ -1,0 +1,3 @@
+﻿system,direction,fields,sync_mode,frequency,owner
+CRM,企微→系统,客户名称、标签、跟进记录,定时,每日,IT-老周
+ERP,系统→企微,订单状态,定时,,

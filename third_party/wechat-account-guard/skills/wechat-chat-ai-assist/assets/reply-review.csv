@@ -1,0 +1,10 @@
+﻿conversation_code,intent,priority,ai_fit,owner,status,next_action,due_at
+conv-a04,complaint,P0,human,客服组长,处理中,致歉并核实三条事实，负责人回访,2026-12-07 18:00
+conv-b03,after_sales,P0,assist,售后专员,待处理,给出处理步骤与人工确认的时效,2026-12-07 18:00
+conv-a03,after_sales,P1,assist,售后专员,处理中,补充物流信息并给下一步,2026-12-07 19:00
+conv-a05,refund,P1,human,财务,待处理,核对退款规则与到账时效,2026-12-07 19:00
+conv-b01,other,P1,assist,晚班客服,待处理,先澄清需求，停止重复 AI 草稿,2026-12-07 20:00
+conv-b02,complaint,P1,human,客服组长,待处理,先安抚再核实，不承诺补偿,2026-12-07 19:00
+conv-a02,price,P2,assist,售前客服,待处理,复述公开价格口径，优惠转人工,2026-12-07 21:00
+conv-a06,product,P2,assist,售前客服,处理中,切换人工解释差异，不再重复草稿,2026-12-07 21:00
+conv-a01,product,P3,draft,售前客服,待处理,AI 起草产品建议，人工抽查,2026-12-08 12:00

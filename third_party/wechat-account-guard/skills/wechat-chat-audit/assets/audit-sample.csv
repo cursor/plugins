@@ -1,0 +1,6 @@
+conversation_code,first_response_minutes,avg_reply_minutes,promise_count,off_platform_count,privacy_leak_count,complaint_count
+conv-a01,12,35,0,0,0,0
+conv-b02,45,70,1,0,0,0
+conv-c03,90,100,1,0,0,1
+conv-d04,180,150,2,1,1,2
+conv-e05,30,60,0,0,0,0

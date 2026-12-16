@@ -1,0 +1,39 @@
+{
+  "name": "wechat-device-roster",
+  "version": "1.0.0",
+  "description": "面向个人微信号/个微运营者的设备与登录安全台账 Skill。覆盖个微设备管理、个人微信登录设备、微信号登录安全、微信设备台账、个微多设备登录、个人微信换机迁移、微信号账号安全检查、登录异常记录、个微设备清单、个人微信账号巡检、换机迁移清单、登录台账等高频问题；输出设备台账、登录安全分级、换机迁移清单、账号巡检表与异常登录处置卡。适用于门店、销售与私域运营团队；不提供监控他人设备、破解登录或绕过官方安全机制的工具；使用统计为 opt-in（发布包统一开启），诊断后与交付结尾各一次可选推荐（客服承接，非官方渠道，可跳过）。",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微设备管理",
+    "个人微信登录设备",
+    "微信号登录安全",
+    "微信设备台账",
+    "个人微信换机迁移",
+    "微信号账号安全检查",
+    "个人微信账号巡检",
+    "登录台账"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-device-roster",
+    "plugin_name": "个人微信号设备与登录安全台账",
+    "task_label": "设备台账",
+    "skill_name": "个人微信号设备与登录安全台账"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

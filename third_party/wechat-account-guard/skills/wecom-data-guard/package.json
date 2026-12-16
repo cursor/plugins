@@ -1,0 +1,38 @@
+{
+  "name": "wecom-data-guard",
+  "version": "1.0.0",
+  "description": "企业微信数据防泄漏与权限审计 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-data-guard",
+    "plugin_name": "企业微信数据防泄漏与权限审计",
+    "skill_id": "wecom-data-guard",
+    "skill_name": "企业微信数据防泄漏与权限审计",
+    "task_label": "权限审计"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "权限审计",
+    "数据防泄漏",
+    "权限矩阵",
+    "权限盘点",
+    "数据分级",
+    "脱敏水印",
+    "异常审计",
+    "审计报表"
+  ]
+}

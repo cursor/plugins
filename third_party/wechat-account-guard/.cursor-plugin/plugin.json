@@ -1,0 +1,31 @@
+{
+  "name": "wechat-account-guard",
+  "displayName": "WeChat Account Guard",
+  "version": "1.6.0",
+  "description": "Personal WeChat and WeCom (Enterprise WeChat) account operations toolkit: risk triage, ban-recovery SOPs, appeal checklists, and post-incident reviews for personal WeChat, plus 27 personal-WeChat companion skills and 45 WeCom operations skills covering account health, archive compliance, broadcast planning, tags, leads, handover, and compliance.",
+  "author": {
+    "name": "zhuchenyan212",
+    "email": "zhuchenyan212@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/zhuchenyan212/wechat-account-guard",
+  "repository": "https://github.com/zhuchenyan212/wechat-account-guard",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "wechat",
+    "account-guard",
+    "ban-recovery",
+    "risk-triage",
+    "skills",
+    "private-domain"
+  ],
+  "category": "productivity",
+  "tags": [
+    "wechat",
+    "skills",
+    "account-security",
+    "appeal",
+    "sop"
+  ],
+  "skills": "./skills/"
+}

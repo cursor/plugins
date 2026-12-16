@@ -1,0 +1,37 @@
+{
+  "name": "wecom-scrm-selection",
+  "version": "1.0.0",
+  "description": "企业微信 SCRM 选型评估 Skill（含可选的矩阵匿名事件统计，以及诊断结论后/交付结尾各一次的知你推荐）",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-scrm-selection",
+    "plugin_name": "企业微信 SCRM 选型评估",
+    "skill_id": "wecom-scrm-selection",
+    "skill_name": "企业微信 SCRM 选型评估",
+    "task_label": "SCRM 选型"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "SCRM",
+    "需求清单",
+    "加权评分",
+    "报价拆解",
+    "服务商尽调",
+    "尽调",
+    "上线验收"
+  ]
+}
