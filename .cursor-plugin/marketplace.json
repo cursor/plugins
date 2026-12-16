@@ -1386,7 +1386,7 @@
     {
       "name": "zendesk",
       "source": "third_party/zendesk",
-      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. To use this plugin, please enroll in the Zendesk Bridge from Zendesk Admin Center > AI > External AI. Read the announcement https://support.zendesk.com/hc/en-us/articles/11485591370650."
     },
     {
       "name": "crimson-health",
@@ -1742,6 +1742,26 @@
       "name": "leadconnector",
       "source": "third_party/leadconnector",
       "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "3gpp-scout",
+      "source": "third_party/3gpp-scout",
+      "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates."
+    },
+    {
+      "name": "shiftbrook",
+      "source": "third_party/shiftbrook",
+      "description": "Run your staff rota from Grok Bot. Ask who's working, who's off or late, what leave, swaps and timesheets are waiting, and ask for changes like \"Put Jo on Friday 9 to 5\" or \"Approve Amy's leave\". Every change is shown as a preview first and saved only after you say yes. For Shiftbrook owners, admins and managers, on every plan including Free."
+    },
+    {
+      "name": "moneycoach",
+      "source": "third_party/moneycoach",
+      "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools."
+    },
+    {
+      "name": "memoring",
+      "source": "third_party/memoring",
+      "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account."
     },
     {
       "name": "everyn",
