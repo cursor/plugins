@@ -339,6 +339,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `moneycoach` | [MoneyCoach](third_party/moneycoach/) | Cursor | Integrations | Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools. |
 | `memoring` | [MemoRing](third_party/memoring/) | Cursor | Integrations | Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account. |
 | `everyn` | [Everyn](third_party/everyn/) | Cursor | Integrations | Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results. |
+| `admoji` | [Admoji](third_party/admoji/) | Cursor | Integrations | Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
