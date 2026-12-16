@@ -1071,7 +1071,7 @@
     {
       "name": "tolstoy",
       "source": "third_party/tolstoy",
-      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy."
+      "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder."
     },
     {
       "name": "fish-audio",
@@ -1261,7 +1261,7 @@
     {
       "name": "paidsync",
       "source": "third_party/paidsync",
-      "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai."
+      "description": "Campaign management, keyword research, ad copy and bidding for Google Ads, Meta Ads (Facebook, Instagram), LinkedIn Ads and TikTok Ads. Also Microsoft Ads, Snapchat Ads and ChatGPT Ads, plus budgets, PPC audits, ROAS reporting, GA4 and Tag Manager, from Cursor."
     },
     {
       "name": "dealmachine",
@@ -1386,7 +1386,7 @@
     {
       "name": "zendesk",
       "source": "third_party/zendesk",
-      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. To use this plugin, please enroll in the Zendesk Bridge from Zendesk Admin Center > AI > External AI. Read the announcement https://support.zendesk.com/hc/en-us/articles/11485591370650."
     },
     {
       "name": "crimson-health",
@@ -1727,6 +1727,46 @@
       "name": "find-your-great",
       "source": "third_party/find-your-great",
       "description": "Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: \"I was told I don't push back enough. Does my work show that?\", \"What did I do last week?\" It reads your activities, meetings, feedback and job search."
+    },
+    {
+      "name": "productboard",
+      "source": "third_party/productboard",
+      "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback."
+    },
+    {
+      "name": "spiking",
+      "source": "third_party/spiking",
+      "description": "Spiking gives Grok read-only access to US stock filing data: institutional fund moves from SEC 13F filings, open-market insider trades from Form 4, the Holy Grail portfolio aggregated from top funds, a single ticker's smart-money picture, and Spiking's ticker alerts. Ask \"Which funds added NVDA last quarter?\" or \"Show insider buys over $1M this month\". The tools only read data and cannot trade or change accounts. Sign-in is OAuth with a Spiking login. Market information only, not investment advice."
+    },
+    {
+      "name": "leadconnector",
+      "source": "third_party/leadconnector",
+      "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "3gpp-scout",
+      "source": "third_party/3gpp-scout",
+      "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates."
+    },
+    {
+      "name": "shiftbrook",
+      "source": "third_party/shiftbrook",
+      "description": "Run your staff rota from Grok Bot. Ask who's working, who's off or late, what leave, swaps and timesheets are waiting, and ask for changes like \"Put Jo on Friday 9 to 5\" or \"Approve Amy's leave\". Every change is shown as a preview first and saved only after you say yes. For Shiftbrook owners, admins and managers, on every plan including Free."
+    },
+    {
+      "name": "moneycoach",
+      "source": "third_party/moneycoach",
+      "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools."
+    },
+    {
+      "name": "memoring",
+      "source": "third_party/memoring",
+      "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account."
+    },
+    {
+      "name": "everyn",
+      "source": "third_party/everyn",
+      "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results."
     },
     {
       "name": "iflytek-skills",
