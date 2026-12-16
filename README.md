@@ -337,6 +337,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `3gpp-scout` | [3GPP Scout](third_party/3gpp-scout/) | Cursor | Integrations | Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates. |
 | `shiftbrook` | [Shiftbrook](third_party/shiftbrook/) | Cursor | Integrations | Run your staff rota from Grok Bot. Ask who's working, who's off or late, what leave, swaps and timesheets are waiting, and ask for changes like "Put Jo on Friday 9 to 5" or "Approve Amy's leave". Every change is shown as a preview first and saved only after you say yes. For Shiftbrook owners, admins and managers, on every plan including Free. |
 | `moneycoach` | [MoneyCoach](third_party/moneycoach/) | Cursor | Integrations | Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools. |
+| `memoring` | [MemoRing](third_party/memoring/) | Cursor | Integrations | Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
