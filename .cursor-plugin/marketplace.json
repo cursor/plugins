@@ -1762,6 +1762,11 @@
       "name": "memoring",
       "source": "third_party/memoring",
       "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account."
+    },
+    {
+      "name": "everyn",
+      "source": "third_party/everyn",
+      "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results."
     }
   ]
 }
