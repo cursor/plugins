@@ -1772,6 +1772,11 @@
       "name": "blotato",
       "source": "third_party/blotato",
       "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status."
+    },
+    {
+      "name": "zebracat",
+      "source": "third_party/zebracat",
+      "description": "Create, automate and publish AI videos: text, scripts, photos or blogs to finished videos with voiceover and captions."
     }
   ]
 }
