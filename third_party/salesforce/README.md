@@ -71,7 +71,7 @@ Salesforce ships several standard servers with different blast radii — `sobjec
 
 ### 3. Configure the plugin
 
-In **Dashboard → Plugins → Configure**, set **Salesforce MCP server URL** and **Salesforce Consumer Key**, then complete the Salesforce login when Cursor prompts.
+In **Dashboard → Plugins & MCPs**, open the plugin on your team marketplace, click **…** → **Configure variables**, set **Salesforce MCP server URL** and **Salesforce Consumer Key**, and click **Save**. Then complete the Salesforce login when Cursor prompts.
 
 On a team marketplace an admin sets both values once. Each member still authenticates individually, so tools run with that member's own object and field permissions.
 
