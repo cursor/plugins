@@ -1,0 +1,35 @@
+{
+  "name": "kling-ai",
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "description": "Create images, videos, and Audio 1.0 works with Kling AI in Cursor. Use saved voices, edit professional audio, and download mixes or stems.",
+  "version": "1.5.0",
+  "author": {
+    "name": "KLING AI"
+  },
+  "homepage": "https://kling.ai",
+  "repository": "https://github.com/klingai-tech/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "kling",
+    "kling-ai",
+    "image-generation",
+    "video-generation",
+    "audio-generation",
+    "mcp",
+    "oauth"
+  ],
+  "logo": "assets/kling-logo.png",
+  "rules": "rules",
+  "skills": "skills",
+  "mcpServers": "mcp.json",
+  "tags": [
+    "media",
+    "creative",
+    "ai-generation",
+    "video",
+    "audio",
+    "image",
+    "mcp",
+    "oauth"
+  ]
+}

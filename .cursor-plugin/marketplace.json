@@ -819,6 +819,16 @@
       "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public company, product, and person profiles, with their event calendars and connections."
     },
     {
+      "name": "kling-ai",
+      "source": "third_party/kling-ai",
+      "description": "Create images, videos, and Audio 1.0 works with Kling AI in Cursor. Use saved voices, edit professional audio, and download mixes or stems."
+    },
+    {
+      "name": "kling-ai-cn",
+      "source": "third_party/kling-ai-cn",
+      "description": "在 Cursor 使用可灵 AI 生成图片、视频和音频。可灵 Audio 1.0 支持音色绑定、专业音频编辑、混音与分轨下载。"
+    },
+    {
       "name": "sabre-developer-hub",
       "source": "third_party/sabre-developer-hub",
       "description": "Search and read Sabre Developer Hub documentation, OpenAPI specs, and Sabre-published agent skills for travel APIs, SDKs, and product collections."
