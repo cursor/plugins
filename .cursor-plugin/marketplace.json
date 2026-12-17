@@ -1872,6 +1872,11 @@
       "name": "opendoor",
       "source": "third_party/opendoor",
       "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center."
+    },
+    {
+      "name": "chartd",
+      "source": "third_party/chartd",
+      "description": "Find public Chartd events in the US and Canada. Compare venues and local times on event cards, then open a listing for details and admission options. No Chartd sign-in is needed. The connector is read-only."
     }
   ]
 }
