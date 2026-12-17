@@ -1882,6 +1882,11 @@
       "name": "y-combinator",
       "source": "third_party/y-combinator",
       "description": "The official Y Combinator MCP server. Sign in with a YC account to search the YC company directory, Startup Library, blog, launches, meetups, and jobs. YC founders and eligible YC startup staff also unlock Bookface and YC Agent tools (founder directory, warm intros, hiring, and company tools), scoped to their account permissions."
+    },
+    {
+      "name": "tenured",
+      "source": "third_party/tenured",
+      "description": "Tenured gives AI agents current, cited lessons and practitioner playbooks across product, design, marketing, sales, engineering, and video."
     }
   ]
 }
