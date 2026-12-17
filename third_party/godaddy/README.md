@@ -8,7 +8,7 @@ Brainstorm domain names, check availability and pricing in bulk, and get registr
 
 1. Open **Cursor Settings → Plugins**.
 2. Search for **GoDaddy**.
-3. Click **Install**. There is no sign-in step.
+3. Click **Install**.
 
 Or run `/add-plugin godaddy` in chat.
 
@@ -19,33 +19,33 @@ Or run `/add-plugin godaddy` in chat.
   "mcpServers": {
     "godaddy": {
       "type": "http",
-      "url": "https://api.godaddy.com/v1/domains/mcp"
+      "url": "https://mcp.godaddy.com"
     }
   }
 }
 ```
 
-No auth. GoDaddy's domain MCP server uses public domain data only, so there is no account, API key, or sign-in step. It is rate-limited per client IP.
+Cursor prompts you to sign in to GoDaddy when it connects. Review the permissions before granting access.
 
 ## What agents can do
 
 | Category | Capabilities |
 | --- | --- |
-| Availability | Check one domain or up to 1,000 at a time, with pricing and registration links |
+| Availability | Check one or more domains at a time, with pricing and registration links when available |
 | Suggestions | Generate alternative domain names from keywords or a business description |
 
-The hosted runtime is the source of truth for tool names and schemas. Call `domains_check_availability` as a read-only smoke test after connecting.
+The hosted runtime is the source of truth for tool names and schemas. Call `check_domain_availability` as a read-only smoke test after connecting.
 
 ## Notes
 
-- The server is strictly read-only over public data. It cannot register or transfer domains, change DNS, or make purchases.
-- Because there is no account context, it cannot see or manage domains you already own.
+- Domain discovery uses public data. Protected tools require GoDaddy authorization to access account data, such as domains you own, or make changes.
+- Keep tool confirmations enabled and explicitly approve purchases and account changes.
 - Community `godaddy-mcp` packages that ask for `GODADDY_API_KEY` are unrelated third-party projects wrapping the REST API — this plugin uses GoDaddy's own hosted endpoint.
 
 ## Docs
 
 - GoDaddy MCP server: https://developer.godaddy.com/en/docs/api-users/mcp
-- Server URL: https://api.godaddy.com/v1/domains/mcp
+- Server URL: https://mcp.godaddy.com
 
 Logo is GoDaddy's official mark, from the `godaddy` GitHub organization.
 
