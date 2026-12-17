@@ -2,7 +2,8 @@
   "mcpServers": {
     "brain-memory": {
       "type": "http",
-      "url": "https://mcp.brainmemory.ai/mcp"
+      "url": "https://mcp.brainmemory.ai/mcp",
+      "placement": "server"
     }
   }
 }
