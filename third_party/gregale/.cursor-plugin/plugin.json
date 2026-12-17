@@ -1,0 +1,33 @@
+{
+  "name": "gregale",
+  "displayName": "Gregale",
+  "version": "1.0.0",
+  "description": "Inspect Gregale apps and deployments through a hosted MCP connection. Choose the apps and permissions at sign-in. Changes require write access.",
+  "author": {
+    "name": "Gregale"
+  },
+  "homepage": "https://gregale.dev/docs/cursor",
+  "repository": "https://github.com/gregale-dev/gregale-cursor-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "gregale",
+    "deploy",
+    "hosting",
+    "serverless",
+    "postgres",
+    "mcp",
+    "rollback",
+    "firecracker"
+  ],
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "tags": [
+    "gregale",
+    "hosting",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}
