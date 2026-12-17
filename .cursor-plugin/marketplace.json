@@ -891,7 +891,7 @@
     {
       "name": "scalable-capital",
       "source": "third_party/scalable-capital",
-      "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans."
+      "description": "Explore your Scalable portfolio. Review and confirm supported orders in chat, then approve them in the Scalable app.\nAgentic Investing connects your Scalable account to Grok or Grok Bot once you have authorised it. Grok or Grok Bot can then view account information and place orders. AI makes mistakes. Scalable Capital does not review or monitor Grok or Grok Bot and does not provide investment advice. Grok’s and Grok Bot’s responses and actions are subject exclusively to the terms of xAI. You bear the risks of investing."
     },
     {
       "name": "orion-sleep",
@@ -1767,6 +1767,111 @@
       "name": "everyn",
       "source": "third_party/everyn",
       "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results."
+    },
+    {
+      "name": "blotato",
+      "source": "third_party/blotato",
+      "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status."
+    },
+    {
+      "name": "wander",
+      "source": "third_party/wander",
+      "description": "Search vacation homes on Wander, check availability, and estimate the price of a stay. Booking and payment happen on wander.com."
+    },
+    {
+      "name": "molecular-pour",
+      "source": "third_party/molecular-pour",
+      "description": "Molecular Pour is a drink library built on flavor chemistry: each ingredient is mapped to its aroma compounds, and drinks bring together ingredients that share or complement them."
+    },
+    {
+      "name": "releve-de-compte",
+      "source": "third_party/releve-de-compte",
+      "description": "Compare les produits bancaires proposés en France avec des chiffres à jour, en euros pour votre cas : livrets d'épargne, crédits immobiliers et à la consommation, assurance de prêt, frais d'assurance-vie et de PER, cartes bancaires. Les pages officielles des établissements sont relues en continu ; chaque offre porte la date de son relevé et le lien de sa source. Lecture seule, sans compte ni connexion, aucune donnée personnelle demandée. Indique aussi l'offre en tête d'un comparatif et le lien pour être prévenu gratuitement quand elle change."
+    },
+    {
+      "name": "guruwalk",
+      "source": "third_party/guruwalk",
+      "description": "Find and book free walking tours (pay-what-you-want, led by local guides) and paid activities, tickets and day trips in 1,000+ cities. Search a city, check live availability for a date, time and group size, read itinerary, languages, meeting point and verified reviews, and get a booking link to guruwalk.com. Read-only, no sign-in needed."
+    },
+    {
+      "name": "howbridge",
+      "source": "third_party/howbridge",
+      "description": "HowBridge (好運器, 0523.tw) ships consolidated parcels from our Shenzhen warehouse in mainland China to Taiwan. This plugin gives Grok read-only access to our public tools: China-to-Taiwan shipping fee estimates (sea express and air), Taiwan import tax estimates, Taiwan CCC tariff code lookup with import rules, product-to-tariff-code suggestions, Taiwan simplified customs declaration rules, and HCT oversize fees for the Taiwan last mile. No sign-in, no personal data. Results are estimates; final amounts follow Taiwan Customs and the weighed parcel."
+    },
+    {
+      "name": "ditty-cards",
+      "source": "third_party/ditty-cards",
+      "description": "Find the right animated e-card from Ditty (ditty.studio), and the right words to go with it. Say who it's for and the occasion, and it shows matching cards as previews: a 3D character dancing to a song, some singing along. Pick one, get help writing a short message, and get a private link with the card, names and message already filled in. Free to use, no account needed, and nothing is bought or sent from the chat."
+    },
+    {
+      "name": "growpulse",
+      "source": "third_party/growpulse",
+      "description": "GrowPulse turns greenhouse climate into agronomic decisions. Connect your GrowPulse account to ask about climate, VPD, irrigation, harvest vs. projections, packing, crop health, phenology and labor, and get answers from your own greenhouse data. Read-only access (OAuth 2.0 with PKCE); each account only sees the greenhouses and modules it can access in GrowPulse."
+    },
+    {
+      "name": "suncani-hvar",
+      "source": "third_party/suncani-hvar",
+      "description": "Search Sunčani Hvar hotels on the island of Hvar, check live availability and get price quotes with direct booking links. Read-only, no login needed."
+    },
+    {
+      "name": "desert-luxury-estates",
+      "source": "third_party/desert-luxury-estates",
+      "description": "Find live availability and all-inclusive prices for luxury vacation homes with private pools in Palm Springs, Palm Desert, Rancho Mirage, Indian Wells and La Quinta, direct from Desert Luxury Estates. Search homes by dates, guests, city, bedrooms or pets, see home details, amenities and photos, and get an itemized quote for one home and dates with a link to book direct. Read-only, no sign-in."
+    },
+    {
+      "name": "expandeo",
+      "source": "third_party/expandeo",
+      "description": "Expandeo.com is a price comparison service for e-shops in 22 countries in Europe and in the United States. Connect it to your AI assistant and ask: search products by name, model, brand or barcode (EAN), filter by price, e-shop, brand, size or color, see offers sorted from the cheapest (incl. price per kg, liter or piece), compare products, find cheaper alternatives and check the price history to see if the current price is a good deal. Prices come from e-shop feeds, usually updated daily; links lead to the e-shop. Sorted by price, never by payment from e-shops. Free, read-only, no account."
+    },
+    {
+      "name": "fastexpert",
+      "source": "third_party/fastexpert",
+      "description": "FastExpert helps home buyers and sellers find the right real estate agent and explore homes across the United States."
+    },
+    {
+      "name": "brain-memory",
+      "source": "third_party/brain-memory",
+      "description": "Long-term memory shared across your AI tools. It remembers your decisions, preferences and lessons, with your consent, and recalls them in Grok, ChatGPT, Claude and Cursor, so you never re-explain yourself."
+    },
+    {
+      "name": "secondinbox",
+      "source": "third_party/secondinbox",
+      "description": "Give your AI assistant its own temporary email (temp mail). It creates disposable inboxes, waits for new emails and reads them to you."
+    },
+    {
+      "name": "affogato-ai",
+      "source": "third_party/affogato-ai",
+      "description": "Affogato is a creative studio for AI images, video and audio. Describe what you want and Affogato makes it: images from a prompt, image edits, short videos from a prompt or an image, voiceovers in library voices, and product photos placed into ad scenes. It gives access to 120+ image, video and audio models through one account, and everything is saved to your Affogato library. Requires an Affogato account; generations use the credits of the connected workspace."
+    },
+    {
+      "name": "tovel-ai",
+      "source": "third_party/tovel-ai",
+      "description": "Connects your assistant to the meeting recordings in your Tovel account. Search recordings and transcripts, read existing summaries, decisions and risks, and review action items, with links back to the original recording. Read-only: it cannot record, upload, send messages, change tasks or delete anything. Access follows your Tovel workspace role and the permissions you approve. Requires a Tovel account with a subscription that includes assistant connections."
+    },
+    {
+      "name": "clappie",
+      "source": "third_party/clappie",
+      "description": "Clappie is a teleprompter app for iPhone and Android. Ask Grok for a script and it lands in the app split into scenes, with the lines to say and the shot notes, ready to read next to the front camera. Before a take you can share one still of a scene with Grok for 10 minutes; Grok compares the shot with the notes and can suggest a change, which you accept or ignore in the app. Clappie generates no images, video or audio, strips location data from the still and deletes it within 5 minutes after the share ends. Sign in with your email; a new email gets an account."
+    },
+    {
+      "name": "filify",
+      "source": "third_party/filify",
+      "description": "Creators on Filify ask about their own campaigns in plain language: which ones they're approved on, their tracking links and discount codes, their gift cards and what the brief asks them to post. Read-only, and each creator sees only their own data."
+    },
+    {
+      "name": "expedia",
+      "source": "third_party/expedia",
+      "description": "Search Expedia hotels by destination and dates from Grok Bot through Expedia's MCP server. No Expedia account or sign-in is needed.",
+      "minClientVersions": {
+        "cursor": "never",
+        "grokbot": "0.49.0",
+        "sand": "0.49.0"
+      }
+    },
+    {
+      "name": "opendoor",
+      "source": "third_party/opendoor",
+      "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center."
     },
     {
       "name": "iflytek-skills",
