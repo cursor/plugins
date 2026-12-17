@@ -1872,6 +1872,11 @@
       "name": "opendoor",
       "source": "third_party/opendoor",
       "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center."
+    },
+    {
+      "name": "surrounders",
+      "source": "third_party/surrounders",
+      "description": "Find and book local services from independent Pros and local businesses: massage, cleaning, personal training, yoga, beauty and more. Ask in your own words with a service, a town, a day, a language or a budget, see prices and free times, and get a link to book on Surrounders. Every service is paid in person. Read-only, no sign-in."
     }
   ]
 }
