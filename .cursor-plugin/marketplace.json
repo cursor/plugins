@@ -1872,6 +1872,11 @@
       "name": "opendoor",
       "source": "third_party/opendoor",
       "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center."
+    },
+    {
+      "name": "health-vietnam",
+      "source": "third_party/health-vietnam",
+      "description": "Search evidence-referenced health guides across 15 languages, query a curated medical knowledge graph, and run 37 clinical and nutrition calculators via Health Vietnam's hosted MCP server. Free, read-only, no account needed. Educational reference only; consult a licensed clinician for medical decisions."
     }
   ]
 }
