@@ -35,6 +35,7 @@ class CodexAdapter(unittest.TestCase):
 
     def test_roles(self):
         install.install(self.home)
+        entry = (self.root / "skills/poteto-mode/SKILL.md").read_text("utf8")
         expected = {"architect": "max", "debugger": "max", "reviewer": "max",
                     "developer": "xhigh", "verifier": "xhigh", "sources": "xhigh",
                     "reader": "xhigh", "writer": "high"}
@@ -43,6 +44,7 @@ class CodexAdapter(unittest.TestCase):
             role = tomllib.loads(path.read_text("utf8"))
             self.assertEqual(role["model"], "gpt-6.3-astra")
             self.assertEqual(role["model_reasoning_effort"], effort)
+            self.assertEqual(entry.count(f"| {role['name']} | {role['model']} | {effort} |"), 1)
 
     def test_upgrade(self):
         config = self.home / "config.toml"

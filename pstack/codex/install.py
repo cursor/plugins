@@ -17,16 +17,33 @@ NOTICE = ("**Codex** — Read [the routing rules](../../CODEX.md) before acting.
           "Only the lead delegates. A worker follows its bounded brief.\n\n")
 
 
+def role_defaults():
+    rows = []
+    for path in sorted(HERE.glob("agents/pstack-*.toml")):
+        role = tomllib.loads(path.read_text("utf8"))
+        rows.append(f"| {role['name']} | {role['model']} | {role['model_reasoning_effort']} |")
+    return (
+        "Use these Codex roles by default for the relevant steps. No mode switch is needed. "
+        "Choose only the roles the task calls for. Use their native names without model or "
+        "effort overrides. These install-time defaults do not change the lead model. "
+        "If the host cannot apply a role, disclose the fallback and any missing checks.\n\n"
+        "| Role | Model | Effort |\n|---|---|---|\n" + "\n".join(rows) + "\n\n"
+    )
+
+
 def adapt(name, text):
     header, body = text.split("\n---\n", 1)
     if f"\nname: {name}\n" not in header or "\ndescription:" not in header:
         raise ValueError(f"Malformed skill {name}")
     if name == "poteto-mode":
+        header = ("---\nname: poteto-mode\n"
+                  "description: Use pstack for engineering work with role-based Codex "
+                  "delegation, evidence-based debugging and independent verification.")
         before, sep, rest = body.partition("## Autonomy")
         _, end, after = rest.partition("## Writing the reply")
         if not (sep and end):
             raise ValueError("Review updated poteto-mode sections before installing")
-        body = before + end + after
+        body = before + role_defaults() + end + after
         body = re.sub(r"^- Starting any agent.*$", "- Delegate by role per CODEX.md.", body, flags=re.M)
         body = body.replace("put this file's absolute path in every `poteto-agent` prompt",
                             "pass the appropriate skill path to each worker")

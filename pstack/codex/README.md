@@ -18,7 +18,7 @@ python -B pstack/codex/install.py
 
 ## 使用
 
-新建会话，主模型选 GPT-6.3 Astra，推理选 XHigh。子代理无法切换已经开始的主会话。CLI 示例：
+日常和重要任务都用 `$poteto-mode`，无需切换模式。安装器从 8 份角色 TOML 生成入口中的分工表。执行时按任务选择角色，修改 TOML 后重新安装即可同步表格。主会话推荐 GPT-6.3 Astra 和 XHigh，技能无法切换已经开始的主会话。CLI 示例：
 
 ```sh
 codex -m gpt-6.3-astra -c 'model_reasoning_effort="xhigh"'
