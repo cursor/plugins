@@ -1,0 +1,33 @@
+{
+  "name": "openclips",
+  "displayName": "OpenClips.ai",
+  "version": "1.0.0",
+  "description": "Generate AI videos, images, voice, music, and product ads across multiple models with OpenClips through one hosted OAuth MCP server with upfront Credit quotes before every paid render.",
+  "author": {
+    "name": "OpenClips",
+    "email": "support@openclips.ai"
+  },
+  "homepage": "https://openclips.ai/mcp/cursor/",
+  "repository": "https://github.com/openclips/skills",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "openclips",
+    "ai-video",
+    "video-generation",
+    "image-generation",
+    "ad-creative",
+    "audio-generation",
+    "marketing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "openclips",
+    "video",
+    "images",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
