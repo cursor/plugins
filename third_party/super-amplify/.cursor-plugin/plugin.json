@@ -1,0 +1,33 @@
+{
+  "name": "super-amplify",
+  "displayName": "Super Amplify",
+  "version": "2.0.0",
+  "description": "Connect Cursor to Super Amplify Curator (organization AI context, Company Brain, ICM+ packets, standards, codebases) and Governor (AI governance policies, PHI/secret/budget preflight, audit evidence, and release readiness).",
+  "author": {
+    "name": "Super Amplify LLC",
+    "email": "support@superamplify.com"
+  },
+  "homepage": "https://superamplify.com",
+  "repository": "https://github.com/Super-Amplify/super-amplify-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "super-amplify",
+    "ai-context",
+    "ai-governance",
+    "curator",
+    "governor",
+    "company-brain",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "ai-context",
+    "ai-governance",
+    "mcp"
+  ],
+  "rules": "./rules/",
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "mcpServers": "./mcp.json"
+}

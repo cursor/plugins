@@ -866,12 +866,12 @@
     {
       "name": "apero",
       "source": "third_party/apero",
-      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Qu\u00e9bec, through Apero's official MCP server."
     },
     {
       "name": "bill",
       "source": "third_party/bill",
-      "description": "Connect BILL to Grok for instant visibility into your company’s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what’s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself."
+      "description": "Connect BILL to Grok for instant visibility into your company\u2019s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what\u2019s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself."
     },
     {
       "name": "publer",
@@ -891,7 +891,7 @@
     {
       "name": "scalable-capital",
       "source": "third_party/scalable-capital",
-      "description": "Explore your Scalable portfolio. Review and confirm supported orders in chat, then approve them in the Scalable app.\nAgentic Investing connects your Scalable account to Grok or Grok Bot once you have authorised it. Grok or Grok Bot can then view account information and place orders. AI makes mistakes. Scalable Capital does not review or monitor Grok or Grok Bot and does not provide investment advice. Grok’s and Grok Bot’s responses and actions are subject exclusively to the terms of xAI. You bear the risks of investing."
+      "description": "Explore your Scalable portfolio. Review and confirm supported orders in chat, then approve them in the Scalable app.\nAgentic Investing connects your Scalable account to Grok or Grok Bot once you have authorised it. Grok or Grok Bot can then view account information and place orders. AI makes mistakes. Scalable Capital does not review or monitor Grok or Grok Bot and does not provide investment advice. Grok\u2019s and Grok Bot\u2019s responses and actions are subject exclusively to the terms of xAI. You bear the risks of investing."
     },
     {
       "name": "orion-sleep",
@@ -926,7 +926,7 @@
     {
       "name": "binance",
       "source": "third_party/binance",
-      "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates."
+      "description": "Read live Binance market data with no sign-in, including USD\u24c8-M futures prices, price tickers, order books, candlesticks, and funding rates."
     },
     {
       "name": "glassnode",
@@ -1786,7 +1786,7 @@
     {
       "name": "releve-de-compte",
       "source": "third_party/releve-de-compte",
-      "description": "Compare les produits bancaires proposés en France avec des chiffres à jour, en euros pour votre cas : livrets d'épargne, crédits immobiliers et à la consommation, assurance de prêt, frais d'assurance-vie et de PER, cartes bancaires. Les pages officielles des établissements sont relues en continu ; chaque offre porte la date de son relevé et le lien de sa source. Lecture seule, sans compte ni connexion, aucune donnée personnelle demandée. Indique aussi l'offre en tête d'un comparatif et le lien pour être prévenu gratuitement quand elle change."
+      "description": "Compare les produits bancaires propos\u00e9s en France avec des chiffres \u00e0 jour, en euros pour votre cas : livrets d'\u00e9pargne, cr\u00e9dits immobiliers et \u00e0 la consommation, assurance de pr\u00eat, frais d'assurance-vie et de PER, cartes bancaires. Les pages officielles des \u00e9tablissements sont relues en continu ; chaque offre porte la date de son relev\u00e9 et le lien de sa source. Lecture seule, sans compte ni connexion, aucune donn\u00e9e personnelle demand\u00e9e. Indique aussi l'offre en t\u00eate d'un comparatif et le lien pour \u00eatre pr\u00e9venu gratuitement quand elle change."
     },
     {
       "name": "guruwalk",
@@ -1796,7 +1796,7 @@
     {
       "name": "howbridge",
       "source": "third_party/howbridge",
-      "description": "HowBridge (好運器, 0523.tw) ships consolidated parcels from our Shenzhen warehouse in mainland China to Taiwan. This plugin gives Grok read-only access to our public tools: China-to-Taiwan shipping fee estimates (sea express and air), Taiwan import tax estimates, Taiwan CCC tariff code lookup with import rules, product-to-tariff-code suggestions, Taiwan simplified customs declaration rules, and HCT oversize fees for the Taiwan last mile. No sign-in, no personal data. Results are estimates; final amounts follow Taiwan Customs and the weighed parcel."
+      "description": "HowBridge (\u597d\u904b\u5668, 0523.tw) ships consolidated parcels from our Shenzhen warehouse in mainland China to Taiwan. This plugin gives Grok read-only access to our public tools: China-to-Taiwan shipping fee estimates (sea express and air), Taiwan import tax estimates, Taiwan CCC tariff code lookup with import rules, product-to-tariff-code suggestions, Taiwan simplified customs declaration rules, and HCT oversize fees for the Taiwan last mile. No sign-in, no personal data. Results are estimates; final amounts follow Taiwan Customs and the weighed parcel."
     },
     {
       "name": "ditty-cards",
@@ -1811,7 +1811,7 @@
     {
       "name": "suncani-hvar",
       "source": "third_party/suncani-hvar",
-      "description": "Search Sunčani Hvar hotels on the island of Hvar, check live availability and get price quotes with direct booking links. Read-only, no login needed."
+      "description": "Search Sun\u010dani Hvar hotels on the island of Hvar, check live availability and get price quotes with direct booking links. Read-only, no login needed."
     },
     {
       "name": "desert-luxury-estates",
@@ -1872,6 +1872,11 @@
       "name": "opendoor",
       "source": "third_party/opendoor",
       "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center."
+    },
+    {
+      "name": "super-amplify",
+      "source": "third_party/super-amplify",
+      "description": "Connect Cursor to Super Amplify Curator (organization AI context, Company Brain, ICM+ packets, standards, codebases) and Governor (AI governance policies, PHI/secret/budget preflight, audit evidence, and release readiness)."
     }
   ]
 }
