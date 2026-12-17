@@ -37,7 +37,7 @@ You need a Rush account. A new account gets $1 of free usage; after that, runs a
 | --- | --- |
 | Runs | Start a run with a task, an agent and an optional repository; wait for one or more runs; reply to a run that needs input; stop a run |
 | Results | Read a run's answer, pull request, files and cost |
-| Setup | List the models and repositories the account can use |
+| Setup | List the models, repositories, Projects, saved agents and connections the account can use |
 
 The hosted server is the source of truth for tool names and schemas.
 
