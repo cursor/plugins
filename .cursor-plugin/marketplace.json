@@ -1877,6 +1877,11 @@
       "name": "bigcommerce",
       "source": "third_party/bigcommerce",
       "description": "Run your BigCommerce stores with a conversation. You can ask \"Do we have this in stock?\" or \"Can you update this product description?\" and get right to work. Connect your store to find and update products, check inventory, and look up orders and customer details. Whether you're refreshing your catalog before a sale or answering a customer's question about an order, you can take care of it."
+    },
+    {
+      "name": "y-combinator",
+      "source": "third_party/y-combinator",
+      "description": "The official Y Combinator MCP server. Sign in with a YC account to search the YC company directory, Startup Library, blog, launches, meetups, and jobs. YC founders and eligible YC startup staff also unlock Bookface and YC Agent tools (founder directory, warm intros, hiring, and company tools), scoped to their account permissions."
     }
   ]
 }
