@@ -1884,6 +1884,111 @@
       "description": "The official Y Combinator MCP server. Sign in with a YC account to search the YC company directory, Startup Library, blog, launches, meetups, and jobs. YC founders and eligible YC startup staff also unlock Bookface and YC Agent tools (founder directory, warm intros, hiring, and company tools), scoped to their account permissions."
     },
     {
+      "name": "boom-pay",
+      "source": "third_party/boom-pay",
+      "description": "Connect Boom, the leasing operating system, to work with your leasing data in plain language. Search leads and properties, track showings and applications, and analyze conversion, listing performance and calls across one property or a whole portfolio."
+    },
+    {
+      "name": "chartd",
+      "source": "third_party/chartd",
+      "description": "Find public Chartd events in the US and Canada. Compare venues and local times on event cards, then open a listing for details and admission options. No Chartd sign-in is needed. The connector is read-only."
+    },
+    {
+      "name": "cheapestinindia",
+      "source": "third_party/cheapestinindia",
+      "description": "Shopping search and price tracker for India. Search products across 200+ Indian online stores, see recent price drops, check price history and compare prices. Results appear as product cards with links to the store. Read-only, with no account or sign-in."
+    },
+    {
+      "name": "codekagu",
+      "source": "third_party/codekagu",
+      "description": "CodeKagu is an AI code reviewer. This connector lets developers look up saved GitHub pull request reviews, see which commit was reviewed, and understand findings alongside PR discussions, repository documentation, and team rules. Users sign in to CodeKagu and choose which repositories to share."
+    },
+    {
+      "name": "convoke",
+      "source": "third_party/convoke",
+      "description": "Convoke gives your agent access to an up-to-date biopharma intelligence database of drug development programs, their clinical trials and upcoming catalysts."
+    },
+    {
+      "name": "emma",
+      "source": "third_party/emma",
+      "description": "Ask Emma about your accounts, spending, budgets, subscriptions and savings. Connect your Emma account to get read-only answers based on your financial data. Available with Emma Plus, Pro and Ultimate, including eligible free trials."
+    },
+    {
+      "name": "flinger",
+      "source": "third_party/flinger",
+      "description": "Your AI builds it. Flinger runs it. Put your website or web app your AI assistant just built online, without leaving the conversation. Ask your assistant to publish your project and Flinger uploads it and returns a live web address. It also checks status and usage, updates apps in place, downloads the latest deployed code, and offers a design guide and review. No signup is needed to try it, and secrets like .env files are never uploaded."
+    },
+    {
+      "name": "gestaoclick",
+      "source": "third_party/gestaoclick",
+      "description": "Ask about your GestãoClick ERP data in plain language: customers, products and stock, sales, quotes, service orders, purchases, receivables, payables and invoices, with sign-in through your GestãoClick account."
+    },
+    {
+      "name": "hotelprice",
+      "source": "third_party/hotelprice",
+      "description": "Compare indicative hotel prices for your whole stay, check property details and open HotelPrice with your dates and guests to confirm availability and book."
+    },
+    {
+      "name": "liftplan",
+      "source": "third_party/liftplan",
+      "description": "LiftPlan is a strength training log. Connect your account to read your workouts, track estimated 1RM and volume, log sessions and build training plans by chatting."
+    },
+    {
+      "name": "mindmention",
+      "source": "third_party/mindmention",
+      "description": "MindMention helps brands and marketing agencies monitor AI search visibility, analyze competitor mentions and citations, audit websites, and discover opportunities to improve their AEO and GEO strategies. Its MCP server gives authenticated users access to their brand data and research workflows."
+    },
+    {
+      "name": "open-academy",
+      "source": "third_party/open-academy",
+      "description": "Open Academy is a free, open-source MCP for learning. Connect it to your AI chat and ask it to teach any subject. It checks what you already know, teaches step by step, and brings reviews back so what you learn sticks. You can study a ready-made course or build one from a textbook or your notes."
+    },
+    {
+      "name": "realanalytica",
+      "source": "third_party/realanalytica",
+      "description": "Connect to RealAnalytica with OAuth. Search and manage contacts and transactions, work with tasks, notes, lists and sequences, and use communications and Atlas tools according to the permissions you grant. Available tools depend on your account and selected permissions."
+    },
+    {
+      "name": "stealthcrx",
+      "source": "third_party/stealthcrx",
+      "description": "Ask about your residential construction sites. StealthCRX gives your agent read-only access to your sites' daily reports and findings, with a link to each day's report as evidence."
+    },
+    {
+      "name": "surrounders",
+      "source": "third_party/surrounders",
+      "description": "Find and book local services from independent Pros and local businesses: massage, cleaning, personal training, yoga, beauty and more. Ask in your own words with a service, a town, a day, a language or a budget, see prices and free times, and get a link to book on Surrounders. Every service is paid in person. Read-only, no sign-in."
+    },
+    {
+      "name": "tenured",
+      "source": "third_party/tenured",
+      "description": "Tenured gives AI agents current, cited lessons and practitioner playbooks across product, design, marketing, sales, engineering, and video."
+    },
+    {
+      "name": "traveldeals",
+      "source": "third_party/traveldeals",
+      "description": "TravelDeals helps travelers decide where and when to stay using dated hotel price records. They can check a city's least expensive months, find destinations within a nightly budget, compare hotels on the same stay basis and find lower-priced check-in dates. Each result links to a TravelDeals price report. Travelers can check current prices and terms on the website. The app only reads published measurements. It cannot check availability, hold rooms, sign users up, book or take payment."
+    },
+    {
+      "name": "trip-com",
+      "source": "third_party/trip-com",
+      "description": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible travel plans, explore fares and find a flight that fits your schedule and budget."
+    },
+    {
+      "name": "upsmith",
+      "source": "third_party/upsmith",
+      "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents."
+    },
+    {
+      "name": "wonder-film",
+      "source": "third_party/wonder-film",
+      "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in."
+    },
+    {
+      "name": "wren",
+      "source": "third_party/wren",
+      "description": "Wren gives Grok handwriting. Ask it to write a page for your notebook, draw a diagram, sketch a graph, or work through a problem step by step, and Wren puts it in your notes as real ink, the kind you can edit, move, and write on top of. It even handles Arabic handwriting, right to left, with the letters joined up properly. You connect your Wren account once, then you can create notes, find old ones, and keep everything organized from inside Grok. It works on iPad and on the web, and it is already listed in the official MCP Registry as ai.wrenapp/wren."
+    },
+    {
       "name": "rush",
       "source": "third_party/rush",
       "description": "Hand a task to a cloud agent that works in its own sandbox and returns a pull request, report, files or an answer."
