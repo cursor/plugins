@@ -1,8 +1,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { inspect } from "node:util";
 import { buildProofChart } from "../lean/backends/proof-chart.ts";
 import { renderFlow } from "../lean/backends/mermaid.ts";
+import { checkLeanView } from "../lean/frontends/view.ts";
 import {
+  type CaseLabelInfo,
   type Decl,
   type Event,
   type Facts,
@@ -467,6 +470,56 @@ test("budgetBlocks summarizes largest clean subtrees and preserves all marked bl
   const mmd = renderFlow(buildProofChart({ budgeted, script, facts, graph }));
   assert.match(mmd, /all proven/);
   assert.match(mmd, /sorry/);
+});
+
+test("the proof budget summarizes distinct clean leaf siblings without losing findings", () => {
+  const children = Array.from({ length: 100 }, (_, i) => i + 1);
+  const gap = children[children.length - 1];
+  for (const hasSorry of [false, true]) {
+    const script: Script = {
+      bodyText: "by ...",
+      roots: [{ goal: 0, where: "body" }],
+      goals: [
+        goal(0),
+        ...children.map((id) =>
+          goal(id, { tag: `case_${id}`, closedBy: hasSorry && id === gap ? "sorry" : "proof" }),
+        ),
+      ],
+      hyps: [],
+      steps: [step(0, "split_root"), ...children.map((id) => step(id, `finish_${id}`))],
+      events: [
+        ev(0, {
+          before: [0],
+          after: children,
+          assigned: [0],
+          declared: children,
+          reach: [[0, children]],
+        }),
+        ...children.map((id) => ev(id, { before: [id], assigned: [id], reach: [[id, []]] })),
+      ],
+    };
+    const view = checkLeanView(
+      {
+        caseLabel: (tag: string, info: CaseLabelInfo) =>
+          tag === `case_${gap}` ? info.id : undefined,
+      },
+      inspect,
+    );
+    const out = compileLean(baseFacts(script), { tactics: true, view });
+    assert.equal(out.exit, hasSorry ? 1 : 0);
+    assert.match(out.report, /Proof blocks: 40 drawn of 101 · 61 summarized by budget/);
+    assert.match(out.report, /`finish_99`/);
+    const proof = out.files.get("proof.mmd") ?? "";
+    assert.match(proof, /62 steps, 62 cases/);
+    assert.doesNotMatch(proof, /finish_99/);
+    if (hasSorry) {
+      assert.match(proof, /finish_100/);
+      assert.match(proof, /\|"root\.99"\|/);
+      assert.match(proof, /Unproven gap \(sorry\)/);
+    } else {
+      assert.match(proof, /62 cases, all proven/);
+    }
+  }
 });
 
 test("errors outside targetSpan do not fail a clean theorem", () => {
