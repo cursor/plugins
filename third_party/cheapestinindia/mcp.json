@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cheapestinindia": {
+      "type": "http",
+      "url": "https://mcp.cheapestinindia.com/mcp"
+    }
+  }
+}

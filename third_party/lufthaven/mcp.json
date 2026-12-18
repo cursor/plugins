@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lufthaven": {
+      "type": "http",
+      "url": "https://lufthaven.app/mcp"
+    }
+  }
+}

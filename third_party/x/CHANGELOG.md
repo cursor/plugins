@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 2.11.3 — media scope
+
+- Switched OAuth 2.0 scope request from `media.write` to `media`.
+
 ## 2.11.2 — Refresh stale X Chat helper clones/venvs and pass xdk_version on sends
 
 - The X Chat helper setup block now checks the installed `chatxdk` version in `.venv`, the `chatxdk` pin in `requirements.txt` (requiring at least `0.7.0`), and the presence of `xchat_lite.py`.
