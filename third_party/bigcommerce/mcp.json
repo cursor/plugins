@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bigcommerce": {
+      "type": "http",
+      "url": "https://api.bigcommerce.com/mcp"
+    }
+  }
+}
