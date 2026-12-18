@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "hooks": {
+    "Stop": [
+      {
+        "command": "./hooks/stop-hook.sh"
+      }
+    ],
+    "stop": [
+      {
+        "command": "./hooks/stop-hook.sh"
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "./hooks/capture-response.sh"
+      }
+    ]
+  }
+}

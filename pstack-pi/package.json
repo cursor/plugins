@@ -1,0 +1,26 @@
+{
+  "name": "pstack-pi",
+  "version": "1.0.0",
+  "description": "Rigorous agent engineering workflows and principles adapted for Pi (pi.dev).",
+  "author": {
+    "name": "Lauren Tan / Pi Community"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/cursor/plugins/tree/main/pstack-pi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cursor/plugins"
+  },
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "pi",
+    "pi.dev",
+    "unslop"
+  ],
+  "pi": {
+    "skills": [
+      "./skills/*/SKILL.md"
+    ]
+  }
+}

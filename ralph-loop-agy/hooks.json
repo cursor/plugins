@@ -1,0 +1,16 @@
+{
+  "ralph-loop": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./hooks/stop-hook.sh"
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "./hooks/capture-response.sh"
+      }
+    ]
+  }
+}

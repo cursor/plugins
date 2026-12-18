@@ -1,0 +1,30 @@
+{
+  "name": "ralph-loop-pi",
+  "displayName": "Ralph Loop for Pi (pi.dev)",
+  "version": "1.0.0",
+  "description": "Continuous self-referential AI loops for iterative development in Pi (pi.dev), implementing the Ralph Wiggum technique.",
+  "author": {
+    "name": "Cursor / Pi Community"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/ralph-loop-pi",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/avatar.png",
+  "keywords": [
+    "ralph",
+    "loop",
+    "pi",
+    "pi.dev",
+    "iteration",
+    "self-referential",
+    "automation"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "automation",
+    "iteration",
+    "agent-loop",
+    "pi"
+  ],
+  "skills": "./skills/"
+}

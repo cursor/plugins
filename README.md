@@ -12,6 +12,10 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `thermos` | [Thermos](thermos/) | Cursor | Developer Tools | Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows. |
 | `create-plugin` | [Create Plugin](create-plugin/) | Cursor | Developer Tools | Scaffold and validate new agent plugins. |
 | `ralph-loop` | [Ralph Loop](ralph-loop/) | Cursor | Developer Tools | Iterative self-referential AI loops using the Ralph Wiggum technique. |
+| `ralph-loop-agy` | [Ralph Loop (Antigravity)](ralph-loop-agy/) | Antigravity Team | Developer Tools | Continuous self-referential AI loops for iterative development in Google Antigravity (agy). |
+| `ralph-loop-copilot` | [Ralph Loop (Copilot)](ralph-loop-copilot/) | Cursor / Copilot | Developer Tools | Continuous self-referential AI loops for iterative development in GitHub Copilot. |
+| `ralph-loop-pi` | [Ralph Loop (Pi)](ralph-loop-pi/) | Cursor / Pi | Developer Tools | Continuous self-referential AI loops for iterative development in Pi (pi.dev). |
+| `ralph-loop-claude` | [Ralph Loop (Claude Code)](ralph-loop-claude/) | Cursor / Claude | Developer Tools | Continuous self-referential AI loops for iterative development in Claude Code. |
 | `agent-compatibility` | [Agent Compatibility](agent-compatibility/) | Cursor | Developer Tools | CLI-backed repo compatibility scans plus agents that audit startup, validation, and docs against reality. |
 | `cli-for-agent` | [CLI for Agents](cli-for-agent/) | Eric Zakariasson | Developer Tools | Patterns for designing CLIs that coding agents can run reliably: flags, help with examples, pipelines, errors, idempotency, dry-run. |
 | `pr-review-canvas` | [PR Review Canvas](pr-review-canvas/) | Cursor | Developer Tools | Render PR diffs as review canvases grouped by importance. |
@@ -20,6 +24,10 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `origin-apps` | [Origin Apps](origin-apps/) | Cursor | Developer Tools | Skills for building on the Cursor Origin API. Fetch the live spec first, then follow the Origin rules for credentials, scopes, webhooks, paging, and errors. Includes a skill that plans the port of an existing GitHub App. |
 | `orchestrate` | [Orchestrate](orchestrate/) | Cursor | Developer Tools | Fan large tasks out across parallel cloud agents with planners, workers, verifiers, and structured handoffs. |
 | `pstack` | [pstack](pstack/) | Lauren Tan | Developer Tools | if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence. |
+| `pstack-agy` | [pstack (Antigravity)](pstack-agy/) | Lauren Tan / Antigravity | Developer Tools | Rigorous agent engineering workflows and principles adapted for Google Antigravity (agy). |
+| `pstack-copilot` | [pstack (Copilot)](pstack-copilot/) | Lauren Tan / Copilot | Developer Tools | Rigorous agent engineering workflows and principles adapted for GitHub Copilot. |
+| `pstack-pi` | [pstack (Pi)](pstack-pi/) | Lauren Tan / Pi | Developer Tools | Rigorous agent engineering workflows and principles adapted for Pi (pi.dev). |
+| `pstack-claude` | [pstack (Claude Code)](pstack-claude/) | Lauren Tan / Claude | Developer Tools | Rigorous agent engineering workflows and principles adapted for Claude Code. |
 | `dyl-stack` | [dyl-stack](dyl-stack/) | Dylan Gattey | Developer Tools | Dylan's agent style on top of pstack: root causes over symptom patches, The Algorithm before design, terse verified delivery, a PR review that fits in a paste, and Figma-to-UI with a visual judge. |
 | `advisor` | [Advisor](advisor/) | Cursor | Developer Tools | Consult a stronger model before major decisions, when stuck, and before declaring done. |
 | `grok-voice` | [Grok Voice](grok-voice/) | Eric Zakariasson | Developer Tools | Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions. |
