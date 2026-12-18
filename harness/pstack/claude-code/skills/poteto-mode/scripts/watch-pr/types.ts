@@ -49,6 +49,15 @@ export interface PullRequestFacts {
   readonly state: "OPEN" | "CLOSED" | "MERGED";
   readonly mergedAt: string | null;
   readonly isDraft: boolean;
+  /** Conversation comments and submitted reviews newer than the current head commit. */
+  readonly reviewActivityAfterHeadCommit?: readonly ReviewActivity[] | null;
+}
+export interface ReviewActivity {
+  readonly kind: "comment" | "review";
+  readonly authorLogin: string | null;
+  readonly body: string;
+  readonly occurredAt: string;
+  readonly state: string | null;
 }
 export interface OpenPullRequest {
   readonly number: PrNumber;
