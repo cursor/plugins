@@ -19,6 +19,11 @@
       "description": "Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only."
     },
     {
+      "name": "wengu",
+      "source": "wengu",
+      "description": "Cross-session persistent memory for agents: capture observations, inject a compact index at session start, and retrieve through three progressive layers. Zero dependencies."
+    },
+    {
       "name": "cursor-team-kit",
       "source": "cursor-team-kit",
       "description": "Internal team workflows for CI, code review, shipping, local automation, and verification."
