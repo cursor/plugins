@@ -1,0 +1,27 @@
+# GPT Image
+
+根据文字或参考图生成、编辑图片。
+
+[English](../README.md)
+
+## 安装与配置
+
+1. 在 Grok Build 打开 **Customize → Browse Marketplace**，搜索 **GPT Image**，选择发布者为 **Ace Data Cloud Dev** 的插件，点击 **Install**。
+2. 打开 [Ace 应用控制台](https://platform.acedata.cloud/console/applications?utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)，在通用应用或已开通该服务的应用中复制 API Key。需要新密钥时，选择 **Manage Keys → Create**。
+3. 在 **Customize → Plugins → GPT Image → Configure** 中将 Key 填入 **Ace Data Cloud API token** 并保存。只填 Key 原值。
+
+也可以在对话中运行 `/add-plugin gpt-image`。生成、搜索等 API 操作按应用的[服务价格](https://platform.acedata.cloud/services/06f2acb7-e4d4-43de-9909-76e27b4e2355?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)计费。
+
+## 使用示例
+
+在 Grok Build Agent 中复制[首跑提示词](../examples/first-run.md)。它使用 `openai_generate_image`，模型 `gpt-image-2`，参数为 size 1024x1024, quality low, n 1, async true，prompt 为 `A single blue paper sphere on a cream background, studio photograph, no text.`。执行前核对当前模型权限和价格；字段变化时以在线工具 schema 为准。
+
+只用 `openai_generate_image` 提交一次，保存返回的 `task_id`，随后用同一 ID 调用 `openai_get_task` 直到终态。pending 不代表已完成；成功后打开结果地址。不要为轮询重新生成。
+
+打开返回的image结果并检查。在 **Ace Data Cloud → Usage/Billing** 核对本次调用对应的 Credits 扣费；插件免费，API 按当前服务价格计费。
+
+## MCP
+
+托管服务地址 `https://openai.mcp.acedata.cloud/mcp`. 插件使用配置中保存的应用 Key 连接。
+
+[服务指南](https://github.com/AceDataCloud/Skills/blob/main/skills/gpt-image-2/SKILL.md) · [服务价格](https://platform.acedata.cloud/services/06f2acb7-e4d4-43de-9909-76e27b4e2355?tab=pricing&utm_source=grok_build&utm_medium=referral&utm_campaign=evergreen)
