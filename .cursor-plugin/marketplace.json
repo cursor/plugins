@@ -1039,6 +1039,11 @@
       "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse."
     },
     {
+      "name": "kling",
+      "source": "third_party/kling",
+      "description": "Generate Kling videos with an Ace Data Cloud application token and retrieve the finished clip."
+    },
+    {
       "name": "ipinfo",
       "source": "third_party/ipinfo",
       "description": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo."
