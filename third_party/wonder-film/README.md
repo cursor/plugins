@@ -10,14 +10,14 @@ Answers how-to questions about AI filmmaking from Learn on Wonder, the home of m
 2. Search for **Wonder**.
 3. Click **Install**.
 
-Or run `/add-plugin wonder` in chat.
+Or run `/add-plugin wonder-film` in chat.
 
 ## MCP
 
 ```json
 {
   "mcpServers": {
-    "wonder": {
+    "wonder-film": {
       "type": "http",
       "url": "https://mcp.joinwonder.film/mcp"
     }

@@ -1979,8 +1979,8 @@
       "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents."
     },
     {
-      "name": "wonder",
-      "source": "third_party/wonder",
+      "name": "wonder-film",
+      "source": "third_party/wonder-film",
       "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in."
     },
     {

@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "wonder": {
+    "wonder-film": {
       "type": "http",
       "url": "https://mcp.joinwonder.film/mcp"
     }
