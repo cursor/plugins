@@ -1882,6 +1882,11 @@
       "name": "y-combinator",
       "source": "third_party/y-combinator",
       "description": "The official Y Combinator MCP server. Sign in with a YC account to search the YC company directory, Startup Library, blog, launches, meetups, and jobs. YC founders and eligible YC startup staff also unlock Bookface and YC Agent tools (founder directory, warm intros, hiring, and company tools), scoped to their account permissions."
+    },
+    {
+      "name": "den",
+      "source": "third_party/den",
+      "description": "Your friends, in the assistant you already use: leave each other thoughts, play games together, and ask what's waiting for you."
     }
   ]
 }
