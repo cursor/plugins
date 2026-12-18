@@ -1374,6 +1374,11 @@
       "description": "Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips."
     },
     {
+      "name": "veo",
+      "source": "third_party/veo",
+      "description": "Generate Veo videos and retrieve the finished clip."
+    },
+    {
       "name": "planoly",
       "source": "third_party/planoly",
       "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly."
