@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wikivectors": {
+      "type": "http",
+      "url": "https://wikivectors.com/mcp/connect"
+    }
+  }
+}
