@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onenote": {
+      "type": "http",
+      "url": "https://api.cursor.com/rest-mcp/onenote/mcp"
+    }
+  }
+}

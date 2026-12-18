@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rho": {
+      "type": "http",
+      "url": "https://rhoapi.rho.co/mcp/v1"
+    }
+  }
+}
