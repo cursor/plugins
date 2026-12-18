@@ -31,10 +31,16 @@ Auth is OAuth 2.1 with PKCE through 3GPP Scout sign-in at `api.3gppscout.com`. 3
 
 | Category | Tools |
 | --- | --- |
-| Specifications | `search_specs`, `read_clause`, `clause_history`, `get_procedure`, `explore_structure`, `lookup_reference`, `find_conformance_tests`, `find_simulation_results` |
-| Meetings and TDocs | `search_meeting_documents`, `get_tdoc`, `find_meetings`, `get_meeting_decisions`, `company_positions` |
+| Specifications | `search_specs`, `read_clause`, `clause_history`, `get_procedure`, `lookup_reference`, `find_conformance_tests` |
+| Messages and formulas | `explore_structure`, `explore_formula` |
+| Meetings and TDocs | `search_meeting_documents`, `get_tdoc`, `find_meetings`, `get_meeting_decisions`, `company_positions`, `find_simulation_results` |
+| Signaling and core tests | `check_signaling_trace`, `run_core_test` |
 | Trends | `find_trends`, `get_trend` |
 | Followed topics | `find_topics_to_follow`, `follow_topic`, `list_followed_topics`, `get_followed_topic_updates`, `update_followed_topic`, `unfollow_topic` |
+
+## Skill
+
+The `3gpp-scout` skill tells the agent when to use these tools and in what order: find the defining clause, read it, check later releases, then cite spec number, version and clause. It is plain instructions with no scripts.
 
 ## Docs
 

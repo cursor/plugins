@@ -1,7 +1,7 @@
 {
   "name": "3gpp-scout",
   "displayName": "3GPP Scout",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
@@ -31,5 +31,6 @@
     "research",
     "mcp"
   ],
+  "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }
