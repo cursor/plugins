@@ -18,7 +18,7 @@ LOG_FILE="$ADVISOR_DIR/log.md"
 advisor_require_enabled() {
   command -v jq >/dev/null 2>&1 || exit 0
   [[ -f "$STATE_FILE" ]] || exit 0
-  [[ "$(jq -r '.enabled // false' "$STATE_FILE" 2>/dev/null)" == "true" ]] || exit 0
+  [[ "$(jq -r '.enabled // false' "$STATE_FILE" 2>/dev/null | tr -d '\r')" == "true" ]] || exit 0
 }
 
 # Atomically apply a jq filter to state.json.
@@ -42,8 +42,8 @@ advisor_state_update() {
 advisor_bind_conversation() {
   local input="$1"
   local conv bound transcript current
-  conv=$(jq -r '.conversation_id // empty' <<< "$input")
-  bound=$(jq -r '.conversation_id // empty' "$STATE_FILE")
+  conv=$(jq -r '.conversation_id // empty' <<< "$input" | tr -d '\r')
+  bound=$(jq -r '.conversation_id // empty' "$STATE_FILE" | tr -d '\r')
   if [[ -n "$conv" ]]; then
     if [[ -z "$bound" ]]; then
       advisor_state_update '.conversation_id = $conv' --arg conv "$conv"
@@ -52,8 +52,8 @@ advisor_bind_conversation() {
       return 1
     fi
   fi
-  transcript=$(jq -r '.transcript_path // empty' <<< "$input")
-  current=$(jq -r '.transcript_path // empty' "$STATE_FILE")
+  transcript=$(jq -r '.transcript_path // empty' <<< "$input" | tr -d '\r')
+  current=$(jq -r '.transcript_path // empty' "$STATE_FILE" | tr -d '\r')
   if [[ -n "$transcript" && "$transcript" != "$current" ]]; then
     advisor_state_update '.transcript_path = $path' --arg path "$transcript"
   fi
