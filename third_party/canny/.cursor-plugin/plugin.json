@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "See what customers ask for in Canny, what each request is worth, and what to build next.",
+  "description": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,7 +18,12 @@
     "canny",
     "customer feedback",
     "feature requests",
+    "ideas",
+    "insights",
+    "opportunities",
     "roadmap",
+    "changelog",
+    "feedback portal",
     "product management",
     "mcp"
   ],

@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Edit, compress, merge, split, translate, and convert PDF files with easyPDF.",
+  "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -20,7 +20,11 @@
     "pdf editor",
     "compress pdf",
     "merge pdf",
+    "split pdf",
+    "translate pdf",
     "convert pdf",
+    "pdf to word",
+    "protect pdf",
     "mcp"
   ],
   "category": "integrations",

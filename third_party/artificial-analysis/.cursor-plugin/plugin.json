@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks.",
+  "description": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -19,8 +19,11 @@
     "benchmarks",
     "llm",
     "ai models",
+    "api providers",
     "pricing",
+    "speed",
     "latency",
+    "leaderboard",
     "mcp"
   ],
   "category": "integrations",

@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews.",
+  "description": "Report on calls and attribution, score agents, provision and route tracking numbers, send SMS broadcasts, and manage webhooks, users, and AI voice agents in Convirza.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,8 +18,13 @@
     "convirza",
     "call tracking",
     "conversation analytics",
+    "call recordings",
+    "attribution",
+    "scorecards",
     "phone numbers",
+    "call routing",
     "sms",
+    "webhooks",
     "voice agents",
     "mcp"
   ],

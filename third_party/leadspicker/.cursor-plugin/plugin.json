@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them.",
+  "description": "Search and count B2B companies and people, import them into private prospect lists, and create draft outreach sequences in Leadspicker, without sending anything.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -19,7 +19,11 @@
     "lead generation",
     "prospecting",
     "b2b",
+    "lead database",
+    "prospect lists",
     "outreach",
+    "sequences",
+    "sales",
     "mcp"
   ],
   "category": "integrations",

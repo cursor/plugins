@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [BILL](https://www.bill.com) through BILL's remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Work with a BILL organization's accounts payable and receivable: bills, vendors, invoices, customers, and payments.
+Get visibility into a BILL organization’s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what’s due, outstanding, or trending.
 
 ## Install
 
@@ -19,7 +19,7 @@ Or run `/add-plugin bill` in chat.
   "mcpServers": {
     "bill": {
       "type": "http",
-      "url": "https://gateway.preprod.bill.com/ai-mcp-server/v1"
+      "url": "https://gateway.prod.bill.com/ai-mcp-server/v1"
     }
   }
 }
@@ -32,15 +32,15 @@ The server is the source of truth for tool names and schemas.
 ## Notes
 
 - You need a BILL account. Sign up at https://www.bill.com.
-- BILL moves real money. Review any tool call that creates, approves, or pays a bill before approving it in Cursor.
+- Access is read-only. Tool calls run as the signed-in user, with the same data and permissions they have in BILL.
 
 ## Docs
 
 - BILL: https://www.bill.com
 - BILL OAuth: https://developer.bill.com/docs/oauth
-- Server URL: https://gateway.preprod.bill.com/ai-mcp-server/v1
+- Server URL: https://gateway.prod.bill.com/ai-mcp-server/v1
 
-Logo is BILL's "b" mark, the 256×256 apple-touch icon published on bill.com.
+Logo is BILL's "bill" wordmark, a 512×512 PNG provided by BILL.
 
 ## License
 

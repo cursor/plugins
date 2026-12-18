@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Send, receive, and test email and SMS with MailSlurp.",
+  "description": "Render emails on real clients, run inbox placement tests, manage sending connections and sender warmup, and look up API references with MailSlurp.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -17,7 +17,11 @@
   "keywords": [
     "mailslurp",
     "email testing",
-    "test inboxes",
+    "email rendering",
+    "inbox placement",
+    "deliverability",
+    "warmup",
+    "sending connections",
     "sms",
     "email api",
     "mcp"

@@ -36,13 +36,13 @@ The plugin ships the server URL only, with no API key or client ID. When this pl
 
 | Area | Capabilities |
 | --- | --- |
-| Flights | Search and compare live flights and fares, and refine a search |
-| Hotels | Search and compare live hotels and rooms |
-| Places | Find airports and cities |
+| Flights | Start a live flight search, then poll it for fares, and refine the search (`flights_search`, `flights_poll`) |
+| Hotels | Start a live hotel search, then poll it for hotels and rooms (`hotels_search`, `hotels_poll`) |
+| Places | Find airports and cities (`places_find_location`) |
 | Travel reference | Look up public holidays in a country (`holidays_lookup`) |
-| Checkout | Create Wego or provider checkout links |
+| Checkout | Create Wego or provider checkout links for the option you pick |
 
-This list follows Wego's own description of the server in [wego/skills](https://github.com/wego/skills). The hosted runtime is the source of truth for tool names and schemas.
+Wego listed these tools at the time of writing; its skill describes the checkout links. The hosted server is the source of truth for tool names and schemas; see [Wego's skill repository](https://github.com/wego/skills) for the current list. Call `places_find_location` with a city name as a read-only smoke test after connecting.
 
 ## Notes
 

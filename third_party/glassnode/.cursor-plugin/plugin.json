@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more.",
+  "description": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,10 +18,11 @@
     "glassnode",
     "crypto",
     "on-chain",
-    "bitcoin",
-    "ethereum",
     "market data",
     "metrics",
+    "bitcoin",
+    "ethereum",
+    "analytics",
     "mcp"
   ],
   "category": "integrations",

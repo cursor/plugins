@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach.",
+  "description": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with RocketReach.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -19,7 +19,11 @@
     "prospecting",
     "contact data",
     "email finder",
+    "email verification",
+    "company data",
+    "buyer signals",
     "sales",
+    "recruiting",
     "enrichment",
     "mcp"
   ],

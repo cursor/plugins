@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps.",
+  "description": "Read balances, prices, NFTs, transfers, and other on-chain data across 100+ chains, simulate and trace transactions, and manage apps and gas policies with Alchemy.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,11 +18,13 @@
     "alchemy",
     "blockchain",
     "web3",
-    "crypto",
-    "nft",
     "ethereum",
     "solana",
+    "nft",
     "tokens",
+    "json-rpc",
+    "transaction simulation",
+    "crypto",
     "mcp"
   ],
   "category": "integrations",

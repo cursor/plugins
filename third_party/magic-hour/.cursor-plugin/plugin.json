@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Create and edit images and video with Magic Hour, such as text-to-image, image-to-video, face swap, and lip sync.",
+  "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,13 @@
     "magic hour",
     "ai video",
     "image generation",
+    "image editing",
+    "image to video",
     "face swap",
     "lip sync",
-    "image to video",
+    "video translation",
+    "music generation",
+    "text to speech",
     "mcp"
   ],
   "category": "integrations",

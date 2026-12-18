@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Read the latest news from Dubai Electricity and Water Authority (DEWA).",
+  "description": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, and read news from Dubai Electricity and Water Authority.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -20,6 +20,9 @@
     "electricity",
     "water",
     "utility",
+    "bills",
+    "ev charging",
+    "customer happiness centers",
     "news",
     "uae",
     "mcp"

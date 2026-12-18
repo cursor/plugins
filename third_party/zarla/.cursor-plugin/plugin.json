@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Build, edit, and publish websites hosted by Zarla.",
+  "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,6 +18,9 @@
     "zarla",
     "website builder",
     "websites",
+    "web design",
+    "landing pages",
+    "seo",
     "hosting",
     "small business",
     "mcp"

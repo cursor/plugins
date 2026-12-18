@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Record, edit, transcribe, translate, and share videos with Dadan.",
+  "description": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and recording requests in Dadan.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -19,7 +19,12 @@
     "video",
     "screen recording",
     "transcription",
+    "translation",
+    "meeting notes",
+    "video editing",
+    "video analytics",
     "video sharing",
+    "playlists",
     "mcp"
   ],
   "category": "integrations",

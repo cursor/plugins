@@ -1,0 +1,31 @@
+{
+  "name": "everyn",
+  "displayName": "Everyn",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.everyn.ai/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "everyn",
+    "datasets",
+    "agents",
+    "csv",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "everyn",
+    "data",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

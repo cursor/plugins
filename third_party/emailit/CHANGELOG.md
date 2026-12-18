@@ -4,6 +4,6 @@ All notable changes to this plugin will be documented here.
 
 ## 1.0.0 - initial release
 
-- Added the `emailit` MCP server pointing at Emailit's hosted MCP endpoint (`https://api.emailit.com/mcp`).
-- Sign-in uses OAuth with dynamic client registration: the server asks each user to sign in with their Emailit account, and there is no API key or client ID to configure.
+- Added the `emailit` MCP server pointing at Emailit's hosted Streamable HTTP endpoint (`https://api.emailit.com/mcp`), with `"placement": "server"` so Grok Bot dials it through the hosted MCP path.
+- Auth uses OAuth with Emailit sign-in and dynamic client registration, so there is no API key or client ID to configure. Each user signs in with their own Emailit account.
 - Logo: the official logo published in Emailit's `emailit/plugins` repository on GitHub (`assets/logo.png`).

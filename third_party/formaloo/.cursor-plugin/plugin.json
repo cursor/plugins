@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Build and manage Formaloo forms, submissions, apps, and integrations.",
+  "description": "Build forms with fields, logic, and themes, work with submissions, build apps and dashboards, and set up integrations in Formaloo.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -17,9 +17,13 @@
   "keywords": [
     "formaloo",
     "forms",
+    "surveys",
     "no-code",
     "submissions",
-    "surveys",
+    "dashboards",
+    "data apps",
+    "integrations",
+    "webhooks",
     "mcp"
   ],
   "category": "integrations",

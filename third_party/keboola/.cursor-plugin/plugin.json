@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs.",
+  "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,12 @@
     "keboola",
     "data platform",
     "etl",
-    "sql",
     "data pipelines",
+    "sql",
     "transformations",
+    "flows",
+    "data apps",
+    "semantic models",
     "mcp"
   ],
   "category": "integrations",

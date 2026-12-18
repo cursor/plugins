@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant.",
+  "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -16,10 +16,13 @@
   "logo": "assets/logo.png",
   "keywords": [
     "insertchat",
-    "ai chatbot",
     "ai receptionist",
+    "ai chatbot",
+    "shared inbox",
     "customer support",
     "leads",
+    "reports",
+    "knowledge base",
     "mcp"
   ],
   "category": "integrations",

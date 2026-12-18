@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Work with Process Street workflows, workflow runs, tasks, users, and data sets.",
+  "description": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -17,10 +17,14 @@
   "keywords": [
     "process street",
     "workflows",
+    "workflow runs",
     "checklists",
     "sop",
     "operations",
     "tasks",
+    "form fields",
+    "approvals",
+    "data sets",
     "mcp"
   ],
   "category": "integrations",

@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, screen them, and check your portfolio.",
+  "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, and manage a watchlist.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,12 @@
     "fair value calculator",
     "stocks",
     "valuation",
+    "fair value",
     "investing",
+    "stock screener",
     "portfolio",
-    "screener",
+    "market valuation",
+    "watchlist",
     "mcp"
   ],
   "category": "integrations",

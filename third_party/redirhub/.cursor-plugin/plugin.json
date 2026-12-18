@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Set up domain redirects, branded short links, and dynamic QR codes, and fix domain DNS with RedirHub.",
+  "description": "Create redirects, branded short links, QR codes, and site migrations, connect domains and check DNS, and read click stats and access logs with RedirHub.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -20,7 +20,10 @@
     "301",
     "short links",
     "qr codes",
+    "website migration",
+    "domains",
     "dns",
+    "link analytics",
     "mcp"
   ],
   "category": "integrations",

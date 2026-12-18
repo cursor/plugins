@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Work with your Taskade projects, tasks, AI agents, automations, and Taskade Genesis apps.",
+  "description": "Manage projects, tasks, AI agents, and automations, edit and build Taskade Genesis apps, and copy App Kits in Taskade.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -21,6 +21,8 @@
     "ai agents",
     "automations",
     "genesis",
+    "app builder",
+    "app kits",
     "productivity",
     "mcp"
   ],

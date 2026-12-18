@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
+  "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,10 +18,13 @@
     "axiom",
     "observability",
     "logs",
-    "metrics",
     "traces",
+    "metrics",
+    "apl",
+    "service map",
     "monitoring",
     "alerts",
+    "dashboards",
     "mcp"
   ],
   "category": "integrations",

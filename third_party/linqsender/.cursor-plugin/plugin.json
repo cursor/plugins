@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Check your LinqSender LinkedIn campaigns, read results and replies, and prepare new campaigns.",
+  "description": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaigns in LinqSender.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -19,6 +19,9 @@
     "linkedin",
     "outreach",
     "campaigns",
+    "replies",
+    "inbox",
+    "do-not-contact",
     "sales",
     "mcp"
   ],

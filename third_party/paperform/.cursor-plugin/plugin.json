@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Create Paperform forms that take payments, bookings, and signatures, and analyze the results.",
+  "description": "Build and publish forms that take payments and bookings, summarize submissions, build and test Stepper workflows, and send Papersign documents in Paperform.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -20,7 +20,10 @@
     "surveys",
     "payments",
     "bookings",
+    "workflows",
+    "stepper",
     "e-signatures",
+    "papersign",
     "mcp"
   ],
   "category": "integrations",

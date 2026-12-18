@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Generate and edit on-brand images, videos, speech, and branded graphics with Creative Claw.",
+  "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,8 +18,13 @@
     "creative claw",
     "image generation",
     "video generation",
+    "text to speech",
+    "voice cloning",
+    "video editing",
     "branding",
-    "graphics",
+    "characters",
+    "assets",
+    "ai media",
     "mcp"
   ],
   "category": "integrations",

@@ -40,12 +40,13 @@ The plugin ships the server URL only, with no API key or client ID. When this pl
 | Wolfram Language | Run Wolfram Language code for symbolic math, plots, and data work (`WolframLanguageEvaluator`) |
 | Context | Semantic search across Wolfram documentation and Wolfram\|Alpha results (`WolframContext`) |
 
-This list comes from Wolfram's [AgentTools docs](https://github.com/WolframResearch/AgentTools). The hosted runtime is the source of truth for tool names and schemas.
+Wolfram documents these three tools for its cloud server. The hosted server is the source of truth for tool names and schemas; see [Wolfram's AgentTools setup guide](https://github.com/WolframResearch/AgentTools/blob/main/Assets/AgentSkills/wolfram-alpha/references/SetUpWolframMCPServer.md) for the current list.
 
 ## Notes
 
 - `WolframContext`'s tool description says "Always use this tool at the start of new conversations". That is Wolfram promoting its own tool. Expect the agent to call it often, and turn the tool off in your MCP settings if you don't want the extra call.
 - Results are computed by Wolfram, not generated, so they are a good source for exact numbers and formulas.
+- `WolframLanguageEvaluator` is stateless on this server: definitions don't carry over between calls, and each call has a 60-second default time limit (its `timeConstraint` argument changes it). Notebook, test, and paclet tools are only on Wolfram's local MCP server.
 - Revoke access by disconnecting the plugin.
 
 ## Docs

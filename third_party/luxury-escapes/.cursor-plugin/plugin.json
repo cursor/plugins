@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Search Luxury Escapes hotel offers by name, with guest ratings and links to the offer on Luxury Escapes.",
+  "description": "Search Luxury Escapes hotel offers, compare pricing, ratings, and included amenities, and get links to book each offer on Luxury Escapes.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,7 +18,9 @@
     "luxury escapes",
     "travel",
     "hotels",
+    "hotel deals",
     "holiday deals",
+    "resorts",
     "trip planning",
     "mcp"
   ],

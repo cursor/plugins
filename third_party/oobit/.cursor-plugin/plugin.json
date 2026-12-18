@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Pay online with single-use Oobit virtual cards, confirming each purchase in chat.",
+  "description": "Pay online with single-use Oobit virtual cards: check your balance and confirm each purchase in chat before a card is issued.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,7 +18,9 @@
     "oobit",
     "payments",
     "virtual cards",
+    "single-use cards",
     "crypto",
+    "stablecoins",
     "checkout",
     "mcp"
   ],

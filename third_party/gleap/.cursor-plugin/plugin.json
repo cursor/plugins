@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles.",
+  "description": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound messages in Gleap.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,9 +18,13 @@
     "gleap",
     "customer support",
     "tickets",
+    "live chat",
     "help center",
     "crm",
-    "live chat",
+    "surveys",
+    "email campaigns",
+    "outbound messages",
+    "statistics",
     "mcp"
   ],
   "category": "integrations",
