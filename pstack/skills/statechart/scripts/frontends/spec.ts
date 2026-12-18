@@ -62,8 +62,10 @@ const VARIABLE_KIND = "3";
 export function readSany(xml: string): Sany {
   const modules = child(parseXml(xml), "modules");
   const symbols = new Map<string, XmlNode>();
-  for (const entry of child(modules, "context")?.children ?? [])
-    symbols.set(textOf(entry, "UID"), entry.children[1]);
+  for (const entry of child(modules, "context")?.children ?? []) {
+    const node = entry.children[1];
+    if (node) symbols.set(textOf(entry, "UID"), node);
+  }
   const root = textOf(modules, "RootModule");
   let module: XmlNode | undefined;
   for (const node of symbols.values())
