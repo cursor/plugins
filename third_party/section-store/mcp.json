@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "section-store": {
+      "type": "http",
+      "url": "https://mcp.section.store/mcp"
+    }
+  }
+}

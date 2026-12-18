@@ -2,7 +2,7 @@
   "mcpServers": {
     "lmty": {
       "type": "http",
-      "url": "https://mcp.lmty.dev/mcp"
+      "url": "https://mcp.lmty.com/mcp"
     }
   }
 }
