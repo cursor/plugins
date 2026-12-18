@@ -366,14 +366,21 @@ function sleepyJava(fakes: string) {
 test(
   "a SIGKILL of the command stops TLC, removes the temporary folder, and writes nothing",
   { timeout: 30_000 },
-  async () => {
+  async (t) => {
     const fakes = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-fakes-"));
     const parent = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-parent-"));
     const tmpdir = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-tmpdir-"));
     const { java, pidFile } = sleepyJava(fakes);
     const child = startCommand(path.join(corpus, "DieHard"), parent, { java, tmpdir });
+    t.after(() => {
+      child.kill();
+    });
     const exited = once(child, "exit");
-    while (!fs.existsSync(pidFile)) await sleep(20);
+    while (!fs.existsSync(pidFile)) {
+      t.signal.throwIfAborted();
+      assert.ok(child.exitCode === null && child.signalCode === null, "The command exited before TLC started.");
+      await sleep(20);
+    }
     child.kill("SIGKILL");
     await exited;
     await assertGone(Number(read(pidFile)));
@@ -385,7 +392,7 @@ test(
 test(
   "a SIGKILL of the command while the view draws the chart leaves no folder behind",
   { timeout: 30_000 },
-  async () => {
+  async (t) => {
     const fakes = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-fakes-"));
     const parent = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-parent-"));
     const tmpdir = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-tmpdir-"));
@@ -405,8 +412,15 @@ test(
       ),
     );
     const child = startCommand(dir, parent, { tmpdir });
+    t.after(() => {
+      child.kill();
+    });
     const exited = once(child, "exit");
-    while (!fs.existsSync(drawing) || !read(drawing)) await sleep(20);
+    while (!fs.existsSync(drawing) || !read(drawing)) {
+      t.signal.throwIfAborted();
+      assert.ok(child.exitCode === null && child.signalCode === null, "The command exited before the view started drawing.");
+      await sleep(20);
+    }
     child.kill("SIGKILL");
     await exited;
     fs.writeFileSync(release, "");
