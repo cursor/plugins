@@ -1,0 +1,34 @@
+{
+  "name": "aipathway",
+  "displayName": "AI Pathway",
+  "version": "1.0.0",
+  "description": "Read Xero, ServiceM8 and Simpro, and write promise-to-pay notes and drafts you approve. It never sends invoices, approves bills or pays in Xero.",
+  "author": {
+    "name": "AI Pathway",
+    "email": "hello@aipathway.com.au"
+  },
+  "homepage": "https://aipathway.com.au/explore-ai/grok-bot-xero",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "xero",
+    "servicem8",
+    "simpro",
+    "accounting",
+    "debtors",
+    "accounts-receivable",
+    "bookkeeping",
+    "practice",
+    "finance",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "xero",
+    "accounting",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
