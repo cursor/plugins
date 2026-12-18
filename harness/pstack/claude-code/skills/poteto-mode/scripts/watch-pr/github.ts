@@ -404,6 +404,61 @@ export function buildReviewThreads(
       bugbotReviewPasses: passes,
     }));
 }
+const headCommitDate = (commits: unknown): string | null => {
+  if (!Array.isArray(commits) || commits.length === 0) return null;
+  const head = commits[commits.length - 1];
+  if (!head || typeof head !== "object") return null;
+  const committedDate = (head as Record<string, unknown>).committedDate;
+  return typeof committedDate === "string" ? committedDate : null;
+};
+const discussionAuthor = (author: unknown): string | null => {
+  if (!author || typeof author !== "object") return null;
+  const login = (author as Record<string, unknown>).login;
+  return typeof login === "string" ? login : null;
+};
+/**
+ * Reviews and top-level comments posted after the head commit. A reviewer who writes "please also
+ * handle X" as a comment, or as the body of a CHANGES_REQUESTED review without an inline thread,
+ * leaves nothing behind in `reviewThreads`; callers that only look at threads treat the PR as clean.
+ */
+export function parseDiscussionSinceHead(
+  commits: unknown,
+  comments: unknown,
+  reviews: unknown
+): T.PrDiscussionItem[] {
+  const committedDate = headCommitDate(commits);
+  if (committedDate === null) return [];
+  const headTime = Date.parse(committedDate);
+  if (Number.isNaN(headTime)) return [];
+  const items: T.PrDiscussionItem[] = [];
+  const collect = (raw: unknown, kind: "comment" | "review"): void => {
+    if (!raw || typeof raw !== "object") return;
+    const object = raw as Record<string, unknown>;
+    const createdAt =
+      typeof object.createdAt === "string"
+        ? object.createdAt
+        : typeof object.submittedAt === "string"
+          ? object.submittedAt
+          : null;
+    if (createdAt === null) return;
+    const time = Date.parse(createdAt);
+    if (Number.isNaN(time) || time <= headTime) return;
+    const body = typeof object.body === "string" ? object.body : "";
+    if (!body.trim()) return;
+    const authorLogin = discussionAuthor(object.author);
+    if (authorLogin !== null && authorLogin.endsWith("[bot]")) return;
+    items.push({
+      kind,
+      authorLogin,
+      body,
+      createdAt,
+      reviewState: typeof object.state === "string" ? object.state : null,
+    });
+  };
+  if (Array.isArray(comments)) for (const comment of comments) collect(comment, "comment");
+  if (Array.isArray(reviews)) for (const review of reviews) collect(review, "review");
+  return items;
+}
 export function parsePullRequest(
   value: unknown,
   context: T.PrContext
@@ -434,6 +489,11 @@ export function parsePullRequest(
     ),
     mergedAt: optionalString(object.mergedAt, "pull request.mergedAt"),
     isDraft: object.isDraft,
+    discussionSinceHead: parseDiscussionSinceHead(
+      object.commits,
+      object.comments,
+      object.reviews
+    ),
   };
 }
 function graphqlArgs(
@@ -481,7 +541,7 @@ export class GhGitHubReader implements T.GitHubReader {
         "--repo",
         `${context.owner}/${context.repo}`,
         "--json",
-        "mergeable,mergeStateStatus,reviewDecision,headRefOid,headRefName,baseRefName,state,mergedAt,isDraft",
+        "mergeable,mergeStateStatus,reviewDecision,headRefOid,headRefName,baseRefName,state,mergedAt,isDraft,comments,reviews,commits",
       ]),
       context
     );
