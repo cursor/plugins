@@ -22,12 +22,14 @@ function run(
     view = path.join(dir, "view.mjs"),
     java = path.join(here, "java.ts"),
     command = [process.execPath, path.join(here, "../statechart.ts")],
+    cwd,
     env = {},
   }: {
     args?: string[];
     view?: string;
     java?: string;
     command?: string[];
+    cwd?: string;
     env?: NodeJS.ProcessEnv;
   } = {},
 ) {
@@ -47,6 +49,7 @@ function run(
       ...args,
     ],
     {
+      cwd,
       encoding: "utf8",
       env: {
         ...process.env,
@@ -705,6 +708,49 @@ test("a drawing run that TLC cannot finish stops the command with exit 2", () =>
   assert.equal(r.status, 2);
   assert.match(r.stderr, /TLC could not check .*Login\.tla \(exit 150\)/);
 });
+
+for (const [java, jar] of [
+  ["./bin/replay-java", "tla2tools.jar"],
+  ["replay-java", "tla2tools.jar"],
+  ["./bin/replay-java", ""],
+]) {
+  const skip = process.platform === "win32" && "the replay tools use shebangs";
+  test(`caller-relative TLC tools: JAVA=${java}, jar=${jar || "mise"}`, { skip }, (t) => {
+    const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-tools-"));
+    t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
+    const bin = path.join(cwd, "bin");
+    fs.mkdirSync(bin);
+    fs.writeFileSync(path.join(cwd, "tla2tools.jar"), "");
+    const replay = pathToFileURL(path.join(here, "java.ts")).href;
+    fs.writeFileSync(
+      path.join(bin, "replay-java"),
+      `#!/usr/bin/env node
+require("node:fs").accessSync(process.argv[process.argv.indexOf("-cp") + 1]);
+import(${JSON.stringify(replay)});
+`,
+      { mode: 0o755 },
+    );
+    if (!jar) {
+      fs.writeFileSync(
+        path.join(bin, "mise"),
+        `#!/usr/bin/env node
+if (process.argv[2] === "where") console.log(${JSON.stringify(cwd)});
+else if (process.argv[2] === "which") console.log("unused-java");
+else process.exit(1);
+`,
+        { mode: 0o755 },
+      );
+    }
+    const dir = path.join(corpus, "Counter");
+    const r = run(dir, {
+      cwd,
+      java,
+      env: { TLA2TOOLS: jar, PATH: `${bin}${path.delimiter}${process.env.PATH}` },
+    });
+    assert.equal(r.status, 0, r.stderr);
+    assert.equal(r.report, read(path.join(dir, "report.md")));
+  });
+}
 
 test("a java that cannot start stops the command with exit 2 on a runtime that emits no close for it", () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-no-java-"));
