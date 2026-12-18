@@ -14,7 +14,7 @@ A single TSV file, one row per decision. Cells stay single-line. Evidence is a p
 
 Copy `references/decision-log-template.tsv` (the header row) to start a clean log. Columns:
 
-- **ts.** ISO8601 timestamp.
+- **ts.** ISO8601 timestamp in the writer's local time with its UTC offset, such as `2026-05-24T02:02:00-07:00`.
 - **phase.** The phase or workstream.
 - **decision.** What was chosen or done, one line.
 - **why.** The reason in plain words. If a principle drove it, say it plainly, not as a jargon tag.
