@@ -884,6 +884,11 @@
       "description": "Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog."
     },
     {
+      "name": "ace-music",
+      "source": "third_party/ace-music",
+      "description": "Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task."
+    },
+    {
       "name": "capital-one-shopping",
       "source": "third_party/capital-one-shopping",
       "description": "Check Capital One Shopping Rewards rates and coupon codes for online stores, compare rewards across retailers, browse featured deals, and view your rewards balance and shopping trip status (US only)."
