@@ -1,0 +1,35 @@
+{
+  "name": "docs-canvas",
+  "version": "0.1.0",
+  "description": "Render documentation as a navigable canvas.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com",
+    "url": "https://cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/docs-canvas",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "cursor-plugin",
+    "canvas",
+    "documentation",
+    "docs",
+    "architecture",
+    "reference"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Docs Canvas",
+    "shortDescription": "Render documentation as a navigable canvas.",
+    "longDescription": "Render documentation as a navigable canvas. Ships the `docs-canvas` skill.",
+    "developerName": "Cursor",
+    "category": "Coding",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://github.com/cursor/plugins/tree/main/docs-canvas",
+    "supportURL": "https://github.com/cursor/plugins/issues",
+    "logo": "./assets/avatar.png"
+  }
+}

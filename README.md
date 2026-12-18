@@ -384,6 +384,25 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `wren` | [Wren](third_party/wren/) | Cursor | Integrations | Wren gives Grok handwriting. Ask it to write a page for your notebook, draw a diagram, sketch a graph, or work through a problem step by step, and Wren puts it in your notes as real ink, the kind you can edit, move, and write on top of. It even handles Arabic handwriting, right to left, with the letters joined up properly. You connect your Wren account once, then you can create notes, find old ones, and keep everything organized from inside Grok. It works on iPad and on the web, and it is already listed in the official MCP Registry as ai.wrenapp/wren. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
+## Install from the agents marketplace
+
+Primary entry for agent-agnostic installs: [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json). It lists the first-party skill plugins in this repo. Claude Code and Codex manifests are included for those agents.
+
+```sh
+# Agents marketplace (any client that reads .agents/plugins/marketplace.json):
+# add GamerDubz/plugins (or cursor/plugins), then install <plugin>@cursor-plugins
+
+# Codex
+codex plugin marketplace add GamerDubz/plugins
+codex plugin install advisor@cursor-plugins
+
+# Claude Code
+claude plugin marketplace add GamerDubz/plugins
+claude plugin install advisor@cursor-plugins
+```
+
+Replace `advisor` with any plugin name from the table above that ships skills.
+
 ## Repository structure
 
 This is a multi-plugin marketplace repository. The root `.cursor-plugin/marketplace.json` lists all plugins, and each plugin has its own manifest:
