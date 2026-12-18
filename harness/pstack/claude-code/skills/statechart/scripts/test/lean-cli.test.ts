@@ -47,6 +47,7 @@ for (const name of fs.readdirSync(corpus).sort()) {
       assert.equal(read(path.join(out, "report.md")), read(path.join(dir, "report.md")));
       assert.equal(read(path.join(out, "lemmas.mmd")), read(path.join(dir, "lemmas.mmd")));
       assert.equal(read(path.join(out, "facts.json")), read(path.join(dir, "facts.json")));
+      assert.equal(read(path.join(out, "gate.json")), read(path.join(dir, "gate.json")));
       const expectedProof = path.join(dir, "proof.mmd");
       if (fs.existsSync(expectedProof)) {
         const proofText = read(path.join(out, "proof.mmd"));
@@ -83,6 +84,7 @@ test("POSIX launcher dispatches .lean files and writes default <short-name>-proo
     const defaultOut = path.join(tmp, "main-proof");
     assert.deepEqual(fs.readdirSync(defaultOut).sort(), [
       "facts.json",
+      "gate.json",
       "lemmas.mmd",
       "proof.mmd",
       "report.md",
@@ -121,9 +123,25 @@ test("lean CLI rejects bad arguments, TLA-only flags, and unsupported lean-toolc
     assert.equal(missingView.status, 2);
     assert.match(missingView.stderr, /Cannot find the view file/);
 
+    const missingChallenge = runCli({
+      args: [leanPath, "t", "--challenge", path.join(tmp, "missing.lean")],
+    });
+    assert.equal(missingChallenge.status, 2);
+    assert.match(missingChallenge.stderr, /Cannot find the challenge file/);
+
+    const emptyChallenge = runCli({ args: [leanPath, "t", "--challenge", ""] });
+    assert.equal(emptyChallenge.status, 2);
+    assert.match(emptyChallenge.stderr, /Cannot find the challenge file/);
+
     const tlaWithTactics = runCli({ args: [path.join(tmp, "Spec.tla"), "--tactics"] });
     assert.equal(tlaWithTactics.status, 2);
     assert.match(tlaWithTactics.stderr, /--tactics applies only to Lean files\./);
+
+    const tlaWithChallenge = runCli({
+      args: [path.join(tmp, "Spec.tla"), "--challenge", leanPath],
+    });
+    assert.equal(tlaWithChallenge.status, 2);
+    assert.match(tlaWithChallenge.stderr, /--challenge applies only to Lean files\./);
 
     const missing = runCli({ args: [path.join(tmp, "Nope.lean"), "t"] });
     assert.equal(missing.status, 2);
@@ -246,7 +264,7 @@ test("LEAN_SYSROOT rejects mismatched Lean versions before running Extract.lean"
       env: { LEAN_SYSROOT: path.join(tmp, "fake-sysroot") },
     });
     assert.equal(r.status, 2);
-    assert.match(r.stderr, /is Lean v4\.32\.2, but statechart requires v4\.34\.1/);
+    assert.match(r.stderr, /is Lean v4\.32\.2, but statechart requires v4\.36\.0/);
     assert.equal(fs.existsSync(path.join(tmp, "out")), false);
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });

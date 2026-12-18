@@ -24,18 +24,19 @@ The first TLA+ run installs TLC and Java with mise and needs network access. `--
 
 ### Lean 4 proofs
 
-Run against a `.lean` file pinned to Lean `v4.34.1`, or a standalone `.lean` file with no `lean-toolchain`:
+Run against a `.lean` file pinned to Lean `v4.36.0`, or a standalone `.lean` file with no `lean-toolchain`:
 
 ```sh
-<skill dir>/scripts/statechart FILE.lean THEOREM [--view FILE] [--tactics] [--out DIR]
+<skill dir>/scripts/statechart FILE.lean THEOREM [--challenge FILE] [--view FILE] [--tactics] [--out DIR]
 ```
 
 - `THEOREM` takes a full declaration name or a unique dotted suffix in `FILE.lean`. Unsafe declarations and non-theorem definitions exit 2.
 - Point `--out` at a scratch folder outside the repo so charts stay out of your checkout. Without `--out`, output goes to `<short-theorem>-proof` beside `FILE.lean`.
 - `--view FILE` applies a plain-English view module to `lemmas.mmd` and `proof.mmd`.
 - `--tactics` shows raw Lean tactic lines inside `proof.mmd` boxes.
+- `--challenge FILE` names the statement that was asked for: a copy of the theorem, usually proved with `sorry`, with the definitions it uses. Lake's comparator then holds `THEOREM` to it, so a proof of a weakened statement or a changed definition fails. For a file in a Lake package the challenge must be a module of the same package; a standalone file takes a standalone challenge. `--challenge` exits 2 on `.tla` inputs.
 - `--config` applies only to TLA+ specs and exits 2 on `.lean` inputs.
-- Toolchain lookup checks `LEAN_SYSROOT`, then `lean` and `lake` on `PATH` from the package root, then a pinned `mise` `http:lean` install for `v4.34.1`. Every resolved binary must report `v4.34.1`. Any other pin or version exits 2.
+- Toolchain lookup checks `LEAN_SYSROOT`, then `lean` and `lake` on `PATH` from the package root, then a pinned `mise` `http:lean` install for `v4.36.0`. Every resolved binary must report `v4.36.0`. Any other pin or version exits 2.
 - Runs on a Lake package call `lake setup-file` in place. `lake setup-file` writes the gitignored `.lake/` folder and may create `lake-manifest.json` when the package has none. Copy the Lake package into a temporary folder first so `.lake/` stays out of your checkout.
 
 ## TLA+ workflow
@@ -88,12 +89,13 @@ Aim for 20 arrows or fewer. First coarsen `state()` labels. Merge values that be
 
 ## Lean 4 workflow
 
-One run elaborates `FILE.lean` once and writes up to four files into `--out`:
+One run elaborates `FILE.lean` once, has `lake comparator --paranoid` check the theorem, and writes up to five files into `--out`:
 
 - `lemmas.mmd` draws the theorem dependency `flowchart TD`, capped at 60 nodes. Each lemma leads with its docstring summary, clipped on word or clause boundaries, above its short name, and the legend notes `Arrows mean uses`. Solid edges cross compiler auxiliaries only. Dotted `via def` edges cross user definitions, opaques, or inductives. Thick edges trace shortest unproven paths.
 - `proof.mmd` draws the proof tree `flowchart TD` when the theorem has tactic steps, capped at 40 blocks. Boxes omit type and binder preambles and strip repeated parent prefixes like `mp.` from nested splits. They translate the standard Lean case tags `mp`, `mpr`, `inl`, `inr`, `zero`, `succ`, `nil`, `cons`, `true`, and `false` into plain English. Without `--tactics`, boxes omit raw tactic scripts and show claims, new local assumptions, invoked lemmas, and outcomes: `Proven`, `Unproven gap (sorry)`, `Failing step`, `Open goal`, or `Depends on unproven gap`.
 - `report.md` lists the audit verdict, shortest unproven paths, full axiom list, untruncated hypotheses, goals, and tactic scripts per block, lemma statements, and Lean diagnostics scoped to the target theorem.
 - `facts.json` stores `format: 1` JSON from `scripts/lean/Extract.lean`.
+- `gate.json` stores the comparator's verdict: whether it ran in its sandbox, the challenge file, and why it rejected the theorem, if it did.
 
 ### Write a Lean 4 view
 
@@ -114,11 +116,11 @@ The compiler enforces three soundness rules:
 ### Exit codes and trust boundary
 
 - Exit `0` means a closed proof that uses at most `propext`, `Classical.choice`, and `Quot.sound`.
-- Exit `1` means an audit finding: `sorry`, a failing step in the target theorem, an open goal, unchecked native code such as `native_decide` or `Lean.ofReduceBool`, or a custom axiom.
+- Exit `1` means an audit finding: `sorry`, a failing step in the target theorem, an open goal, unchecked native code such as `native_decide` or `Lean.ofReduceBool`, a custom axiom, or a rejection by Lake's comparator: a kernel rejects a declaration, the statement differs from `--challenge`, the proof rests on an axiom beyond the standard three, or the file does not build with Lake.
 - Exit `2` means invalid arguments, a bad `--view` export or soundness violation, an unsupported Lean pin, a `module`-header file, a missing or ambiguous theorem, or a `checkAxioms` or `checkTree` invariant failure.
 - Exit `130` or `143` means `SIGINT` or `SIGTERM` stopped the run, killed the worker process group, and wrote nothing.
 
-Tactic extraction elaborates package code, so Lean charts explain proofs and do not replace a standalone build or axiom verification gate.
+Tactic extraction (`Extract.lean`) and `lake setup-file` elaborate package code unsandboxed on the host, and `Lean.collectAxioms` trusts a record that a metaprogram can forge. `lake comparator --paranoid` closes the proof-forging gap: it rebuilds the module, exports its declarations, checks that only the standard axioms are used, and replays them through every kernel bundled with Lean, so a proof added without the kernel fails. The theorem it checks is the one `THEOREM` names in the module Lake built, read from the `.olean`, so facts the file rewrites while it elaborates cannot point the check at another theorem. The comparator step builds inside a `bwrap` sandbox on Linux when `bwrap` (or `COMPARATOR_BWRAP`) is available; without one, as on macOS, it runs unsandboxed and `report.md` says so. Because extraction itself is unsandboxed, run `statechart` inside your own isolation boundary when inspecting untrusted code.
 
 ## Show the chart
 
