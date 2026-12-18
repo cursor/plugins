@@ -22,7 +22,9 @@ Run:
 /setup-pstack
 ```
 
-[`/setup-pstack`](../../skills/setup-pstack/SKILL.md) detects the models you have access to, asks for a reasoning budget, shows you each role (code delegates, judgment, the review panels), and asks what you want. Answer the questions. It writes `~/.cursor/rules/pstack-models.mdc`, a small rule every pstack skill reads.
+[`/setup-pstack`](../../skills/setup-pstack/SKILL.md) reads the full model IDs offered by `Task` for this session, asks for a reasoning budget, shows you each role (code delegates, judgment, the review panels), and asks what you want. Answer the questions. It writes `~/.cursor/rules/pstack-models.mdc`, a small rule every pstack skill reads.
+
+Cursor also applies [model access and usage limits](https://cursor.com/docs/models-and-pricing) when starting a request, even for a valid `Task` model ID. If Cursor says a default is `not included in your weekly usage` or unavailable, select a model you can already use in the parent chat. Rerun `/setup-pstack` and choose an available `Task` model ID for each affected role. For a delegate or panel runner, `inherit-parent` uses the parent chat's model.
 
 The defaults are the same as the `large` budget. Code, prose, and judgment run on Opus 5.5 at `xhigh` reasoning, and the review panels and swarm workers run at `high`. No role runs above `xhigh`. Outside a review panel, Fable 5.2 runs only when you name it for a task or after two Opus 5.5 runs of the same brief fail their check. `medium` lowers each role one level and `small` lowers it two, and both spend fewer tokens.
 
