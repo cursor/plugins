@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tenured": {
+      "type": "http",
+      "url": "https://asktenured.com/mcp"
+    }
+  }
+}

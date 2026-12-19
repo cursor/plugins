@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "takeprofit": {
+      "type": "http",
+      "url": "https://mcp.takeprofit.com/mcp",
+      "placement": "server"
+    }
+  }
+}
