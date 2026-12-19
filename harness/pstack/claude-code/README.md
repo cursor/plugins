@@ -289,4 +289,5 @@ to set it up, point cursor at [`FOR_AGENTS.md`](https://github.com/cursor/plugin
 
 ## license
 
-MIT
+MIT for upstream pstack. The [workflow-verification skill](./skills/workflow-verification/LICENSE)
+in this fork uses MITNC-1.0.
