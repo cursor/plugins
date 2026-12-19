@@ -1,7 +1,7 @@
 {
   "name": "salesforce",
-  "displayName": "Salesforce",
-  "version": "1.0.0",
+  "displayName": "Salesforce (Custom)",
+  "version": "1.0.2",
   "description": "Query, create, and update records in your org.",
   "author": {
     "name": "Cursor",

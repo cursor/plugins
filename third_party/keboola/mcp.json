@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "keboola": {
+      "type": "http",
+      "url": "https://mcp-router.keboola.com/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "relay": {
+      "type": "http",
+      "url": "https://mcp.relayfi.com/mcp",
+      "placement": "server"
+    }
+  }
+}
