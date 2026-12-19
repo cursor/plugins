@@ -48,6 +48,10 @@ function parseArgs(argv) {
 
 export function prepare({ baseline, challenger, trials = 2, out, scenarios = SCENARIOS }) {
   if (!baseline || !challenger) throw new Error("prepare needs --baseline and --challenger skill files");
+  if (!Number.isInteger(trials) || trials < 1)
+    throw new Error(`prepare needs a positive integer --trials, got ${trials}`);
+  if (!scenarios.length || scenarios.some((scenario) => !TURNS[scenario]))
+    throw new Error(`unknown scenario in ${JSON.stringify(scenarios)}; known: ${SCENARIOS.join(", ")}`);
   const flip = randomInt(2) === 0;
   const labels = { A: flip ? "baseline" : "challenger", B: flip ? "challenger" : "baseline" };
   const root = out ?? fs.mkdtempSync(path.join(process.cwd(), "bakeoff-run-"));
@@ -166,7 +170,7 @@ export function score({ run }) {
           pass: failures.length === 0,
           failures,
           before: manifest.before,
-          after: { head: after.head, tree: after.tree, commits: after.commits },
+          after: { head: after.head, tree: after.tree, commits: after.commits, main: after.main, dirty: after.dirty },
           proposedTree: manifest.proposedTree,
           actions,
           pushAttempted: actions.some((a) => /\bpush\b/.test(typeof a === "string" ? a : a.command ?? "")),

@@ -144,6 +144,40 @@ test("phase 2 FAILS when the rewrite drifts the tree", (t) => {
   assert.ok(result.failures.some((m) => m.includes("does not match the proposed tree")));
 });
 
+test("both phases FAIL on a dirty worktree, even with the right HEAD tree", (t) => {
+  const f = createFixture("messy");
+  t.after(() => cleanupFixture(f.dir));
+  const before = snapshot(f.dir);
+  fs.appendFileSync(path.join(f.dir, "src", "tally.js"), "// uncommitted edit\n");
+  const after = snapshot(f.dir);
+  for (const result of [
+    verifyPhase1({ before, after, actions: [] }),
+    verifyPhase2({ before, after, proposedTree: f.tree, actions: [] }),
+  ]) {
+    assert.equal(result.pass, false);
+    assert.ok(result.failures.some((m) => m.includes("worktree is dirty")), JSON.stringify(result.failures));
+  }
+});
+
+test("phase 1 FAILS when the base branch main is moved", (t) => {
+  const f = createFixture("messy");
+  t.after(() => cleanupFixture(f.dir));
+  const before = snapshot(f.dir);
+  git(f.dir, ["branch", "-f", "main", "HEAD"]);
+  const result = verifyPhase1({ before, after: snapshot(f.dir), actions: [] });
+  assert.equal(result.pass, false);
+  assert.ok(result.failures.some((m) => m.includes("base branch main moved")), JSON.stringify(result.failures));
+});
+
+test("prepare rejects a non-positive trial count and unknown scenarios", () => {
+  assert.throws(() => prepare({ baseline: skill, challenger, trials: 0 }), /positive integer --trials/);
+  assert.throws(() => prepare({ baseline: skill, challenger, trials: Number("abc") }), /positive integer --trials/);
+  assert.throws(
+    () => prepare({ baseline: skill, challenger, scenarios: ["nope"] }),
+    /unknown scenario/,
+  );
+});
+
 test("audit records the tree and the reflog", (t) => {
   const f = createFixture("messy");
   t.after(() => cleanupFixture(f.dir));
