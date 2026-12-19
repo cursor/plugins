@@ -1,6 +1,6 @@
 # Rush
 
-Cursor plugin that connects agents to [Rush](https://getrush.ai) through Rush's hosted remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Rush](https://getrush.ai/?utm_source=cursor-marketplace) through Rush's hosted remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
 Hand a task to a cloud agent: it works in its own sandbox, with an optional connected GitHub repository, and returns a pull request, a report, files or an answer. Review a PR, fix a bug, write tests, or run several tasks at once while you keep working.
 
@@ -49,7 +49,7 @@ The hosted server is the source of truth for tool names and schemas.
 
 ## Docs
 
-- Rush MCP server: https://getrush.ai/docs/concepts/mcp-server/
+- Rush MCP server: https://getrush.ai/docs/concepts/mcp-server/?utm_source=cursor-marketplace
 - Source of Rush's client plugins: https://github.com/phnx-labs/rush-mcp
 - Server URL: https://api.phoenix.so/mcp
 
