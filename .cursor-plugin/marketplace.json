@@ -1179,6 +1179,11 @@
       "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF."
     },
     {
+      "name": "kling-ai",
+      "source": "third_party/kling-ai",
+      "description": "Create 3–45s videos with Kling 4.5 Preview (480p Draft-to-1080p via draft_to_final_video), Kling 4.0, Kling Image 4.0, and Kling Audio 1.0 in Cursor and Grok Bot through Kling AI's official Global remote MCP server (https://kling.ai/mcp/plugin) with OAuth 2.1 DCR."
+    },
+    {
       "name": "keboola",
       "source": "third_party/keboola",
       "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola."
