@@ -1997,6 +1997,51 @@
       "name": "luma",
       "source": "third_party/luma",
       "description": "Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts."
+    },
+    {
+      "name": "koalafix",
+      "source": "third_party/koalafix",
+      "description": "Shared memory for your team's AI. KoalaFix keeps the decisions, rules and facts your team has worked out, and every connected AI tool recalls them before it acts and saves new ones as you go. One memory across Grok, Cursor, Claude, ChatGPT, Codex and any MCP client, for you alone or your whole team."
+    },
+    {
+      "name": "sandbox-co",
+      "source": "third_party/sandbox-co",
+      "description": "Sandbox.co is the marketplace of growth plays for operators, founders, and go-to-market teams. Connect your Sandbox workspace via OAuth to discover proven growth plays, orient across active projects and open tasks, search and create CRM contacts and deals, read and update shared workspace context files (/brain, /docs), and review pending approvals. Agents operate; humans own: workspace scoping is enforced server-side on every call, and approvals, external sends, publishing, and purchases stay in human hands inside Sandbox.co (no payment or billing tools are exposed over MCP)."
+    },
+    {
+      "name": "kaizer",
+      "source": "third_party/kaizer",
+      "description": "Kaizer is the all-in-one platform for fitness businesses: gyms, CrossFit boxes, pilates and yoga studios, and personal trainers. The Kaizer MCP server lets a signed-in trainer or gym staff member work on their members and clients from the assistant: look up a client and review their profile, routines, workout history and payments; generate and edit training routines with AI; manage classes, calendar and check-ins; and send chat messages, routines and payment reminders. It reads and writes only the data of the signed-in Kaizer account (OAuth)."
+    },
+    {
+      "name": "reelsbuilder",
+      "source": "third_party/reelsbuilder",
+      "description": "Plan, make, schedule and measure short-form video from a chat. Check campaign pacing and winning topics, find posts worth boosting, turn long videos into clips, add captions, and publish to your connected social accounts. Anything that publishes or spends tokens shows a preview first."
+    },
+    {
+      "name": "dashlink",
+      "source": "third_party/dashlink",
+      "description": "Dashlink is a link management platform for branded short links, deep links, QR codes and UTM tracking, with real-time analytics and AI insights. Official MCP: create and manage links, QR codes, campaigns, and reports from Grok Bot and Cursor. OAuth recommended, or REST API key. Docs: https://dashlink.ai/docs/dashlink-mcp"
+    },
+    {
+      "name": "readyroo",
+      "source": "third_party/readyroo",
+      "description": "Run your family's chore chart by chatting: check what each kid has left today, approve check-offs, set up repeating chores, give Roo Coins and plan the family calendar. For grown-ups using the ReadyRoo iPhone and iPad app."
+    },
+    {
+      "name": "clarifo",
+      "source": "third_party/clarifo",
+      "description": "Cited financial research on 7,000+ US and Nordic public companies. Clarifo turns SEC filings, annual reports and interim reports into answers, tables and peer comparisons, with every figure linked back to its source filing page."
+    },
+    {
+      "name": "zuvrel",
+      "source": "third_party/zuvrel",
+      "description": "Zuvrel is field-service software for trade businesses such as HVAC, plumbing and electrical shops. Connect Zuvrel to look up customers, service history, and equipment, manage schedules, jobs, technicians, estimates, invoices, memberships, pricebook items, and shop reports."
+    },
+    {
+      "name": "plunko",
+      "source": "third_party/plunko",
+      "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with data from Plunko's sources."
     }
   ]
 }
