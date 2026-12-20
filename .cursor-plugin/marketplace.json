@@ -1992,6 +1992,11 @@
       "name": "tally",
       "source": "third_party/tally",
       "description": "Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more."
+    },
+    {
+      "name": "readyroo",
+      "source": "third_party/readyroo",
+      "description": "Run your family's chore chart by chatting: check what each kid has left today, approve check-offs, set up repeating chores, give Roo Coins and plan the family calendar. For grown-ups using the ReadyRoo iPhone and iPad app."
     }
   ]
 }
