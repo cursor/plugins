@@ -1992,6 +1992,11 @@
       "name": "tally",
       "source": "third_party/tally",
       "description": "Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more."
+    },
+    {
+      "name": "sandbox-co",
+      "source": "third_party/sandbox-co",
+      "description": "Sandbox.co is the marketplace of growth plays for operators, founders, and go-to-market teams. Connect your Sandbox workspace via OAuth to discover proven growth plays, orient across active projects and open tasks, search and create CRM contacts and deals, read and update shared workspace context files (/brain, /docs), and review pending approvals. Agents operate; humans own: workspace scoping is enforced server-side on every call, and approvals, external sends, publishing, and purchases stay in human hands inside Sandbox.co (no payment or billing tools are exposed over MCP)."
     }
   ]
 }
