@@ -1992,6 +1992,11 @@
       "name": "tally",
       "source": "third_party/tally",
       "description": "Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more."
+    },
+    {
+      "name": "zuvrel",
+      "source": "third_party/zuvrel",
+      "description": "Zuvrel is field-service software for trade businesses such as HVAC, plumbing and electrical shops. Connect Zuvrel to look up customers, service history, and equipment, manage schedules, jobs, technicians, estimates, invoices, memberships, pricebook items, and shop reports."
     }
   ]
 }
