@@ -1992,6 +1992,11 @@
       "name": "tally",
       "source": "third_party/tally",
       "description": "Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more."
+    },
+    {
+      "name": "kaizer",
+      "source": "third_party/kaizer",
+      "description": "Kaizer is the all-in-one platform for fitness businesses: gyms, CrossFit boxes, pilates and yoga studios, and personal trainers. The Kaizer MCP server lets a signed-in trainer or gym staff member work on their members and clients from the assistant: look up a client and review their profile, routines, workout history and payments; generate and edit training routines with AI; manage classes, calendar and check-ins; and send chat messages, routines and payment reminders. It reads and writes only the data of the signed-in Kaizer account (OAuth)."
     }
   ]
 }
