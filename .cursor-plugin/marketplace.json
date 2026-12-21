@@ -1997,6 +1997,11 @@
       "name": "luma",
       "source": "third_party/luma",
       "description": "Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts."
+    },
+    {
+      "name": "manio",
+      "source": "third_party/manio",
+      "description": "Read-only access to your Brazilian bank accounts, credit cards, investments and loans through Open Finance. Ask about spending by category or merchant, net worth across all your banks, and personal vs business (PJ) accounts. Sign-in uses OAuth: Manio never sees bank passwords, and no tool can move money."
     }
   ]
 }
