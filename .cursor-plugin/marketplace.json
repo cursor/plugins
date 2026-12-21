@@ -1997,6 +1997,11 @@
       "name": "luma",
       "source": "third_party/luma",
       "description": "Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts."
+    },
+    {
+      "name": "customergpt",
+      "source": "third_party/customergpt",
+      "description": "Build AI customer-support chatbots from your website content, test their answers, get the embed code, and review conversations, leads and analytics. Requires a CustomerGPT plan with API access (Growth or higher)."
     }
   ]
 }
