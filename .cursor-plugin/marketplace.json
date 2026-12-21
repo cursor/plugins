@@ -1997,6 +1997,11 @@
       "name": "luma",
       "source": "third_party/luma",
       "description": "Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts."
+    },
+    {
+      "name": "health-vietnam",
+      "source": "third_party/health-vietnam",
+      "description": "Search evidence-referenced health guides across 8 live languages (15 directory locales), query a medical knowledge graph and 134,700+ Vietnam medical facilities, and run 60 clinical calculators and 52 health quiz methodologies via Health Vietnam's hosted MCP server (12 read-only tools). Free, no account needed. Educational reference only; consult a licensed clinician and avoid sending PHI."
     }
   ]
 }
