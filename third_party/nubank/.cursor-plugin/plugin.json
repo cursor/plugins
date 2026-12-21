@@ -1,11 +1,11 @@
 {
   "name": "nubank",
-  "displayName": "Nubank (Nu Pagamentos S.A.)",
+  "displayName": "Nubank",
   "version": "1.0.0",
   "minClientVersions": {
     "cursor": "3.22.0"
   },
-  "description": "Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer.",
+  "description": "Consulte seu saldo, as movimentações da conta e as faturas do cartão. Para pagar uma compra com Pix, cole o código Pix Copia e Cola e confirme o pagamento no app do Nubank.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

@@ -1,8 +1,8 @@
-# Nubank (Nu Pagamentos S.A.)
+# Nubank
 
 Cursor plugin that connects agents to [Nubank](https://nubank.com.br/) through Nubank's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer.
+Consulte seu saldo, as movimentações da conta e as faturas do cartão. Para pagar uma compra com Pix, cole o código Pix Copia e Cola e confirme o pagamento no app do Nubank.
 
 ## Install
 
