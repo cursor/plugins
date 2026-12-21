@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "howbridge": {
+      "type": "http",
+      "url": "https://0523.tw/mcp/public"
+    }
+  }
+}

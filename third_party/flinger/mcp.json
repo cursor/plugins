@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flinger": {
+      "type": "http",
+      "url": "https://mcp.flinger.ai/mcp"
+    }
+  }
+}
