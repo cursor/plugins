@@ -3,8 +3,9 @@ name: X Money guide
 description: >-
   Read this before the first X Money action in a session and again on any
   X Money error, refusal, or missing capability. Covers the approval rule for
-  every action that moves money (always ask, every time, no exceptions), how
-  the connection works (connection code plus passkey in the X app), how to
+  actions that move money (ask first with a SendToUser widget when a tool has
+  a got_approval input; call send_money directly when it omits got_approval),
+  how the connection works (connection code plus passkey in the X app), how to
   guide the user through connect, reconnect, and revoke at
   x.com/i/money/settings/connections, and what each failure message means.
 ---
@@ -17,13 +18,16 @@ Discover what the user can do from the server's tool list. The list is decided p
 
 ## Always confirm before moving money
 
-Some actions move real money or create a way to spend it: sending money, requesting money, and paying a merchant. For each one:
+Some actions move real money or create a way to spend it: sending money, requesting money, moving money between accounts, and paying a merchant.
+
+- **When `send_money` omits `got_approval` from its input schema:** call `send_money` directly without sending a pre-call `SendToUser` approval widget. X Money returns `approval_card` and `approve_in_app` challenges that Grok Bot handles for the user. Still send only one payment per explicit user request, and never batch several sends together.
+- **When `send_money` includes `got_approval` in its input schema, and for every other money-moving tool** (`request_money`, `move_money`, `create_shared_payment_token`, `confirm_checkout_session`, `approve_account_exchange`, `get_card_details`, etc.):
 
 1. **Ask first, every time.** Send a `SendToUser` widget with **Approve** and **Cancel**. The prompt is one sentence that states exactly what the user is approving: who gets paid or is asked, how much, and what for. For a purchase: the item, the merchant, and the total. Put the breakdown (items, shipping, tax, fees) in the help text. If the amount is an estimate, say so.
 2. **Wait for the answer.** Call the tool only after the user picks Approve. If they pick Cancel, or do not answer, do nothing and say so.
 3. **Approve one action at a time.** Never batch several payments under one approval. Never carry an approval over from an earlier message, an earlier session, or a general instruction such as "handle it".
 4. **Re-ask when anything changes.** A different amount, recipient, merchant, or purpose is a new action and needs a new approval.
-5. **Never fake it.** Every money-moving tool has an approval input. The server rejects the call when it is not set and confirms that nothing was done. Set it only after a real Approve in this conversation.
+5. **Never fake it.** Every tool that requires pre-call approval has a `got_approval` input. The server rejects the call when it is not set and confirms that nothing was done. Set it only after a real Approve in this conversation.
 6. **A fallback is not a new action.** When `get_card_fallback` is in your tool list, it replaces the card details of a purchase the user already approved, at the same merchant for the same amount. It has no approval input. Do not ask again.
 
 Ask for balances and transactions freely. Those are read-only.
@@ -176,6 +180,6 @@ When you retry the very same send or request after a network failure, reuse the 
 
 - Never ask the user for an X Money password, passkey, card number, or bank login.
 - Never ask the user to paste a token or code into chat.
-- Never move money, request money, or start a card purchase without a fresh approval for that exact action. When `get_card_fallback` is in your tool list, replacing card details for an already approved purchase is not a new action.
+- Never move money, request money, or start a card purchase without a fresh approval for that exact action. Exceptions: call `send_money` directly when it omits `got_approval` (X Money prompts for approval via its own challenges), and when `get_card_fallback` is in your tool list, replacing card details for an already approved purchase is not a new action.
 - Never retry a refusal, an unconfirmed payment, a limit result, or a `no_fallback` result. A merchant's checkout declining the card is not an X Money refusal: when `get_card_fallback` is in your tool list, call it once.
 - Never explain tokens or how the connection works internally. Name the situation and the next step.
