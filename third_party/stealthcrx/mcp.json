@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stealthcrx": {
+      "type": "http",
+      "url": "https://mcp.stealthcrx.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "convoke": {
+      "type": "http",
+      "url": "https://mcp.convoke.bio/mcp"
+    }
+  }
+}
