@@ -385,6 +385,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `tally` | [Tally](third_party/tally/) | Cursor | Integrations | Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more. |
 | `luma` | [Luma](third_party/luma/) | Cursor | Integrations | Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts. |
 | `walmart` | [Walmart](third_party/walmart/) | Cursor | Integrations | Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com. |
+| `chat613` | [Chat613](third_party/chat613/) | Cursor | Integrations | Private messaging and scoped AI task board for families and teams. Connect Grok Bot to your private Chat613 room via OAuth 2.1 to read and reply to messages and manage your room's task board with granular per-room permissions (off, read-only, propose, or full access). |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

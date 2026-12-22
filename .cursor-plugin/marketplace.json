@@ -2002,6 +2002,11 @@
       "name": "walmart",
       "source": "third_party/walmart",
       "description": "Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com."
+    },
+    {
+      "name": "chat613",
+      "source": "third_party/chat613",
+      "description": "Private messaging and scoped AI task board for families and teams. Connect Grok Bot to your private Chat613 room via OAuth 2.1 to read and reply to messages and manage your room's task board with granular per-room permissions (off, read-only, propose, or full access)."
     }
   ]
 }
