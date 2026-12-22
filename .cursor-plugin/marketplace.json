@@ -2002,6 +2002,11 @@
       "name": "walmart",
       "source": "third_party/walmart",
       "description": "Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com."
+    },
+    {
+      "name": "sinea",
+      "source": "third_party/sinea",
+      "description": "Sinea helps university students plan study sessions, find course material, practise past exam questions and review mistakes with spaced repetition."
     }
   ]
 }
