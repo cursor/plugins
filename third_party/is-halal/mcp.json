@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "is-halal": {
+      "type": "http",
+      "url": "https://api.is-halal.com/mcp"
+    }
+  }
+}
