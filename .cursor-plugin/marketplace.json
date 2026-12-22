@@ -2172,6 +2172,11 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "levea",
+      "source": "third_party/levea",
+      "description": "Edit videos from plain-language prompts: viral clips, 200+ animated caption templates, 9:16 reframing, voiceover, and MP4 export."
     }
   ]
 }
