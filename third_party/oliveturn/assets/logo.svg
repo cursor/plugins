@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Research Connect Knowledge Bridge extension icon"><title>Research Connect Knowledge Bridge extension icon</title><rect x="0" y="0" width="128" height="128" rx="17" fill="#792F40"/>
+<g transform="translate(9 44) scale(0.0902)"><g><path d="M 79,224 C 258,153 452,166 594,311 C 465,210 276,209 63,286 Z" fill="#FFFDF9"/>
+    <path d="M 1141,224 C 962,153 768,166 626,311 C 755,210 944,209 1157,286 Z" fill="#FFFDF9"/>
+    <path d="M 17,363 C 220,269 420,272 593,363 C 606,373 614,373 627,363 C 800,272 1000,269 1203,363 C 1217,369 1219,383 1211,392 C 1203,403 1190,393 1179,389 C 975,302 805,316 648,392 C 645,412 625,413 610,413 C 595,413 575,412 572,392 C 415,316 245,302 41,389 C 30,393 17,403 9,392 C 1,383 3,369 17,363 Z" fill="#FFFDF9"/>
+    
+  <!-- All five supports meet the underside of the arch. Their tops slightly overlap the
+       rail centerline, and the rail is drawn last to conceal the joint cleanly. -->
+  <path d="M 250 70 L 250 169 M 420 29 L 420 183 M 610 13 L 610 193 M 800 29 L 800 183 M 970 70 L 970 169" fill="none" stroke="#BD8439" stroke-width="23" stroke-linecap="butt"/>
+  <path d="M 152 108 Q 610 -73 1068 108" fill="none" stroke="#BD8439" stroke-width="23" stroke-linecap="round"/>
+
+    </g></g></svg>

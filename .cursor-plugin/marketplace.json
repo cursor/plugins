@@ -2172,6 +2172,31 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "forminit",
+      "source": "third_party/forminit",
+      "description": "The form backend for websites, apps and AI agents. Connect your forms to Forminit to collect and store submissions, accept file uploads and automate workflows without building your own backend. Get email notifications, send personalised autoresponses and route submissions to Slack, Google Sheets or webhooks. Ask Grok to show your latest submissions or check their delivery logs."
+    },
+    {
+      "name": "oliveturn",
+      "source": "third_party/oliveturn",
+      "description": "If you can read the research, your AI should too. Let it analyze scholarly full text from trusted sources you can access. Research Connect is an access and evidence broker for scholarly literature, not a search engine, working with your own entitlements or those of your institution or library."
+    },
+    {
+      "name": "muzekit",
+      "source": "third_party/muzekit",
+      "description": "Embed a white-label image, video and PDF editor in your product, with hosted templates, brand kits, storage and API renders."
+    },
+    {
+      "name": "generaldash",
+      "source": "third_party/generaldash",
+      "description": "Compare Google and Bing search traffic, find pages losing clicks, and see which AI referrals led to key events in Google Analytics 4. The plugin reads reports from an active paid GeneralDash account at no extra charge."
+    },
+    {
+      "name": "befit",
+      "source": "third_party/befit",
+      "description": "Create personalized workouts and training plans, save them to the Befit app, and ask about your training history, progress, personal records and weekly muscle volume. Requires a Befit account."
     }
   ]
 }
