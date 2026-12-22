@@ -2172,6 +2172,16 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "career-adapter",
+      "source": "third_party/career-adapter",
+      "description": "Use this when the user wants to adapt, tailor, customize, rewrite, polish, or optimize their resume for a specific job posting, or wants help applying to a role. Produces a downloadable, professionally-formatted PDF resume saved to the user's Career Adapter account, the content rewritten to match the posting's requirements. Optional career memory saves confirmed details, like corrections and answers to follow-up questions, to a career profile for future resumes."
+    },
+    {
+      "name": "faceless-video",
+      "source": "third_party/faceless-video",
+      "description": "Create a faceless channel that writes, edits, and posts faceless videos on autopilot, directly from Grok."
     }
   ]
 }
