@@ -385,6 +385,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `tally` | [Tally](third_party/tally/) | Cursor | Integrations | Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more. |
 | `luma` | [Luma](third_party/luma/) | Cursor | Integrations | Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts. |
 | `walmart` | [Walmart](third_party/walmart/) | Cursor | Integrations | Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com. |
+| `postcue` | [Postcue](third_party/postcue/) | Cursor | Integrations | Postcue is a posting reminder for people who run several social accounts. Grok sets up your brands and accounts, schedules posts with their frames and caption, and tells you which account has gone quiet. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure

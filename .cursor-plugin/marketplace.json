@@ -2002,6 +2002,11 @@
       "name": "walmart",
       "source": "third_party/walmart",
       "description": "Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com."
+    },
+    {
+      "name": "postcue",
+      "source": "third_party/postcue",
+      "description": "Postcue is a posting reminder for people who run several social accounts. Grok sets up your brands and accounts, schedules posts with their frames and caption, and tells you which account has gone quiet."
     }
   ]
 }
