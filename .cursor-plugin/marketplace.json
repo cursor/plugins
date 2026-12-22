@@ -2172,6 +2172,21 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "covanic",
+      "source": "third_party/covanic",
+      "description": "The all-in-one home for your organization: create docs, boards and tasks together, talk in channels, publish it all as your website, and run memberships."
+    },
+    {
+      "name": "quickbooks-desktop-via-conductor",
+      "source": "third_party/quickbooks-desktop-via-conductor",
+      "description": "The best QuickBooks Desktop MCP server on the planet: every operation on every record type. Search every transaction, run reports, and create invoices, bills, and payments live in your company file. Works with QuickBooks Enterprise, Premier, Pro, and Accountant. Conductor is built for speed and stability, and nearly 2,000 businesses rely on it to connect QuickBooks Desktop."
+    },
+    {
+      "name": "while-you-talk",
+      "source": "third_party/while-you-talk",
+      "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
     }
   ]
 }
