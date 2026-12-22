@@ -2167,6 +2167,11 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "domoai",
+      "source": "third_party/domoai",
+      "description": "Make videos, animations and images with DomoAI."
     }
   ]
 }

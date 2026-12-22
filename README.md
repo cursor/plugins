@@ -417,6 +417,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `wonder` | [Wonder](third_party/wonder/) | Cursor | Integrations | Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in. |
 | `admoji` | [Admoji](third_party/admoji/) | Cursor | Integrations | Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them. |
 | `opentracks` | [OpenTracks](third_party/opentracks/) | Cursor | Integrations | Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin. |
+| `domoai` | [DomoAI](third_party/domoai/) | Cursor | Integrations | Make videos, animations and images with DomoAI. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
