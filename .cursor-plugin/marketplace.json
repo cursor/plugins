@@ -2159,11 +2159,6 @@
       "description": "Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions."
     },
     {
-      "name": "wonder",
-      "source": "third_party/wonder",
-      "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in."
-    },
-    {
       "name": "admoji",
       "source": "third_party/admoji",
       "description": "Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them."
