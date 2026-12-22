@@ -2167,6 +2167,11 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "pulsy",
+      "source": "third_party/pulsy",
+      "description": "Search real cross-chain transfers indexed by XFlow: filter by chain, bridge, address, transaction hash or time. For cross-chain protocols it also returns contracts, events and ABIs, checked against their sources."
     }
   ]
 }
