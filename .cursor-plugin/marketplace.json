@@ -2007,6 +2007,171 @@
         "grokbot": "0.49.0",
         "sand": "0.49.0"
       }
+    },
+    {
+      "name": "postcue",
+      "source": "third_party/postcue",
+      "description": "Postcue is a posting reminder for people who run several social accounts. Grok sets up your brands and accounts, schedules posts with their frames and caption, and tells you which account has gone quiet."
+    },
+    {
+      "name": "sinea",
+      "source": "third_party/sinea",
+      "description": "Sinea helps university students plan study sessions, find course material, practise past exam questions and review mistakes with spaced repetition."
+    },
+    {
+      "name": "chat613",
+      "source": "third_party/chat613",
+      "description": "Private messaging and scoped AI task board for families and teams. Connect Grok Bot to your private Chat613 room via OAuth 2.1 to read and reply to messages and manage your room's task board with granular per-room permissions (off, read-only, propose, or full access)."
+    },
+    {
+      "name": "blogr",
+      "source": "third_party/blogr",
+      "description": "Check your SEO content, approve titles, plan your calendar and edit articles in blogr.ai, right from Grok."
+    },
+    {
+      "name": "mapdove",
+      "source": "third_party/mapdove",
+      "description": "Ask about places, brands and markets: the busiest places in a market, a brand's performance, trade areas, and who lives nearby. MapDove can also check a site for a new store or compare several sites. Visits are modeled estimates, not measurements, and coverage varies by country. All tools are read-only. You sign in with your own MapDove account; a free account works."
+    },
+    {
+      "name": "is-halal",
+      "source": "third_party/is-halal",
+      "description": "Is Halal tells you whether a food, drink or cosmetic product is halal for your school of thought (Hanafi, Shafi'i, Maliki, Hanbali), by barcode, product name or a pasted ingredient list. It explains E-numbers and ingredients, shows where the schools differ, finds certified halal restaurants, takeaways and butchers, and gives today's zakat nisab. Every answer links to the full page on is-halal.com. Read-only and no sign-in: nothing can be bought, changed or deleted."
+    },
+    {
+      "name": "teleion-labs",
+      "source": "third_party/teleion-labs",
+      "description": "Give Grok Bot a persistent Org Brain powered by a live vector database and graph database, ready in seconds with nothing to install or manage."
+    },
+    {
+      "name": "projekt",
+      "source": "third_party/projekt",
+      "description": "Projekt helps freelancers and consultants track client work, review invoice-based earnings, forecast future planned cash, and prepare invoices. Earnings-to-date uses issued invoice totals. Projected earnings adds future planned cash by currency, with minimum and maximum estimates, pricing warnings, and possible advance-billing overlap. Invoice previews account for engagement terms and work already reserved by drafts. You review invoice delivery before Projekt sends an email."
+    },
+    {
+      "name": "qa-army",
+      "source": "third_party/qa-army",
+      "description": "QA.army runs plain-language end-to-end tests against web apps and returns evidence-backed verdicts, screenshots, and live Run replays. Connect via OAuth to create or reuse Projects, author plain-language Tests, trigger Cloud Runs, inspect step evidence, and check GitHub PR verification results."
+    },
+    {
+      "name": "pudgy-pms",
+      "source": "third_party/pudgy-pms",
+      "description": "Connect your hotel's Pudgy PMS account to view live occupancy, arrivals, departures, housekeeping status, guest messages, and reviews right inside Grok. Front-desk staff with edit permissions can also check guests in and out, assign rooms, create or update bookings, and manage restaurant and conference reservations."
+    },
+    {
+      "name": "halfway",
+      "source": "third_party/halfway",
+      "description": "Dating through your assistant: meet people near you who'd want to meet you too, say hello, talk and plan a date halfway between you. Sign up in one reply and one photo; matching is mutual; every message is checked; contact details stay hidden until both agree. Free, for adults 18+ in the UK."
+    },
+    {
+      "name": "empyrean",
+      "source": "third_party/empyrean",
+      "description": "Empyrean runs the back office of a small business from the AI assistant the owner already uses: email, calendar, records, invoices, Canadian payroll and documents."
+    },
+    {
+      "name": "shopfront",
+      "source": "third_party/shopfront",
+      "description": "Search 20,000+ op shops, thrift, charity and vintage stores across Australia, New Zealand, the UK, the US and Canada. Check opening hours, find local markets and clothing swaps, plan a sourcing trail, and browse items from Shopfront sellers. Read-only, no account needed."
+    },
+    {
+      "name": "teledirectmd",
+      "source": "third_party/teledirectmd",
+      "description": "Physician-written health guides from TeleDirectMD, each written and reviewed by Parth Bhavsar, MD, a board-certified family medicine physician, with cited sources and a review date. Ask about common conditions such as UTIs, sinus infections, shingles or travel health to get the guide's summary, when to seek care, its sources and a link, or check which US states TeleDirectMD serves. Free, read-only and no sign-in; the tools never take symptoms or personal details. Educational only, not medical advice. For an emergency, call 911."
+    },
+    {
+      "name": "compabase",
+      "source": "third_party/compabase",
+      "description": "Look up 3M+ Polish companies from KRS and CEIDG: financials, owners, tenders, sanctions, and public registers. Built for due diligence, sales research, and KYB in Cursor and Grok."
+    },
+    {
+      "name": "fitbest",
+      "source": "third_party/fitbest",
+      "description": "FitBest is a calorie and macro tracker built around photo logging. Ask about what you ate today, your week, protein, steps, workouts, weigh-ins, and when you'll reach your goal weight at your current pace. If you allow it, it can also log a meal from a description (FitBest estimates calories and macros), a workout or a weigh-in; it never edits or deletes anything. You choose on FitBest's page whether it may only read or also log, and can disconnect any time in FitBest's Profile. Answers come from what you logged: estimates, not medical advice."
+    },
+    {
+      "name": "qadvo",
+      "source": "third_party/qadvo",
+      "description": "Your AI knows a lot about the world. Qadvo helps it know what you own. What did you pay for it? What have you learned about it? Would you buy it again? Connect Qadvo to capture repairs, costs and notes for your home, vehicles and equipment right in chat, then ask what's due, what keeps breaking and what may still be under warranty. Qadvo remembers your judgment as well as your observations."
+    },
+    {
+      "name": "customergpt",
+      "source": "third_party/customergpt",
+      "description": "Build AI customer-support chatbots from your website content, test their answers, get the embed code, and review conversations, leads and analytics. Requires a CustomerGPT plan with API access (Growth or higher)."
+    },
+    {
+      "name": "manio",
+      "source": "third_party/manio",
+      "description": "Read-only access to your Brazilian bank accounts, credit cards, investments and loans through Open Finance. Ask about spending by category or merchant, net worth across all your banks, and personal vs business (PJ) accounts. Sign-in uses OAuth: Manio never sees bank passwords, and no tool can move money."
+    },
+    {
+      "name": "strokes",
+      "source": "third_party/strokes",
+      "description": "Write, edit and review texts with Strokes, a model made for writing that people read: emails, posts, articles, docs, release notes."
+    },
+    {
+      "name": "clarifo",
+      "source": "third_party/clarifo",
+      "description": "Cited financial research on 7,000+ US and Nordic public companies. Clarifo turns SEC filings, annual reports and interim reports into answers, tables and peer comparisons, with every figure linked back to its source filing page."
+    },
+    {
+      "name": "dashlink",
+      "source": "third_party/dashlink",
+      "description": "Dashlink is a link management platform for branded short links, deep links, QR codes and UTM tracking, with real-time analytics and AI insights. Official MCP: create and manage links, QR codes, campaigns, and reports from Grok Bot and Cursor. OAuth recommended, or REST API key. Docs: https://dashlink.ai/docs/dashlink-mcp"
+    },
+    {
+      "name": "kaizer",
+      "source": "third_party/kaizer",
+      "description": "Kaizer is the all-in-one platform for fitness businesses: gyms, CrossFit boxes, pilates and yoga studios, and personal trainers. The Kaizer MCP server lets a signed-in trainer or gym staff member work on their members and clients from the assistant: look up a client and review their profile, routines, workout history and payments; generate and edit training routines with AI; manage classes, calendar and check-ins; and send chat messages, routines and payment reminders. It reads and writes only the data of the signed-in Kaizer account (OAuth)."
+    },
+    {
+      "name": "koalafix",
+      "source": "third_party/koalafix",
+      "description": "Shared memory for your team's AI. KoalaFix keeps the decisions, rules and facts your team has worked out, and every connected AI tool recalls them before it acts and saves new ones as you go. One memory across Grok, Cursor, Claude, ChatGPT, Codex and any MCP client, for you alone or your whole team."
+    },
+    {
+      "name": "plunko",
+      "source": "third_party/plunko",
+      "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with data from Plunko's sources."
+    },
+    {
+      "name": "readyroo",
+      "source": "third_party/readyroo",
+      "description": "Run your family's chore chart by chatting: check what each kid has left today, approve check-offs, set up repeating chores, give Roo Coins and plan the family calendar. For grown-ups using the ReadyRoo iPhone and iPad app."
+    },
+    {
+      "name": "reelsbuilder",
+      "source": "third_party/reelsbuilder",
+      "description": "Plan, make, schedule and measure short-form video from a chat. Check campaign pacing and winning topics, find posts worth boosting, turn long videos into clips, add captions, and publish to your connected social accounts. Anything that publishes or spends tokens shows a preview first."
+    },
+    {
+      "name": "sandbox-co",
+      "source": "third_party/sandbox-co",
+      "description": "Sandbox.co is the marketplace of growth plays for operators, founders, and go-to-market teams. Connect your Sandbox workspace via OAuth to discover proven growth plays, orient across active projects and open tasks, search and create CRM contacts and deals, read and update shared workspace context files (/brain, /docs), and review pending approvals. Agents operate; humans own: workspace scoping is enforced server-side on every call, and approvals, external sends, publishing, and purchases stay in human hands inside Sandbox.co (no payment or billing tools are exposed over MCP)."
+    },
+    {
+      "name": "zuvrel",
+      "source": "third_party/zuvrel",
+      "description": "Zuvrel is field-service software for trade businesses such as HVAC, plumbing and electrical shops. Connect Zuvrel to look up customers, service history, and equipment, manage schedules, jobs, technicians, estimates, invoices, memberships, pricebook items, and shop reports."
+    },
+    {
+      "name": "mitti",
+      "source": "third_party/mitti",
+      "description": "Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions."
+    },
+    {
+      "name": "wonder",
+      "source": "third_party/wonder",
+      "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in."
+    },
+    {
+      "name": "admoji",
+      "source": "third_party/admoji",
+      "description": "Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them."
+    },
+    {
+      "name": "opentracks",
+      "source": "third_party/opentracks",
+      "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
     }
   ]
 }

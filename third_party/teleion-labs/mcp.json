@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "teleion-labs": {
+      "type": "http",
+      "url": "https://app.teleionlabs.com/mcp/v1"
+    }
+  }
+}
