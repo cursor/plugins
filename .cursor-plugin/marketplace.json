@@ -1997,6 +1997,11 @@
       "name": "luma",
       "source": "third_party/luma",
       "description": "Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts."
+    },
+    {
+      "name": "mapdove",
+      "source": "third_party/mapdove",
+      "description": "Ask about places, brands and markets: the busiest places in a market, a brand's performance, trade areas, and who lives nearby. MapDove can also check a site for a new store or compare several sites. Visits are modeled estimates, not measurements, and coverage varies by country. All tools are read-only. You sign in with your own MapDove account; a free account works."
     }
   ]
 }
