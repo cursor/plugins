@@ -54,7 +54,7 @@ The server asks you to sign in. Cobl uses OAuth with dynamic client registration
 - Cobl app: https://app.cobl.ai
 - Server URL: https://app.cobl.ai/mcp
 
-Logo is Cobl's official mark, from the `cobl-ai` GitHub organization avatar, resized to 256×256.
+Logo is Cobl's official mark, 512×512.
 
 ## License
 
