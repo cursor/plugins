@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Turning signals into revenue: Cobl brings together every signal around your deals and tells you the right action at the right time.",
+  "description": "Cobl - the AI sales agent that works for you",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
