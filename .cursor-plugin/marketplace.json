@@ -2162,6 +2162,51 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "mawsool",
+      "source": "third_party/mawsool",
+      "description": "Search Mawsool for B2B people and companies, check wallet credits, reveal a work email or phone when the user asks, and save profiles to a Mawsool list. The user signs in with their own Mawsool account. Install is free. Search uses the account's daily search quota. A billable email reveal costs 5 Mawsool credits and a billable phone reveal costs 20. The plugin does not send email and does not invent contacts."
+    },
+    {
+      "name": "seline",
+      "source": "third_party/seline",
+      "description": "Seline is a privacy-friendly website analytics platform. Connect your Seline account to analyze website traffic, understand visitor behavior, explore acquisition sources, track conversions, and get actionable insights using natural language."
+    },
+    {
+      "name": "neetocal",
+      "source": "third_party/neetocal",
+      "description": "Check availability, book and move meetings, and get answers about your bookings by asking your AI assistant."
+    },
+    {
+      "name": "neetodesk",
+      "source": "third_party/neetodesk",
+      "description": "Triage tickets, catch up on conversations, and draft replies by asking your AI assistant."
+    },
+    {
+      "name": "neetoform",
+      "source": "third_party/neetoform",
+      "description": "Ask questions about your forms, analyze submissions in plain language, and build new forms by asking your AI assistant."
+    },
+    {
+      "name": "neetoinvoice",
+      "source": "third_party/neetoinvoice",
+      "description": "Log hours, check unbilled time, and create invoices for your clients by asking your AI assistant."
+    },
+    {
+      "name": "neetokb",
+      "source": "third_party/neetokb",
+      "description": "Search your knowledge base, draft articles from support conversations, and find content gaps by asking your AI assistant."
+    },
+    {
+      "name": "neetorecord",
+      "source": "third_party/neetorecord",
+      "description": "Find the moment something was said, summarize recordings without watching them, and organize your library by asking your AI assistant."
+    },
+    {
+      "name": "neetochat",
+      "source": "third_party/neetochat",
+      "description": "Reply to conversations, look up contacts, and pull support reports by asking your AI assistant."
     }
   ]
 }
