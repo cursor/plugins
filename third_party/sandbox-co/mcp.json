@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sandbox-co": {
+      "type": "http",
+      "url": "https://mcp.sandbox.co/directory"
+    }
+  }
+}
