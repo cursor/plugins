@@ -416,6 +416,8 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `mitti` | [Mitti MCP](third_party/mitti/) | Cursor | Integrations | Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions. |
 | `admoji` | [Admoji](third_party/admoji/) | Cursor | Integrations | Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them. |
 | `opentracks` | [OpenTracks](third_party/opentracks/) | Cursor | Integrations | Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin. |
+| `twenty` | [Twenty](third_party/twenty/) | Cursor | Integrations | Twenty is the #1 open-source CRM. This plugin lets you search, create and update your CRM records (companies, people, opportunities, tasks, notes and custom objects) from chat, with the same permissions you have in Twenty. Sign in with your Twenty account over OAuth; no API key needed. |
+| `floor-os` | [Floor OS](third_party/floor-os/) | Cursor | Integrations | Your own training in your assistant. Read your workout log, plan, lifts and weekly load; log a result, plan a workout or note a lift. Your account only, sign in with Google, nothing is ever deleted. Never Strava, Whoop or Garmin data. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
