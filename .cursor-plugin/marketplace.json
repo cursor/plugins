@@ -2392,6 +2392,16 @@
       "name": "while-you-talk",
       "source": "third_party/while-you-talk",
       "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
+    },
+    {
+      "name": "alfredcamera",
+      "source": "third_party/alfredcamera",
+      "description": "AlfredCamera turns a spare iPhone, iPad or Android device into a security camera, so you can check on your home, pets or family while you're away, with no camera to buy or install. Use it as a home camera, baby monitor or pet camera, and give an old phone a second life! Scan a QR code in chat and your camera is ready in minutes. Then ask AlfredCamera what's happening at home, just like texting a friend: you get a live photo and a clear answer about what's going on. Add this plugin to join AlfredCamera and set up your first camera in your next chat!"
+    },
+    {
+      "name": "hermetiq",
+      "source": "third_party/hermetiq",
+      "description": "Inspect Bazel and Chromium/Siso build evidence from an authorized Hermetiq project to investigate failures, cache misses, and slow builds."
     }
   ]
 }
