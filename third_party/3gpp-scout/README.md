@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [3GPP Scout](https://3gppscout.com/mcp/?src=cursor-marketplace) through 3GPP Scout's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates.
+Answer 5G, LTE and RAN questions from the 3GPP specs, with spec number, version and clause. For telecom and wireless engineers: search specifications, TDocs and meeting decisions, look up timers and cause codes, and follow a topic for updates.
 
 ## Install
 
@@ -11,6 +11,11 @@ Search 3GPP specifications, TDocs and meeting decisions, with spec number, versi
 3. Click **Install**, then complete the 3GPP Scout sign-in prompt.
 
 Or run `/add-plugin 3gpp-scout` in chat.
+
+## Try asking
+
+1. What is the default value of T3512, and what happens when it expires?
+2. What did RAN1 agree on 6G channel coding at its last meeting?
 
 ## MCP
 
@@ -38,9 +43,22 @@ Auth is OAuth 2.1 with PKCE through 3GPP Scout sign-in at `api.3gppscout.com`. 3
 | Trends | `find_trends`, `get_trend` |
 | Followed topics | `find_topics_to_follow`, `follow_topic`, `list_followed_topics`, `get_followed_topic_updates`, `update_followed_topic`, `unfollow_topic` |
 
-## Skill
+## Skills
 
-The `3gpp-scout` skill tells the agent when to use these tools and in what order: find the defining clause, read it, check later releases, then cite spec number, version and clause. It is plain instructions with no scripts.
+The `3gpp-scout` skill tells the agent when to use these tools and in what order: find the defining clause, read it, check later releases, then cite spec number, version and clause.
+
+Six more skills cover specific jobs:
+
+| Skill | What it does |
+| --- | --- |
+| `check-signaling-trace` | Checks a decoded signaling trace and quotes the clause behind each error |
+| `explain-failure` | Explains a cause, result code or timer and what to check first |
+| `compare-releases` | Compares a procedure in two releases |
+| `brief-meeting-topic` | Briefs one topic at a meeting. Starts with a first pass of at most 20 requests, then asks before going deeper |
+| `map-requirements` | Maps a list of requirements to clauses |
+| `match-simulation-setup` | Compares a simulation setup with the agreed assumptions |
+
+All of them are plain instructions with no scripts.
 
 ## Docs
 
