@@ -2162,6 +2162,16 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "supered",
+      "source": "third_party/supered",
+      "description": "Supered brings your team's sales playbook and Supered rules into your AI. Ask how to handle an objection or what qualifies a deal and get the matching section of your team's playbook. See which HubSpot, Salesforce or Pipedrive records break your rules, why a specific record is flagged and how to fix it, and run your team's routines, like a weekly pipeline review."
+    },
+    {
+      "name": "fluxnote",
+      "source": "third_party/fluxnote",
+      "description": "Make videos, images, music and voiceovers from your AI assistant, on your own FluxNote account. Ask for a faceless video, an AI clip, a lip-synced avatar, a voiceover or an audiobook. The assistant estimates the credit cost first, creates it, and returns a link to the finished file. It can also schedule and publish posts to your connected social accounts."
     }
   ]
 }
