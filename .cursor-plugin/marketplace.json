@@ -2162,6 +2162,26 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "onarrival",
+      "source": "third_party/onarrival",
+      "description": "Ona by OnArrival compares live flights and hotel rooms for the same trip. Check group totals, baggage and cancellation terms, hold a fare or room, then pay securely on OnArrival."
+    },
+    {
+      "name": "prpal",
+      "source": "third_party/prpal",
+      "description": "PR Pal lets you check what you lifted last week, look up exercises and review saved routines. Suggest routine changes for approval in PR Pal on your iPhone."
+    },
+    {
+      "name": "assignpoint",
+      "source": "third_party/assignpoint",
+      "description": "AssignPoint helps owners and admins of shift-based teams keep track of jobs, staff and hours. Ask which jobs are coming up, look up a job's location, dates and roles, check staff names and timesheet hours, and set up draft jobs, roles and clients."
+    },
+    {
+      "name": "friday-studio",
+      "source": "third_party/friday-studio",
+      "description": "Generate images, video, and audio with Friday Studio. Compare available models, get a credit quote before starting, and track approved generations in your connected Studio account or workspace."
     }
   ]
 }
