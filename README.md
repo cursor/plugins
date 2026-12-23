@@ -416,6 +416,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `mitti` | [Mitti MCP](third_party/mitti/) | Cursor | Integrations | Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions. |
 | `admoji` | [Admoji](third_party/admoji/) | Cursor | Integrations | Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them. |
 | `opentracks` | [OpenTracks](third_party/opentracks/) | Cursor | Integrations | Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin. |
+| `upload-post` | [Upload-Post](third_party/upload-post/) | Upload-Post | Integrations | Publish and schedule social posts to TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, and more, reply to comments and DMs, manage the posting queue, and pull analytics with Upload-Post. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
