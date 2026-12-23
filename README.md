@@ -416,6 +416,9 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `mitti` | [Mitti MCP](third_party/mitti/) | Cursor | Integrations | Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions. |
 | `admoji` | [Admoji](third_party/admoji/) | Cursor | Integrations | Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them. |
 | `opentracks` | [OpenTracks](third_party/opentracks/) | Cursor | Integrations | Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin. |
+| `nolang` | [NoLang](third_party/nolang/) | Cursor | Integrations | Make narrated videos by asking in chat. The bot writes the script and the screens, and NoLang turns them into a video with narration, visuals and music, then returns a link you can watch while it is still being made. |
+| `talkmemo` | [TalkMemo](third_party/talkmemo/) | Cursor | Integrations | TalkMemo is a memo, to-do and calendar app (iOS, Android, Windows/macOS, web). Search, read, create and update your TalkMemo memos, to-dos, schedules, categories and boards. |
+| `manner` | [Manner](third_party/manner/) | Cursor | Integrations | Manner is the shared home for your small business's facts, contacts, tasks, skills, roles, and rules. Read your business knowledge, save tasks and notes, and check drafts against your rules and voice. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
