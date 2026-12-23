@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neetocal": {
+      "type": "http",
+      "url": "https://connect.neetocal.com/mcp/messages"
+    }
+  }
+}

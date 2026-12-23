@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "floor-os": {
+      "type": "http",
+      "url": "https://floorosapp.com/api/mcp"
+    }
+  }
+}
