@@ -859,11 +859,6 @@
       "description": "Search and read Reddit posts, comments, communities, and profiles."
     },
     {
-      "name": "lemlist",
-      "source": "third_party/lemlist",
-      "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
-    },
-    {
       "name": "apero",
       "source": "third_party/apero",
       "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
@@ -2159,11 +2154,6 @@
       "description": "Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions."
     },
     {
-      "name": "wonder",
-      "source": "third_party/wonder",
-      "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in."
-    },
-    {
       "name": "admoji",
       "source": "third_party/admoji",
       "description": "Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them."
@@ -2172,6 +2162,236 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "armorial",
+      "source": "third_party/armorial",
+      "description": "Armorial keeps a brand's guidelines in one brandbook: tone of voice, writing rules, colours, fonts and logo files. Connect it and the agent reads the published version, so it writes and designs on brand: posts in the right voice, the right colours and fonts in code, the right logo file for a dark background. Read-only, and it only sees the brands you allow."
+    },
+    {
+      "name": "assignpoint",
+      "source": "third_party/assignpoint",
+      "description": "AssignPoint helps owners and admins of shift-based teams keep track of jobs, staff and hours. Ask which jobs are coming up, look up a job's location, dates and roles, check staff names and timesheet hours, and set up draft jobs, roles and clients."
+    },
+    {
+      "name": "befit",
+      "source": "third_party/befit",
+      "description": "Create personalized workouts and training plans, save them to the Befit app, and ask about your training history, progress, personal records and weekly muscle volume. Requires a Befit account."
+    },
+    {
+      "name": "bitget",
+      "source": "third_party/bitget",
+      "description": "Access real-time crypto and US stock market data from Bitget. Track spot and futures prices, candlestick charts, order books, funding rates, institutional ETF flows, whale signals, US stock financials, and market sentiment."
+    },
+    {
+      "name": "career-adapter",
+      "source": "third_party/career-adapter",
+      "description": "Use this when the user wants to adapt, tailor, customize, rewrite, polish, or optimize their resume for a specific job posting, or wants help applying to a role. Produces a downloadable, professionally-formatted PDF resume saved to the user's Career Adapter account, the content rewritten to match the posting's requirements. Optional career memory saves confirmed details, like corrections and answers to follow-up questions, to a career profile for future resumes."
+    },
+    {
+      "name": "covanic",
+      "source": "third_party/covanic",
+      "description": "The all-in-one home for your organization: create docs, boards and tasks together, talk in channels, publish it all as your website, and run memberships."
+    },
+    {
+      "name": "domoai",
+      "source": "third_party/domoai",
+      "description": "Make videos, animations and images with DomoAI."
+    },
+    {
+      "name": "evpick",
+      "source": "third_party/evpick",
+      "description": "EVPick compares the electric cars sold in 23 countries from its own catalogue of models, versions and entry prices. Look a car up, find models that fit a budget, body type, range or seats in one country, see what each model costs in each country, and compare up to six cars with EVPick's charging-time and real-world motorway range estimates, each answer with the evpick.ai page behind it. Read-only. Needs a free EVPick account (100 calls a day)."
+    },
+    {
+      "name": "faceless-video",
+      "source": "third_party/faceless-video",
+      "description": "Create a faceless channel that writes, edits, and posts faceless videos on autopilot, directly from Grok."
+    },
+    {
+      "name": "finimpulse",
+      "source": "third_party/finimpulse",
+      "description": "Financial datasets and market data API: real-time US stock quotes and trades, historical prices, financial statements, analyst estimates, SEC filings, insider transactions, and institutional ownership. Connect your FinImpulse account to access read-only financial data tools."
+    },
+    {
+      "name": "floor-os",
+      "source": "third_party/floor-os",
+      "description": "Your own training in your assistant. Read your workout log, plan, lifts and weekly load; log a result, plan a workout or note a lift. Your account only, sign in with Google, nothing is ever deleted. Never Strava, Whoop or Garmin data."
+    },
+    {
+      "name": "fluxnote",
+      "source": "third_party/fluxnote",
+      "description": "Make videos, images, music and voiceovers from your AI assistant, on your own FluxNote account. Ask for a faceless video, an AI clip, a lip-synced avatar, a voiceover or an audiobook. The assistant estimates the credit cost first, creates it, and returns a link to the finished file. It can also schedule and publish posts to your connected social accounts."
+    },
+    {
+      "name": "forminit",
+      "source": "third_party/forminit",
+      "description": "The form backend for websites, apps and AI agents. Connect your forms to Forminit to collect and store submissions, accept file uploads and automate workflows without building your own backend. Get email notifications, send personalised autoresponses and route submissions to Slack, Google Sheets or webhooks. Ask Grok to show your latest submissions or check their delivery logs."
+    },
+    {
+      "name": "friday-studio",
+      "source": "third_party/friday-studio",
+      "description": "Generate images, video, and audio with Friday Studio. Compare available models, get a credit quote before starting, and track approved generations in your connected Studio account or workspace."
+    },
+    {
+      "name": "generaldash",
+      "source": "third_party/generaldash",
+      "description": "Compare Google and Bing search traffic, find pages losing clicks, and see which AI referrals led to key events in Google Analytics 4. The plugin reads reports from an active paid GeneralDash account at no extra charge."
+    },
+    {
+      "name": "manner",
+      "source": "third_party/manner",
+      "description": "Manner is the shared home for your small business's facts, contacts, tasks, skills, roles, and rules. Read your business knowledge, save tasks and notes, and check drafts against your rules and voice."
+    },
+    {
+      "name": "mapsocket",
+      "source": "third_party/mapsocket",
+      "description": "Ask about the geofences in your MapSocket project: list them, check which ones contain a point or a list of points, find the nearest ones and measure how far a point is from an edge. It also lists your places and beacons and looks up ground elevation. All ten tools are read-only, and none can show tracked users, trips or events."
+    },
+    {
+      "name": "mawsool",
+      "source": "third_party/mawsool",
+      "description": "Search Mawsool for B2B people and companies, check wallet credits, reveal a work email or phone when the user asks, and save profiles to a Mawsool list. The user signs in with their own Mawsool account. Install is free. Search uses the account's daily search quota. A billable email reveal costs 5 Mawsool credits and a billable phone reveal costs 20. The plugin does not send email and does not invent contacts."
+    },
+    {
+      "name": "mesh",
+      "source": "third_party/mesh",
+      "description": "Mesh brings your personal and professional network into Grok and Grok Bot, making it easier to remember people and act on the relationships that matter."
+    },
+    {
+      "name": "muzekit",
+      "source": "third_party/muzekit",
+      "description": "Embed a white-label image, video and PDF editor in your product, with hosted templates, brand kits, storage and API renders."
+    },
+    {
+      "name": "neetocal",
+      "source": "third_party/neetocal",
+      "description": "Check availability, book and move meetings, and get answers about your bookings by asking your AI assistant."
+    },
+    {
+      "name": "neetochat",
+      "source": "third_party/neetochat",
+      "description": "Reply to conversations, look up contacts, and pull support reports by asking your AI assistant."
+    },
+    {
+      "name": "neetodesk",
+      "source": "third_party/neetodesk",
+      "description": "Triage tickets, catch up on conversations, and draft replies by asking your AI assistant."
+    },
+    {
+      "name": "neetoform",
+      "source": "third_party/neetoform",
+      "description": "Ask questions about your forms, analyze submissions in plain language, and build new forms by asking your AI assistant."
+    },
+    {
+      "name": "neetoinvoice",
+      "source": "third_party/neetoinvoice",
+      "description": "Log hours, check unbilled time, and create invoices for your clients by asking your AI assistant."
+    },
+    {
+      "name": "neetokb",
+      "source": "third_party/neetokb",
+      "description": "Search your knowledge base, draft articles from support conversations, and find content gaps by asking your AI assistant."
+    },
+    {
+      "name": "neetorecord",
+      "source": "third_party/neetorecord",
+      "description": "Find the moment something was said, summarize recordings without watching them, and organize your library by asking your AI assistant."
+    },
+    {
+      "name": "nolang",
+      "source": "third_party/nolang",
+      "description": "Make narrated videos by asking in chat. The bot writes the script and the screens, and NoLang turns them into a video with narration, visuals and music, then returns a link you can watch while it is still being made."
+    },
+    {
+      "name": "oliveturn",
+      "source": "third_party/oliveturn",
+      "description": "If you can read the research, your AI should too. Let it analyze scholarly full text from trusted sources you can access. Research Connect is an access and evidence broker for scholarly literature, not a search engine, working with your own entitlements or those of your institution or library."
+    },
+    {
+      "name": "oltia",
+      "source": "third_party/oltia",
+      "description": "Oltia is a web platform built for AI agents. Manage Oltia websites, create sites, publish blog posts, connect custom domains, read form leads and sales, and configure analytics, SEO, A/B tests, and email campaigns."
+    },
+    {
+      "name": "onarrival",
+      "source": "third_party/onarrival",
+      "description": "Ona by OnArrival compares live flights and hotel rooms for the same trip. Check group totals, baggage and cancellation terms, hold a fare or room, then pay securely on OnArrival."
+    },
+    {
+      "name": "owlixi",
+      "source": "third_party/owlixi",
+      "description": "Ask your assistant who called, review bookings and leads, and update your Owlixi AI receptionist, booking settings, chatbot knowledge base and chat widget."
+    },
+    {
+      "name": "perfectweek",
+      "source": "third_party/perfectweek",
+      "description": "Connect your Perfect Week OS to manage quarterly goals, projects, Definition of Done outcomes, Top 3 daily tasks, habits, daily notes, resources, and your Harada Grid - plus run guided daily briefs and weekly reviews from chat."
+    },
+    {
+      "name": "prpal",
+      "source": "third_party/prpal",
+      "description": "PR Pal lets you check what you lifted last week, look up exercises and review saved routines. Suggest routine changes for approval in PR Pal on your iPhone."
+    },
+    {
+      "name": "pulsy",
+      "source": "third_party/pulsy",
+      "description": "Search real cross-chain transfers indexed by XFlow: filter by chain, bridge, address, transaction hash or time. For cross-chain protocols it also returns contracts, events and ABIs, checked against their sources."
+    },
+    {
+      "name": "quickbooks-desktop-via-conductor",
+      "source": "third_party/quickbooks-desktop-via-conductor",
+      "description": "The best QuickBooks Desktop MCP server on the planet: every operation on every record type. Search every transaction, run reports, and create invoices, bills, and payments live in your company file. Works with QuickBooks Enterprise, Premier, Pro, and Accountant. Conductor is built for speed and stability, and nearly 2,000 businesses rely on it to connect QuickBooks Desktop."
+    },
+    {
+      "name": "raspberry-ai",
+      "source": "third_party/raspberry-ai",
+      "description": "Raspberry AI is a design platform for fashion and apparel teams. This plugin lets you work in your Raspberry workspace from chat: turn a sketch into a realistic render, create product and lifestyle images, turn an on-model photo into an off-body garment image, make a flat 2D sketch, or edit an image with a prompt."
+    },
+    {
+      "name": "seepm",
+      "source": "third_party/seepm",
+      "description": "Read and change Google Ads, Meta, TikTok, LinkedIn and 11 more ad platforms from chat; every change waits for your approval."
+    },
+    {
+      "name": "seline",
+      "source": "third_party/seline",
+      "description": "Seline is a privacy-friendly website analytics platform. Connect your Seline account to analyze website traffic, understand visitor behavior, explore acquisition sources, track conversions, and get actionable insights using natural language."
+    },
+    {
+      "name": "supered",
+      "source": "third_party/supered",
+      "description": "Supered brings your team's sales playbook and Supered rules into your AI. Ask how to handle an objection or what qualifies a deal and get the matching section of your team's playbook. See which HubSpot, Salesforce or Pipedrive records break your rules, why a specific record is flagged and how to fix it, and run your team's routines, like a weekly pipeline review."
+    },
+    {
+      "name": "talkmemo",
+      "source": "third_party/talkmemo",
+      "description": "TalkMemo is a memo, to-do and calendar app (iOS, Android, Windows/macOS, web). Search, read, create and update your TalkMemo memos, to-dos, schedules, categories and boards."
+    },
+    {
+      "name": "the-logging-app",
+      "source": "third_party/the-logging-app",
+      "description": "The Logging App keeps your food log, weight, exercise, nutrition goals, saved meals, checklists and notes, and lets your assistant do the logging. Describe a meal or send a photo, and it estimates the nutrition and logs it. Then ask about your history in plain words: what you averaged this week, how your eating has changed over six months, or how often you've had pizza this year. Everything is also on the website, where you can see it, change it, download it or delete it."
+    },
+    {
+      "name": "toneclone",
+      "source": "third_party/toneclone",
+      "description": "Spend less time rewriting AI. Draft emails, LinkedIn posts, newsletters, and blog posts in your own voice. Train ToneClone on anything you've written. Give it a rough idea or rewrite an existing draft to match your writing style, tone, and vocabulary."
+    },
+    {
+      "name": "twenty",
+      "source": "third_party/twenty",
+      "description": "Twenty is the #1 open-source CRM. This plugin lets you search, create and update your CRM records (companies, people, opportunities, tasks, notes and custom objects) from chat, with the same permissions you have in Twenty. Sign in with your Twenty account over OAuth; no API key needed."
+    },
+    {
+      "name": "vinc",
+      "source": "third_party/vinc",
+      "description": "An ontology for individuals, small teams, and departments where AI agents join a work layer and a data layer at one boundary. The work layer is where people and agents think, decide, and record: concepts, decisions, records, and episodes, each dated and sourced. The data layer describes the outside world (customers, products, papers, places) as typed entities. The two layers live in one graph and meet at a single boundary, so an agent can read why a decision was made and what it was about in the same query."
+    },
+    {
+      "name": "while-you-talk",
+      "source": "third_party/while-you-talk",
+      "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
     },
     {
       "name": "iflytek-skills",

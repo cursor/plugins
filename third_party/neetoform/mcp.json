@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neetoform": {
+      "type": "http",
+      "url": "https://connect.neetoform.com/mcp/messages"
+    }
+  }
+}
