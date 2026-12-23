@@ -1741,7 +1741,7 @@
     {
       "name": "3gpp-scout",
       "source": "third_party/3gpp-scout",
-      "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates."
+      "description": "Answer 5G, LTE and RAN questions from the 3GPP specs, with spec number, version and clause. For telecom and wireless engineers: search specifications, TDocs and meeting decisions, look up timers and cause codes, and follow a topic for updates."
     },
     {
       "name": "shiftbrook",
