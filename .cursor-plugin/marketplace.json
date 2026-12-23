@@ -2329,6 +2329,11 @@
       "description": "Connect your Perfect Week OS to manage quarterly goals, projects, Definition of Done outcomes, Top 3 daily tasks, habits, daily notes, resources, and your Harada Grid - plus run guided daily briefs and weekly reviews from chat."
     },
     {
+      "name": "ppl",
+      "source": "third_party/ppl",
+      "description": "Make AI series and videos with your own characters on PPL (ppl.xyz)."
+    },
+    {
       "name": "prpal",
       "source": "third_party/prpal",
       "description": "PR Pal lets you check what you lifted last week, look up exercises and review saved routines. Suggest routine changes for approval in PR Pal on your iPhone."
