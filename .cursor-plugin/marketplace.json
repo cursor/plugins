@@ -2162,6 +2162,21 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "toneclone",
+      "source": "third_party/toneclone",
+      "description": "Spend less time rewriting AI. Draft emails, LinkedIn posts, newsletters, and blog posts in your own voice. Train ToneClone on anything you've written. Give it a rough idea or rewrite an existing draft to match your writing style, tone, and vocabulary."
+    },
+    {
+      "name": "mesh",
+      "source": "third_party/mesh",
+      "description": "Mesh brings your personal and professional network into Grok and Grok Bot, making it easier to remember people and act on the relationships that matter."
+    },
+    {
+      "name": "oltia",
+      "source": "third_party/oltia",
+      "description": "Oltia is a web platform built for AI agents. Manage Oltia websites, create sites, publish blog posts, connect custom domains, read form leads and sales, and configure analytics, SEO, A/B tests, and email campaigns."
     }
   ]
 }

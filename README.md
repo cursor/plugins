@@ -416,6 +416,9 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `mitti` | [Mitti MCP](third_party/mitti/) | Cursor | Integrations | Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions. |
 | `admoji` | [Admoji](third_party/admoji/) | Cursor | Integrations | Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them. |
 | `opentracks` | [OpenTracks](third_party/opentracks/) | Cursor | Integrations | Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin. |
+| `toneclone` | [ToneClone](third_party/toneclone/) | Cursor | Integrations | Spend less time rewriting AI. Draft emails, LinkedIn posts, newsletters, and blog posts in your own voice. Train ToneClone on anything you've written. Give it a rough idea or rewrite an existing draft to match your writing style, tone, and vocabulary. |
+| `mesh` | [Mesh](third_party/mesh/) | Cursor | Integrations | Mesh brings your personal and professional network into Grok and Grok Bot, making it easier to remember people and act on the relationships that matter. |
+| `oltia` | [Oltia: Launch, Capture, Convert](third_party/oltia/) | Cursor | Integrations | Oltia is a web platform built for AI agents. Manage Oltia websites, create sites, publish blog posts, connect custom domains, read form leads and sales, and configure analytics, SEO, A/B tests, and email campaigns. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
