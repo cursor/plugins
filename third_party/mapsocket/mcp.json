@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mapsocket": {
+      "type": "http",
+      "url": "https://assistants.mapsocket.com/mcp"
+    }
+  }
+}

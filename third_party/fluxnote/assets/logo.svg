@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a78bfa"/><stop offset=".55" stop-color="#d946ef"/><stop offset="1" stop-color="#ff2d87"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation=".7"/></filter>
+  </defs>
+  <rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="#0b0710"/>
+  <rect x="1.5" y="1.5" width="37" height="37" rx="11" stroke="url(#rim)" stroke-width="1.5"/>
+  <g filter="url(#soft)">
+    <path d="M16 12.5L28.5 20L16 27.5Z" fill="#6366f1" transform="translate(-1,0)"/>
+    <path d="M16 12.5L28.5 20L16 27.5Z" fill="#ff2d87" transform="translate(1,1)"/>
+  </g>
+  <path d="M16 12.5L28.5 20L16 27.5Z" fill="white"/>
+</svg>
