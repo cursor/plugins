@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "muzekit": {
+      "type": "http",
+      "url": "https://mcp.muzekit.com/mcp"
+    }
+  }
+}

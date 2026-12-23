@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neetodesk": {
+      "type": "http",
+      "url": "https://connect.neetodesk.com/mcp/messages"
+    }
+  }
+}

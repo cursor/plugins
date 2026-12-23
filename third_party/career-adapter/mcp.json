@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "career-adapter": {
+      "type": "http",
+      "url": "https://mcp.careeradapter.ai/mcp-grok-v1"
+    }
+  }
+}
