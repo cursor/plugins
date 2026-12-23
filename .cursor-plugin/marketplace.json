@@ -2392,6 +2392,21 @@
       "name": "while-you-talk",
       "source": "third_party/while-you-talk",
       "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
+    },
+    {
+      "name": "artisthub24",
+      "source": "third_party/artisthub24",
+      "description": "Connects your grok bot to artisthub24 so your grok can directly interact with the crm."
+    },
+    {
+      "name": "vinify",
+      "source": "third_party/vinify",
+      "description": "Manage your restaurant wine list or private wine cellar in plain language: search stock, add wines from invoices, update prices and log tasting notes."
+    },
+    {
+      "name": "twelve-data",
+      "source": "third_party/twelve-data",
+      "description": "Connect to Twelve Data's global financial market data API for real-time and historical prices across stocks, ETFs, forex, crypto, mutual funds, and indices. Includes 60+ technical indicators, company fundamentals, earnings, dividends, analyst ratings and price targets, currency conversion, market movers, and symbol search."
     }
   ]
 }
