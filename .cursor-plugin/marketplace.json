@@ -2392,6 +2392,16 @@
       "name": "while-you-talk",
       "source": "third_party/while-you-talk",
       "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
+    },
+    {
+      "name": "jakssem",
+      "source": "third_party/jakssem",
+      "description": "Jakssem (작쌤) is a Korean app for classical music lessons and music academy management. Students and parents check upcoming lessons, attendance, homework and tuition due, request absences or reschedules, and book academy practice rooms. Academy owners and teachers see today's lessons, mark attendance, and send lesson notes and tuition notices. Every write runs only after the user confirms. No payments; children under 14 cannot connect. Results are mostly in Korean."
+    },
+    {
+      "name": "dearcfo",
+      "source": "third_party/dearcfo",
+      "description": "Ask Grok about your company's own numbers: P&L, balance sheet, and cash flow from QuickBooks/Xero, your Integrated Financial Model with forecast, Monday Morning Metrics, synced CRM and payments data, documents, and your scorecard. Each person signs in with their own Dear CFO login and sees only what they can in the app. Read-only."
     }
   ]
 }
