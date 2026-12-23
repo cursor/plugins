@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "badonion": {
+      "type": "http",
+      "url": "https://badonion.co.kr/mcp"
+    }
+  }
+}
