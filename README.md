@@ -502,6 +502,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `cleri` | [Cleri](third_party/cleri/) | Cursor | Integrations | Talk to your field service software: schedule jobs, send estimates and invoices, get paid, and keep every property's details and history in one place. |
 | `apitally` | [Apitally](third_party/apitally/) | Cursor | Integrations | API analytics, request logs, and monitoring: track API usage and adoption; analyze errors and performance; inspect individual API requests with payloads, application logs, and traces; and manage uptime checks and alerts. |
 | `stratosphere-diagrams` | [Stratosphere Diagrams](third_party/stratosphere-diagrams/) | Cursor | Integrations | Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply. |
+| `epsilo` | [Epsilo](third_party/epsilo/) | Cursor | Integrations | Ask about your ads across every ad network you connect to Epsilo: spend, ROAS, campaigns and products on Meta, TikTok, ChatGPT Ads, Shopee, Lazada and more. Read-only. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
