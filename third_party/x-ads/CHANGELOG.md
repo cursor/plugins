@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.2 — X Ads skill
+
+- Added the `x-ads` skill: the X Ads MCP server's `initialize` instructions, so agents that do not read server instructions (Grok Bot) get the same guidance.
+
 ## 1.0.1 — media scope
 
 - Switched OAuth 2.0 scope request from `media.write` to `media`.
