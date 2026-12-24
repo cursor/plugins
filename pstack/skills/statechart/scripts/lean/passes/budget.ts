@@ -145,6 +145,50 @@ function collectCandidates(node: Drawn, depth: number, out: Candidate[]): void {
   }
 }
 
+function summarizeSiblingLeaves(node: Drawn, remaining: number): number {
+  if (remaining <= 0) return 0;
+
+  const leaves = node.into.filter(
+    (child) => child.into.length === 0 && child.marks.size === 0 && child.errorLabel === undefined,
+  );
+  const group = leaves.slice(-(remaining + 1));
+  let saved = 0;
+  if (group.length > 1) {
+    const members = new Set(group);
+    const summary = { steps: 0, cases: 0 };
+    for (const child of group) {
+      const { steps, cases } = summarizeSubtree(child);
+      summary.steps += steps;
+      summary.cases += cases;
+    }
+    // Keep the original IDs of the retained branches, so they still match the report.
+    node.into = node.into.flatMap((child, index) => {
+      const originalIndex = child.originalIndex ?? index;
+      if (!members.has(child)) return [{ ...child, originalIndex }];
+      if (child !== group[0]) return [];
+      return [
+        {
+          ...child,
+          originalIndex,
+          steps: [],
+          inlined: new Map(),
+          times: 1,
+          tags: [],
+          foldedEntries: [],
+          hidden: summary,
+        },
+      ];
+    });
+    saved = group.length - 1;
+  }
+
+  for (const child of node.into) {
+    if (saved >= remaining) break;
+    saved += summarizeSiblingLeaves(child, remaining - saved);
+  }
+  return saved;
+}
+
 export function budgetBlocks(input: { roots: RootDrawn[]; limit?: number }): BudgetedBlocks {
   const { limit = PROOF_BLOCKS } = input;
   const roots = input.roots.map(({ root, block }) => ({ root, block: cloneDrawn(block) }));
@@ -168,6 +212,10 @@ export function budgetBlocks(input: { roots: RootDrawn[]; limit?: number }): Bud
       hidden: summary,
     };
     shownBlocks -= pick.size - 1;
+  }
+  for (const { block } of roots) {
+    if (shownBlocks <= limit) break;
+    shownBlocks -= summarizeSiblingLeaves(block, shownBlocks - limit);
   }
 
   return {
