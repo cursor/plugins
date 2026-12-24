@@ -298,6 +298,10 @@ export function buildProofChart(input: {
           lines.push("────────");
           lines.push(clipLine(branchView.detail, 120));
         }
+        if (tactics) {
+          const tLines = tacticLines(block, stepById);
+          if (tLines.length > 0) lines.push("────────", ...tLines);
+        }
         if (badge !== undefined) lines.push(badge);
       } else if (tactics) {
         if (block.times > 1) {
