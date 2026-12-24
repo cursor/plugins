@@ -8,9 +8,11 @@ Classify each Bugbot thread before acting:
 
 - `fix`: The comment identifies a plausible correctness, security, privacy, data loss, auth, billing, migration, idempotency, race, or shipped-behavior issue. Fix it in the lowest owning PR, then reply with the commit SHA and resolve the thread.
 - `dismiss`: The comment matches a documented low-risk noisy pattern, and the current code/context proves the concern does not need a code change. Reply with a short reason and resolve the thread.
-- `ask`: The comment is novel, high-severity, security/privacy/data-related, or ambiguous. Ask the user instead of guessing.
+- `ask`: The comment is novel, high-severity, security/privacy/data-related, or ambiguous. Get the operator's judgment instead of guessing.
 
-When in doubt, ask. Skipping a noisy code-quality comment is cheap; skipping a real data or security bug is not.
+When in doubt, use `ask`. Skipping a noisy code-quality comment is cheap; skipping a real data or security bug is not.
+
+When running directly for the operator, ask them. A delegate must not call a question tool: leave the thread unresolved and report the PR and thread links, the finding, and the decision needed to the agent that started it. Each parent carries that gate up to the operator. Do not dismiss the finding or mark the PR merge-ready or merge it while the gate is open. The delegate may continue unrelated work; once the operator decides, the parent relays the decision so the owner can act and recheck the thread.
 
 ## Learned pattern format
 
