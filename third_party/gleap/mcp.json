@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gleap": {
+      "type": "http",
+      "url": "https://mcp.gleap.ai/mcp",
+      "placement": "server"
+    }
+  }
+}

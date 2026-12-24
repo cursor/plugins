@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "artificial-analysis": {
+      "type": "http",
+      "url": "https://mcp.artificialanalysis.ai/mcp",
+      "placement": "server"
+    }
+  }
+}
