@@ -2592,6 +2592,11 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "synter",
+      "source": "third_party/synter",
+      "description": "Free, read-only Synter MCP plugin. Review ad performance and account health across 30+ ad platforms over OAuth. No create, update, launch, or spend tools in this listing."
     }
   ]
 }
