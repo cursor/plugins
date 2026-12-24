@@ -2592,6 +2592,16 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "heritage-passport",
+      "source": "third_party/heritage-passport",
+      "description": "Your family history could be the key to a second passport. Tell us where your family came from, as far back as you know. Heritage Passport checks your family against official government rules for 42 countries, then shows you where you stand and what to do next. Ready to claim it? We prepare your record requests and citizenship application, and your forms arrive at your door printed and filled in, ready to sign and mail. Discover what you may be entitled to. Results are preliminary and aren't legal advice."
+    },
+    {
+      "name": "guestar",
+      "source": "third_party/guestar",
+      "description": "Scores any small business website from 0 to 100 on how easily search engines, AI assistants and customers can find, read and contact it, and lists the fixes in plain English. The checks work with no account."
     }
   ]
 }
