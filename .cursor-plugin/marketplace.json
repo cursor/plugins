@@ -2402,6 +2402,11 @@
       "name": "freee",
       "source": "third_party/freee",
       "description": "Connect freee Accounting, HR, Invoicing, Sales, Project Management, IT Management and Sign to AI. Draft journal entries, register data, generate financial reports, calculate payroll, import estimates and log work hours, just by describing what you need."
+    },
+    {
+      "name": "wikivectors",
+      "source": "third_party/wikivectors",
+      "description": "Search, cite, and fact-check against current English Wikipedia (updated within the hour) with exact revision permalinks, infobox facts, wikitables, and CC BY-SA 4.0 attribution."
     }
   ]
 }
