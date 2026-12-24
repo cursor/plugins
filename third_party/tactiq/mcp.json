@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tactiq": {
+      "type": "http",
+      "url": "https://mcp.tactiq.io",
+      "placement": "server"
+    }
+  }
+}

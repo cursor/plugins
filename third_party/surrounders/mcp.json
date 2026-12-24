@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "surrounders": {
+      "type": "http",
+      "url": "https://surrounders.com/mcp"
+    }
+  }
+}

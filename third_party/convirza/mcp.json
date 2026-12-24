@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "convirza": {
+      "type": "http",
+      "url": "https://connect.convirza.com/mcp",
+      "placement": "server"
+    }
+  }
+}

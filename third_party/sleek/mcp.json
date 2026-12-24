@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sleek": {
+      "type": "http",
+      "url": "https://sleek.design/api/mcp"
+    }
+  }
+}

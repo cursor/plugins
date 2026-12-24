@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "apitally": {
+      "type": "http",
+      "url": "https://mcp.apitally.io/mcp"
+    }
+  }
+}
