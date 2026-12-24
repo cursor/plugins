@@ -1,0 +1,37 @@
+{
+  "name": "stratosphere-diagrams",
+  "displayName": "Stratosphere Diagrams",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://stratospherediagrams.app/connect",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "stratosphere-diagrams",
+    "diagrams",
+    "architecture",
+    "aws",
+    "azure",
+    "gcp",
+    "flowchart",
+    "erd",
+    "c4",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "diagrams",
+    "architecture",
+    "cloud",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
