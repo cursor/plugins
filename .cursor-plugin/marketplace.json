@@ -2592,6 +2592,41 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "clipy",
+      "source": "third_party/clipy",
+      "description": "Clipy lets your agent watch screen recordings. Paste a Clipy link and it reads the transcript, summary and key moments with frames, then answers questions, writes a bug report or drafts a how-to guide. Connect a Clipy account to search your recordings by what was said and jump to the moment, read console errors captured with a bug recording, tidy your library, or turn a recording into a Jira, Linear or Asana item. Read-only access is the default, and it cannot delete a recording."
+    },
+    {
+      "name": "platform-executive",
+      "source": "third_party/platform-executive",
+      "description": "Connect directly to Platform Executive's strategic intelligence database. Search 7,100+ company SWOT analyses, city PEST strategic profiles, industry briefs, research studies, and the full 13-week Disruption Signal Monitor across 12 industries. Free anonymous access covers search, executive summaries, flagship Apple Inc and London reports, and all Disruption Signals; sign in via OAuth for full Premium and Corporate reports and side-by-side entity comparisons."
+    },
+    {
+      "name": "primed-systems",
+      "source": "third_party/primed-systems",
+      "description": "Check whether AI crawlers can reach and read your website. You get a score out of 100, a pass, warn or fail result for each check with the evidence quoted from the site, and up to five fixes in order of impact. Works without an account."
+    },
+    {
+      "name": "pierce",
+      "source": "third_party/pierce",
+      "description": "Turn your website into an interactive product demo in one sentence. No extension, no setup. Edit it by chat (replace names and figures everywhere; guided steps and product tours on copies made with the Pierce Chrome extension), make one demo link per prospect or for a whole list, and see who opened it. Connecting Pierce and making a demo are free today."
+    },
+    {
+      "name": "querybear",
+      "source": "third_party/querybear",
+      "description": "Ask questions about your database in plain English. QueryBear lets you inspect tables and columns, run read-only SQL and review the queries behind each answer. Try it on a sample store or connect your own data. You choose which tables and columns are available. Database credentials stay in QueryBear. Results go to the assistant. Separate tools can change individual PostgreSQL rows only where you explicitly enable writes."
+    },
+    {
+      "name": "cinebody",
+      "source": "third_party/cinebody",
+      "description": "Real people film it. Cinebody does the rest - now right inside chat. Cinebody turns a brand's community into its content team: brands share a shot list, real people film clips on their phones with real-time coaching from our AI Director, and clips land in the workspace scored out of 10. Connect Cinebody via OAuth 2.1 to check what came in since yesterday, pull highest-rated clips, review Director notes, create projects and shot lists, message contributors, and assemble finished videos with captions, music, and titles."
+    },
+    {
+      "name": "trellodial",
+      "source": "third_party/trellodial",
+      "description": "TrelloDial is the triple-line dialer for real estate teams on Follow Up Boss. This plugin lets you ask about your team's dialing in plain language: dials, connects and talk time by caller, call history with AI summaries, transcripts and recording links, plus viewing and updating the live transfer schedule."
     }
   ]
 }

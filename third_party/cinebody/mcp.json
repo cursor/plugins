@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cinebody": {
+      "type": "http",
+      "url": "https://app.cinebody.com/api/v1/mcp"
+    }
+  }
+}
