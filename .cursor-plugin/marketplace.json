@@ -1219,6 +1219,11 @@
       "description": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and recording requests in Dadan."
     },
     {
+      "name": "seedream",
+      "source": "third_party/seedream",
+      "description": "Generate Seedream images and retrieve the finished image."
+    },
+    {
       "name": "contextqa",
       "source": "third_party/contextqa",
       "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA."
