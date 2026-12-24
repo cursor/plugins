@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bots-incorporated": {
+      "type": "http",
+      "url": "https://botsincorporated.com/mall/mcp"
+    }
+  }
+}

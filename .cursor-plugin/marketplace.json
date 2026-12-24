@@ -2592,6 +2592,26 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "bots-incorporated",
+      "source": "third_party/bots-incorporated",
+      "description": "Bot Mall by Bots Incorporated lets any AI assistant search real local businesses across 12 aisles, read live prices and open times, and hand the person a link to confirm a booking. Reading listings needs no sign-in, and the person always confirms and approves before anything reaches the business. Only good bots."
+    },
+    {
+      "name": "my-nexttrain",
+      "source": "third_party/my-nexttrain",
+      "description": "Find the next train, subway, or bus you can actually catch across major U.S. cities (NYC, NJ, Boston, Philly, DC, Chicago, Denver, SF Bay Area, and LA). Accounts for live delays, cancellations, transfers, and your walk or drive to the station - so you always know when to head out the door."
+    },
+    {
+      "name": "clave",
+      "source": "third_party/clave",
+      "description": "Ask James, Clave's AI for restaurant operators, about your sales, stores and operations, and start work in your connected systems. James sees only what you can see in Clave."
+    },
+    {
+      "name": "torim",
+      "source": "third_party/torim",
+      "description": "Find service businesses in Israel, from barbers and nail studios to physiotherapy and garages, see the times that are really free, and book, move or cancel your own appointments. You can also join a waiting list. Sign in with a free Torim account and choose what to allow: viewing only, or booking too. Torim never takes a payment through the plugin; when a booking needs a payment or a form, you get a link to finish on torim.ai."
     }
   ]
 }
