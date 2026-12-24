@@ -115,6 +115,11 @@ function string(value: unknown, path: string): string {
 }
 const optionalString = (value: unknown, path: string): string | null =>
   value === null ? null : string(value, path);
+function timestamp(value: unknown, path: string): string {
+  const parsed = string(value, path);
+  if (!Number.isFinite(Date.parse(parsed))) missing(path, value);
+  return parsed;
+}
 function enumValue<const V extends readonly string[]>(
   value: unknown,
   values: V,
@@ -411,6 +416,85 @@ export function parsePullRequest(
   const object = record(value, "pull request");
   if (typeof object.isDraft !== "boolean")
     missing("pull request.isDraft", object.isDraft);
+  const headRefOid = optionalString(
+    object.headRefOid,
+    "pull request.headRefOid"
+  );
+  const commits = Array.isArray(object.commits) ? object.commits : null;
+  const headCommit =
+    headRefOid === null || commits === null
+      ? undefined
+      : commits.find((item) => isRecord(item) && item.oid === headRefOid);
+  const headCommitDate =
+    headCommit === undefined
+      ? null
+      : timestamp(
+          record(headCommit, "head commit").committedDate,
+          "head commit.committedDate"
+        );
+  const comments = Array.isArray(object.comments) ? object.comments : null;
+  const reviews = Array.isArray(object.reviews) ? object.reviews : null;
+  const reviewActivityAfterHeadCommit =
+    headCommitDate === null || comments === null || reviews === null
+      ? null
+      : [
+          ...comments.map((item, index) => {
+            const comment = record(item, `pull request.comments[${index}]`);
+            const author =
+              comment.author === null
+                ? null
+                : optionalString(
+                    record(comment.author, `pull request.comments[${index}].author`).login,
+                    `pull request.comments[${index}].author.login`
+                  );
+            return {
+              kind: "comment" as const,
+              authorLogin: author,
+              body: string(comment.body, `pull request.comments[${index}].body`),
+              occurredAt: timestamp(
+                comment.createdAt,
+                `pull request.comments[${index}].createdAt`
+              ),
+              state: null,
+            };
+          }),
+          ...reviews.flatMap((item, index) => {
+            const review = record(item, `pull request.reviews[${index}]`);
+            const submittedAt = review.submittedAt;
+            if (submittedAt === null) return [];
+            const author =
+              review.author === null
+                ? null
+                : optionalString(
+                    record(
+                      review.author,
+                      `pull request.reviews[${index}].author`
+                    ).login,
+                    `pull request.reviews[${index}].author.login`
+                  );
+            return {
+              kind: "review" as const,
+              authorLogin: author,
+              body: string(review.body, `pull request.reviews[${index}].body`),
+              occurredAt: timestamp(
+                submittedAt,
+                `pull request.reviews[${index}].submittedAt`
+              ),
+              state: string(review.state, `pull request.reviews[${index}].state`),
+            };
+          }),
+        ]
+          .filter((activity) => {
+            const headDate = headCommitDate;
+            return (
+              headDate !== null &&
+              Date.parse(activity.occurredAt) > Date.parse(headDate)
+            );
+          })
+          .sort(
+            (left, right) =>
+              Date.parse(left.occurredAt) - Date.parse(right.occurredAt)
+          );
   return {
     context,
     mergeable: enumValue(
@@ -424,7 +508,7 @@ export function parsePullRequest(
       "pull request.mergeStateStatus"
     ),
     reviewDecision: reviewDecision(object.reviewDecision),
-    headRefOid: optionalString(object.headRefOid, "pull request.headRefOid"),
+    headRefOid,
     headRefName: string(object.headRefName, "pull request.headRefName"),
     baseRefName: string(object.baseRefName, "pull request.baseRefName"),
     state: enumValue(
@@ -434,6 +518,7 @@ export function parsePullRequest(
     ),
     mergedAt: optionalString(object.mergedAt, "pull request.mergedAt"),
     isDraft: object.isDraft,
+    reviewActivityAfterHeadCommit,
   };
 }
 function graphqlArgs(
@@ -481,7 +566,7 @@ export class GhGitHubReader implements T.GitHubReader {
         "--repo",
         `${context.owner}/${context.repo}`,
         "--json",
-        "mergeable,mergeStateStatus,reviewDecision,headRefOid,headRefName,baseRefName,state,mergedAt,isDraft",
+        "mergeable,mergeStateStatus,reviewDecision,headRefOid,headRefName,baseRefName,state,mergedAt,isDraft,commits,comments,reviews",
       ]),
       context
     );
