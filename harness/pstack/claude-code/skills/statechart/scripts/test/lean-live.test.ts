@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
+import { parseGate } from "../lean/ir.ts";
 import { compileLean } from "../lean/pipeline.ts";
 import { extractFacts, extractFactsBatch } from "../lean/run.ts";
 
@@ -13,6 +14,10 @@ const corpus = path.join(here, "lean-corpus");
 const entryTs = path.join(here, "../statechart.ts");
 const read = (file: string) => fs.readFileSync(file, "utf8");
 const skipLive = !process.env.LEAN_SYSROOT;
+const hasBwrap =
+  process.platform === "linux" &&
+  spawnSync(process.env.COMPARATOR_BWRAP || "bwrap", ["--version"], { stdio: "ignore" }).status ===
+    0;
 
 function runLiveCli(file: string, theorem: string, out: string) {
   return spawnSync(process.execPath, [entryTs, file, theorem, "--out", out], {
@@ -25,7 +30,7 @@ for (const name of fs.readdirSync(corpus).sort()) {
   const dir = path.join(corpus, name);
   if (!fs.statSync(dir).isDirectory()) continue;
 
-  test(`live Lean v4.34.1 corpus parity: ${name}`, { skip: skipLive }, () => {
+  test(`live Lean v4.36.0 corpus parity: ${name}`, { skip: skipLive }, () => {
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `statechart-live-${name}-`));
     try {
       const leanFile = path.join(tmp, `${name}.lean`);
@@ -35,7 +40,21 @@ for (const name of fs.readdirSync(corpus).sort()) {
       const expectedExit = Number(read(path.join(dir, "expected.exit")).trim());
       assert.equal(r.stderr, "");
       assert.equal(r.status, expectedExit);
-      assert.equal(read(path.join(out, "report.md")), read(path.join(dir, "report.md")));
+      const actualReport = read(path.join(out, "report.md"));
+      const expectedReport = read(path.join(dir, "report.md"));
+      if (hasBwrap) {
+        assert.equal(actualReport, expectedReport);
+        assert.equal(read(path.join(out, "gate.json")), read(path.join(dir, "gate.json")));
+      } else {
+        assert.ok(actualReport.includes("without a sandbox (no `bwrap`)"));
+        assert.equal(
+          actualReport.replace("without a sandbox (no `bwrap`)", "in its sandbox"),
+          expectedReport,
+        );
+        const actualGate = parseGate(read(path.join(out, "gate.json")));
+        const expectedGate = parseGate(read(path.join(dir, "gate.json")));
+        assert.deepEqual(actualGate, { ...expectedGate, sandboxed: false });
+      }
       assert.equal(read(path.join(out, "lemmas.mmd")), read(path.join(dir, "lemmas.mmd")));
       const expectedProof = path.join(dir, "proof.mmd");
       if (fs.existsSync(expectedProof)) {
@@ -213,13 +232,13 @@ test(
         path.join(baseDir, "lakefile.lean"),
         "import Lake\nopen Lake DSL\npackage basePkg where\n@[default_target]\nlean_lib BaseLib\n",
       );
-      fs.writeFileSync(path.join(baseDir, "lean-toolchain"), "leanprover/lean4:v4.34.1\n");
+      fs.writeFileSync(path.join(baseDir, "lean-toolchain"), "leanprover/lean4:v4.36.0\n");
       fs.writeFileSync(path.join(baseDir, "BaseLib.lean"), "theorem baseBad : 1 = 2 := by sorry\n");
       fs.writeFileSync(
         path.join(extDir, "lakefile.lean"),
         'import Lake\nopen Lake DSL\npackage extPkg where\nrequire basePkg from "../base-pkg"\n@[default_target]\nlean_lib ExtLib\n',
       );
-      fs.writeFileSync(path.join(extDir, "lean-toolchain"), "leanprover/lean4:v4.34.1\n");
+      fs.writeFileSync(path.join(extDir, "lean-toolchain"), "leanprover/lean4:v4.36.0\n");
       const extFile = path.join(extDir, "ExtLib.lean");
       fs.writeFileSync(extFile, "import BaseLib\ntheorem ext : 1 = 2 := by exact baseBad\n");
 

@@ -1,0 +1,4 @@
+{
+  "sandboxed": true,
+  "rejected": "the comparator does not permit unchecked native code"
+}

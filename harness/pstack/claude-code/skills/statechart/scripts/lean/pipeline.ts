@@ -31,7 +31,7 @@ function hasMarkInBlock(block: Drawn, mark: "open" | "sorry" | "error" | "restsO
 }
 
 export function compileLean(facts: Facts, options: LeanCompileOptions = {}): CompileOutput {
-  const { view, tactics = false } = options;
+  const { view, tactics = false, gate } = options;
 
   const contracted = contract(facts);
   checkAxioms({ facts, graph: contracted });
@@ -92,14 +92,16 @@ export function compileLean(facts: Facts, options: LeanCompileOptions = {}): Com
         hasMarkInBlock(r.block, "restsOn"),
     );
 
-    const targetClean = !targetHasDoubt && !hasErrors && !hasOpenGoals && !hasProofFindings;
+    const gateRejected = Boolean(gate?.rejected);
+    const targetClean =
+      !targetHasDoubt && !hasErrors && !hasOpenGoals && !hasProofFindings && !gateRejected;
     const proofFlow = buildProofChart({
       budgeted: budgetedProof,
       script: facts.script,
       facts,
       graph: contracted,
       targetClean,
-      allowProven: !unattributedDoubt,
+      allowProven: !unattributedDoubt && (!gateRejected || targetHasDoubt || hasErrors),
       tactics,
       view,
     });
@@ -113,9 +115,10 @@ export function compileLean(facts: Facts, options: LeanCompileOptions = {}): Com
   if (hasOpenGoals) reasons.push("open goals");
   if (hasErrors) reasons.push("failing steps");
   if (hasProofFindings && reasons.length === 0) reasons.push("unproven proof steps");
+  if (gate?.rejected) reasons.push(gate.rejected);
 
   const verdict: Verdict = {
-    clean: !targetHasDoubt && !hasErrors && !hasOpenGoals && !hasProofFindings,
+    clean: !targetHasDoubt && !hasErrors && !hasOpenGoals && !hasProofFindings && !gate?.rejected,
     reasons,
   };
 
@@ -125,6 +128,7 @@ export function compileLean(facts: Facts, options: LeanCompileOptions = {}): Com
     budgetedLemmas,
     trust,
     verdict,
+    gate,
     hiddenByView: applied.hiddenCount,
     script: facts.script,
     tree,
@@ -139,6 +143,7 @@ export function compileLean(facts: Facts, options: LeanCompileOptions = {}): Com
   files.set("lemmas.mmd", lemmasMmd);
   if (proofMmd !== undefined) files.set("proof.mmd", proofMmd);
   files.set("facts.json", JSON.stringify(facts, null, 2));
+  if (gate) files.set("gate.json", JSON.stringify(gate, null, 2));
 
   return { report, files, exit };
 }

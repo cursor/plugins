@@ -9,7 +9,7 @@ import { shortName } from "./lean/ir.ts";
 import { messageOf } from "./run.ts";
 
 const USAGE = `Usage: statechart SPEC.tla [--config FILE] [--view FILE] [--out DIR]
-       statechart FILE.lean THEOREM [--view FILE] [--tactics] [--out DIR]
+       statechart FILE.lean THEOREM [--challenge FILE] [--view FILE] [--tactics] [--out DIR]
 
 Checks SPEC.tla with TLC and draws its state graph as Mermaid, or elaborates FILE.lean and
 compiles THEOREM's lemma dependency graph and proof tree to Mermaid flowcharts.
@@ -20,11 +20,15 @@ compiles THEOREM's lemma dependency graph and proof tree to Mermaid flowcharts.
                  object for regions. colors gives each group blue, orange, purple, yellow,
                  teal, tan, or pink.
                  Lean exports: title, lemma(info), group(info), branch(info), caseLabel(tag, info).
+  --challenge FILE
+                 A Lean file stating THEOREM as asked, proved or not (Lean only). Lake's
+                 comparator holds the proof to exactly that statement.
   --tactics      Show raw Lean tactic lines inside proof-tree boxes (Lean only).
   --out DIR      Output folder (must be new or empty).
                  TLA+ default: SPEC-chart. Lean default: <short-theorem>-proof beside FILE.lean.
 Exit code: 0 when every rule holds or the proof is clean, 1 when a rule breaks or the proof has
-an audit finding (sorry, error, open goal, native computation, or non-standard axiom), 2 on
+an audit finding (sorry, error, open goal, native computation, non-standard axiom, or a
+rejection by lake comparator, such as a statement that differs from --challenge), 2 on
 tool/check error, 130 or 143 on SIGINT or SIGTERM. Only exits 0 and 1 write output.`;
 
 let stop: NodeJS.Signals | undefined;
@@ -49,6 +53,7 @@ type ParsedCommand =
       leanFile: string;
       theorem: string;
       viewFile: string | undefined;
+      challengeFile: string | undefined;
       tactics: boolean;
       out: string;
     };
@@ -64,6 +69,7 @@ try {
       view: { type: "string" },
       out: { type: "string" },
       tactics: { type: "boolean" },
+      challenge: { type: "string" },
     },
   });
   const flags = args.values;
@@ -81,11 +87,13 @@ try {
       leanFile,
       theorem,
       viewFile: flags.view,
+      challengeFile: flags.challenge,
       tactics: flags.tactics === true,
       out,
     };
   } else {
     if (flags.tactics === true) throw new Error("--tactics applies only to Lean files.");
+    if (flags.challenge !== undefined) throw new Error("--challenge applies only to Lean files.");
     if (args.positionals.length !== 1) throw new Error("Give one SPEC.tla.");
     const [specFile] = args.positionals;
     const configFile = flags.config ?? specFile.replace(/\.tla$/, ".cfg");
@@ -109,6 +117,12 @@ try {
     !fs.existsSync(command.leanFile)
   )
     throw new Error(`Cannot find Lean file ${command.leanFile}.`);
+  if (
+    command.mode === "lean" &&
+    command.challengeFile !== undefined &&
+    !fs.existsSync(command.challengeFile)
+  )
+    throw new Error(`Cannot find the challenge file ${command.challengeFile}.`);
   if (command.mode === "lean" && command.viewFile && !fs.existsSync(command.viewFile))
     throw new Error(`Cannot find the view file ${command.viewFile}.`);
 
@@ -164,6 +178,7 @@ try {
             command.leanFile,
             command.theorem,
             command.tactics ? "1" : "0",
+            command.challengeFile ?? "",
             ...(command.viewFile ? [command.viewFile] : []),
           ]
         : [
