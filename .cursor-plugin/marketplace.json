@@ -2397,6 +2397,16 @@
       "name": "freee",
       "source": "third_party/freee",
       "description": "Connect freee Accounting, HR, Invoicing, Sales, Project Management, IT Management and Sign to AI. Draft journal entries, register data, generate financial reports, calculate payroll, import estimates and log work hours, just by describing what you need."
+    },
+    {
+      "name": "cleri",
+      "source": "third_party/cleri",
+      "description": "Talk to your field service software: schedule jobs, send estimates and invoices, get paid, and keep every property's details and history in one place."
+    },
+    {
+      "name": "apitally",
+      "source": "third_party/apitally",
+      "description": "API analytics, request logs, and monitoring: track API usage and adoption; analyze errors and performance; inspect individual API requests with payloads, application logs, and traces; and manage uptime checks and alerts."
     }
   ]
 }
