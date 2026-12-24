@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mitti": {
+      "type": "http",
+      "url": "https://mcp.mitti.com/mcp"
+    }
+  }
+}

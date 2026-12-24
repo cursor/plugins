@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fastexpert": {
+      "type": "http",
+      "url": "https://feai-services-api.fastexpert.com/mcp/user"
+    }
+  }
+}

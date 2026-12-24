@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "planoly": {
+      "type": "http",
+      "url": "https://mcp.planoly.com/mcp",
+      "placement": "server"
+    }
+  }
+}

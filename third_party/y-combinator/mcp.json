@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "y-combinator": {
+      "type": "http",
+      "url": "https://api.ycombinator.com/v1/mcp"
+    }
+  }
+}
