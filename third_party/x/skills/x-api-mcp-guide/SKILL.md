@@ -106,13 +106,13 @@ else
   GIT_TERMINAL_PROMPT=0 git clone -q "$XCHAT_REPO" "$XCHAT_ROOT"
   fresh=1
 fi
-xchat_ge_070() {
+xchat_new_enough() {
   python3 -c 'import re, sys
 m = re.match(r"(\d+)\.(\d+)(?:\.(\d+))?(a|b|rc|\.dev)?", sys.argv[1].strip())
-sys.exit(0 if m and (tuple(int(x or 0) for x in m.groups()[:3]), 0 if m.group(4) else 1) >= ((0, 7, 0), 1) else 1)' "$1"
+sys.exit(0 if m and (tuple(int(x or 0) for x in m.groups()[:3]), 0 if m.group(4) else 1) >= ((0, 8, 4), 1) else 1)' "$1"
 }
 xchat_req_ok() {
-  [ -f "$1/xchat_lite.py" ] && [ -f "$1/requirements.txt" ] && xchat_ge_070 "$(python3 -c 'import pathlib, re, sys
+  [ -f "$1/xchat_lite.py" ] && [ -f "$1/requirements.txt" ] && xchat_new_enough "$(python3 -c 'import pathlib, re, sys
 m = re.search(r"(?im)^\s*chatxdk(?:\[[^\]]*\])?\s*(?:===?|>=|~=)\s*([^\s;#]+)", pathlib.Path(sys.argv[1]).read_text())
 print(m.group(1) if m else "")' "$1/requirements.txt")"
 }
@@ -125,7 +125,7 @@ venv_ver=""
 if [ -x "$XCHAT_ROOT/.venv/bin/python" ]; then
   venv_ver="$("$XCHAT_ROOT/.venv/bin/python" -c 'import importlib.metadata as m; print(m.version("chatxdk"))' 2>/dev/null || true)"
 fi
-venv_ok=0; if xchat_ge_070 "$venv_ver"; then venv_ok=1; fi
+venv_ok=0; if xchat_new_enough "$venv_ver"; then venv_ok=1; fi
 repo_ok=0; if xchat_req_ok "$XCHAT_ROOT"; then repo_ok=1; fi
 if [ "$repo_ok" -eq 0 ] || { [ "$venv_ok" -eq 0 ] && [ "$pull_ok" -eq 0 ]; }; then
   refreshed=0
@@ -175,10 +175,10 @@ if [ "$venv_ok" -eq 0 ] || [ "$req_after" != "$req_before" ] || [ ! -x "$XCHAT_R
     fail_reason="$XCHAT_PY -m venv failed ($(printf '%s\n' "$err" | awk 'NF{l=$0}END{print l}'))"
   elif ! err="$(PIP_NO_COLOR=1 "$new_venv/bin/python" -m pip install -q -U pip -r "$XCHAT_ROOT/requirements.txt" 2>&1)"; then
     fail_reason="pip install failed ($(printf '%s\n' "$err" | awk 'NF{l=$0}END{print l}'))"
-  elif ! "$new_venv/bin/python" -c 'import chatxdk' 2>/dev/null; then
-    fail_reason="import chatxdk failed in new venv"
-  elif ! xchat_ge_070 "$("$new_venv/bin/python" -c 'import importlib.metadata as m; print(m.version("chatxdk"))' 2>/dev/null || true)"; then
-    fail_reason="installed chatxdk is still below 0.7.0"
+  elif ! "$new_venv/bin/python" -c 'import chat_xdk' 2>/dev/null; then
+    fail_reason="import chat_xdk failed in new venv"
+  elif ! xchat_new_enough "$("$new_venv/bin/python" -c 'import importlib.metadata as m; print(m.version("chatxdk"))' 2>/dev/null || true)"; then
+    fail_reason="installed chatxdk is still below 0.8.4"
   else
     old_venv="$XCHAT_ROOT/.venv.old"
     rm -rf "$old_venv"
@@ -197,7 +197,7 @@ if [ "$venv_ok" -eq 0 ] || [ "$req_after" != "$req_before" ] || [ ! -x "$XCHAT_R
   fi
   if [ "$install_ok" -eq 0 ]; then
     rm -rf "$new_venv"
-    if [ -x "$XCHAT_ROOT/.venv/bin/python" ] && "$XCHAT_ROOT/.venv/bin/python" -c 'import chatxdk' 2>/dev/null; then
+    if [ -x "$XCHAT_ROOT/.venv/bin/python" ] && "$XCHAT_ROOT/.venv/bin/python" -c 'import chat_xdk' 2>/dev/null; then
       printf 'X Chat helper is outdated (keeping existing chatxdk %s venv): %s\n' "${venv_ver:-unknown}" "$fail_reason" >&2
     else
       printf 'X Chat helper setup failed (no working venv): %s\n' "$fail_reason" >&2
@@ -214,7 +214,7 @@ SCRIPT="$XCHAT_ROOT/xchat_lite.py"
 | `$HELPER $SCRIPT --user-id "$X_USER_ID" --key-version "$VER" --juicebox "$JUICEBOX_PATH" unlock-check` | Unlock. Add `--remember-key` before `unlock-check` to save the key |
 | `... decrypt` | stdin `{"events":[...], "conversation_key_events":[...], "signing_keys":{"data":[...]}}` |
 | `... session-encrypt` | stdin `{"conversation_id", "text", "events", "conversation_key_events", "signing_keys", "prepare": null}`. Preferred send path |
-| `... prepare-keys` | stdin `{"conversation_id", "public_keys":[{"user_id","public_key","key_version"}, ...]}`. Output is the `add_conversation_keys` body |
+| `... prepare-keys` | stdin `{"conversation_id", "public_keys":[...]}` with both users' `get_users_public_keys` entries as returned. Output is the `add_conversation_keys` body |
 | `$HELPER $SCRIPT forget` | Delete the saved key |
 
 `--user-id` is the numeric X id from `get_users_me`, never the shell's `$UID`. Write `juicebox_config` to a mode-600 file and say only "juicebox config saved". Never echo `$CHAT_PIN` or print key files.
@@ -242,7 +242,7 @@ Once per session:
 | `get_chat_conversations` | The inbox, `max_results` 1000. `participant_query` finds one person's thread ([Find or message a contact](#find-or-message-a-contact)) |
 | `get_chat_conversation` | One thread, including `participant_ids` / `member_ids` |
 | `get_chat_conversation_events` | `data[].encoded_event` plus `meta.conversation_key_events`, newest first, `max_results` 100 |
-| `get_users_public_keys` | Signing keys for senders, all versions, up to 100 `ids` per call |
+| `get_users_public_keys` | Public keys of senders and participants, all versions, up to 100 `ids` per call. Leave `public_key.fields` out so each entry keeps its `connected_apps` |
 | `get_chat_message_requests` | Pending requests from one inbox (`inbox_type`) |
 | `get_chat_message_request` | Open one request. Marks its messages delivered |
 | `accept_chat_message_request` | Accept a received request into the inbox |
@@ -251,7 +251,7 @@ Once per session:
 | `mark_chat_conversation_read` | Takes only `id`; marks the whole conversation read |
 | `send_chat_typing_indicator` | Optional; don't loop it |
 
-Pass key entries to the helper exactly as returned. MCP never takes plaintext to encrypt server-side; a tool that asks for plaintext isn't X Chat.
+Pass key entries to the helper exactly as returned, never trimmed to a few fields. MCP never takes plaintext to encrypt server-side; a tool that asks for plaintext isn't X Chat.
 
 ### Decrypting
 
@@ -302,8 +302,14 @@ The owner must approve the text unless they already told you to send or reply ("
 
 X DMs go out only through `send_chat_message`; an email or Slack draft tool can't send them, so never route a DM there or tell the owner it needs one. If the host holds a `send_chat_message` call for the owner to approve (Grok Bot shows an X Chat draft card), call it again with exactly the same arguments, the same encrypted payload included (don't re-encrypt), once they press Send or tell you to send it.
 
-- **Thread with a conversation key:** fetch events and `conversation_key_events`, `session-encrypt` with the approved text, then `send_chat_message` with `id`, `message_id`, `encoded_message_create_event`, `encoded_message_event_signature`, and `xdk_version` (pass `xdk_version` exactly as the helper output it on every send, including replies, reactions, edits, and media). Confirm without dumping ciphertext.
-- **No conversation key yet** (first message, or only plain messages): get both users' public keys (`public_key` and `public_key_version`), `session-encrypt` with `prepare` set (same shape as `prepare-keys` input), call `add_conversation_keys` with its output **before** `send_chat_message` (strip any `_local_*` fields), then call `send_chat_message` with `id`, `message_id`, `encoded_message_create_event`, `encoded_message_event_signature`, and `xdk_version` as output by the helper. `add_conversation_keys` returning `UNAUTHORIZED_REQUESTING_USER` means you can't set keys there or the peer isn't on X Chat: stop and report.
+- **Thread with a conversation key:** fetch events and `conversation_key_events`, `session-encrypt` with the approved text, then `send_chat_message` with `id`, `message_id`, `encoded_message_create_event`, `encoded_message_event_signature`, and `xdk_version` (pass `xdk_version` exactly as the helper output it on every send, including replies, reactions, edits, and media). In a 1:1, `signing_keys` must hold both users' `get_users_public_keys` entries, yours included. Confirm without dumping ciphertext.
+- **No conversation key yet** (first message, or only plain messages): get both users' `get_users_public_keys` entries, `session-encrypt` with `prepare` set to `{"public_keys": [...]}` holding those entries, call `add_conversation_keys` with its output **before** `send_chat_message` (strip any `_local_*` fields), then call `send_chat_message` with `id`, `message_id`, `encoded_message_create_event`, `encoded_message_event_signature`, and `xdk_version` as output by the helper. `add_conversation_keys` returning `UNAUTHORIZED_REQUESTING_USER` means you can't set keys there or the peer isn't on X Chat: stop and report.
+- **Connected apps:** a recipient such as a brand can work through a connected app, listed in `connected_apps` on its public key entry. Each conversation key then needs a copy for the app's owner, which the helper adds as `connected_app_conversation_keys`.
+  - Whenever `session-encrypt` prints `needs_add_conversation_keys_before_send`, on a first message or on an existing thread whose key the helper replaced, call `add_conversation_keys` with `id` and every field of its `add_conversation_keys` output before `send_chat_message`.
+  - `add_conversation_keys` returning 400 `https://api.x.com/2/problems/connected-app-keys-required` means the body lacked a connected app's copy: you trimmed the key entries or dropped `connected_app_conversation_keys`. Fetch both users' keys again and redo the step once.
+  - `add_conversation_keys` returning 400 `invalid-request` with "Invalid participant keys" means a copy in the body doesn't match a user's current `connected_apps`. Fetch both users' keys again and redo the step once.
+  - `send_chat_message` returning `https://api.x.com/2/problems/recipient-key-changed` means a participant's keys or connected apps changed. Fetch both users' keys again, run `session-encrypt` again with the same text and `prepare` set to those entries, call `add_conversation_keys`, then send. Do this once; if it fails again, stop and report.
+  - If the helper prints `skipped_connected_apps`, that app's registered key is invalid and it gets no copy. Report it if a send still fails.
 
 Standalone `encrypt` fails without a conversation key; use `session-encrypt`.
 

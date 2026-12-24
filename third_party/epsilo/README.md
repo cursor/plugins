@@ -33,9 +33,8 @@ Epsilo supports OAuth 2.1 with PKCE (S256) and dynamic client registration, so t
 | --- | --- |
 | Ad data | `query_database`: run one read-only SQL SELECT over the signed-in user's ad data across every connected ad network |
 | Schema and metrics | `get_database_schema`, `describe_table`, `list_dimensions`: find tables, columns and values; `find_metric`: check a metric's definition |
-| Ad network accounts | `query_ad_network`: read the ad network connections of a workspace |
+| Ad network accounts | `query_ad_network`: read your own ad accounts live on an ad network you connected to Epsilo (Meta Ads, TikTok Ads, Google Ads) |
 | Help | `search_product_docs`: search Epsilo's product documentation |
-| Epsilo One | `open_epsilo`: open Epsilo One beside the conversation |
 
 The hosted runtime is the source of truth for tool names and schemas.
 

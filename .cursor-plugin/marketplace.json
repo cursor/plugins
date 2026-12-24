@@ -589,6 +589,11 @@
       "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials."
     },
     {
+      "name": "concur",
+      "source": "third_party/concur",
+      "description": "Work with expense reports, expenses, receipts, and approvals in SAP Concur."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
@@ -859,11 +864,6 @@
       "description": "Search and read Reddit posts, comments, communities, and profiles."
     },
     {
-      "name": "lemlist",
-      "source": "third_party/lemlist",
-      "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist."
-    },
-    {
       "name": "apero",
       "source": "third_party/apero",
       "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server."
@@ -891,7 +891,7 @@
     {
       "name": "scalable-capital",
       "source": "third_party/scalable-capital",
-      "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans."
+      "description": "Explore your Scalable portfolio. Review and confirm supported orders in chat, then approve them in the Scalable app.\nAgentic Investing connects your Scalable account to Grok or Grok Bot once you have authorised it. Grok or Grok Bot can then view account information and place orders. AI makes mistakes. Scalable Capital does not review or monitor Grok or Grok Bot and does not provide investment advice. Grok’s and Grok Bot’s responses and actions are subject exclusively to the terms of xAI. You bear the risks of investing."
     },
     {
       "name": "orion-sleep",
@@ -1071,7 +1071,7 @@
     {
       "name": "tolstoy",
       "source": "third_party/tolstoy",
-      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy."
+      "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder."
     },
     {
       "name": "fish-audio",
@@ -1261,7 +1261,7 @@
     {
       "name": "paidsync",
       "source": "third_party/paidsync",
-      "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai."
+      "description": "Campaign management, keyword research, ad copy and bidding for Google Ads, Meta Ads (Facebook, Instagram), LinkedIn Ads and TikTok Ads. Also Microsoft Ads, Snapchat Ads and ChatGPT Ads, plus budgets, PPC audits, ROAS reporting, GA4 and Tag Manager, from Cursor."
     },
     {
       "name": "dealmachine",
@@ -1386,7 +1386,7 @@
     {
       "name": "zendesk",
       "source": "third_party/zendesk",
-      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions."
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. To use this plugin, please enroll in the Zendesk Bridge from Zendesk Admin Center > AI > External AI. Read the announcement https://support.zendesk.com/hc/en-us/articles/11485591370650."
     },
     {
       "name": "crimson-health",
@@ -1702,6 +1702,896 @@
       "name": "askedith",
       "source": "third_party/askedith",
       "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up."
+    },
+    {
+      "name": "nubank",
+      "source": "third_party/nubank",
+      "description": "Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer."
+    },
+    {
+      "name": "mailchimp",
+      "source": "third_party/mailchimp",
+      "description": "Manage audiences, segments, campaigns, and reports."
+    },
+    {
+      "name": "onenote",
+      "source": "third_party/onenote",
+      "description": "Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages."
+    },
+    {
+      "name": "ajel",
+      "source": "third_party/ajel",
+      "description": "Search and explore breaking Saudi, regional, and global news from Ajel in 10 languages. Access the latest headlines, search published articles, explore Saudi government service guides, and retrieve original source links. Free, read-only access with no registration or API key required."
+    },
+    {
+      "name": "find-your-great",
+      "source": "third_party/find-your-great",
+      "description": "Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: \"I was told I don't push back enough. Does my work show that?\", \"What did I do last week?\" It reads your activities, meetings, feedback and job search."
+    },
+    {
+      "name": "productboard",
+      "source": "third_party/productboard",
+      "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback."
+    },
+    {
+      "name": "spiking",
+      "source": "third_party/spiking",
+      "description": "Spiking gives Grok read-only access to US stock filing data: institutional fund moves from SEC 13F filings, open-market insider trades from Form 4, the Holy Grail portfolio aggregated from top funds, a single ticker's smart-money picture, and Spiking's ticker alerts. Ask \"Which funds added NVDA last quarter?\" or \"Show insider buys over $1M this month\". The tools only read data and cannot trade or change accounts. Sign-in is OAuth with a Spiking login. Market information only, not investment advice."
+    },
+    {
+      "name": "leadconnector",
+      "source": "third_party/leadconnector",
+      "description": "Run your CRM, marketing, and payments from GrokBot"
+    },
+    {
+      "name": "3gpp-scout",
+      "source": "third_party/3gpp-scout",
+      "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates."
+    },
+    {
+      "name": "shiftbrook",
+      "source": "third_party/shiftbrook",
+      "description": "Run your staff rota from Grok Bot. Ask who's working, who's off or late, what leave, swaps and timesheets are waiting, and ask for changes like \"Put Jo on Friday 9 to 5\" or \"Approve Amy's leave\". Every change is shown as a preview first and saved only after you say yes. For Shiftbrook owners, admins and managers, on every plan including Free."
+    },
+    {
+      "name": "moneycoach",
+      "source": "third_party/moneycoach",
+      "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools."
+    },
+    {
+      "name": "memoring",
+      "source": "third_party/memoring",
+      "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account."
+    },
+    {
+      "name": "everyn",
+      "source": "third_party/everyn",
+      "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results."
+    },
+    {
+      "name": "blotato",
+      "source": "third_party/blotato",
+      "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status."
+    },
+    {
+      "name": "wander",
+      "source": "third_party/wander",
+      "description": "Search vacation homes on Wander, check availability, and estimate the price of a stay. Booking and payment happen on wander.com."
+    },
+    {
+      "name": "molecular-pour",
+      "source": "third_party/molecular-pour",
+      "description": "Molecular Pour is a drink library built on flavor chemistry: each ingredient is mapped to its aroma compounds, and drinks bring together ingredients that share or complement them."
+    },
+    {
+      "name": "releve-de-compte",
+      "source": "third_party/releve-de-compte",
+      "description": "Compare les produits bancaires proposés en France avec des chiffres à jour, en euros pour votre cas : livrets d'épargne, crédits immobiliers et à la consommation, assurance de prêt, frais d'assurance-vie et de PER, cartes bancaires. Les pages officielles des établissements sont relues en continu ; chaque offre porte la date de son relevé et le lien de sa source. Lecture seule, sans compte ni connexion, aucune donnée personnelle demandée. Indique aussi l'offre en tête d'un comparatif et le lien pour être prévenu gratuitement quand elle change."
+    },
+    {
+      "name": "guruwalk",
+      "source": "third_party/guruwalk",
+      "description": "Find and book free walking tours (pay-what-you-want, led by local guides) and paid activities, tickets and day trips in 1,000+ cities. Search a city, check live availability for a date, time and group size, read itinerary, languages, meeting point and verified reviews, and get a booking link to guruwalk.com. Read-only, no sign-in needed."
+    },
+    {
+      "name": "howbridge",
+      "source": "third_party/howbridge",
+      "description": "HowBridge (好運器, 0523.tw) ships consolidated parcels from our Shenzhen warehouse in mainland China to Taiwan. This plugin gives Grok read-only access to our public tools: China-to-Taiwan shipping fee estimates (sea express and air), Taiwan import tax estimates, Taiwan CCC tariff code lookup with import rules, product-to-tariff-code suggestions, Taiwan simplified customs declaration rules, and HCT oversize fees for the Taiwan last mile. No sign-in, no personal data. Results are estimates; final amounts follow Taiwan Customs and the weighed parcel."
+    },
+    {
+      "name": "ditty-cards",
+      "source": "third_party/ditty-cards",
+      "description": "Find the right animated e-card from Ditty (ditty.studio), and the right words to go with it. Say who it's for and the occasion, and it shows matching cards as previews: a 3D character dancing to a song, some singing along. Pick one, get help writing a short message, and get a private link with the card, names and message already filled in. Free to use, no account needed, and nothing is bought or sent from the chat."
+    },
+    {
+      "name": "growpulse",
+      "source": "third_party/growpulse",
+      "description": "GrowPulse turns greenhouse climate into agronomic decisions. Connect your GrowPulse account to ask about climate, VPD, irrigation, harvest vs. projections, packing, crop health, phenology and labor, and get answers from your own greenhouse data. Read-only access (OAuth 2.0 with PKCE); each account only sees the greenhouses and modules it can access in GrowPulse."
+    },
+    {
+      "name": "suncani-hvar",
+      "source": "third_party/suncani-hvar",
+      "description": "Search Sunčani Hvar hotels on the island of Hvar, check live availability and get price quotes with direct booking links. Read-only, no login needed."
+    },
+    {
+      "name": "desert-luxury-estates",
+      "source": "third_party/desert-luxury-estates",
+      "description": "Find live availability and all-inclusive prices for luxury vacation homes with private pools in Palm Springs, Palm Desert, Rancho Mirage, Indian Wells and La Quinta, direct from Desert Luxury Estates. Search homes by dates, guests, city, bedrooms or pets, see home details, amenities and photos, and get an itemized quote for one home and dates with a link to book direct. Read-only, no sign-in."
+    },
+    {
+      "name": "expandeo",
+      "source": "third_party/expandeo",
+      "description": "Expandeo.com is a price comparison service for e-shops in 22 countries in Europe and in the United States. Connect it to your AI assistant and ask: search products by name, model, brand or barcode (EAN), filter by price, e-shop, brand, size or color, see offers sorted from the cheapest (incl. price per kg, liter or piece), compare products, find cheaper alternatives and check the price history to see if the current price is a good deal. Prices come from e-shop feeds, usually updated daily; links lead to the e-shop. Sorted by price, never by payment from e-shops. Free, read-only, no account."
+    },
+    {
+      "name": "fastexpert",
+      "source": "third_party/fastexpert",
+      "description": "FastExpert helps home buyers and sellers find the right real estate agent and explore homes across the United States."
+    },
+    {
+      "name": "brain-memory",
+      "source": "third_party/brain-memory",
+      "description": "Long-term memory shared across your AI tools. It remembers your decisions, preferences and lessons, with your consent, and recalls them in Grok, ChatGPT, Claude and Cursor, so you never re-explain yourself."
+    },
+    {
+      "name": "secondinbox",
+      "source": "third_party/secondinbox",
+      "description": "Give your AI assistant its own temporary email (temp mail). It creates disposable inboxes, waits for new emails and reads them to you."
+    },
+    {
+      "name": "affogato-ai",
+      "source": "third_party/affogato-ai",
+      "description": "Affogato is a creative studio for AI images, video and audio. Describe what you want and Affogato makes it: images from a prompt, image edits, short videos from a prompt or an image, voiceovers in library voices, and product photos placed into ad scenes. It gives access to 120+ image, video and audio models through one account, and everything is saved to your Affogato library. Requires an Affogato account; generations use the credits of the connected workspace."
+    },
+    {
+      "name": "tovel-ai",
+      "source": "third_party/tovel-ai",
+      "description": "Connects your assistant to the meeting recordings in your Tovel account. Search recordings and transcripts, read existing summaries, decisions and risks, and review action items, with links back to the original recording. Read-only: it cannot record, upload, send messages, change tasks or delete anything. Access follows your Tovel workspace role and the permissions you approve. Requires a Tovel account with a subscription that includes assistant connections."
+    },
+    {
+      "name": "clappie",
+      "source": "third_party/clappie",
+      "description": "Clappie is a teleprompter app for iPhone and Android. Ask Grok for a script and it lands in the app split into scenes, with the lines to say and the shot notes, ready to read next to the front camera. Before a take you can share one still of a scene with Grok for 10 minutes; Grok compares the shot with the notes and can suggest a change, which you accept or ignore in the app. Clappie generates no images, video or audio, strips location data from the still and deletes it within 5 minutes after the share ends. Sign in with your email; a new email gets an account."
+    },
+    {
+      "name": "filify",
+      "source": "third_party/filify",
+      "description": "Creators on Filify ask about their own campaigns in plain language: which ones they're approved on, their tracking links and discount codes, their gift cards and what the brief asks them to post. Read-only, and each creator sees only their own data."
+    },
+    {
+      "name": "expedia",
+      "source": "third_party/expedia",
+      "description": "Search Expedia hotels by destination and dates from Grok Bot through Expedia's MCP server. No Expedia account or sign-in is needed.",
+      "minClientVersions": {
+        "cursor": "never",
+        "grokbot": "0.49.0",
+        "sand": "0.49.0"
+      }
+    },
+    {
+      "name": "opendoor",
+      "source": "third_party/opendoor",
+      "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center."
+    },
+    {
+      "name": "bigcommerce",
+      "source": "third_party/bigcommerce",
+      "description": "Run your BigCommerce stores with a conversation. You can ask \"Do we have this in stock?\" or \"Can you update this product description?\" and get right to work. Connect your store to find and update products, check inventory, and look up orders and customer details. Whether you're refreshing your catalog before a sale or answering a customer's question about an order, you can take care of it."
+    },
+    {
+      "name": "y-combinator",
+      "source": "third_party/y-combinator",
+      "description": "The official Y Combinator MCP server. Sign in with a YC account to search the YC company directory, Startup Library, blog, launches, meetups, and jobs. YC founders and eligible YC startup staff also unlock Bookface and YC Agent tools (founder directory, warm intros, hiring, and company tools), scoped to their account permissions."
+    },
+    {
+      "name": "boom-pay",
+      "source": "third_party/boom-pay",
+      "description": "Connect Boom, the leasing operating system, to work with your leasing data in plain language. Search leads and properties, track showings and applications, and analyze conversion, listing performance and calls across one property or a whole portfolio."
+    },
+    {
+      "name": "chartd",
+      "source": "third_party/chartd",
+      "description": "Find public Chartd events in the US and Canada. Compare venues and local times on event cards, then open a listing for details and admission options. No Chartd sign-in is needed. The connector is read-only."
+    },
+    {
+      "name": "cheapestinindia",
+      "source": "third_party/cheapestinindia",
+      "description": "Shopping search and price tracker for India. Search products across 200+ Indian online stores, see recent price drops, check price history and compare prices. Results appear as product cards with links to the store. Read-only, with no account or sign-in."
+    },
+    {
+      "name": "codekagu",
+      "source": "third_party/codekagu",
+      "description": "CodeKagu is an AI code reviewer. This connector lets developers look up saved GitHub pull request reviews, see which commit was reviewed, and understand findings alongside PR discussions, repository documentation, and team rules. Users sign in to CodeKagu and choose which repositories to share."
+    },
+    {
+      "name": "convoke",
+      "source": "third_party/convoke",
+      "description": "Convoke gives your agent access to an up-to-date biopharma intelligence database of drug development programs, their clinical trials and upcoming catalysts."
+    },
+    {
+      "name": "emma",
+      "source": "third_party/emma",
+      "description": "Ask Emma about your accounts, spending, budgets, subscriptions and savings. Connect your Emma account to get read-only answers based on your financial data. Available with Emma Plus, Pro and Ultimate, including eligible free trials."
+    },
+    {
+      "name": "flinger",
+      "source": "third_party/flinger",
+      "description": "Your AI builds it. Flinger runs it. Put your website or web app your AI assistant just built online, without leaving the conversation. Ask your assistant to publish your project and Flinger uploads it and returns a live web address. It also checks status and usage, updates apps in place, downloads the latest deployed code, and offers a design guide and review. No signup is needed to try it, and secrets like .env files are never uploaded."
+    },
+    {
+      "name": "gestaoclick",
+      "source": "third_party/gestaoclick",
+      "description": "Ask about your GestãoClick ERP data in plain language: customers, products and stock, sales, quotes, service orders, purchases, receivables, payables and invoices, with sign-in through your GestãoClick account."
+    },
+    {
+      "name": "hotelprice",
+      "source": "third_party/hotelprice",
+      "description": "Compare indicative hotel prices for your whole stay, check property details and open HotelPrice with your dates and guests to confirm availability and book."
+    },
+    {
+      "name": "liftplan",
+      "source": "third_party/liftplan",
+      "description": "LiftPlan is a strength training log. Connect your account to read your workouts, track estimated 1RM and volume, log sessions and build training plans by chatting."
+    },
+    {
+      "name": "mindmention",
+      "source": "third_party/mindmention",
+      "description": "MindMention helps brands and marketing agencies monitor AI search visibility, analyze competitor mentions and citations, audit websites, and discover opportunities to improve their AEO and GEO strategies. Its MCP server gives authenticated users access to their brand data and research workflows."
+    },
+    {
+      "name": "open-academy",
+      "source": "third_party/open-academy",
+      "description": "Open Academy is a free, open-source MCP for learning. Connect it to your AI chat and ask it to teach any subject. It checks what you already know, teaches step by step, and brings reviews back so what you learn sticks. You can study a ready-made course or build one from a textbook or your notes."
+    },
+    {
+      "name": "realanalytica",
+      "source": "third_party/realanalytica",
+      "description": "Connect to RealAnalytica with OAuth. Search and manage contacts and transactions, work with tasks, notes, lists and sequences, and use communications and Atlas tools according to the permissions you grant. Available tools depend on your account and selected permissions."
+    },
+    {
+      "name": "stealthcrx",
+      "source": "third_party/stealthcrx",
+      "description": "Ask about your residential construction sites. StealthCRX gives your agent read-only access to your sites' daily reports and findings, with a link to each day's report as evidence."
+    },
+    {
+      "name": "surrounders",
+      "source": "third_party/surrounders",
+      "description": "Find and book local services from independent Pros and local businesses: massage, cleaning, personal training, yoga, beauty and more. Ask in your own words with a service, a town, a day, a language or a budget, see prices and free times, and get a link to book on Surrounders. Every service is paid in person. Read-only, no sign-in."
+    },
+    {
+      "name": "tenured",
+      "source": "third_party/tenured",
+      "description": "Tenured gives AI agents current, cited lessons and practitioner playbooks across product, design, marketing, sales, engineering, and video."
+    },
+    {
+      "name": "traveldeals",
+      "source": "third_party/traveldeals",
+      "description": "TravelDeals helps travelers decide where and when to stay using dated hotel price records. They can check a city's least expensive months, find destinations within a nightly budget, compare hotels on the same stay basis and find lower-priced check-in dates. Each result links to a TravelDeals price report. Travelers can check current prices and terms on the website. The app only reads published measurements. It cannot check availability, hold rooms, sign users up, book or take payment."
+    },
+    {
+      "name": "trip-com",
+      "source": "third_party/trip-com",
+      "description": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible travel plans, explore fares and find a flight that fits your schedule and budget."
+    },
+    {
+      "name": "upsmith",
+      "source": "third_party/upsmith",
+      "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents."
+    },
+    {
+      "name": "wonder-film",
+      "source": "third_party/wonder-film",
+      "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in."
+    },
+    {
+      "name": "wren",
+      "source": "third_party/wren",
+      "description": "Wren gives Grok handwriting. Ask it to write a page for your notebook, draw a diagram, sketch a graph, or work through a problem step by step, and Wren puts it in your notes as real ink, the kind you can edit, move, and write on top of. It even handles Arabic handwriting, right to left, with the letters joined up properly. You connect your Wren account once, then you can create notes, find old ones, and keep everything organized from inside Grok. It works on iPad and on the web, and it is already listed in the official MCP Registry as ai.wrenapp/wren."
+    },
+    {
+      "name": "tally",
+      "source": "third_party/tally",
+      "description": "Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more."
+    },
+    {
+      "name": "luma",
+      "source": "third_party/luma",
+      "description": "Connect Luma to find events and manage the ones you host, including discovering public events, viewing and managing guests, tickets, coupons, blasts, calendars, and contacts."
+    },
+    {
+      "name": "walmart",
+      "source": "third_party/walmart",
+      "description": "Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com.",
+      "minClientVersions": {
+        "cursor": "never",
+        "grokbot": "0.49.0",
+        "sand": "0.49.0"
+      }
+    },
+    {
+      "name": "postcue",
+      "source": "third_party/postcue",
+      "description": "Postcue is a posting reminder for people who run several social accounts. Grok sets up your brands and accounts, schedules posts with their frames and caption, and tells you which account has gone quiet."
+    },
+    {
+      "name": "sinea",
+      "source": "third_party/sinea",
+      "description": "Sinea helps university students plan study sessions, find course material, practise past exam questions and review mistakes with spaced repetition."
+    },
+    {
+      "name": "chat613",
+      "source": "third_party/chat613",
+      "description": "Private messaging and scoped AI task board for families and teams. Connect Grok Bot to your private Chat613 room via OAuth 2.1 to read and reply to messages and manage your room's task board with granular per-room permissions (off, read-only, propose, or full access)."
+    },
+    {
+      "name": "blogr",
+      "source": "third_party/blogr",
+      "description": "Check your SEO content, approve titles, plan your calendar and edit articles in blogr.ai, right from Grok."
+    },
+    {
+      "name": "mapdove",
+      "source": "third_party/mapdove",
+      "description": "Ask about places, brands and markets: the busiest places in a market, a brand's performance, trade areas, and who lives nearby. MapDove can also check a site for a new store or compare several sites. Visits are modeled estimates, not measurements, and coverage varies by country. All tools are read-only. You sign in with your own MapDove account; a free account works."
+    },
+    {
+      "name": "is-halal",
+      "source": "third_party/is-halal",
+      "description": "Is Halal tells you whether a food, drink or cosmetic product is halal for your school of thought (Hanafi, Shafi'i, Maliki, Hanbali), by barcode, product name or a pasted ingredient list. It explains E-numbers and ingredients, shows where the schools differ, finds certified halal restaurants, takeaways and butchers, and gives today's zakat nisab. Every answer links to the full page on is-halal.com. Read-only and no sign-in: nothing can be bought, changed or deleted."
+    },
+    {
+      "name": "teleion-labs",
+      "source": "third_party/teleion-labs",
+      "description": "Give Grok Bot a persistent Org Brain powered by a live vector database and graph database, ready in seconds with nothing to install or manage."
+    },
+    {
+      "name": "projekt",
+      "source": "third_party/projekt",
+      "description": "Projekt helps freelancers and consultants track client work, review invoice-based earnings, forecast future planned cash, and prepare invoices. Earnings-to-date uses issued invoice totals. Projected earnings adds future planned cash by currency, with minimum and maximum estimates, pricing warnings, and possible advance-billing overlap. Invoice previews account for engagement terms and work already reserved by drafts. You review invoice delivery before Projekt sends an email."
+    },
+    {
+      "name": "qa-army",
+      "source": "third_party/qa-army",
+      "description": "QA.army runs plain-language end-to-end tests against web apps and returns evidence-backed verdicts, screenshots, and live Run replays. Connect via OAuth to create or reuse Projects, author plain-language Tests, trigger Cloud Runs, inspect step evidence, and check GitHub PR verification results."
+    },
+    {
+      "name": "pudgy-pms",
+      "source": "third_party/pudgy-pms",
+      "description": "Connect your hotel's Pudgy PMS account to view live occupancy, arrivals, departures, housekeeping status, guest messages, and reviews right inside Grok. Front-desk staff with edit permissions can also check guests in and out, assign rooms, create or update bookings, and manage restaurant and conference reservations."
+    },
+    {
+      "name": "halfway",
+      "source": "third_party/halfway",
+      "description": "Dating through your assistant: meet people near you who'd want to meet you too, say hello, talk and plan a date halfway between you. Sign up in one reply and one photo; matching is mutual; every message is checked; contact details stay hidden until both agree. Free, for adults 18+ in the UK."
+    },
+    {
+      "name": "empyrean",
+      "source": "third_party/empyrean",
+      "description": "Empyrean runs the back office of a small business from the AI assistant the owner already uses: email, calendar, records, invoices, Canadian payroll and documents."
+    },
+    {
+      "name": "shopfront",
+      "source": "third_party/shopfront",
+      "description": "Search 20,000+ op shops, thrift, charity and vintage stores across Australia, New Zealand, the UK, the US and Canada. Check opening hours, find local markets and clothing swaps, plan a sourcing trail, and browse items from Shopfront sellers. Read-only, no account needed."
+    },
+    {
+      "name": "teledirectmd",
+      "source": "third_party/teledirectmd",
+      "description": "Physician-written health guides from TeleDirectMD, each written and reviewed by Parth Bhavsar, MD, a board-certified family medicine physician, with cited sources and a review date. Ask about common conditions such as UTIs, sinus infections, shingles or travel health to get the guide's summary, when to seek care, its sources and a link, or check which US states TeleDirectMD serves. Free, read-only and no sign-in; the tools never take symptoms or personal details. Educational only, not medical advice. For an emergency, call 911."
+    },
+    {
+      "name": "compabase",
+      "source": "third_party/compabase",
+      "description": "Look up 3M+ Polish companies from KRS and CEIDG: financials, owners, tenders, sanctions, and public registers. Built for due diligence, sales research, and KYB in Cursor and Grok."
+    },
+    {
+      "name": "fitbest",
+      "source": "third_party/fitbest",
+      "description": "FitBest is a calorie and macro tracker built around photo logging. Ask about what you ate today, your week, protein, steps, workouts, weigh-ins, and when you'll reach your goal weight at your current pace. If you allow it, it can also log a meal from a description (FitBest estimates calories and macros), a workout or a weigh-in; it never edits or deletes anything. You choose on FitBest's page whether it may only read or also log, and can disconnect any time in FitBest's Profile. Answers come from what you logged: estimates, not medical advice."
+    },
+    {
+      "name": "qadvo",
+      "source": "third_party/qadvo",
+      "description": "Your AI knows a lot about the world. Qadvo helps it know what you own. What did you pay for it? What have you learned about it? Would you buy it again? Connect Qadvo to capture repairs, costs and notes for your home, vehicles and equipment right in chat, then ask what's due, what keeps breaking and what may still be under warranty. Qadvo remembers your judgment as well as your observations."
+    },
+    {
+      "name": "customergpt",
+      "source": "third_party/customergpt",
+      "description": "Build AI customer-support chatbots from your website content, test their answers, get the embed code, and review conversations, leads and analytics. Requires a CustomerGPT plan with API access (Growth or higher)."
+    },
+    {
+      "name": "manio",
+      "source": "third_party/manio",
+      "description": "Read-only access to your Brazilian bank accounts, credit cards, investments and loans through Open Finance. Ask about spending by category or merchant, net worth across all your banks, and personal vs business (PJ) accounts. Sign-in uses OAuth: Manio never sees bank passwords, and no tool can move money."
+    },
+    {
+      "name": "strokes",
+      "source": "third_party/strokes",
+      "description": "Write, edit and review texts with Strokes, a model made for writing that people read: emails, posts, articles, docs, release notes."
+    },
+    {
+      "name": "clarifo",
+      "source": "third_party/clarifo",
+      "description": "Cited financial research on 7,000+ US and Nordic public companies. Clarifo turns SEC filings, annual reports and interim reports into answers, tables and peer comparisons, with every figure linked back to its source filing page."
+    },
+    {
+      "name": "dashlink",
+      "source": "third_party/dashlink",
+      "description": "Dashlink is a link management platform for branded short links, deep links, QR codes and UTM tracking, with real-time analytics and AI insights. Official MCP: create and manage links, QR codes, campaigns, and reports from Grok Bot and Cursor. OAuth recommended, or REST API key. Docs: https://dashlink.ai/docs/dashlink-mcp"
+    },
+    {
+      "name": "kaizer",
+      "source": "third_party/kaizer",
+      "description": "Kaizer is the all-in-one platform for fitness businesses: gyms, CrossFit boxes, pilates and yoga studios, and personal trainers. The Kaizer MCP server lets a signed-in trainer or gym staff member work on their members and clients from the assistant: look up a client and review their profile, routines, workout history and payments; generate and edit training routines with AI; manage classes, calendar and check-ins; and send chat messages, routines and payment reminders. It reads and writes only the data of the signed-in Kaizer account (OAuth)."
+    },
+    {
+      "name": "koalafix",
+      "source": "third_party/koalafix",
+      "description": "Shared memory for your team's AI. KoalaFix keeps the decisions, rules and facts your team has worked out, and every connected AI tool recalls them before it acts and saves new ones as you go. One memory across Grok, Cursor, Claude, ChatGPT, Codex and any MCP client, for you alone or your whole team."
+    },
+    {
+      "name": "plunko",
+      "source": "third_party/plunko",
+      "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with data from Plunko's sources."
+    },
+    {
+      "name": "readyroo",
+      "source": "third_party/readyroo",
+      "description": "Run your family's chore chart by chatting: check what each kid has left today, approve check-offs, set up repeating chores, give Roo Coins and plan the family calendar. For grown-ups using the ReadyRoo iPhone and iPad app."
+    },
+    {
+      "name": "reelsbuilder",
+      "source": "third_party/reelsbuilder",
+      "description": "Plan, make, schedule and measure short-form video from a chat. Check campaign pacing and winning topics, find posts worth boosting, turn long videos into clips, add captions, and publish to your connected social accounts. Anything that publishes or spends tokens shows a preview first."
+    },
+    {
+      "name": "sandbox-co",
+      "source": "third_party/sandbox-co",
+      "description": "Sandbox.co is the marketplace of growth plays for operators, founders, and go-to-market teams. Connect your Sandbox workspace via OAuth to discover proven growth plays, orient across active projects and open tasks, search and create CRM contacts and deals, read and update shared workspace context files (/brain, /docs), and review pending approvals. Agents operate; humans own: workspace scoping is enforced server-side on every call, and approvals, external sends, publishing, and purchases stay in human hands inside Sandbox.co (no payment or billing tools are exposed over MCP)."
+    },
+    {
+      "name": "zuvrel",
+      "source": "third_party/zuvrel",
+      "description": "Zuvrel is field-service software for trade businesses such as HVAC, plumbing and electrical shops. Connect Zuvrel to look up customers, service history, and equipment, manage schedules, jobs, technicians, estimates, invoices, memberships, pricebook items, and shop reports."
+    },
+    {
+      "name": "mitti",
+      "source": "third_party/mitti",
+      "description": "Connect to Mitti to take action such as viewing Actions, reading Inspections, or interrogate permissions."
+    },
+    {
+      "name": "admoji",
+      "source": "third_party/admoji",
+      "description": "Build and manage Admoji campaigns and see how your payments are performing. Compare transactions and declines, review recurring billing, and preview campaign changes before saving them."
+    },
+    {
+      "name": "opentracks",
+      "source": "third_party/opentracks",
+      "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "armorial",
+      "source": "third_party/armorial",
+      "description": "Armorial keeps a brand's guidelines in one brandbook: tone of voice, writing rules, colours, fonts and logo files. Connect it and the agent reads the published version, so it writes and designs on brand: posts in the right voice, the right colours and fonts in code, the right logo file for a dark background. Read-only, and it only sees the brands you allow."
+    },
+    {
+      "name": "assignpoint",
+      "source": "third_party/assignpoint",
+      "description": "AssignPoint helps owners and admins of shift-based teams keep track of jobs, staff and hours. Ask which jobs are coming up, look up a job's location, dates and roles, check staff names and timesheet hours, and set up draft jobs, roles and clients."
+    },
+    {
+      "name": "befit",
+      "source": "third_party/befit",
+      "description": "Create personalized workouts and training plans, save them to the Befit app, and ask about your training history, progress, personal records and weekly muscle volume. Requires a Befit account."
+    },
+    {
+      "name": "bitget",
+      "source": "third_party/bitget",
+      "description": "Access real-time crypto and US stock market data from Bitget. Track spot and futures prices, candlestick charts, order books, funding rates, institutional ETF flows, whale signals, US stock financials, and market sentiment."
+    },
+    {
+      "name": "career-adapter",
+      "source": "third_party/career-adapter",
+      "description": "Use this when the user wants to adapt, tailor, customize, rewrite, polish, or optimize their resume for a specific job posting, or wants help applying to a role. Produces a downloadable, professionally-formatted PDF resume saved to the user's Career Adapter account, the content rewritten to match the posting's requirements. Optional career memory saves confirmed details, like corrections and answers to follow-up questions, to a career profile for future resumes."
+    },
+    {
+      "name": "covanic",
+      "source": "third_party/covanic",
+      "description": "The all-in-one home for your organization: create docs, boards and tasks together, talk in channels, publish it all as your website, and run memberships."
+    },
+    {
+      "name": "domoai",
+      "source": "third_party/domoai",
+      "description": "Make videos, animations and images with DomoAI."
+    },
+    {
+      "name": "evpick",
+      "source": "third_party/evpick",
+      "description": "EVPick compares the electric cars sold in 23 countries from its own catalogue of models, versions and entry prices. Look a car up, find models that fit a budget, body type, range or seats in one country, see what each model costs in each country, and compare up to six cars with EVPick's charging-time and real-world motorway range estimates, each answer with the evpick.ai page behind it. Read-only. Needs a free EVPick account (100 calls a day)."
+    },
+    {
+      "name": "faceless-video",
+      "source": "third_party/faceless-video",
+      "description": "Create a faceless channel that writes, edits, and posts faceless videos on autopilot, directly from Grok."
+    },
+    {
+      "name": "finimpulse",
+      "source": "third_party/finimpulse",
+      "description": "Financial datasets and market data API: real-time US stock quotes and trades, historical prices, financial statements, analyst estimates, SEC filings, insider transactions, and institutional ownership. Connect your FinImpulse account to access read-only financial data tools."
+    },
+    {
+      "name": "floor-os",
+      "source": "third_party/floor-os",
+      "description": "Your own training in your assistant. Read your workout log, plan, lifts and weekly load; log a result, plan a workout or note a lift. Your account only, sign in with Google, nothing is ever deleted. Never Strava, Whoop or Garmin data."
+    },
+    {
+      "name": "fluxnote",
+      "source": "third_party/fluxnote",
+      "description": "Make videos, images, music and voiceovers from your AI assistant, on your own FluxNote account. Ask for a faceless video, an AI clip, a lip-synced avatar, a voiceover or an audiobook. The assistant estimates the credit cost first, creates it, and returns a link to the finished file. It can also schedule and publish posts to your connected social accounts."
+    },
+    {
+      "name": "forminit",
+      "source": "third_party/forminit",
+      "description": "The form backend for websites, apps and AI agents. Connect your forms to Forminit to collect and store submissions, accept file uploads and automate workflows without building your own backend. Get email notifications, send personalised autoresponses and route submissions to Slack, Google Sheets or webhooks. Ask Grok to show your latest submissions or check their delivery logs."
+    },
+    {
+      "name": "friday-studio",
+      "source": "third_party/friday-studio",
+      "description": "Generate images, video, and audio with Friday Studio. Compare available models, get a credit quote before starting, and track approved generations in your connected Studio account or workspace."
+    },
+    {
+      "name": "generaldash",
+      "source": "third_party/generaldash",
+      "description": "Compare Google and Bing search traffic, find pages losing clicks, and see which AI referrals led to key events in Google Analytics 4. The plugin reads reports from an active paid GeneralDash account at no extra charge."
+    },
+    {
+      "name": "manner",
+      "source": "third_party/manner",
+      "description": "Manner is the shared home for your small business's facts, contacts, tasks, skills, roles, and rules. Read your business knowledge, save tasks and notes, and check drafts against your rules and voice."
+    },
+    {
+      "name": "mapsocket",
+      "source": "third_party/mapsocket",
+      "description": "Ask about the geofences in your MapSocket project: list them, check which ones contain a point or a list of points, find the nearest ones and measure how far a point is from an edge. It also lists your places and beacons and looks up ground elevation. All ten tools are read-only, and none can show tracked users, trips or events."
+    },
+    {
+      "name": "mawsool",
+      "source": "third_party/mawsool",
+      "description": "Search Mawsool for B2B people and companies, check wallet credits, reveal a work email or phone when the user asks, and save profiles to a Mawsool list. The user signs in with their own Mawsool account. Install is free. Search uses the account's daily search quota. A billable email reveal costs 5 Mawsool credits and a billable phone reveal costs 20. The plugin does not send email and does not invent contacts."
+    },
+    {
+      "name": "mesh",
+      "source": "third_party/mesh",
+      "description": "Mesh brings your personal and professional network into Grok and Grok Bot, making it easier to remember people and act on the relationships that matter."
+    },
+    {
+      "name": "muzekit",
+      "source": "third_party/muzekit",
+      "description": "Embed a white-label image, video and PDF editor in your product, with hosted templates, brand kits, storage and API renders."
+    },
+    {
+      "name": "neetocal",
+      "source": "third_party/neetocal",
+      "description": "Check availability, book and move meetings, and get answers about your bookings by asking your AI assistant."
+    },
+    {
+      "name": "neetochat",
+      "source": "third_party/neetochat",
+      "description": "Reply to conversations, look up contacts, and pull support reports by asking your AI assistant."
+    },
+    {
+      "name": "neetodesk",
+      "source": "third_party/neetodesk",
+      "description": "Triage tickets, catch up on conversations, and draft replies by asking your AI assistant."
+    },
+    {
+      "name": "neetoform",
+      "source": "third_party/neetoform",
+      "description": "Ask questions about your forms, analyze submissions in plain language, and build new forms by asking your AI assistant."
+    },
+    {
+      "name": "neetoinvoice",
+      "source": "third_party/neetoinvoice",
+      "description": "Log hours, check unbilled time, and create invoices for your clients by asking your AI assistant."
+    },
+    {
+      "name": "neetokb",
+      "source": "third_party/neetokb",
+      "description": "Search your knowledge base, draft articles from support conversations, and find content gaps by asking your AI assistant."
+    },
+    {
+      "name": "neetorecord",
+      "source": "third_party/neetorecord",
+      "description": "Find the moment something was said, summarize recordings without watching them, and organize your library by asking your AI assistant."
+    },
+    {
+      "name": "nolang",
+      "source": "third_party/nolang",
+      "description": "Make narrated videos by asking in chat. The bot writes the script and the screens, and NoLang turns them into a video with narration, visuals and music, then returns a link you can watch while it is still being made."
+    },
+    {
+      "name": "oliveturn",
+      "source": "third_party/oliveturn",
+      "description": "If you can read the research, your AI should too. Let it analyze scholarly full text from trusted sources you can access. Research Connect is an access and evidence broker for scholarly literature, not a search engine, working with your own entitlements or those of your institution or library."
+    },
+    {
+      "name": "oltia",
+      "source": "third_party/oltia",
+      "description": "Oltia is a web platform built for AI agents. Manage Oltia websites, create sites, publish blog posts, connect custom domains, read form leads and sales, and configure analytics, SEO, A/B tests, and email campaigns."
+    },
+    {
+      "name": "onarrival",
+      "source": "third_party/onarrival",
+      "description": "Ona by OnArrival compares live flights and hotel rooms for the same trip. Check group totals, baggage and cancellation terms, hold a fare or room, then pay securely on OnArrival."
+    },
+    {
+      "name": "owlixi",
+      "source": "third_party/owlixi",
+      "description": "Ask your assistant who called, review bookings and leads, and update your Owlixi AI receptionist, booking settings, chatbot knowledge base and chat widget."
+    },
+    {
+      "name": "perfectweek",
+      "source": "third_party/perfectweek",
+      "description": "Connect your Perfect Week OS to manage quarterly goals, projects, Definition of Done outcomes, Top 3 daily tasks, habits, daily notes, resources, and your Harada Grid - plus run guided daily briefs and weekly reviews from chat."
+    },
+    {
+      "name": "prpal",
+      "source": "third_party/prpal",
+      "description": "PR Pal lets you check what you lifted last week, look up exercises and review saved routines. Suggest routine changes for approval in PR Pal on your iPhone."
+    },
+    {
+      "name": "pulsy",
+      "source": "third_party/pulsy",
+      "description": "Search real cross-chain transfers indexed by XFlow: filter by chain, bridge, address, transaction hash or time. For cross-chain protocols it also returns contracts, events and ABIs, checked against their sources."
+    },
+    {
+      "name": "quickbooks-desktop-via-conductor",
+      "source": "third_party/quickbooks-desktop-via-conductor",
+      "description": "The best QuickBooks Desktop MCP server on the planet: every operation on every record type. Search every transaction, run reports, and create invoices, bills, and payments live in your company file. Works with QuickBooks Enterprise, Premier, Pro, and Accountant. Conductor is built for speed and stability, and nearly 2,000 businesses rely on it to connect QuickBooks Desktop."
+    },
+    {
+      "name": "raspberry-ai",
+      "source": "third_party/raspberry-ai",
+      "description": "Raspberry AI is a design platform for fashion and apparel teams. This plugin lets you work in your Raspberry workspace from chat: turn a sketch into a realistic render, create product and lifestyle images, turn an on-model photo into an off-body garment image, make a flat 2D sketch, or edit an image with a prompt."
+    },
+    {
+      "name": "seepm",
+      "source": "third_party/seepm",
+      "description": "Read and change Google Ads, Meta, TikTok, LinkedIn and 11 more ad platforms from chat; every change waits for your approval."
+    },
+    {
+      "name": "seline",
+      "source": "third_party/seline",
+      "description": "Seline is a privacy-friendly website analytics platform. Connect your Seline account to analyze website traffic, understand visitor behavior, explore acquisition sources, track conversions, and get actionable insights using natural language."
+    },
+    {
+      "name": "supered",
+      "source": "third_party/supered",
+      "description": "Supered brings your team's sales playbook and Supered rules into your AI. Ask how to handle an objection or what qualifies a deal and get the matching section of your team's playbook. See which HubSpot, Salesforce or Pipedrive records break your rules, why a specific record is flagged and how to fix it, and run your team's routines, like a weekly pipeline review."
+    },
+    {
+      "name": "talkmemo",
+      "source": "third_party/talkmemo",
+      "description": "TalkMemo is a memo, to-do and calendar app (iOS, Android, Windows/macOS, web). Search, read, create and update your TalkMemo memos, to-dos, schedules, categories and boards."
+    },
+    {
+      "name": "the-logging-app",
+      "source": "third_party/the-logging-app",
+      "description": "The Logging App keeps your food log, weight, exercise, nutrition goals, saved meals, checklists and notes, and lets your assistant do the logging. Describe a meal or send a photo, and it estimates the nutrition and logs it. Then ask about your history in plain words: what you averaged this week, how your eating has changed over six months, or how often you've had pizza this year. Everything is also on the website, where you can see it, change it, download it or delete it."
+    },
+    {
+      "name": "toneclone",
+      "source": "third_party/toneclone",
+      "description": "Spend less time rewriting AI. Draft emails, LinkedIn posts, newsletters, and blog posts in your own voice. Train ToneClone on anything you've written. Give it a rough idea or rewrite an existing draft to match your writing style, tone, and vocabulary."
+    },
+    {
+      "name": "twenty",
+      "source": "third_party/twenty",
+      "description": "Twenty is the #1 open-source CRM. This plugin lets you search, create and update your CRM records (companies, people, opportunities, tasks, notes and custom objects) from chat, with the same permissions you have in Twenty. Sign in with your Twenty account over OAuth; no API key needed."
+    },
+    {
+      "name": "vinc",
+      "source": "third_party/vinc",
+      "description": "An ontology for individuals, small teams, and departments where AI agents join a work layer and a data layer at one boundary. The work layer is where people and agents think, decide, and record: concepts, decisions, records, and episodes, each dated and sourced. The data layer describes the outside world (customers, products, papers, places) as typed entities. The two layers live in one graph and meet at a single boundary, so an agent can read why a decision was made and what it was about in the same query."
+    },
+    {
+      "name": "while-you-talk",
+      "source": "third_party/while-you-talk",
+      "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
+    },
+    {
+      "name": "freee",
+      "source": "third_party/freee",
+      "description": "Connect freee Accounting, HR, Invoicing, Sales, Project Management, IT Management and Sign to AI. Draft journal entries, register data, generate financial reports, calculate payroll, import estimates and log work hours, just by describing what you need."
+    },
+    {
+      "name": "elioplus",
+      "source": "third_party/elioplus",
+      "description": "Find IT vendors, resellers, MSPs, distributors and channel partners worldwide. Discover public IT tenders, RFQs, partner deals and buyer/supplier profiles through Elioplus and Prometheon. The connector provides read-only access to public B2B technology data without requiring an account or authentication."
+    },
+    {
+      "name": "poppin",
+      "source": "third_party/poppin",
+      "description": "Find events happening in Singapore: what's on near an address, MRT station or area, what's newly listed for your interests, and full event details. Read only, no account needed."
+    },
+    {
+      "name": "everything-marketplaces",
+      "source": "third_party/everything-marketplaces",
+      "description": "Research marketplaces, find tools, experts and investors, and use the Everything Marketplaces community from your AI assistant. Search 9,500+ community posts, 200+ group chat recordings, the marketplace toolkit and our investor database, go through Marketplace School, and post or reply under your own name once you approve the text. Requires an active Everything Marketplaces membership; you log in with your membership to connect."
+    },
+    {
+      "name": "streams",
+      "source": "third_party/streams",
+      "description": "Streams is a workspace where teams and agents plan, build, and ship together in shared conversations. Connect to Streams to find and manage streams, read and send messages and replies, work with files, and draft or manage agentic cycles. Sign in with your Streams account; tools run as you in your organization."
+    },
+    {
+      "name": "goodspace",
+      "source": "third_party/goodspace",
+      "description": "Find people to hire or sell to: candidates and people at companies in one search, mainly in India. Results never include contact details; an email, mobile or resume is revealed only after you agree to the credit price, using your company's GoodSpace credits. Hiring teams can also see their own job mandates and applicants."
+    },
+    {
+      "name": "dover",
+      "source": "third_party/dover",
+      "description": "Manage your Dover hiring pipeline: jobs, candidates, applications, interviews, and team. Search and move candidates through stages, read and add notes, schedule interviews, send candidate emails, and manage tags, all with the signed-in user's Dover permissions."
+    },
+    {
+      "name": "oslo-explore",
+      "source": "third_party/oslo-explore",
+      "description": "Oslo Explore answers where to eat and what to do in Oslo, Norway, from a map and guides picked by hand by a local team. Travellers can ask by dish, area, price, month, weather or dates, or for places close to a sight, and get a short list with the reason for each pick and a link. It also covers events, hosted classes, free self-guided walks, airport transfers and day trips. Places marked as closed are left out. It covers the Oslo area only, is read-only and needs no account."
+    },
+    {
+      "name": "denkbot",
+      "source": "third_party/denkbot",
+      "description": "Gratis AI-, catalogus-, CRM- en koppelings-calculators voor het Nederlandse MKB. 6 read-only tools voor direct inzicht in uren- en eurobesparing, zonder account of dataverzameling."
+    },
+    {
+      "name": "hypewave",
+      "source": "third_party/hypewave",
+      "description": "Generate and edit AI images, videos, 3D assets, speech, sound effects, and music across top creative models from one credit balance. Includes 14 MCP tools for browsing models, previewing exact credit prices before spending, uploading reference images, running generations, and tracking jobs synced with your Hypewave workspace."
+    },
+    {
+      "name": "vitalsentinel",
+      "source": "third_party/vitalsentinel",
+      "description": "Remote MCP server for VitalSentinel, SEO and website monitoring for Google and AI search. Ask about your live monitoring data: page changes, robots.txt and sitemap changes, site health issues, real-user and CrUX Core Web Vitals, Lighthouse results, indexing status, server logs (Googlebot and AI crawlers), Google Search Console clicks and queries, web analytics, forms and uptime. OAuth sign-in, workspace-scoped and limited by your role. Works on every plan, Free included."
+    },
+    {
+      "name": "ppl",
+      "source": "third_party/ppl",
+      "description": "Make AI series and videos with your own characters on PPL (ppl.xyz)."
+    },
+    {
+      "name": "jakssem",
+      "source": "third_party/jakssem",
+      "description": "Jakssem (작쌤) is a Korean app for classical music lessons and music academy management. Students and parents check upcoming lessons, attendance, homework and tuition due, request absences or reschedules, and book academy practice rooms. Academy owners and teachers see today's lessons, mark attendance, and send lesson notes and tuition notices. Every write runs only after the user confirms. No payments; children under 14 cannot connect. Results are mostly in Korean."
+    },
+    {
+      "name": "dearcfo",
+      "source": "third_party/dearcfo",
+      "description": "Ask Grok about your company's own numbers: P&L, balance sheet, and cash flow from QuickBooks/Xero, your Integrated Financial Model with forecast, Monday Morning Metrics, synced CRM and payments data, documents, and your scorecard. Each person signs in with their own Dear CFO login and sees only what they can in the app. Read-only."
+    },
+    {
+      "name": "davinci-ai",
+      "source": "third_party/davinci-ai",
+      "description": "Create images, videos, speech and music right from chat with 50+ AI models in one place, including Seedance, Veo, Kling and Flux. Turn an image into a video, extend, edit or upscale a clip, dub it into another language, or generate a voiceover or a soundtrack. Sign in with your DaVinci AI account; generations use your DaVinci AI credits."
+    },
+    {
+      "name": "badonion",
+      "source": "third_party/badonion",
+      "description": "BadOnion Data gives investors read-only access to Korean real-economy data. Ask for monthly exports and imports by HS code for 26 economies, trade series linked to listed companies, company financials, producer prices, GPU rental and memory prices, and monthly sales of Japanese and Taiwanese companies. It returns figures and charts with year-over-year changes, so people can check demand before earnings. 41 tools, all read-only. OAuth sign-in with a BadOnion account; paid plans get the data in their plan."
+    },
+    {
+      "name": "foliyo",
+      "source": "third_party/foliyo",
+      "description": "Turn AI work into client-ready deliverables. Foliyo helps consultants, agencies and teams publish reports, proposals and presentations as branded, hosted pages directly from their AI tools. Give the thinking behind your work the presentation it deserves, with your brand or your client's brand, controlled sharing, stable links and engagement reporting. The connector is free; a Foliyo account is required. Foliyo offers a Free plan and optional Pro at $29 per workspace/month or $290/year. Operated by Celeria Partners FZCO, UAE."
+    },
+    {
+      "name": "bitly",
+      "source": "third_party/bitly",
+      "description": "Create, share, and track links and QR Codes with Bitly, so you can see what's working across every campaign. Brand your short links and customize your QR Codes, then update their destinations anytime. Ask how they're performing and get clear cross-channel analytics, without leaving the conversation."
+    },
+    {
+      "name": "nimbata",
+      "source": "third_party/nimbata",
+      "description": "Know which marketing drives your calls. Ask about every call, source and campaign in Nimbata, and set up your tracking without leaving the chat."
+    },
+    {
+      "name": "importyeti",
+      "source": "third_party/importyeti",
+      "description": "Search US and Mexico customs shipment data. Find a company's overseas suppliers, the top importers or exporters of a product, and shipment-level bill of lading and customs declaration details. Read-only. Sign in with an ImportYeti account that has API credits. Docs: https://www.importyeti.com/mcp"
+    },
+    {
+      "name": "todev",
+      "source": "third_party/todev",
+      "description": "ToDev is a planner for freelancers. Ask what's due today, add and move tasks, manage projects and clients, and record invoices and expenses. It never deletes anything, and it works on every ToDev plan, the free one included."
+    },
+    {
+      "name": "alfredcamera",
+      "source": "third_party/alfredcamera",
+      "description": "AlfredCamera turns a spare iPhone, iPad or Android device into a security camera, so you can check on your home, pets or family while you're away, with no camera to buy or install. Use it as a home camera, baby monitor or pet camera, and give an old phone a second life! Scan a QR code in chat and your camera is ready in minutes. Then ask AlfredCamera what's happening at home, just like texting a friend: you get a live photo and a clear answer about what's going on. Add this plugin to join AlfredCamera and set up your first camera in your next chat!"
+    },
+    {
+      "name": "hermetiq",
+      "source": "third_party/hermetiq",
+      "description": "Inspect Bazel and Chromium/Siso build evidence from an authorized Hermetiq project to investigate failures, cache misses, and slow builds."
+    },
+    {
+      "name": "artisthub24",
+      "source": "third_party/artisthub24",
+      "description": "Connects your grok bot to artisthub24 so your grok can directly interact with the crm."
+    },
+    {
+      "name": "vinify",
+      "source": "third_party/vinify",
+      "description": "Manage your restaurant wine list or private wine cellar in plain language: search stock, add wines from invoices, update prices and log tasting notes."
+    },
+    {
+      "name": "twelve-data",
+      "source": "third_party/twelve-data",
+      "description": "Connect to Twelve Data's global financial market data API for real-time and historical prices across stocks, ETFs, forex, crypto, mutual funds, and indices. Includes 60+ technical indicators, company fundamentals, earnings, dividends, analyst ratings and price targets, currency conversion, market movers, and symbol search."
+    },
+    {
+      "name": "arfiti",
+      "source": "third_party/arfiti",
+      "description": "Finance system for agents and teams: ledger, invoices, bills, payroll, reports and approvals."
+    },
+    {
+      "name": "stocktwits",
+      "source": "third_party/stocktwits",
+      "description": "Find out what's trending on Stocktwits, get sentiment, message volume and community messages."
+    },
+    {
+      "name": "reland",
+      "source": "third_party/reland",
+      "description": "Search rural properties for sale or lease in Brazil: farms, small farms and rural land. Compare two to four listings side by side, check the average asking price per hectare in a city or region, and get a link to list your own property. Results come from published Reland listings, with photo, price, area, city and a link to the full listing."
+    },
+    {
+      "name": "voyage-labs",
+      "source": "third_party/voyage-labs",
+      "description": "Atlas by Voyage Labs searches live flights and hotels. Ask in plain words and get real options: flights with the total fare for everyone travelling, stops, times and what the fare includes; hotels with the price for the whole stay, rooms, meals and cancellation deadlines. Sort or filter the results without starting over. When one looks right, a Book with Atlas link opens checkout in your browser. The plugin itself only searches: it never books, holds or charges anything. Free to use, with no account or sign-in needed to search."
+    },
+    {
+      "name": "jobflurry",
+      "source": "third_party/jobflurry",
+      "description": "Find companies hiring for full-time, part-time, and contract roles in the US and UK. Search by job title, skill, company, or location, and narrow results by salary or work arrangement. Try \"remote software jobs in New York\" or \"hybrid marketing roles in London.\" Explore job details and benefits, then save your search to find new openings. Sign in with your JobFlurry account to get started."
+    },
+    {
+      "name": "lightreel",
+      "source": "third_party/lightreel",
+      "description": "Lightreel is your 24/7 marketing intern. It researches TikTok, Instagram, and Meta ads to help you find influencers and micro-creators, develop viral strategies, discover winning ad formats, and explore content. Ask things like \"Find 5 US TikTok creators reviewing budgeting apps for college students\" or \"Find 5 Meta ads from Duolingo or Babbel and summarize their hooks and formats.\""
+    },
+    {
+      "name": "lawengine",
+      "source": "third_party/lawengine",
+      "description": "LawEngine Illinois helps you trace a law back to the bill, amendment and vote that shaped it. Ask how a legislator voted, compare versions of a bill, or open an Illinois statute, agency rule or court opinion. Follow links to the original records to check the answer."
+    },
+    {
+      "name": "beagle-401k",
+      "source": "third_party/beagle-401k",
+      "description": "Look up a U.S. employer's 401(k) plan: who the provider is, where to log in, whether the employer contributes, plan status and fees, and how to track down an old 401(k) from a former job. Covers about 1.2 million private-sector plans from public Form 5500 filings. Read-only, no sign-in, and it never asks for Social Security numbers or passwords. Some answers include one line about Beagle's own paid 401(k) search service, labeled \"Beagle (paid)\"."
+    },
+    {
+      "name": "parrotnotes",
+      "source": "third_party/parrotnotes",
+      "description": "Search and summarize your ParrotNotes meeting notes. Ask what a client committed to, pull action items from your latest site visit or client meeting, find every note under a label, or save a summary back to the note."
+    },
+    {
+      "name": "trafficor",
+      "source": "third_party/trafficor",
+      "description": "Trafficor Approval Guide gives read-only access to Trafficor's State Approvals database of US state DOT-approved traffic control equipment."
+    },
+    {
+      "name": "cleri",
+      "source": "third_party/cleri",
+      "description": "Talk to your field service software: schedule jobs, send estimates and invoices, get paid, and keep every property's details and history in one place."
+    },
+    {
+      "name": "apitally",
+      "source": "third_party/apitally",
+      "description": "API analytics, request logs, and monitoring: track API usage and adoption; analyze errors and performance; inspect individual API requests with payloads, application logs, and traces; and manage uptime checks and alerts."
+    },
+    {
+      "name": "stratosphere-diagrams",
+      "source": "third_party/stratosphere-diagrams",
+      "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
     },
     {
       "name": "epsilo",

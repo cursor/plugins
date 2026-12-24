@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boom-pay": {
+      "type": "http",
+      "url": "https://mcp.boompay.app/mcp"
+    }
+  }
+}

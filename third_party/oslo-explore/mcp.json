@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oslo-explore": {
+      "type": "http",
+      "url": "https://osloexplore.com/api/mcp"
+    }
+  }
+}
