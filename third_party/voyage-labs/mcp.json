@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "voyage-labs": {
+      "type": "http",
+      "url": "https://mcp.voyagelabs.ai/mcp"
+    }
+  }
+}
