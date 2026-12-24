@@ -2392,6 +2392,21 @@
       "name": "while-you-talk",
       "source": "third_party/while-you-talk",
       "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
+    },
+    {
+      "name": "jobflurry",
+      "source": "third_party/jobflurry",
+      "description": "Find companies hiring for full-time, part-time, and contract roles in the US and UK. Search by job title, skill, company, or location, and narrow results by salary or work arrangement. Try \"remote software jobs in New York\" or \"hybrid marketing roles in London.\" Explore job details and benefits, then save your search to find new openings. Sign in with your JobFlurry account to get started."
+    },
+    {
+      "name": "lightreel",
+      "source": "third_party/lightreel",
+      "description": "Lightreel is your 24/7 marketing intern. It researches TikTok, Instagram, and Meta ads to help you find influencers and micro-creators, develop viral strategies, discover winning ad formats, and explore content. Ask things like \"Find 5 US TikTok creators reviewing budgeting apps for college students\" or \"Find 5 Meta ads from Duolingo or Babbel and summarize their hooks and formats.\""
+    },
+    {
+      "name": "lawengine",
+      "source": "third_party/lawengine",
+      "description": "LawEngine Illinois helps you trace a law back to the bill, amendment and vote that shaped it. Ask how a legislator voted, compare versions of a bill, or open an Illinois statute, agency rule or court opinion. Follow links to the original records to check the answer."
     }
   ]
 }
