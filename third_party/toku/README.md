@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Toku](https://www.toku.com/) through Toku's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Connect Toku to check your organization, review pending HR changes and see time off and leave balances. Tools depend on the products your company enables and your Toku permissions. The connector can also offer changes and payment workflows to authorized roles. Review each.
+Connect Toku to check your organization, review pending HR changes, and see time off and leave balances. Tools depend on your enabled Toku products and role permissions.
 
 ## Install
 

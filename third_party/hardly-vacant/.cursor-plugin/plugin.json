@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors, bills, and owner statements directly from Grok, Grok Bot, or Cursor. Supports role-scoped OAuth 2.1 with read-only or.",
+  "description": "Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors, bills, and owner statements.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

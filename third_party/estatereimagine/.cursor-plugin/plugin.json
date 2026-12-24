@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "EstateReimagine lets agents manage their listings from Grok Bot. Open the staging studio to stage an empty room in one of nine interior styles, visualise a renovation, enhance photos, score photo quality and write listing descriptions in the tone they want. Results are saved.",
+  "description": "EstateReimagine lets agents manage listings, virtually stage empty rooms in nine interior styles, visualize renovations, enhance and score photos, and write listing descriptions.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

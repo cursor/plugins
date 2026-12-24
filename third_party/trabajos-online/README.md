@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Trabajos Online](https://trabajosonline.org) through Trabajos Online's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Search remote jobs and hire Spanish-speaking freelancers from Latin America and Spain. Search salaried jobs, freelance projects, freelancers and gigs; read your Trabajos Online dashboard, orders, proposals and messages; and prepare job posts, proposals, offers and messages as.
+Search remote jobs and hire Spanish-speaking freelancers from Latin America and Spain. Read your Trabajos Online dashboard, orders, proposals, and messages, and prepare job posts or offers as drafts.
 
 ## Install
 

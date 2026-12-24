@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Peasy](https://peasyos.com) through Peasy's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Ask Peasy helps CPG teams work with inventory, orders, and bills in Grok Bot and Cursor. Look up records with links back to Peasy. Opt in to draft permissions to stage supported imports for review, or action permissions to preview and apply supported changes after explicit.
+Ask Peasy helps CPG teams work with inventory, orders, and bills. Look up records with links back to Peasy, stage supported imports for review, or preview and apply changes after explicit approval.
 
 ## Install
 

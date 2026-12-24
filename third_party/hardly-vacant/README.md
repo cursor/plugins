@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Hardly Vacant](https://hardlyvacant.com) through Hardly Vacant's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors, bills, and owner statements directly from Grok, Grok Bot, or Cursor. Supports role-scoped OAuth 2.1 with read-only or.
+Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors, bills, and owner statements.
 
 ## Install
 

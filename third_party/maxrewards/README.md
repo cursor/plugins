@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [MaxRewards](https://maxrewards.com) through MaxRewards's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-MaxRewards connects Grok to your MaxRewards account, so you can ask about your own credit cards in plain words. Ask which card to use at a store or for a category, what you spent, which bills are due, which card-linked offers and statement credits end soon, what your points.
+Connect your MaxRewards account to ask about your credit cards, spending by category, upcoming bills, expiring card-linked offers, statement credits, points value, and subscriptions. Read-only.
 
 ## Install
 

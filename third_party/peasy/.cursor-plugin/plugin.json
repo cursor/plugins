@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Ask Peasy helps CPG teams work with inventory, orders, and bills in Grok Bot and Cursor. Look up records with links back to Peasy. Opt in to draft permissions to stage supported imports for review, or action permissions to preview and apply supported changes after explicit.",
+  "description": "Ask Peasy helps CPG teams work with inventory, orders, and bills. Look up records with links back to Peasy, stage supported imports for review, or preview and apply changes after explicit approval.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

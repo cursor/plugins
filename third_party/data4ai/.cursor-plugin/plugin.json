@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Look up professional esports data: finished matches with scores, scheduled matches with estimated win probabilities, teams ranked by Elo with recent form and achievements, and tournaments by status, tier and prize pool. Covers Counter-Strike 2, League of Legends, Valorant.",
+  "description": "Look up read-only professional esports data including match scores, win probabilities, Elo team rankings, and tournaments across CS2, League of Legends, Valorant, Dota 2, and more.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

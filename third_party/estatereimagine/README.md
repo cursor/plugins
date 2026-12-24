@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [EstateReimagine](https://estatereimagine.com) through EstateReimagine's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-EstateReimagine lets agents manage their listings from Grok Bot. Open the staging studio to stage an empty room in one of nine interior styles, visualise a renovation, enhance photos, score photo quality and write listing descriptions in the tone they want. Results are saved.
+EstateReimagine lets agents manage listings, virtually stage empty rooms in nine interior styles, visualize renovations, enhance and score photos, and write listing descriptions.
 
 ## Install
 

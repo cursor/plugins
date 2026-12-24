@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Connect Toku to check your organization, review pending HR changes and see time off and leave balances. Tools depend on the products your company enables and your Toku permissions. The connector can also offer changes and payment workflows to authorized roles. Review each.",
+  "description": "Connect Toku to check your organization, review pending HR changes, and see time off and leave balances. Tools depend on your enabled Toku products and role permissions.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

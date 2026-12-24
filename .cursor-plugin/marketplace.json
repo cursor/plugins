@@ -2596,12 +2596,12 @@
     {
       "name": "clickmassa",
       "source": "third_party/clickmassa",
-      "description": "ClickMassa is a customer service and sales platform for WhatsApp, Instagram, Messenger and Telegram. Connect your account and ask how many conversations are waiting for a reply, what open deals are worth in each pipeline stage, how much the team sold this month, or which."
+      "description": "ClickMassa is a customer service and sales platform for WhatsApp, Instagram, Messenger, and Telegram. Check waiting conversations, open deals by stage, team sales, and overdue tasks."
     },
     {
       "name": "maxrewards",
       "source": "third_party/maxrewards",
-      "description": "MaxRewards connects Grok to your MaxRewards account, so you can ask about your own credit cards in plain words. Ask which card to use at a store or for a category, what you spent, which bills are due, which card-linked offers and statement credits end soon, what your points."
+      "description": "Connect your MaxRewards account to ask about your credit cards, spending by category, upcoming bills, expiring card-linked offers, statement credits, points value, and subscriptions. Read-only."
     },
     {
       "name": "impulso-pro",
@@ -2621,32 +2621,32 @@
     {
       "name": "peasy",
       "source": "third_party/peasy",
-      "description": "Ask Peasy helps CPG teams work with inventory, orders, and bills in Grok Bot and Cursor. Look up records with links back to Peasy. Opt in to draft permissions to stage supported imports for review, or action permissions to preview and apply supported changes after explicit."
+      "description": "Ask Peasy helps CPG teams work with inventory, orders, and bills. Look up records with links back to Peasy, stage supported imports for review, or preview and apply changes after explicit approval."
     },
     {
       "name": "toku",
       "source": "third_party/toku",
-      "description": "Connect Toku to check your organization, review pending HR changes and see time off and leave balances. Tools depend on the products your company enables and your Toku permissions. The connector can also offer changes and payment workflows to authorized roles. Review each."
+      "description": "Connect Toku to check your organization, review pending HR changes, and see time off and leave balances. Tools depend on your enabled Toku products and role permissions."
     },
     {
       "name": "trabajos-online",
       "source": "third_party/trabajos-online",
-      "description": "Search remote jobs and hire Spanish-speaking freelancers from Latin America and Spain. Search salaried jobs, freelance projects, freelancers and gigs; read your Trabajos Online dashboard, orders, proposals and messages; and prepare job posts, proposals, offers and messages as."
+      "description": "Search remote jobs and hire Spanish-speaking freelancers from Latin America and Spain. Read your Trabajos Online dashboard, orders, proposals, and messages, and prepare job posts or offers as drafts."
     },
     {
       "name": "estatereimagine",
       "source": "third_party/estatereimagine",
-      "description": "EstateReimagine lets agents manage their listings from Grok Bot. Open the staging studio to stage an empty room in one of nine interior styles, visualise a renovation, enhance photos, score photo quality and write listing descriptions in the tone they want. Results are saved."
+      "description": "EstateReimagine lets agents manage listings, virtually stage empty rooms in nine interior styles, visualize renovations, enhance and score photos, and write listing descriptions."
     },
     {
       "name": "hardly-vacant",
       "source": "third_party/hardly-vacant",
-      "description": "Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors, bills, and owner statements directly from Grok, Grok Bot, or Cursor. Supports role-scoped OAuth 2.1 with read-only or."
+      "description": "Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors, bills, and owner statements."
     },
     {
       "name": "data4ai",
       "source": "third_party/data4ai",
-      "description": "Look up professional esports data: finished matches with scores, scheduled matches with estimated win probabilities, teams ranked by Elo with recent form and achievements, and tournaments by status, tier and prize pool. Covers Counter-Strike 2, League of Legends, Valorant."
+      "description": "Look up read-only professional esports data including match scores, win probabilities, Elo team rankings, and tournaments across CS2, League of Legends, Valorant, Dota 2, and more."
     },
     {
       "name": "cs2-pulse",

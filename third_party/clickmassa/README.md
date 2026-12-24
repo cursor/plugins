@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [ClickMassa](https://clickmassa.com.br) through ClickMassa's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-ClickMassa is a customer service and sales platform for WhatsApp, Instagram, Messenger and Telegram. Connect your account and ask how many conversations are waiting for a reply, what open deals are worth in each pipeline stage, how much the team sold this month, or which.
+ClickMassa is a customer service and sales platform for WhatsApp, Instagram, Messenger, and Telegram. Check waiting conversations, open deals by stage, team sales, and overdue tasks.
 
 ## Install
 

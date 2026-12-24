@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [data4ai](https://data4ai.xyz) through data4ai's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Look up professional esports data: finished matches with scores, scheduled matches with estimated win probabilities, teams ranked by Elo with recent form and achievements, and tournaments by status, tier and prize pool. Covers Counter-Strike 2, League of Legends, Valorant.
+Look up read-only professional esports data including match scores, win probabilities, Elo team rankings, and tournaments across CS2, League of Legends, Valorant, Dota 2, and more.
 
 ## Install
 
