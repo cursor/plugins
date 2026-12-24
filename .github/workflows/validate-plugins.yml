@@ -5,6 +5,7 @@ on:
     paths:
       - ".cursor-plugin/marketplace.json"
       - ".claude-plugin/marketplace.json"
+      - ".github/plugin/marketplace.json"
       - "**/plugin.json"
       - "schemas/**"
       - "pstack/**"

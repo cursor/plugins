@@ -29,7 +29,18 @@ claude code leaves auto-update off for third-party marketplaces, so pstack stays
 
 claude code prefixes plugin commands and agents, so `/poteto-mode` is `/pstack:poteto-mode`. the [claude code adapter](./docs/harness/claude-code.md) maps every other cursor name. in claude code, `/pstack:setup-pstack` writes your model choices to `~/.claude/rules/pstack-models.md`, and a step that needs a cursor-only feature, such as bugbot or automations, is skipped with a one-line note.
 
-claude code installs a generated copy of pstack, including this readme and the guide, from [`harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack) at the repository root. after you change pstack, run `node scripts/generate-pstack-harness-trees.mjs` from the repository root and commit the result. ci fails while the generated copy is out of date.
+in github copilot:
+
+```bash
+copilot plugin marketplace add cursor/plugins
+copilot plugin install pstack@cursor-plugins
+```
+
+in the github copilot app, you can instead add the `cursor/plugins` marketplace and install pstack from **customize**. the app and the copilot cli share `~/.copilot`, so one install covers both.
+
+copilot keeps command names, so `/poteto-mode` stays `/poteto-mode`, but it prefixes agents, so `poteto-agent` is `pstack:poteto-agent`. the [github copilot adapter](./docs/harness/copilot.md) maps every other cursor name. in copilot, `/setup-pstack` writes your model choices to a marked block in `~/.copilot/copilot-instructions.md`, and a step that needs a cursor-only feature, such as bugbot or webhook automations, is skipped with a one-line note. the copilot app turns a scheduled automation into a copilot automation, and the cli skips it.
+
+claude code and github copilot install generated copies of pstack, including this readme and the guide, from [`harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack) at the repository root: `claude-code/` and `copilot/`. the same script writes `.github/plugin/marketplace.json`, the copy of the claude marketplace that copilot reads. after you change pstack, run `node scripts/generate-pstack-harness-trees.mjs` from the repository root and commit the result. ci fails while the generated copies are out of date.
 
 ## get started
 
