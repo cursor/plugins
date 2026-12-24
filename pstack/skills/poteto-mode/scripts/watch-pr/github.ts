@@ -404,6 +404,51 @@ export function buildReviewThreads(
       bugbotReviewPasses: passes,
     }));
 }
+function parseReviewDetails(object: Record<string, unknown>): T.ReviewDetails {
+  const reviews = list(object.reviews ?? [], "pull request.reviews");
+  const latest = new Map<string, { review: T.ReviewerReview; time: number }>();
+  for (const raw of reviews) {
+    const item = record(raw, "pull request.reviews item");
+    const state = item.state;
+    if (state !== "APPROVED" && state !== "CHANGES_REQUESTED" && state !== "DISMISSED")
+      continue;
+    // A deleted account can leave a review without an author.
+    if (!isRecord(item.author) || typeof item.author.login !== "string" || !item.author.login)
+      continue;
+    const submittedAt = string(item.submittedAt, "review.submittedAt");
+    const time = Date.parse(submittedAt);
+    if (!Number.isFinite(time)) missing("review.submittedAt", submittedAt);
+    const login = item.author.login;
+    const key = login.toLowerCase();
+    if (time >= (latest.get(key)?.time ?? -Infinity))
+      latest.set(key, { review: { login, state, submittedAt }, time });
+  }
+
+  const pendingRequests: T.PendingReviewRequest[] = [];
+  for (const raw of list(object.reviewRequests ?? [], "pull request.reviewRequests")) {
+    if (raw === null) continue;
+    const item = record(raw, "pull request.reviewRequests item");
+    if (item.__typename === "User" || item.__typename === "Bot") {
+      pendingRequests.push({
+        kind: item.__typename === "User" ? "user" : "bot",
+        login: string(item.login, "requested reviewer.login"),
+      });
+    } else if (item.__typename === "Team") {
+      pendingRequests.push({
+        kind: "team",
+        slug: string(item.slug, "requested team.slug"),
+      });
+    }
+  }
+  return {
+    latestByReviewer: [...latest.values()].map(({ review }) => review),
+    pendingRequests,
+    // GitHub CLI asks for the first 100 reviews. At the limit callers
+    // must not treat an absent or older entry as the final word.
+    historyMayBeTruncated: reviews.length >= 100,
+  };
+}
+
 export function parsePullRequest(
   value: unknown,
   context: T.PrContext
@@ -424,6 +469,7 @@ export function parsePullRequest(
       "pull request.mergeStateStatus"
     ),
     reviewDecision: reviewDecision(object.reviewDecision),
+    reviewDetails: parseReviewDetails(object),
     headRefOid: optionalString(object.headRefOid, "pull request.headRefOid"),
     headRefName: string(object.headRefName, "pull request.headRefName"),
     baseRefName: string(object.baseRefName, "pull request.baseRefName"),
@@ -481,7 +527,7 @@ export class GhGitHubReader implements T.GitHubReader {
         "--repo",
         `${context.owner}/${context.repo}`,
         "--json",
-        "mergeable,mergeStateStatus,reviewDecision,headRefOid,headRefName,baseRefName,state,mergedAt,isDraft",
+        "mergeable,mergeStateStatus,reviewDecision,headRefOid,headRefName,baseRefName,state,mergedAt,isDraft,reviews,reviewRequests",
       ]),
       context
     );
