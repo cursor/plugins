@@ -359,6 +359,11 @@
       "description": "Read invoices, contacts, payments, bank transactions, and financial reports."
     },
     {
+      "name": "aipathway",
+      "source": "third_party/aipathway",
+      "description": "Read Xero, ServiceM8 and Simpro, and write promise-to-pay notes and drafts you approve. It never sends invoices, approves bills or pays in Xero."
+    },
+    {
       "name": "outlook",
       "source": "third_party/outlook",
       "description": "Search, read, and send Microsoft Outlook email, and look up contacts."
