@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobflurry": {
+      "type": "http",
+      "url": "https://mcp.jobflurry.com"
+    }
+  }
+}

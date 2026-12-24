@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentline": {
+      "type": "http",
+      "url": "https://api.agentline.cloud/mcp"
+    }
+  }
+}

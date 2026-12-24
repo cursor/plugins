@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "evaboot": {
+      "type": "http",
+      "url": "https://mcp.evaboot.com/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neetoinvoice": {
+      "type": "http",
+      "url": "https://connect.neetoinvoice.com/mcp/messages"
+    }
+  }
+}

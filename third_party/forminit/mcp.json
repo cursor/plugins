@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "forminit": {
+      "type": "http",
+      "url": "https://api.forminit.com/mcp"
+    }
+  }
+}
