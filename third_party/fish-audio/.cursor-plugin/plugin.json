@@ -1,0 +1,38 @@
+{
+  "name": "fish-audio",
+  "displayName": "Fish Audio",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Generate speech, clone and design voices, transcribe audio, make sound effects, images, and video, and build Story Studio audiobooks and podcasts with Fish Audio.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.fish.audio/overview/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "fish audio",
+    "text to speech",
+    "tts",
+    "voice cloning",
+    "transcription",
+    "audiobooks",
+    "podcasts",
+    "sound effects",
+    "image generation",
+    "video generation",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "fish-audio",
+    "speech",
+    "audio",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

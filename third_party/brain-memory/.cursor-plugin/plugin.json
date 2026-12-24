@@ -1,0 +1,32 @@
+{
+  "name": "brain-memory",
+  "displayName": "Brain Memory",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Long-term memory shared across your AI tools. It remembers your decisions, preferences and lessons, with your consent, and recalls them in Grok, ChatGPT, Claude and Cursor, so you never re-explain yourself.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://brainmemory.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "brain-memory",
+    "memory",
+    "long-term-memory",
+    "preferences",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "brain-memory",
+    "productivity",
+    "memory",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

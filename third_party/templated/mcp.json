@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "templated": {
+      "type": "http",
+      "url": "https://mcp.templated.io/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "leadspicker": {
+      "type": "http",
+      "url": "https://app.leadspicker.com/cursor/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -268,3 +268,61 @@ test("a run that does not check for deadlock never names CHECK_DEADLOCK", () => 
     assert.doesNotMatch(compile(result, noView).report, /CHECK_DEADLOCK/);
   }
 });
+
+test("lean/ir.ts imports nothing", () => {
+  assert.deepEqual(loads("lean/ir.ts"), []);
+  assert.deepEqual(typeImports("lean/ir.ts"), []);
+});
+
+test("each lean pass imports only lean/ir.ts", () => {
+  const files = sources("lean/passes");
+  assert.deepEqual(
+    files.filter((file) => !file.endsWith(".ts")),
+    [],
+  );
+  const found = loads("lean/passes");
+  assert.ok(found.length > 0);
+  for (const [from, to] of found) assert.equal(to, "lean/ir.ts", `${from} imports ${to}`);
+  for (const file of files)
+    for (const to of typeImports(file))
+      assert.equal(to, "lean/ir.ts", `${file} imports types from ${to}`);
+});
+
+test("lean/pipeline.ts reaches no node: module", () => {
+  assert.deepEqual(
+    loads("lean/pipeline.ts").filter(([, to]) => to.startsWith("node:")),
+    [],
+  );
+  for (const to of typeImports("lean/pipeline.ts"))
+    assert.equal(to, "lean/ir.ts", `lean/pipeline.ts imports types from ${to}`);
+});
+
+test("lean pure modules name no listed runtime global and call no import()", () => {
+  const targets = [
+    "lean/ir.ts",
+    "lean/toolchain.ts",
+    "lean/passes",
+    "lean/pipeline.ts",
+    "lean/frontends",
+    "lean/backends",
+  ];
+  const reached = loads(...targets).flatMap(([, to]) => (to.startsWith("node:") ? [] : [to]));
+  const files = [...new Set([...targets.flatMap(sources), ...reached])];
+  assert.deepEqual(
+    files.filter((file) => !file.endsWith(".ts")),
+    [],
+  );
+  for (const file of files) assert.deepEqual(codeOf(file).match(RUNTIME), null, file);
+});
+
+test("no lean frontend or backend loads a node: module when imported", () => {
+  for (const folder of ["lean/frontends", "lean/backends"]) {
+    const files = fs
+      .readdirSync(path.join(scripts, folder), { encoding: "utf8", recursive: true })
+      .filter((f) => f.endsWith(".ts"));
+    assert.ok(files.length > 0, folder);
+    for (const f of files)
+      for (const [, to] of loads(path.join(folder, f)))
+        assert.ok(!to.startsWith("node:"), `${folder}/${f} reaches ${to}`);
+  }
+});

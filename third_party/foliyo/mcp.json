@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "foliyo": {
+      "type": "http",
+      "url": "https://foliyo.io/mcp"
+    }
+  }
+}

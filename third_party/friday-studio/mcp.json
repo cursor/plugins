@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "friday-studio": {
+      "type": "http",
+      "url": "https://mcp.fridaystudio.io/mcp"
+    }
+  }
+}

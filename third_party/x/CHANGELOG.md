@@ -2,6 +2,26 @@
 
 All notable changes to this plugin will be documented here.
 
+## 2.11.4 — X Chat keys for recipients with a connected app
+
+- A recipient that works through a connected app, such as a brand's third-party inbox, needs each conversation key uploaded with one more copy for the app's owner. X refuses an upload without it (400 `connected-app-keys-required`). The guide told agents to pass the helper only `user_id`, `public_key` and `key_version`, which dropped the recipient's `connected_apps`. It now passes `get_users_public_keys` entries as returned and posts the helper's whole `add_conversation_keys` body, with `connected_app_conversation_keys`.
+- On an existing 1:1 thread the helper replaces a conversation key that has no copy for a connected app. The guide now passes both users' keys on every 1:1 send and calls `add_conversation_keys` whenever the helper prints `needs_add_conversation_keys_before_send`.
+- New steps for `add_conversation_keys` returning `connected-app-keys-required` or `invalid-request` "Invalid participant keys", and for `send_chat_message` returning `recipient-key-changed`.
+- The helper setup block now requires `chatxdk` 0.8.4 or newer, the first release the helper builds those key copies with, in `.venv` and in the helper's `requirements.txt`, and refreshes an older clone or venv.
+- The helper setup block checked a new venv with `import chatxdk`. The package installs the module `chat_xdk`, so the check failed every time: a first setup ended with no venv, and an existing venv was never upgraded. It now imports `chat_xdk`.
+
+## 2.11.3 — media scope
+
+- Switched OAuth 2.0 scope request from `media.write` to `media`.
+
+## 2.11.2 — Refresh stale X Chat helper clones/venvs and pass xdk_version on sends
+
+- The X Chat helper setup block now checks the installed `chatxdk` version in `.venv`, the `chatxdk` pin in `requirements.txt` (requiring at least `0.7.0`), and the presence of `xchat_lite.py`.
+- When a local copy is stale and `git pull --ff-only` fails, setup fetches and resets inside `xchat-grokbot-helper`'s own clone (or re-clones into a fresh directory), then installs dependencies from `requirements.txt` instead of an unpinned `chatxdk`.
+- Reinstalls build into a temporary `.venv.new` and swap it into `.venv` only after `pip install` and `import chatxdk` succeed (requiring Python 3.10+); on failure, the existing working `.venv` is preserved with a one-line warning explaining why the helper is outdated.
+- Requirements are also reinstalled whenever a cheap `git pull --ff-only` updates `requirements.txt`.
+- X Chat send instructions now pass `xdk_version` to `send_chat_message` exactly as output by the helper (including replies, reactions, edits, media, and first-message sends).
+
 ## 2.11.1 — Find a contact's chat, X DMs only via send_chat_message
 
 - A new "Find or message a contact" section in the guide: find someone's thread with `get_chat_conversations` `participant_query` (their @username, `type` `direct`, `expansions` `participant_ids` to confirm it's them), keep paging while `has_more` is true, and retry with their @username, instead of scanning the inbox or looking the person up first.

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mailchimp": {
+      "type": "http",
+      "url": "https://mcp.mailchimp.com/mcp"
+    }
+  }
+}
