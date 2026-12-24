@@ -2392,6 +2392,16 @@
       "name": "while-you-talk",
       "source": "third_party/while-you-talk",
       "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share."
+    },
+    {
+      "name": "reland",
+      "source": "third_party/reland",
+      "description": "Search rural properties for sale or lease in Brazil: farms, small farms and rural land. Compare two to four listings side by side, check the average asking price per hectare in a city or region, and get a link to list your own property. Results come from published Reland listings, with photo, price, area, city and a link to the full listing."
+    },
+    {
+      "name": "voyage-labs",
+      "source": "third_party/voyage-labs",
+      "description": "Atlas by Voyage Labs searches live flights and hotels. Ask in plain words and get real options: flights with the total fare for everyone travelling, stops, times and what the fare includes; hotels with the price for the whole stay, rooms, meals and cancellation deadlines. Sort or filter the results without starting over. When one looks right, a Book with Atlas link opens checkout in your browser. The plugin itself only searches: it never books, holds or charges anything. Free to use, with no account or sign-in needed to search."
     }
   ]
 }
