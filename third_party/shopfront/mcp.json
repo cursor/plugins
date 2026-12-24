@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shopfront": {
+      "type": "http",
+      "url": "https://shopfront.app/api/mcp"
+    }
+  }
+}

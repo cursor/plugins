@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "evpick": {
+      "type": "http",
+      "url": "https://api.evpick.ai/functions/v1/mcp-public"
+    }
+  }
+}

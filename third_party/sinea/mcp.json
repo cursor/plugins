@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sinea": {
+      "type": "http",
+      "url": "https://sinea.se/api/mcp"
+    }
+  }
+}
