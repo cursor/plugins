@@ -2,6 +2,14 @@
 
 All notable changes to this plugin will be documented here.
 
+## 2.11.4 — X Chat keys for recipients with a connected app
+
+- A recipient that works through a connected app, such as a brand's third-party inbox, needs each conversation key uploaded with one more copy for the app's owner. X refuses an upload without it (400 `connected-app-keys-required`). The guide told agents to pass the helper only `user_id`, `public_key` and `key_version`, which dropped the recipient's `connected_apps`. It now passes `get_users_public_keys` entries as returned and posts the helper's whole `add_conversation_keys` body, with `connected_app_conversation_keys`.
+- On an existing 1:1 thread the helper replaces a conversation key that has no copy for a connected app. The guide now passes both users' keys on every 1:1 send and calls `add_conversation_keys` whenever the helper prints `needs_add_conversation_keys_before_send`.
+- New steps for `add_conversation_keys` returning `connected-app-keys-required` or `invalid-request` "Invalid participant keys", and for `send_chat_message` returning `recipient-key-changed`.
+- The helper setup block now requires `chatxdk` 0.8.4 or newer, the first release the helper builds those key copies with, in `.venv` and in the helper's `requirements.txt`, and refreshes an older clone or venv.
+- The helper setup block checked a new venv with `import chatxdk`. The package installs the module `chat_xdk`, so the check failed every time: a first setup ended with no venv, and an existing venv was never upgraded. It now imports `chat_xdk`.
+
 ## 2.11.3 — media scope
 
 - Switched OAuth 2.0 scope request from `media.write` to `media`.
