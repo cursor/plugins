@@ -1,0 +1,33 @@
+{
+  "name": "section-store",
+  "displayName": "Section Store",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Build Shopify bundles and cart drawers in Section Store from chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://section.store",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "section-store",
+    "shopify",
+    "bundles",
+    "cart-drawer",
+    "upsells",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "section-store",
+    "ecommerce",
+    "shopify",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "planewx": {
+      "type": "http",
+      "url": "https://app.planewx.ai/api/mcp"
+    }
+  }
+}

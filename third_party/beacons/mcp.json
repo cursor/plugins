@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "beacons": {
+      "type": "http",
+      "url": "https://beacons.ai/api/v001/creator/mcp",
+      "placement": "server"
+    }
+  }
+}

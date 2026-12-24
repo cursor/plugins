@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "paidsync": {
+      "type": "http",
+      "url": "https://mcp.paidsync.ai/mcp",
+      "placement": "server"
+    }
+  }
+}
