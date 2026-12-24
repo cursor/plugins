@@ -589,6 +589,11 @@
       "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials."
     },
     {
+      "name": "concur",
+      "source": "third_party/concur",
+      "description": "Work with expense reports, expenses, receipts, and approvals in SAP Concur."
+    },
+    {
       "name": "square",
       "source": "third_party/square",
       "description": "Work with payments, orders, catalog, customers, and invoices."
