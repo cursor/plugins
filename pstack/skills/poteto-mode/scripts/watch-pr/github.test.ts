@@ -496,3 +496,110 @@ printf '%s\\n' '[{"number":42,"headRefName":"feature","baseRefName":"main","isCr
   });
 
 });
+
+describe("superseded check runs", () => {
+  const older = "2026-11-28T10:00:00Z";
+  const newer = "2026-11-28T11:00:00Z";
+
+  it("ignores a failed run that a newer passing run of the same check superseded", async () => {
+    const reader = fakeReader({
+      fastPath: {
+        kind: "checks",
+        checks: [
+          { ...failedCheck("build"), completedAt: older },
+          { ...passingCheck("build"), completedAt: newer },
+        ],
+      },
+    });
+    const read = await resolveChecks(reader, context);
+    expect(read.checks.map((check) => check.kind)).toEqual(["passed"]);
+  });
+
+  it("treats a rerun that is still pending as superseding the old failure", async () => {
+    const reader = fakeReader({
+      fastPath: {
+        kind: "checks",
+        checks: [
+          { ...failedCheck("build"), completedAt: older },
+          { ...pendingCheck("build"), startedAt: newer },
+        ],
+      },
+    });
+    const read = await resolveChecks(reader, context);
+    expect(read.checks.map((check) => check.kind)).toEqual(["pending"]);
+  });
+
+  it("keeps same-named checks that carry no run timing", async () => {
+    const reader = fakeReader({
+      fastPath: {
+        kind: "checks",
+        checks: [failedCheck("build"), passingCheck("build")],
+      },
+    });
+    const read = await resolveChecks(reader, context);
+    expect(read.checks).toHaveLength(2);
+  });
+
+  it("keeps distinct checks untouched", async () => {
+    const reader = fakeReader({
+      fastPath: {
+        kind: "checks",
+        checks: [
+          { ...failedCheck("build"), completedAt: older },
+          { ...passingCheck("lint"), completedAt: newer },
+        ],
+      },
+    });
+    const read = await resolveChecks(reader, context);
+    expect(read.checks.map((check) => check.name).sort()).toEqual([
+      "build",
+      "lint",
+    ]);
+  });
+
+  it("dedupes superseded runs from the GraphQL fallback too", async () => {
+    const reader = fakeReader({
+      fastPath: { kind: "unusable", exitCode: 8, stderr: "" },
+      rollupPages: [
+        {
+          checks: [
+            { ...failedCheck("build"), completedAt: older },
+            { ...passingCheck("build"), completedAt: newer },
+          ],
+          endCursor: null,
+        },
+      ],
+    });
+    const read = await resolveChecks(reader, context);
+    expect(read.source).toBe("graphql-rollup");
+    expect(read.checks.map((check) => check.kind)).toEqual(["passed"]);
+  });
+
+  it("captures run timing from fast-path JSON", () => {
+    expect(
+      parseFastCheck({
+        name: "build",
+        state: "SUCCESS",
+        bucket: "pass",
+        description: "",
+        link: "",
+        workflow: "CI",
+        startedAt: older,
+        completedAt: newer,
+      })
+    ).toMatchObject({ startedAt: older, completedAt: newer });
+  });
+
+  it("captures run timing from rollup CheckRun nodes", () => {
+    expect(
+      mapRollupNode({
+        __typename: "CheckRun",
+        name: "build",
+        status: "COMPLETED",
+        conclusion: "FAILURE",
+        startedAt: older,
+        completedAt: newer,
+      })
+    ).toMatchObject({ kind: "failed", startedAt: older, completedAt: newer });
+  });
+});
