@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maxrewards": {
+      "type": "http",
+      "url": "https://mcp.maxrewards.com/mcp"
+    }
+  }
+}

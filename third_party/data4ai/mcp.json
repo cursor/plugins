@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "data4ai": {
+      "type": "http",
+      "url": "https://data4ai.xyz/mcp"
+    }
+  }
+}

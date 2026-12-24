@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cs2-pulse": {
+      "type": "http",
+      "url": "https://cs2.goatwatch.media/mcp"
+    }
+  }
+}

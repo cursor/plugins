@@ -2592,6 +2592,71 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "clickmassa",
+      "source": "third_party/clickmassa",
+      "description": "ClickMassa is a customer service and sales platform for WhatsApp, Instagram, Messenger and Telegram. Connect your account and ask how many conversations are waiting for a reply, what open deals are worth in each pipeline stage, how much the team sold this month, or which."
+    },
+    {
+      "name": "maxrewards",
+      "source": "third_party/maxrewards",
+      "description": "MaxRewards connects Grok to your MaxRewards account, so you can ask about your own credit cards in plain words. Ask which card to use at a store or for a category, what you spent, which bills are due, which card-linked offers and statement credits end soon, what your points."
+    },
+    {
+      "name": "impulso-pro",
+      "source": "third_party/impulso-pro",
+      "description": "Look up and manage customers, quotes, invoices, jobs, visits, and finances in your Impulso Pro home service business, in English or Spanish. Requires an Impulso Pro account with an owner or admin role."
+    },
+    {
+      "name": "superset",
+      "source": "third_party/superset",
+      "description": "Ask for any workout in Grok, and log each set with an interactive workout player. Members and coaches can access their Superset programs too: coaches build and assign programs, clients and members train them."
+    },
+    {
+      "name": "scalepilot",
+      "source": "third_party/scalepilot",
+      "description": "Search your ScalePilot Second Brain, contacts and deals. With approval, it updates contacts and lists and saves or deletes Second Brain notes."
+    },
+    {
+      "name": "peasy",
+      "source": "third_party/peasy",
+      "description": "Ask Peasy helps CPG teams work with inventory, orders, and bills in Grok Bot and Cursor. Look up records with links back to Peasy. Opt in to draft permissions to stage supported imports for review, or action permissions to preview and apply supported changes after explicit."
+    },
+    {
+      "name": "toku",
+      "source": "third_party/toku",
+      "description": "Connect Toku to check your organization, review pending HR changes and see time off and leave balances. Tools depend on the products your company enables and your Toku permissions. The connector can also offer changes and payment workflows to authorized roles. Review each."
+    },
+    {
+      "name": "trabajos-online",
+      "source": "third_party/trabajos-online",
+      "description": "Search remote jobs and hire Spanish-speaking freelancers from Latin America and Spain. Search salaried jobs, freelance projects, freelancers and gigs; read your Trabajos Online dashboard, orders, proposals and messages; and prepare job posts, proposals, offers and messages as."
+    },
+    {
+      "name": "estatereimagine",
+      "source": "third_party/estatereimagine",
+      "description": "EstateReimagine lets agents manage their listings from Grok Bot. Open the staging studio to stage an empty room in one of nine interior styles, visualise a renovation, enhance photos, score photo quality and write listing descriptions in the tone they want. Results are saved."
+    },
+    {
+      "name": "hardly-vacant",
+      "source": "third_party/hardly-vacant",
+      "description": "Property management MCP server for Hardly Vacant. Check vacant units, rents, past-due tenant balances, expiring leases, open maintenance tickets, vendors, bills, and owner statements directly from Grok, Grok Bot, or Cursor. Supports role-scoped OAuth 2.1 with read-only or."
+    },
+    {
+      "name": "data4ai",
+      "source": "third_party/data4ai",
+      "description": "Look up professional esports data: finished matches with scores, scheduled matches with estimated win probabilities, teams ranked by Elo with recent form and achievements, and tournaments by status, tier and prize pool. Covers Counter-Strike 2, League of Legends, Valorant."
+    },
+    {
+      "name": "cs2-pulse",
+      "source": "third_party/cs2-pulse",
+      "description": "Review your Counter-Strike 2 matches, find practice scenarios for your map and role, and save goals for the next game."
+    },
+    {
+      "name": "tiro",
+      "source": "third_party/tiro",
+      "description": "Compare decisions across Korean, Japanese and English meetings in Tiro. Trace each change to its source, identify who owns the next step and draft a follow-up in the customer’s language."
     }
   ]
 }

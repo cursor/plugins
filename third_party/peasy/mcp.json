@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peasy": {
+      "type": "http",
+      "url": "https://easy.peasyos.com/api/mcp"
+    }
+  }
+}

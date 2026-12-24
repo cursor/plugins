@@ -1,0 +1,28 @@
+{
+  "name": "trabajos-online",
+  "displayName": "Trabajos Online",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Search remote jobs and hire Spanish-speaking freelancers from Latin America and Spain. Search salaried jobs, freelance projects, freelancers and gigs; read your Trabajos Online dashboard, orders, proposals and messages; and prepare job posts, proposals, offers and messages as.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://trabajosonline.org",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "trabajos-online",
+    "mcp",
+    "integrations"
+  ],
+  "category": "integrations",
+  "tags": [
+    "trabajos-online",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

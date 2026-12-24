@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "impulso-pro": {
+      "type": "http",
+      "url": "https://app.impulsopro.io/api/mcp"
+    }
+  }
+}
