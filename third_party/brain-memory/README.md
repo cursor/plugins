@@ -19,11 +19,14 @@ Or run `/add-plugin brain-memory`.
   "mcpServers": {
     "brain-memory": {
       "type": "http",
-      "url": "https://mcp.brainmemory.ai/mcp"
+      "url": "https://mcp.brainmemory.ai/mcp",
+      "placement": "server"
     }
   }
 }
 ```
+
+`"placement": "server"` makes Grok Bot dial the server through the hosted MCP path.
 
 Brain Memory supports dynamic client registration, so there is no client ID or API key to configure. Each person signs in with their own Brain Memory account.
 
