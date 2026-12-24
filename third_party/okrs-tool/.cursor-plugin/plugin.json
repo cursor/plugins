@@ -1,0 +1,33 @@
+{
+  "name": "okrs-tool",
+  "displayName": "OKRs Tool",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Query active OKR cycles, Key Results, KPIs, predicted risks, team performance, and AI insights - plus log retry-safe KR check-ins and link Asana tasks to initiatives over OAuth 2.1. Requires an OKRs Tool Enterprise workspace.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.okrstool.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "okrs-tool",
+    "okrs",
+    "key-results",
+    "kpis",
+    "goals",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "okrs-tool",
+    "okrs",
+    "kpis",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

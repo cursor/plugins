@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quillshield": {
+      "type": "http",
+      "url": "https://shield.quillaudits.com/mcp"
+    }
+  }
+}
