@@ -1,0 +1,34 @@
+{
+  "name": "sit-connect",
+  "displayName": "SIT Connect",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "SIT Connect helps students find a place to study abroad. Search programs, universities, tuition, scholarships and student housing, compare programs side by side, and check entry requirements, in 10 languages. Read-only, no account needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sitconnect.net",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "sit-connect",
+    "study-abroad",
+    "universities",
+    "scholarships",
+    "student-housing",
+    "education",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "sit-connect",
+    "education",
+    "study-abroad",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

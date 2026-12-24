@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sit-connect": {
+      "type": "http",
+      "url": "https://app.sitconnect.net/api/mcp/student"
+    }
+  }
+}
