@@ -17,5 +17,6 @@
     "agent-style",
     "subagents",
     "unslop"
-  ]
+  ],
+  "skills": "./skills/"
 }
