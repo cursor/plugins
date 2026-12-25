@@ -2592,6 +2592,21 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "take",
+      "source": "third_party/take",
+      "description": "Edit videos by their words. Upload a recording or give a link to one: Take hears it, cuts the retakes, ums and long pauses, and makes the video. Then ask for changes: take a sentence out, add captions, titles or music, make it 9:16, or cut shorts from a long video. Save an MP4 up to 4K, or share it as a page people can watch and comment on. Any cut can be opened again; deleting a file or a video is for good. Take edits what you recorded and doesn't generate footage, music or voices. You sign in with a paid Take plan."
+    },
+    {
+      "name": "brightturn",
+      "source": "third_party/brightturn",
+      "description": "BrightTurn keeps your job search in one place: what you want from your work, the roles that fit, the ones you passed on and why, and every application with its follow-up date. Connect it to search the web for roles without seeing the same one twice, save or pass on them, and record what you applied to. You choose what it can see and change. It can't delete your roles or applications, change your resumes, or send anything in your name. No paid plan is needed."
+    },
+    {
+      "name": "skilllr",
+      "source": "third_party/skilllr",
+      "description": "Skilllr gives companies one shared home for their AI rules, brand voice, and department playbooks. Load live company rules, check drafts against deterministic quality checks before sending, and submit rule improvements to a human-reviewed Inbox."
     }
   ]
 }

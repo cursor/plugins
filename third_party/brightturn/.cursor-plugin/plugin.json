@@ -1,0 +1,33 @@
+{
+  "name": "brightturn",
+  "displayName": "brightturn",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "BrightTurn keeps your job search in one place: what you want from your work, the roles that fit, the ones you passed on and why, and every application with its follow-up date. Connect it to search the web for roles without seeing the same one twice, save or pass on them, and record what you applied to. You choose what it can see and change. It can't delete your roles or applications, change your resumes, or send anything in your name. No paid plan is needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://brightturn.app/assistants",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "brightturn",
+    "job-search",
+    "careers",
+    "applications",
+    "roles",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "jobs",
+    "careers",
+    "productivity",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
