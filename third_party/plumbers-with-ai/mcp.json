@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plumbers-with-ai": {
+      "type": "http",
+      "url": "https://app.plumberswithai.com.au/mcp"
+    }
+  }
+}

@@ -2592,6 +2592,16 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "kcalamari",
+      "source": "third_party/kcalamari",
+      "description": "kcalamari lets you log meals, find saved foods and check your calories and protein against your goals in Grok Bot."
+    },
+    {
+      "name": "plumbers-with-ai",
+      "source": "third_party/plumbers-with-ai",
+      "description": "Set out jobs and do the plumbing take-off on your own building plans. For plumbers in Australia: ask for the set out, the water rough in or the whole take off, and the points and pipe lines go on the plan in your Plumbers with AI account. Then ask for the materials list or count a fitting. One undo takes a drawing back off. You need an active Plumbers with AI account."
     }
   ]
 }
