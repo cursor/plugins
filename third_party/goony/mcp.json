@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "goony": {
+      "type": "http",
+      "url": "https://goonyai.com/mcp"
+    }
+  }
+}

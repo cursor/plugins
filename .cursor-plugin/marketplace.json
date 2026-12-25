@@ -2592,6 +2592,16 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "auction-scout",
+      "source": "third_party/auction-scout",
+      "description": "Foreclosure auction analysis. Search live sheriff-sale and foreclosure auctions across Ohio, Florida, and Pennsylvania on an interactive map, see what past auctions sold for, pull AI sale-price predictions, and run fix-and-flip, BRRRR, long-term and short-term rental numbers. Manage your wishlist, saved searches and auction reminders."
+    },
+    {
+      "name": "goony",
+      "source": "third_party/goony",
+      "description": "Goony schedules tasks around your calendar. Ask Grok Bot to find free time, plan work before a deadline, or move a session when your plans change."
     }
   ]
 }
