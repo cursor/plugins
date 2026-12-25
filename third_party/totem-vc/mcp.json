@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "totem-vc": {
+      "type": "http",
+      "url": "https://mcp.totemvc.com"
+    }
+  }
+}

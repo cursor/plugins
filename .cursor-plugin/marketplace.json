@@ -2592,6 +2592,16 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "ganttmaster",
+      "source": "third_party/ganttmaster",
+      "description": "GanttMaster is an AI-native project management platform that enables AI agents to plan, manage, and analyze real projects through natural language."
+    },
+    {
+      "name": "totem-vc",
+      "source": "third_party/totem-vc",
+      "description": "Connect Totem to Grok to securely query your portfolio, deals, funds, LPs, company financials, valuations, transactions, cap tables, interactions, notes, news, and other fund data using natural language. Access is authenticated through your Totem account."
     }
   ]
 }
