@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "denkbot": {
+      "type": "http",
+      "url": "https://mcp.denkbot.nl/mcp"
+    }
+  }
+}

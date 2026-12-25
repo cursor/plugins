@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypewave": {
+      "type": "http",
+      "url": "https://hypewave.ai/api/mcp"
+    }
+  }
+}
