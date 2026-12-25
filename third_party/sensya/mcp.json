@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sensya": {
+      "type": "http",
+      "url": "https://sensya.app/api/mcp/public"
+    }
+  }
+}

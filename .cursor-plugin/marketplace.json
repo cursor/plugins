@@ -2592,6 +2592,31 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "exhibitview",
+      "source": "third_party/exhibitview",
+      "description": "ExhibitView Legaltech Intelligence lets your assistant answer questions about legaltech funding rounds, acquisitions and legal conferences from a researched dataset, with a source link on every record. Search 2026 deals, follow a company's history, summarize activity with totals per currency, and find legal and legaltech conferences through 2027. Free, read-only, no account or API key; updated every two weeks."
+    },
+    {
+      "name": "havetml",
+      "source": "third_party/havetml",
+      "description": "HaveTML turns what your AI makes into one shareable link. Ask Claude, Cursor or Codex to publish an HTML page, or a Markdown, YAML or JSON file, and anyone with the link can open it without an account. Signed-in readers pin comments to the exact spot, and re-publishing adds a version behind the same link. New uploads stay private until you share them. Free to start, no credit card."
+    },
+    {
+      "name": "tradechain",
+      "source": "third_party/tradechain",
+      "description": "TradeChain is a UK platform where tradesperson reviews can only come from customers who paid for the job. This public MCP server lets AI assistants search for UK tradespeople on TradeChain and check UK companies on the Companies House register. It works as a tradesperson due diligence tool and directory: find tradespeople by trade and location, then check a business's proprietary trust score, reviews and Companies House status before you hire."
+    },
+    {
+      "name": "sensya",
+      "source": "third_party/sensya",
+      "description": "Sensya builds complete workouts right in the chat. Give it your time, equipment, level and goal: you get ordered blocks, sets, reps, rest, and every exercise shown in motion. It also finds or swaps exercises and explains technique. 250+ exercises, in English, French, Italian, Spanish and German. Free, no account needed."
+    },
+    {
+      "name": "moldraw",
+      "source": "third_party/moldraw",
+      "description": "MolDraw draws and edits chemical structures, reaction schemes and curly-arrow mechanisms from a chat. Find compounds by name or CAS number, check structures, read formula and molecular weight, and export SVG, PNG, PDF or ChemDraw files."
     }
   ]
 }
