@@ -2592,6 +2592,36 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "yito-ai",
+      "source": "third_party/yito-ai",
+      "description": "Unified OAuth 2.1 Remote MCP server for 55 AI video, image, avatar & audio models (Kling 3.0, Seedance 2.0, Veo 3.1, Wan 2.7, Hailuo 3, Nano Banana 2, FLUX) with 1.2x API pricing, cheap-first multi-provider failover, and automatic $0 failure refunds."
+    },
+    {
+      "name": "depthcarve",
+      "source": "third_party/depthcarve",
+      "description": "True 16-bit CNC router and fiber/CO2 laser relief depth-map generator, LightBurn machine preset lookup, and scrap-waste ROI estimator over Streamable HTTP MCP with OAuth 2.1."
+    },
+    {
+      "name": "agile-growth-labs",
+      "source": "third_party/agile-growth-labs",
+      "description": "Read-only AI workflow tools, context tax, and client capacity calculators from Agile Growth Labs."
+    },
+    {
+      "name": "spellingjoy",
+      "source": "third_party/spellingjoy",
+      "description": "Spelling practice and printable pages from any word list, for K-6 teachers and parents. Makes crosswords, spelling tests and flash cards with answer keys, and a practice link that opens on any device."
+    },
+    {
+      "name": "mytripdude",
+      "source": "third_party/mytripdude",
+      "description": "Plan trips by chatting. MyTripDude creates trips, plans each day, saves hotels and transport, tracks expenses against your budget, and keeps packing lists, reminders and notes. Everything also appears on the MyTripDude website and Android app. New trips, bookings and expenses are shown as a preview before they are saved. It cannot delete trips or book or pay for anything. A free MyTripDude account is needed."
+    },
+    {
+      "name": "peakai",
+      "source": "third_party/peakai",
+      "description": "Search business contacts and companies in plain words, then get work emails, and mobile numbers or personal emails on request. Lookups use credits from your own PeakAI account."
     }
   ]
 }

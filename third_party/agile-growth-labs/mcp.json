@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agile-growth-labs": {
+      "type": "http",
+      "url": "https://connect.agilegrowthlabs.com/discovery"
+    }
+  }
+}
