@@ -2592,6 +2592,16 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "weddingkart",
+      "source": "third_party/weddingkart",
+      "description": "Ask about your wedding's guests, RSVPs, travel, rooms and announcements, answered from live Weddingkart data. For wedding planners, event managers and couples who already use Weddingkart. Read-only: it cannot send messages, change anything or take payments."
+    },
+    {
+      "name": "synch",
+      "source": "third_party/synch",
+      "description": "Synch AI Visibility Check: see how often ChatGPT, Claude, Gemini, Perplexity and Grok name your company when buyers ask about your category, who they name instead, and what to do about it."
     }
   ]
 }
