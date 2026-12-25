@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astorie": {
+      "type": "http",
+      "url": "https://astorie.ai/api/mcp"
+    }
+  }
+}
