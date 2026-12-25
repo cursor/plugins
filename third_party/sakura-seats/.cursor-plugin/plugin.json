@@ -1,0 +1,33 @@
+{
+  "name": "sakura-seats",
+  "displayName": "Sakura Seats",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Plan ANA and JAL award flights between Japan and North America, Hawaii, Asia and Europe. Ask which airlines Sakura Seats covers on a route, how to book with miles or transferred card points, and what past months showed on reviewed Business Class routes. Works in English and Japanese. It does not check live seats, book flights or create alerts: it links to the free search and alert pages on sakuraseats.com. Independent of ANA and JAL.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sakuraseats.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "sakura-seats",
+    "travel",
+    "flights",
+    "award-flights",
+    "japan",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "sakura-seats",
+    "travel",
+    "flights",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

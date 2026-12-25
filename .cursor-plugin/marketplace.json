@@ -2592,6 +2592,11 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "sakura-seats",
+      "source": "third_party/sakura-seats",
+      "description": "Plan ANA and JAL award flights between Japan and North America, Hawaii, Asia and Europe. Ask which airlines Sakura Seats covers on a route, how to book with miles or transferred card points, and what past months showed on reviewed Business Class routes. Works in English and Japanese. It does not check live seats, book flights or create alerts: it links to the free search and alert pages on sakuraseats.com. Independent of ANA and JAL."
     }
   ]
 }
