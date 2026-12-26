@@ -1,5 +1,6 @@
 """Offline regression checks. No Codex login or user configuration required."""
 from pathlib import Path
+import re
 import tempfile
 import tomllib
 import unittest
@@ -27,11 +28,51 @@ class CodexAdapter(unittest.TestCase):
         books = list(self.root.glob("skills/poteto-mode/playbooks/*.md"))
         self.assertEqual(len(books), 22)
         for book in books:
-            self.assertNotIn("claude-opus-", book.read_text("utf8"))
+            content = book.read_text("utf8")
+            self.assertNotIn("claude-opus-", content)
+            self.assertNotIn("Pick each subagent's reasoning level", content)
+            self.assertNotIn("from a vendor other than yours", content)
         bug = self.root / "skills/poteto-mode/playbooks/bug-fix.md"
         self.assertIn("pstack-developer", bug.read_text("utf8"))
         self.assertNotIn("Use any MCP tool", (bug.parent.parent / "SKILL.md").read_text("utf8"))
         self.assertTrue((self.root / "LICENSE").is_file())
+
+    def test_adaptive_workflow(self):
+        install.install(self.home)
+        mode = self.root / "skills/poteto-mode"
+        entry = (mode / "SKILL.md").read_text("utf8")
+        links = re.findall(r"\]\(([^)]+\.md)\)", entry)
+        self.assertEqual({(mode / link).resolve() for link in links},
+                         {self.root.resolve() / "CODEX.md", *mode.resolve().glob("playbooks/*.md")})
+        rules = (self.root / "CODEX.md").read_text("utf8")
+        self.assertIn(rules.partition("\n")[2].strip(), entry)
+        for name in re.findall(r"`([a-z]+(?:-[a-z]+)*)`", rules):
+            target = (self.home / "agents" / (name + ".toml") if name.startswith("pstack-")
+                      else self.root / "skills" / name / "SKILL.md")
+            self.assertTrue(target.is_file(), name)
+            if target.suffix == ".md":
+                for old in ["generalPurpose", "another vendor's model", "Pick each subagent's",
+                            "different models", 'environment: "cloud"', "reviewed by <model>"]:
+                    self.assertNotIn(old, target.read_text("utf8"), name)
+        self.assertNotIn("## Non-negotiables", entry)
+        self.assertNotIn("## Autonomy", entry)
+        self.assertIn('fork_turns="none"', rules)
+        self.assertIn("mark acceptance incomplete", rules)
+        self.assertNotIn("skip the plan", (mode / "playbooks/multi-phase-plan.md").read_text("utf8"))
+        self.assertNotIn("Mandatory:", (mode / "playbooks/feature.md").read_text("utf8"))
+        self.assertNotIn("control skill", (mode / "playbooks/bug-fix.md").read_text("utf8"))
+        self.assertNotIn("hotfix", (mode / "playbooks/runtime-forensics.md").read_text("utf8"))
+
+    def test_upstream_drift(self):
+        source = install.SOURCE / "skills/poteto-mode"
+        text = (source / "SKILL.md").read_text("utf8")
+        for heading in ["## Autonomy", "## Principles", "## Playbooks"]:
+            with self.subTest(heading=heading), self.assertRaises(ValueError):
+                install.adapt("poteto-mode", text.replace(heading, "## New section"))
+        changed = self.home / "feature.md"
+        changed.write_text("### New feature workflow\n")
+        with self.assertRaisesRegex(ValueError, "feature.md"):
+            install.adapt_playbook(changed)
 
     def test_roles(self):
         install.install(self.home)
