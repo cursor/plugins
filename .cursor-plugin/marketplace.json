@@ -2592,6 +2592,11 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "pikzels",
+      "source": "third_party/pikzels",
+      "description": "Create, edit, recreate, upscale, face-swap, and score YouTube thumbnails with saved Personas and Styles, generate channel-matched titles, and manage projects, repackages, and A/B test drafts in Pikzels."
     }
   ]
 }
