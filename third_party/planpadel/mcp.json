@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "planpadel": {
+      "type": "http",
+      "url": "https://planpadel.app/api/mcp"
+    }
+  }
+}

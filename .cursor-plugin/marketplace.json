@@ -2592,6 +2592,21 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "neatrip",
+      "source": "third_party/neatrip",
+      "description": "Read and update your trips in Neatrip: plans, bookings, costs and packing lists. Fill an empty day, add a booking from its confirmation, see who owes what, or tick things off as you pack. Every change is checked before it is saved and can be undone for 30 days. Needs a free Neatrip account; 18 and over."
+    },
+    {
+      "name": "smb-listings",
+      "source": "third_party/smb-listings",
+      "description": "Search small businesses for sale, gathered from public marketplaces and broker sites, with asking price, cash flow, multiple and price history. Pull comps and SBA loan data, and save a buy box to get new matches."
+    },
+    {
+      "name": "planpadel",
+      "source": "third_party/planpadel",
+      "description": "Organize amateur padel events (americanos, pozos, tournaments, and leagues) by chat. Set the date, courts, and spots, then share a sign-up link with your group. PlanPadel computes rounds, court/time schedules, and standings server-side; players can check their next match and report scores. Every write action is confirmed first, and other players' emails and phones are never exposed. Spanish-first service aimed at Spain."
     }
   ]
 }
