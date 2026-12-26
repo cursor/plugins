@@ -2592,6 +2592,16 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "helpcenter-io",
+      "source": "third_party/helpcenter-io",
+      "description": "Build and maintain your HelpCenter.io help center from Grok and Cursor. Find answers in existing articles with source links, draft articles and stage edits for review, organize categories, and spot content gaps from search analytics. Build or refine your help center's template, branding, layouts, and theme as a draft, and manage FAQ sections and help widgets. Connect through OAuth and choose the help center and permissions to share."
+    },
+    {
+      "name": "wabee",
+      "source": "third_party/wabee",
+      "description": "Wabee is a shared WhatsApp inbox and messaging tool for businesses. Connect your workspace to find contacts, read chats, answer customers, send approved templates, check message delivery status, and review campaign performance. Sign in to Wabee through OAuth and choose your workspace."
     }
   ]
 }
