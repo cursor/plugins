@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adrenalinelist": {
+      "type": "http",
+      "url": "https://mcp.adrenalinelist.com/mcp"
+    }
+  }
+}

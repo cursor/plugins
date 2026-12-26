@@ -1,0 +1,33 @@
+{
+  "name": "adrenalinelist",
+  "displayName": "Adrenaline List",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Search adrenaline adventures worldwide by country, type, intensity, month and duration. Sign in to keep your bucket list and done list. Catalogue tools work without an account. Bucket list tools use OAuth sign-in. No tool books or takes payment.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.adrenalinelist.com/docs/ai-assistants",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "adrenalinelist",
+    "adventures",
+    "travel",
+    "activities",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "adrenalinelist",
+    "adventures",
+    "travel",
+    "activities",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
