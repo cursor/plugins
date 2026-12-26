@@ -1,0 +1,29 @@
+{
+  "name": "kira-ai",
+  "displayName": "Kira-AI",
+  "version": "1.0.0",
+  "description": "Prepare first-round voice interviews, invite candidates and read their assessments. Kira-AI speaks with each candidate and compares the answers with your criteria. A person makes every hiring decision.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://getkira.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "kira-ai",
+    "hiring",
+    "interviews",
+    "recruiting",
+    "voice",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "recruiting",
+    "hr",
+    "interviews"
+  ],
+  "mcpServers": "./mcp.json"
+}

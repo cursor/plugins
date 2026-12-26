@@ -1,0 +1,29 @@
+{
+  "name": "lifttrack",
+  "displayName": "LiftTrack",
+  "version": "1.0.0",
+  "description": "Reads your LiftTrack strength training history, workouts and schedule, and builds workouts from it that you can follow on your phone or Garmin watch. Requires a LiftTrack account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://lifttrackapp.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "lifttrack",
+    "fitness",
+    "strength",
+    "workouts",
+    "garmin",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "fitness",
+    "health",
+    "workouts"
+  ],
+  "mcpServers": "./mcp.json"
+}

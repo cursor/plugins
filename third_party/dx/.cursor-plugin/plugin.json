@@ -1,0 +1,29 @@
+{
+  "name": "dx",
+  "displayName": "dx",
+  "version": "1.0.0",
+  "description": "Remote MCP server that lets Claude, ChatGPT or Codex find outlier Reels, TikToks and LinkedIn posts, explain why they worked, and draft scripts in your voice.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://dxmcp.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "dx",
+    "content",
+    "social",
+    "scripts",
+    "video",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "marketing",
+    "content",
+    "social"
+  ],
+  "mcpServers": "./mcp.json"
+}
