@@ -1,0 +1,31 @@
+{
+  "name": "reland",
+  "displayName": "Reland",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Search rural properties for sale or lease in Brazil: farms, small farms and rural land. Compare two to four listings side by side, check the average asking price per hectare in a city or region, and get a link to list your own property. Results come from published Reland listings, with photo, price, area, city and a link to the full listing.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://reland.com.br/en/ai-apps",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "reland",
+    "real-estate",
+    "brazil",
+    "rural-properties",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "real-estate",
+    "brazil",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

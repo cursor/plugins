@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "streams": {
+      "type": "http",
+      "url": "https://api.streams.chat/mcp",
+      "placement": "server"
+    }
+  }
+}

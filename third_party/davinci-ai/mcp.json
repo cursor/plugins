@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "davinci-ai": {
+      "type": "http",
+      "url": "https://mcp.davinci.ai/mcp"
+    }
+  }
+}
