@@ -2592,6 +2592,21 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "3dstudio",
+      "source": "third_party/3dstudio",
+      "description": "3Dstudio.co AI Render turns a screenshot of a SketchUp, Revit, Rhino, Archicad or Blender model into a photoreal architectural render, keeping walls, windows and proportions as modeled."
+    },
+    {
+      "name": "fire-your-coach",
+      "source": "third_party/fire-your-coach",
+      "description": "Your training record from the Fire Your Coach app: plan, sessions, conditioning and readiness. Reads your record and, when you ask, checks and changes your plan."
+    },
+    {
+      "name": "mirame",
+      "source": "third_party/mirame",
+      "description": "Connect your real MiraMe wardrobe for personalized outfit recommendations, calendar outfit planning, color season styling, and smart packing lists."
     }
   ]
 }

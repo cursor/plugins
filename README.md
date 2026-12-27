@@ -502,6 +502,9 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `cleri` | [Cleri](third_party/cleri/) | Cursor | Integrations | Talk to your field service software: schedule jobs, send estimates and invoices, get paid, and keep every property's details and history in one place. |
 | `apitally` | [Apitally](third_party/apitally/) | Cursor | Integrations | API analytics, request logs, and monitoring: track API usage and adoption; analyze errors and performance; inspect individual API requests with payloads, application logs, and traces; and manage uptime checks and alerts. |
 | `stratosphere-diagrams` | [Stratosphere Diagrams](third_party/stratosphere-diagrams/) | Cursor | Integrations | Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply. |
+| `3dstudio` | [3Dstudio.co AI Render Studio](third_party/3dstudio/) | Cursor | Integrations | 3Dstudio.co AI Render turns a screenshot of a SketchUp, Revit, Rhino, Archicad or Blender model into a photoreal architectural render, keeping walls, windows and proportions as modeled. |
+| `fire-your-coach` | [Fire Your Coach](third_party/fire-your-coach/) | Cursor | Integrations | Your training record from the Fire Your Coach app: plan, sessions, conditioning and readiness. Reads your record and, when you ask, checks and changes your plan. |
+| `mirame` | [MiraMe](third_party/mirame/) | Cursor | Integrations | Connect your real MiraMe wardrobe for personalized outfit recommendations, calendar outfit planning, color season styling, and smart packing lists. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
