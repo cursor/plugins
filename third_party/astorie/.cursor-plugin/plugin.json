@@ -1,0 +1,35 @@
+{
+  "name": "astorie",
+  "displayName": "Astorie",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Use Astorie from chat to browse image and video models, get a credit quote, and open saved results in the Astorie canvas. The connector is free to install. Optional media generation uses credits on your Astorie account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://astorie.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "astorie",
+    "image-generation",
+    "video-generation",
+    "ai-media",
+    "canvas",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "astorie",
+    "image-generation",
+    "video-generation",
+    "ai-media",
+    "canvas",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ganttmaster": {
+      "type": "http",
+      "url": "https://ganttmaster.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "tradechain",
+  "displayName": "TradeChain",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "TradeChain is a UK platform where tradesperson reviews can only come from customers who paid for the job. This public MCP server lets AI assistants search for UK tradespeople on TradeChain and check UK companies on the Companies House register. It works as a tradesperson due diligence tool and directory: find tradespeople by trade and location, then check a business's proprietary trust score, reviews and Companies House status before you hire.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.trade-chain.xyz",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "tradechain",
+    "tradespeople",
+    "companies-house",
+    "due-diligence",
+    "reviews",
+    "uk",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "tradechain",
+    "tradespeople",
+    "due-diligence",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
