@@ -51,7 +51,7 @@ The hosted runtime is the source of truth for tool names and schemas. Engine pub
 - Engine MCP tool reference: https://mcp.engine.com/docs/
 - Server URL: https://mcp.engine.com/mcp
 
-Logo is Engine's official app icon, the 256×256 web clip published on engine.com.
+Logo is the Engine light-mode icon provided by Engine.
 
 ## License
 
