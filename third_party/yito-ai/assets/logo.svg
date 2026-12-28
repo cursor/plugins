@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="yito-favicon-title">
+  <title id="yito-favicon-title">yito</title>
+  <defs>
+    <linearGradient id="yito-favicon-ribbon" x1="126" y1="116" x2="346" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee"/>
+      <stop offset=".48" stop-color="#635bff"/>
+      <stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="#000000"/>
+  <rect x="8.75" y="8.75" width="494.5" height="494.5" rx="111.25" fill="none" stroke="#f7f7f8" stroke-opacity=".24" stroke-width="1.5"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M126 139c54 0 73 62 130 109 57-47 76-109 130-109" stroke="url(#yito-favicon-ribbon)" stroke-width="42"/>
+    <path d="M256 248c8 60-9 111-61 145" stroke="url(#yito-favicon-ribbon)" stroke-width="42"/>
+  </g>
+  <circle cx="392" cy="116" r="23" fill="#d946ef"/>
+</svg>

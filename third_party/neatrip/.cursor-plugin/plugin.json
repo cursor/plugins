@@ -1,0 +1,32 @@
+{
+  "name": "neatrip",
+  "displayName": "Neatrip",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Read and update your trips in Neatrip: plans, bookings, costs and packing lists. Fill an empty day, add a booking from its confirmation, see who owes what, or tick things off as you pack. Every change is checked before it is saved and can be undone for 30 days. Needs a free Neatrip account; 18 and over.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://neatrip.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "travel",
+    "trip-planning",
+    "itinerary",
+    "bookings",
+    "packing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "travel",
+    "productivity",
+    "integrations"
+  ],
+  "mcpServers": "./mcp.json"
+}

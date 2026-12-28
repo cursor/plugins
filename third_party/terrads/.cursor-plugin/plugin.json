@@ -1,0 +1,29 @@
+{
+  "name": "terrads",
+  "displayName": "Terrads",
+  "version": "1.0.0",
+  "description": "Make image and video ads for your brand's products from chat. Terrads reads your brands, products, audiences and angles, writes the ad copy, creates the ads and hands back the finished files. You approve the copy, the video plan and the stills along the way, and you see the price before any credits are used. It also checks ad sizes, safe zones, text lengths and wording for Facebook, Instagram, TikTok and YouTube at no cost. Sign in with a Terrads account; no API key is needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://terrads.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "terrads",
+    "ads",
+    "marketing",
+    "creative",
+    "video",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "marketing",
+    "ads",
+    "creative"
+  ],
+  "mcpServers": "./mcp.json"
+}
