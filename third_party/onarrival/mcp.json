@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onarrival": {
+      "type": "http",
+      "url": "https://mcp.onarrival.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "memoring": {
+      "type": "http",
+      "url": "https://mcp.memoring.ai/mcp"
+    }
+  }
+}

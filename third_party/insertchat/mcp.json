@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "insertchat": {
+      "type": "http",
+      "url": "https://api.insertchat.com/v2/mcp",
+      "placement": "server"
+    }
+  }
+}

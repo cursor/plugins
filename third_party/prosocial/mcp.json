@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prosocial": {
+      "type": "http",
+      "url": "https://app.tryprosocial.com/mcp"
+    }
+  }
+}

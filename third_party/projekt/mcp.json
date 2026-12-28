@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "projekt": {
+      "type": "http",
+      "url": "https://api.projekt.works/mcp"
+    }
+  }
+}

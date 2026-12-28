@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stratosphere-diagrams": {
+      "type": "http",
+      "url": "https://mcp.stratospherediagrams.app/mcp/v2"
+    }
+  }
+}

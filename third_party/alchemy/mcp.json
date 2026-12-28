@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "alchemy": {
+      "type": "http",
+      "url": "https://mcp.alchemy.com/mcp",
+      "placement": "server"
+    }
+  }
+}

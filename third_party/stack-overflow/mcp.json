@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "stack-overflow": {
+      "type": "http",
+      "url": "https://mcp.stackinternal.com",
+      "placement": "server"
+    }
+  }
+}

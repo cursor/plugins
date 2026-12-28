@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dashlink": {
+      "type": "http",
+      "url": "https://mcp.dashlink.ai/mcp"
+    }
+  }
+}

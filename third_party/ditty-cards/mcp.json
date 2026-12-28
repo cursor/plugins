@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ditty-cards": {
+      "type": "http",
+      "url": "https://ditty.studio/mcp"
+    }
+  }
+}

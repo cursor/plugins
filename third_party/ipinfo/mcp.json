@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ipinfo": {
+      "type": "http",
+      "url": "https://mcp.ipinfo.io/",
+      "placement": "server"
+    }
+  }
+}

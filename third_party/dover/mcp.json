@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dover": {
+      "type": "http",
+      "url": "https://app.dover.com/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "anydo": {
+      "type": "http",
+      "url": "https://mcp.any.do/mcp",
+      "placement": "server"
+    }
+  }
+}

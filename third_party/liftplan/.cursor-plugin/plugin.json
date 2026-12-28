@@ -1,0 +1,32 @@
+{
+  "name": "liftplan",
+  "displayName": "LiftPlan",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "LiftPlan is a strength training log. Connect your account to read your workouts, track estimated 1RM and volume, log sessions and build training plans by chatting.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://liftplan.app/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "liftplan",
+    "strength-training",
+    "workouts",
+    "fitness",
+    "training-plans",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "fitness",
+    "health",
+    "productivity"
+  ],
+  "mcpServers": "./mcp.json"
+}

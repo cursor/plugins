@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "signal-house": {
+      "type": "http",
+      "url": "https://mcp.signalhouse.io/mcp",
+      "placement": "server"
+    }
+  }
+}

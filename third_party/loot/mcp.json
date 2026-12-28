@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "loot": {
+      "type": "http",
+      "url": "https://mcp.getloot.com/mcp",
+      "placement": "server"
+    }
+  }
+}

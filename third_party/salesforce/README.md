@@ -1,4 +1,4 @@
-# Salesforce
+# Salesforce (Custom)
 
 Cursor plugin that connects agents to [Salesforce](https://www.salesforce.com) through [Salesforce Hosted MCP](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/), Salesforce's first-party [Model Context Protocol](https://modelcontextprotocol.io/) service.
 
@@ -7,7 +7,7 @@ Run SOQL and SOSL, inspect object schemas, traverse relationships, and create, u
 ## Install
 
 1. Open **Cursor Settings → Plugins**.
-2. Search for **Salesforce**.
+2. Search for **Salesforce (Custom)**.
 3. Click **Install**, then set the server URL and consumer key (below) and complete the Salesforce sign-in prompt.
 
 Or run `/add-plugin salesforce` in chat.
@@ -71,7 +71,7 @@ Salesforce ships several standard servers with different blast radii — `sobjec
 
 ### 3. Configure the plugin
 
-In **Dashboard → Plugins → Configure**, set **Salesforce MCP server URL** and **Salesforce Consumer Key**, then complete the Salesforce login when Cursor prompts.
+In **Dashboard → Plugins & MCPs**, open the plugin on your team marketplace, click **…** → **Configure variables**, set **Salesforce MCP server URL** and **Salesforce Consumer Key**, and click **Save**. Then complete the Salesforce login when Cursor prompts.
 
 On a team marketplace an admin sets both values once. Each member still authenticates individually, so tools run with that member's own object and field permissions.
 

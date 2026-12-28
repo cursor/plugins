@@ -1,0 +1,32 @@
+{
+  "name": "trafficor",
+  "displayName": "Trafficor",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Trafficor Approval Guide gives read-only access to Trafficor's State Approvals database of US state DOT-approved traffic control equipment.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://trafficor.net",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "trafficor",
+    "dot",
+    "state-approvals",
+    "traffic-control",
+    "compliance",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "compliance",
+    "infrastructure",
+    "data"
+  ],
+  "mcpServers": "./mcp.json"
+}

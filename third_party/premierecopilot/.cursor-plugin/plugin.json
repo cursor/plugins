@@ -1,0 +1,36 @@
+{
+  "name": "premierecopilot",
+  "displayName": "PremiereCopilot",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.premierecopilot.com/en/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "premierecopilot",
+    "premiere pro",
+    "davinci resolve",
+    "video editing",
+    "captions",
+    "rough cut",
+    "reframe",
+    "timeline",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "premierecopilot",
+    "video",
+    "editing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pollo": {
+      "type": "http",
+      "url": "https://mcp.pollo.ai/mcp",
+      "placement": "server"
+    }
+  }
+}

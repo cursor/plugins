@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "shipbook": {
+      "type": "http",
+      "url": "https://api.shipbook.io/mcp",
+      "placement": "server"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "luxury-escapes": {
+      "type": "http",
+      "url": "https://apiv2.luxuryescapes.com/api/mcp",
+      "placement": "server"
+    }
+  }
+}

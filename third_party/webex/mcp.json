@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "webex": {
+      "type": "http",
+      "url": "https://mcp.webexapis.com/mcp/webex-suite"
+    }
+  }
+}

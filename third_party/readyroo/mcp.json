@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "readyroo": {
+      "type": "http",
+      "url": "https://api.readyroo.com/api/mcp"
+    }
+  }
+}

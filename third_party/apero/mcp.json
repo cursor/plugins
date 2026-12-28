@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "apero": {
+      "type": "http",
+      "url": "https://api.aperoreserve.com/mcp"
+    }
+  }
+}

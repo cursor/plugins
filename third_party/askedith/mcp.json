@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "askedith": {
+      "type": "http",
+      "url": "https://mcp.askedith.org/grok/mcp"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "productboard": {
+      "type": "http",
+      "url": "https://mcp.productboard.com",
+      "placement": "server"
+    }
+  }
+}

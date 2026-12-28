@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snaplii": {
+      "type": "http",
+      "url": "https://aipayment.snaplii.com/mcp"
+    }
+  }
+}

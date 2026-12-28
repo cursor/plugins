@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ambrook": {
+      "type": "http",
+      "url": "https://api.ambrook.com/mcp",
+      "placement": "server"
+    }
+  }
+}

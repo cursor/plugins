@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "expedia": {
+      "type": "http",
+      "url": "https://www.expedia.com/playground/mcp",
+      "placement": "server",
+      "headers": {
+        "User-Agent": "x-grokbot/1.0"
+      }
+    }
+  }
+}

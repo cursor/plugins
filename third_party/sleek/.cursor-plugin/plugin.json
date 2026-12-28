@@ -1,0 +1,33 @@
+{
+  "name": "sleek",
+  "displayName": "Sleek",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Sleek designs real, editable mobile app screens from a plain-language brief.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sleek.design",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "sleek",
+    "mobile-app",
+    "design",
+    "screens",
+    "ui",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "sleek",
+    "design",
+    "mobile",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

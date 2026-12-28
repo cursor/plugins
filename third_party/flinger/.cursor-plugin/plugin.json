@@ -1,0 +1,32 @@
+{
+  "name": "flinger",
+  "displayName": "Flinger",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Your AI builds it. Flinger runs it. Put your website or web app your AI assistant just built online, without leaving the conversation. Ask your assistant to publish your project and Flinger uploads it and returns a live web address. It also checks status and usage, updates apps in place, downloads the latest deployed code, and offers a design guide and review. No signup is needed to try it, and secrets like .env files are never uploaded.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://flinger.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "flinger",
+    "deploy",
+    "hosting",
+    "web-apps",
+    "websites",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "deployment",
+    "developer-tools",
+    "productivity"
+  ],
+  "mcpServers": "./mcp.json"
+}

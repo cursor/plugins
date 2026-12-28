@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "releve-de-compte": {
+      "type": "http",
+      "url": "https://relevedecompte.fr/mcp"
+    }
+  }
+}

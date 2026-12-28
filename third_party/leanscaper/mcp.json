@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leanscaper": {
+      "type": "http",
+      "url": "https://api.leanscaper.com/mcp"
+    }
+  }
+}

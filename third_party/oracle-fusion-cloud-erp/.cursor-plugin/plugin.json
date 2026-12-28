@@ -1,0 +1,61 @@
+{
+  "name": "oracle-fusion-cloud-erp",
+  "displayName": "Oracle Fusion Cloud ERP",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.19.0"
+  },
+  "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/third_party/oracle-fusion-cloud-erp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "oracle",
+    "fusion",
+    "erp",
+    "financials",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "oracle",
+    "erp",
+    "mcp"
+  ],
+  "variables": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "ORACLE_FUSION_SERVER_URL",
+      "ORACLE_FUSION_USERNAME",
+      "ORACLE_FUSION_PASSWORD"
+    ],
+    "properties": {
+      "ORACLE_FUSION_SERVER_URL": {
+        "type": "string",
+        "title": "Server URL",
+        "description": "The Oracle-owned Fusion application domain from your environment details, such as acme.fa.us2.oraclecloud.com. Not a vanity domain or the Oracle Cloud sign-in URL.",
+        "minLength": 1
+      },
+      "ORACLE_FUSION_USERNAME": {
+        "type": "string",
+        "title": "Username",
+        "description": "A Fusion user whose roles grant the Financials data you want to use.",
+        "minLength": 1
+      },
+      "ORACLE_FUSION_PASSWORD": {
+        "type": "string",
+        "title": "Password",
+        "description": "The Fusion user's password.",
+        "writeOnly": true,
+        "format": "password",
+        "minLength": 1
+      }
+    }
+  }
+}

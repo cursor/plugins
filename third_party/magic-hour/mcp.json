@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "magic-hour": {
+      "type": "http",
+      "url": "https://mcp.magichour.ai/",
+      "placement": "server"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nimbata": {
+      "type": "http",
+      "url": "https://mcp.nimbata.com/mcp"
+    }
+  }
+}

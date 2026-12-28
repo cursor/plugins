@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "befit": {
+      "type": "http",
+      "url": "https://mcp.appbefit.com/mcp"
+    }
+  }
+}

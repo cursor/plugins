@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filify": {
+      "type": "http",
+      "url": "https://mcp.filify.app/creator"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "versatly": {
+      "type": "http",
+      "url": "https://trustline.app/api/mcp"
+    }
+  }
+}

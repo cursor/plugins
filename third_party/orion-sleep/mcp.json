@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "orion-sleep": {
+      "type": "http",
+      "url": "https://mcp.orionsleep.com",
+      "placement": "server"
+    }
+  }
+}

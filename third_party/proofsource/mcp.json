@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "proofsource": {
+      "type": "http",
+      "url": "https://app.proofsource.co/v1/mcp"
+    }
+  }
+}

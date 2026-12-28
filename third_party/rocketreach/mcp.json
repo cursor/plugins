@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "rocketreach": {
+      "type": "http",
+      "url": "https://mcp.rocketreach.co/mcp",
+      "placement": "server"
+    }
+  }
+}

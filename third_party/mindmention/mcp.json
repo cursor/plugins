@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mindmention": {
+      "type": "http",
+      "url": "https://app.mindmention.com/api/mcp"
+    }
+  }
+}

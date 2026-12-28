@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "bilance": {
+      "type": "http",
+      "url": "https://mcp.bilanceapp.com/mcp",
+      "placement": "server"
+    }
+  }
+}

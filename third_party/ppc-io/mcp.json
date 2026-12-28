@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ppc-io": {
+      "type": "http",
+      "url": "https://mcp.ppc.io"
+    }
+  }
+}
