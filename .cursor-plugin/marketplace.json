@@ -2987,6 +2987,26 @@
       "name": "wabee",
       "source": "third_party/wabee",
       "description": "Wabee is a shared WhatsApp inbox and messaging tool for businesses. Connect your workspace to find contacts, read chats, answer customers, send approved templates, check message delivery status, and review campaign performance. Sign in to Wabee through OAuth and choose your workspace."
+    },
+    {
+      "name": "3dstudio",
+      "source": "third_party/3dstudio",
+      "description": "3Dstudio.co AI Render turns a screenshot of a SketchUp, Revit, Rhino, Archicad or Blender model into a photoreal architectural render, keeping walls, windows and proportions as modeled."
+    },
+    {
+      "name": "fire-your-coach",
+      "source": "third_party/fire-your-coach",
+      "description": "Your training record from the Fire Your Coach app: plan, sessions, conditioning and readiness. Reads your record and, when you ask, checks and changes your plan."
+    },
+    {
+      "name": "mirame",
+      "source": "third_party/mirame",
+      "description": "Connect your real MiraMe wardrobe for personalized outfit recommendations, calendar outfit planning, color season styling, and smart packing lists."
+    },
+    {
+      "name": "enterpret",
+      "source": "third_party/enterpret",
+      "description": "Enterpret helps teams understand what customers are saying across support tickets, sales calls, app reviews, surveys, Slack, and more. Ask natural-language questions to find complaint trends, feature requests, segment-specific patterns, and direct customer quotes. Results are grounded in your customer context graph and include links back to source records."
     }
   ]
 }
