@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "goodspace": {
+      "type": "http",
+      "url": "https://api.goodspace.ai/api/v1/mcp",
+      "placement": "server"
+    }
+  }
+}
