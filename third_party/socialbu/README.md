@@ -29,7 +29,7 @@ Auth is OAuth. Cursor opens SocialBu in the browser when the plugin connects, an
 
 ## Before you connect
 
-You need a SocialBu account ([sign up](https://socialbu.com)) with at least one connected social account. Continued use after the 7-day free trial requires a [paid plan](https://socialbu.com/pricing). Available operations depend on your plan, permissions, teams, connected networks, and account types.
+You need a SocialBu account ([sign up](https://socialbu.com)) with at least one connected social account. The Free plan includes basic MCP access (connect accounts and create drafts or posts within Free limits). [Paid plans](https://socialbu.com/pricing) add monthly MCP credits and more features. Available operations depend on your plan, permissions, teams, connected networks, and account types.
 
 ## What agents can do
 
