@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nene-media": {
+      "type": "http",
+      "url": "https://mcp.nene.video/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#0A0A0A"/>
+  <g fill="#FFFFFF" stroke="#0A0A0A" stroke-width="20" stroke-linejoin="round" stroke-linecap="round">
+    <!-- back/body sides + bottom -->
+    <path d="M 126 126
+             L 126 386
+             C 126 416, 184 436, 256 436
+             C 328 436, 386 416, 386 386
+             L 386 126 Z"/>
+    <!-- top ellipse -->
+    <ellipse cx="256" cy="126" rx="130" ry="46"/>
+  </g>
+  <!-- internal disk lines -->
+  <g fill="none" stroke="#0A0A0A" stroke-width="20" stroke-linecap="round">
+    <path d="M 126 213 C 126 243, 184 263, 256 263 C 328 263, 386 243, 386 213"/>
+    <path d="M 126 300 C 126 330, 184 350, 256 350 C 328 350, 386 330, 386 300"/>
+  </g>
+</svg>

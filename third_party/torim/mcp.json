@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "torim": {
+      "type": "http",
+      "url": "https://torim.ai/api/customer/mcp"
+    }
+  }
+}

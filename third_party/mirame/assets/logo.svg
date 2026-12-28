@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+    <defs>
+        <clipPath id="left-half">
+            <rect width="512" height="1024" />
+        </clipPath>
+        <clipPath id="right-half">
+            <rect x="512" width="512" height="1024" />
+        </clipPath>
+        <path id="mark" d="M195 246h153l166 337 162-337h154v533H710V404L566 702H458L314 414v365H195z" />
+    </defs>
+    <rect width="1024" height="1024" rx="220" fill="#102b2c" />
+    <use href="#mark" fill="#f5e6d6" clip-path="url(#left-half)" />
+    <use href="#mark" fill="#b4573a" clip-path="url(#right-half)" />
+</svg>

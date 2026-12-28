@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "exhibitview": {
+      "type": "http",
+      "url": "https://mcp.exhibitview.net/public/mcp"
+    }
+  }
+}
