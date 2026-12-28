@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "elioplus": {
+      "type": "http",
+      "url": "https://mcp.elioplus.com/mcp"
+    }
+  }
+}

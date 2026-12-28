@@ -1,0 +1,33 @@
+{
+  "name": "postcue",
+  "displayName": "Postcue",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "never",
+    "grokbot": "0.49.0",
+    "sand": "0.49.0"
+  },
+  "description": "Postcue is a posting reminder for people who run several social accounts. Grok sets up your brands and accounts, schedules posts with their frames and caption, and tells you which account has gone quiet.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://getpostcue.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "postcue",
+    "social-media",
+    "scheduling",
+    "reminders",
+    "content"
+  ],
+  "category": "integrations",
+  "tags": [
+    "postcue",
+    "social",
+    "scheduling"
+  ],
+  "mcpServers": "./mcp.json"
+}

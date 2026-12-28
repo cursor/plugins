@@ -64,7 +64,7 @@ Every action that moves money is confirmed with you first. Before sending money,
 ## Notes
 
 - Payments and purchases made through this plugin are live and move real money.
-- Every action passes the same X Money checks as the app, plus separate limits for agents. When X Money refuses an action, the agent relays the reason and does not retry.
+- Every action passes the same X Money checks as the app, plus separate limits for agents. When X Money refuses an action, the agent relays the reason and does not retry. If a merchant's checkout does not accept the payment, the agent may try once more with replacement payment details for the same approved purchase.
 - Higher-risk transfers stay in the X app and are not available to agents.
 - Card details used for a purchase go straight to the merchant checkout and are never shown in chat.
 - The agent never sees your X Money password, passkey, or bank credentials.

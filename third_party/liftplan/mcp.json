@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "liftplan": {
+      "type": "http",
+      "url": "https://api.liftplan.app/mcp"
+    }
+  }
+}

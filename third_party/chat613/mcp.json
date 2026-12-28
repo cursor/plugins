@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chat613": {
+      "type": "http",
+      "url": "https://www.chat613.com/mcp/grok"
+    }
+  }
+}

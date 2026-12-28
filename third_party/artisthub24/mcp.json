@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "artisthub24": {
+      "type": "http",
+      "url": "https://artisthub24.com/api/claude-connector/mcp.php"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "assignpoint": {
+      "type": "http",
+      "url": "https://app.assignpoint.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "toneclone",
+  "displayName": "ToneClone",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Spend less time rewriting AI. Draft emails, LinkedIn posts, newsletters, and blog posts in your own voice. Train ToneClone on anything you've written. Give it a rough idea or rewrite an existing draft to match your writing style, tone, and vocabulary.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://toneclone.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "toneclone",
+    "writing",
+    "voice",
+    "style",
+    "copywriting",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "toneclone",
+    "writing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "hermetiq",
+  "displayName": "Hermetiq",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Inspect Bazel and Chromium/Siso build evidence from an authorized Hermetiq project to investigate failures, cache misses, and slow builds.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.hermetiq.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "hermetiq",
+    "bazel",
+    "build",
+    "buildbarn",
+    "rbe",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "hermetiq",
+    "bazel",
+    "build",
+    "buildbarn",
+    "rbe",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

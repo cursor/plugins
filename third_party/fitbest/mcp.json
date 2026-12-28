@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fitbest": {
+      "type": "http",
+      "url": "https://api.fitbest.app/mcp"
+    }
+  }
+}

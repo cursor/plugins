@@ -1,0 +1,32 @@
+{
+  "name": "customergpt",
+  "displayName": "CustomerGPT",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Build AI customer-support chatbots from your website content, test their answers, get the embed code, and review conversations, leads and analytics. Requires a CustomerGPT plan with API access (Growth or higher).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://customergpt.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "customergpt",
+    "chatbot",
+    "customer support",
+    "leads",
+    "analytics",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "customer-support",
+    "chatbots",
+    "analytics"
+  ],
+  "mcpServers": "./mcp.json"
+}

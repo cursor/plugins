@@ -1,0 +1,37 @@
+{
+  "name": "jobflurry",
+  "displayName": "JobFlurry",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Find companies hiring for full-time, part-time, and contract roles in the US and UK. Search by job title, skill, company, or location, and narrow results by salary or work arrangement. Try \"remote software jobs in New York\" or \"hybrid marketing roles in London.\" Explore job details and benefits, then save your search to find new openings. Sign in with your JobFlurry account to get started.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://jobflurry.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "jobflurry",
+    "jobs",
+    "hiring",
+    "careers",
+    "recruiting",
+    "job-search",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "jobflurry",
+    "jobs",
+    "hiring",
+    "careers",
+    "recruiting",
+    "job-search",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

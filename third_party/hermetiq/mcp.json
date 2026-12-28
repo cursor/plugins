@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hermetiq": {
+      "type": "http",
+      "url": "https://mcp.cloud-usc1.hermetiq.io/mcp"
+    }
+  }
+}

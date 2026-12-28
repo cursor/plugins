@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mesh": {
+      "type": "http",
+      "url": "https://mcp.me.sh/mcp"
+    }
+  }
+}

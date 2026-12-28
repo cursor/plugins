@@ -1,0 +1,30 @@
+{
+  "name": "stealthcrx",
+  "displayName": "StealthCRX",
+  "version": "1.0.0",
+  "description": "Ask about your residential construction sites. StealthCRX gives your agent read-only access to your sites' daily reports and findings, with a link to each day's report as evidence.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://stealthcrx.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "stealthcrx",
+    "construction",
+    "jobsites",
+    "daily-reports",
+    "safety",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "construction",
+    "jobsites",
+    "reports",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

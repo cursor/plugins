@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fluxnote": {
+      "type": "http",
+      "url": "https://api.fluxnote.io/mcp"
+    }
+  }
+}

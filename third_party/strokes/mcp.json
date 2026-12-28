@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "strokes": {
+      "type": "http",
+      "url": "https://api.strokes.ink/mcp"
+    }
+  }
+}

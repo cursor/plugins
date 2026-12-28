@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "teledirectmd": {
+      "type": "http",
+      "url": "https://mcp.teledirectmd.com/guides/mcp"
+    }
+  }
+}
