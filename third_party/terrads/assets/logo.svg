@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="terrads">
+  <rect width="512" height="512" rx="112" fill="#1b1d1e"/>
+  <g transform="translate(180.64 399.00) scale(0.442 -0.442)">
+    <path d="M72.0 175C72.0 50 127.0 -16 242.0 -16C283.0 -16 317.0 -10 334.0 -2V113H305.0C239.0 113 225.0 142 225.0 194V422H335.0V538H225.0V663H72.0V538H6.0V422H72.0Z" fill="#fafafa"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "name": "nene-media",
+  "displayName": "Nene Media",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "No-auth, read-only remote MCP server for 60fps HTML motion snippets, SaaS launch storyboards, VIDEO.md remakes, and free $0 preview images (3/hr per IP). Optional watermark-free exports use one-time credits from $9.90 (no subscription).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://nene.video/claude-motion",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "video",
+    "motion-graphics",
+    "ai-video",
+    "templates",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "video",
+    "motion-graphics",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
