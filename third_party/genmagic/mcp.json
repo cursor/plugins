@@ -2,7 +2,7 @@
   "mcpServers": {
     "genmagic": {
       "type": "http",
-      "url": "https://genmagic.co/api/mcp"
+      "url": "https://genmagic.co/api/mcp/connect"
     }
   }
 }

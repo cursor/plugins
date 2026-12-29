@@ -19,13 +19,13 @@ Open Cursor Settings -> Plugins, search for **GenMagic**, and click **Install**.
   "mcpServers": {
     "genmagic": {
       "type": "http",
-      "url": "https://genmagic.co/api/mcp"
+      "url": "https://genmagic.co/api/mcp/connect"
     }
   }
 }
 ```
 
-GenMagic supports dynamic client registration (OAuth 2.1), so there is no client ID or API key to configure. Read-only discovery and estimation tools work publicly, and each person signs in with their own GenMagic account for generation tools.
+GenMagic supports dynamic client registration (OAuth 2.1 + PKCE), so there is no client ID or API key to configure. Each person signs in with their own GenMagic account via OAuth 2.1 when connecting.
 
 ## What agents can do
 
@@ -58,7 +58,7 @@ GenMagic supports dynamic client registration (OAuth 2.1), so there is no client
 ## Docs
 
 - Website: https://genmagic.co
-- MCP server URL: `https://genmagic.co/api/mcp`
+- MCP server URL: `https://genmagic.co/api/mcp/connect`
 
 Logo is the GenMagic logo from the vendor's plugin submission.
 
