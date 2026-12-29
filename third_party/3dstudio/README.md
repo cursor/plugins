@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [3Dstudio.co AI Render Studio](https://3dstudio.co/tools/ai-render/) through 3Dstudio.co AI Render Studio's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-3Dstudio.co AI Render turns a screenshot of a SketchUp, Revit, Rhino, Archicad or Blender model into a photoreal architectural render, keeping walls, windows and proportions as modeled.
+Turn a screenshot of your SketchUp, Revit, Rhino, Archicad or Blender model, a sketch, a floor plan or a room photo into a photoreal architectural render. Then ask for changes: materials, furniture or light. Your first render is free, no credit card.
 
 ## Install
 
@@ -91,6 +91,12 @@ Or install via command:
 | --- | --- |
 | `get_credits` | Get credits |
 | `send_feedback` | Send feedback |
+
+## Example prompts
+
+- Render my SketchUp screenshot as a photoreal exterior at dusk.
+- Turn this floor plan into a furnished 3D view.
+- Keep the building as it is and change the facade to light timber.
 
 ## Docs
 

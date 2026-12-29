@@ -1,6 +1,6 @@
 {
   "name": "jupiter",
-  "displayName": "Jupiter",
+  "displayName": "Jupiter Recipes",
   "version": "1.0.0",
   "description": "Finds recipes from food creators on Jupiter by dish, ingredient, diet, cuisine, or time, with the creator's cooking video. Sign in with your email to save recipes to a free Jupiter account.",
   "author": {

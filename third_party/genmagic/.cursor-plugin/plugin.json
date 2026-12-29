@@ -2,7 +2,7 @@
   "name": "genmagic",
   "displayName": "GenMagic",
   "version": "1.0.0",
-  "description": "Generate AI videos, images, speech, music, and text across 450+ models (Veo 3.1, Seedance 2.6, Kling 4.5, Wan 3.0, Meta Muse Video 2, Nano Banana 3, FLUX 3.1, Google Lyria 4) from one pay-as-you-go balance with no subscription.",
+  "description": "Make AI videos, images, music and speech in chat: one by one, in priced batches, or on a schedule with a routine. Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0, Muse Video 2, Nano Banana 3, FLUX 3.1 and 450+ models on one pay-as-you-go account.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,10 +13,15 @@
   "logo": "assets/logo.svg",
   "keywords": [
     "genmagic",
-    "ai",
-    "video",
-    "image",
-    "audio",
+    "ai-video",
+    "video-generation",
+    "image-generation",
+    "text-to-video",
+    "image-to-video",
+    "music",
+    "speech",
+    "schedule",
+    "social-media",
     "mcp"
   ],
   "category": "integrations",

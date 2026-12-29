@@ -1,12 +1,12 @@
-# Jupiter
+# Jupiter Recipes
 
-Cursor plugin that connects agents to [Jupiter](https://www.jupiter.shop/connect-ai) through Jupiter's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Jupiter Recipes](https://www.jupiter.shop/connect-ai) through Jupiter's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
 Finds recipes from food creators on Jupiter by dish, ingredient, diet, cuisine, or time, with the creator's cooking video. Sign in with your email to save recipes to a free Jupiter account.
 
 ## Install
 
-Open Cursor Settings -> Plugins, search for **Jupiter**, and click **Install**. Or run:
+Open Cursor Settings -> Plugins, search for **Jupiter Recipes**, and click **Install**. Or run:
 
 ```
 /add-plugin jupiter
