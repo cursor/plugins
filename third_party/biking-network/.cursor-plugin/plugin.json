@@ -1,0 +1,32 @@
+{
+  "name": "biking-network",
+  "displayName": "Biking Network",
+  "version": "1.0.0",
+  "description": "Plan bike rides and multi-day tours on real roads, search global bike races and triathlons with course climb analysis, and compare bikes, frame sizes, geometry, recalls, and parts across 855 bikes. Free, no account and no key.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://biking.network",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "biking-network",
+    "cycling",
+    "routes",
+    "races",
+    "bikes",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "cycling",
+    "routes",
+    "sports"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

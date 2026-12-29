@@ -1,0 +1,33 @@
+{
+  "name": "sparkle",
+  "displayName": "SPARKLE",
+  "version": "1.0.0",
+  "description": "Order custom-printed apparel from SPARKLE Inc., a printing company in Japan. Describe what you need and get up to three matching items with prices and stock, see printing and embroidery options, and get an itemized estimate in yen including shipping. No sign-in is needed for any of this. After verifying an email address, customers can look up past orders and send an order request, which becomes an order only when they approve our quote. The plugin is free and takes no payments. For companies and organizations in Japan; results are in Japanese.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://biz.s-parkle.co.jp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "sparkle",
+    "apparel",
+    "printing",
+    "custom",
+    "japan",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "apparel",
+    "printing",
+    "manufacturing",
+    "orders"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

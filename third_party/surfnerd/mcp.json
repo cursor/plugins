@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "surfnerd": {
+      "type": "http",
+      "url": "https://www.surfnerd.com/mcp"
+    }
+  }
+}

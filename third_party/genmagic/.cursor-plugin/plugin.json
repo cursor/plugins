@@ -1,0 +1,33 @@
+{
+  "name": "genmagic",
+  "displayName": "GenMagic",
+  "version": "1.0.0",
+  "description": "Generate AI videos, images, speech, music, and text across 450+ models (Veo 3.1, Seedance 2.6, Kling 4.5, Wan 3.0, Meta Muse Video 2, Nano Banana 3, FLUX 3.1, Google Lyria 4) from one pay-as-you-go balance with no subscription.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://genmagic.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "genmagic",
+    "ai",
+    "video",
+    "image",
+    "audio",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "ai",
+    "video",
+    "image",
+    "generation"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

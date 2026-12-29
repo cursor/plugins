@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tradepick4u": {
+      "type": "http",
+      "url": "https://www.tradepick4u.com/mcp"
+    }
+  }
+}

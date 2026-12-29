@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "biking-network-routes": {
+      "type": "http",
+      "url": "https://biking.network/mcp/routes"
+    },
+    "biking-network-races": {
+      "type": "http",
+      "url": "https://biking.network/mcp/races"
+    },
+    "biking-network-bikes": {
+      "type": "http",
+      "url": "https://biking.network/mcp/bikes"
+    }
+  }
+}

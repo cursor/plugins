@@ -1,0 +1,33 @@
+{
+  "name": "a-versus-b",
+  "displayName": "A Versus B",
+  "version": "1.0.0",
+  "description": "A Versus B publishes side-by-side comparisons of products, services and software. This read-only connector lets your assistant look them up in the chat: compare two things and get the short answer, the verdict and the main differences; list alternatives to a product; get the best picks in a category; or search every comparison. Each answer links to the full page. No account or sign-in, and no ads or paid placements in the answers.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.aversusb.net",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "a-versus-b",
+    "comparisons",
+    "products",
+    "software",
+    "alternatives",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "a-versus-b",
+    "comparisons",
+    "research",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "policyseed",
+  "displayName": "Policyseed",
+  "version": "1.0.0",
+  "description": "Look up and check security answers for software vendors. Draft answers to a customer's security questionnaire (SOC 2, HECVAT, CAIQ), 22 SOC 2 policy templates, a live look at a domain, a check of a DPA, BAA or DORA contract, vendor risk facts such as SOC 2 reports and subprocessors, and what large customers ask of vendors. Read-only, no account. The drafts describe the templates and are true for a company only if it has adopted them.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://policyseed.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "policyseed",
+    "security",
+    "soc2",
+    "compliance",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "security",
+    "compliance",
+    "policies"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}
