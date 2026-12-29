@@ -1,0 +1,31 @@
+{
+  "name": "rrsource",
+  "displayName": "RRSource",
+  "version": "1.0.0",
+  "description": "Check who you're dealing with before you rent, hire, lend or pay. RRSource confirms whether someone's RR number is Singular ID-verified, reads co-verified timelines people choose to share (work history, agreements, certificates), looks up Timeline Reactions about businesses, points to free signed forms, and estimates money claims. No sign-in needed; it never returns contact details or searches people by name, email or phone.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://rrsource.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "rrsource",
+    "verification",
+    "reputation",
+    "identity",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "verification",
+    "trust",
+    "identity"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "noise",
+  "displayName": "Noise",
+  "version": "1.0.0",
+  "description": "Podcast quotes you can check: the show, the episode, the exact second, a link that plays from there, and the speaker when known. Also episode summaries, similar shows and rising topics. Built to return excerpts, summaries and links, not whole transcripts. Read-only, no sign-in.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://bringnoise.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "noise",
+    "podcasts",
+    "transcripts",
+    "audio",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "podcasts",
+    "audio",
+    "search"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

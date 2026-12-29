@@ -1,0 +1,31 @@
+{
+  "name": "installments-com",
+  "displayName": "Installments.com",
+  "version": "1.0.0",
+  "description": "Installments.com is an AI-native financing search engine and agent discovery infrastructure built for humans and AI agents. Its free, public, read-only MCP server lets Grok search and compare published terms (APR ranges, amounts, terms, fees, state availability) from 837 U.S. installment-loan, personal-loan and Buy Now, Pay Later (BNPL) providers, list high-cost or tribal-lender labels, and compare up to 5 providers side by side, with source URLs and checked dates. Informational directory only; not a lender or broker.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://installments.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "installments",
+    "financing",
+    "bnpl",
+    "loans",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "finance",
+    "comparison",
+    "directory"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}
