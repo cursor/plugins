@@ -3147,6 +3147,11 @@
       "name": "employment-fyi",
       "source": "third_party/employment-fyi",
       "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
+    },
+    {
+      "name": "synter",
+      "source": "third_party/synter",
+      "description": "Free, read-only Synter MCP plugin. Review ad performance and account health across 30+ ad platforms over OAuth. No create, update, launch, or spend tools in this listing."
     }
   ]
 }
