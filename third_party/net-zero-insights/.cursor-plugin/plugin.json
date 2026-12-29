@@ -1,0 +1,33 @@
+{
+  "name": "net-zero-insights",
+  "displayName": "Net Zero Insights",
+  "version": "1.0.0",
+  "description": "Specialised market intelligence on companies, investors and market activity across the climate and energy transition sectors. Helping corporates, investors and advisors identify opportunities, analyse markets and make better-informed decisions.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://netzeroinsights.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "climate-tech",
+    "market-intelligence",
+    "sustainability",
+    "investors",
+    "deals",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "climate-tech",
+    "market-intelligence",
+    "research",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

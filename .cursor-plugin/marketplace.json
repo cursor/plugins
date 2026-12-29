@@ -3122,6 +3122,11 @@
       "name": "a-versus-b",
       "source": "third_party/a-versus-b",
       "description": "A Versus B publishes side-by-side comparisons of products, services and software. This read-only connector lets your assistant look them up in the chat: compare two things and get the short answer, the verdict and the main differences; list alternatives to a product; get the best picks in a category; or search every comparison. Each answer links to the full page. No account or sign-in, and no ads or paid placements in the answers."
+    },
+    {
+      "name": "net-zero-insights",
+      "source": "third_party/net-zero-insights",
+      "description": "Specialised market intelligence on companies, investors and market activity across the climate and energy transition sectors. Helping corporates, investors and advisors identify opportunities, analyse markets and make better-informed decisions."
     }
   ]
 }
