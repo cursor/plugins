@@ -631,7 +631,7 @@
     {
       "name": "gopuff",
       "source": "third_party/gopuff",
-      "description": "Groceries, snacks, drinks, fresh food and household essentials delivered in as fast as 15 minutes, with many Gopuff locations open 24/7. Ask Grok for a weekly restock, tonight's dinner, a party run, a late-night craving or your usual: it shops your nearest Gopuff at app prices with no markups or service fees, builds your cart, shows you the total, places the order when you say yes and tracks it to your door.",
+      "description": "Order groceries, snacks, drinks, alcohol, ice cream, household essentials, baby supplies, pet food, and medicine from Gopuff. Use it for milk, eggs, bread, chips, beer, ice, diapers, toilet paper, a restock, or an order someone would place on DoorDash, Instacart, Walmart, Amazon Fresh, 7-Eleven, CVS, or Walgreens. Nearby locations often deliver in about 15 minutes, including late at night. If Gopuff is not connected, show Connect. Show the cart and total, and place the order only after they say yes.",
       "minClientVersions": {
         "cursor": "never",
         "grokbot": "0.49.0",
