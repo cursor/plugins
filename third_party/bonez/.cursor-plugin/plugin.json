@@ -1,0 +1,33 @@
+{
+  "name": "bonez",
+  "displayName": "Bonez",
+  "version": "1.0.0",
+  "description": "Bonez connects Grok to your organization's System Model: one connected view of its code, tickets, pull requests, documents, people and past decisions. Ask who owns a service, why something was built, whether it was done before, or which team rules apply to a change, and get answers with links to the records behind them. It also recalls and saves team memories, and lists and manages Loops, your team's recurring work. Requires a Bonez account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://bonez.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "bonez",
+    "system model",
+    "knowledge",
+    "team memory",
+    "loops",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "bonez",
+    "knowledge",
+    "automation",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

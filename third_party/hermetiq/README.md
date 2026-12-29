@@ -1,6 +1,6 @@
 # Hermetiq
 
-Cursor plugin that connects agents to [Hermetiq](https://www.hermetiq.com/) through Hermetiq's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Hermetiq](https://www.hermetiq.com/integrations?utm_source=cursor_grok_build&utm_medium=marketplace) through Hermetiq's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
 Inspect Bazel and Chromium/Siso build evidence from an authorized Hermetiq project to investigate failures, cache misses, and slow builds.
 
@@ -42,7 +42,7 @@ Hermetiq supports dynamic client registration over OAuth, so there is no client 
 
 ## Docs
 
-- Website: https://www.hermetiq.com/
+- Website: https://www.hermetiq.com/integrations?utm_source=cursor_grok_build&utm_medium=marketplace
 - MCP server: https://mcp.cloud-usc1.hermetiq.io/mcp
 
 Logo is the Hermetiq logo from the vendor's plugin submission.

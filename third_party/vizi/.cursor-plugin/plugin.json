@@ -1,0 +1,33 @@
+{
+  "name": "vizi",
+  "displayName": "Vizi",
+  "version": "1.0.0",
+  "description": "See how your brand shows up in AI answers. Ask about your visibility in ChatGPT, Gemini, Google AI Mode and Meta AI, which competitors and websites those answers name, where competitors are cited and you aren't, and Vizi's recommended next actions. Read-only: it reads your own Vizi data and never changes anything.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://vizii.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "vizi",
+    "ai visibility",
+    "geo",
+    "brand",
+    "analytics",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "vizi",
+    "analytics",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

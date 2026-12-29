@@ -2,7 +2,7 @@
   "name": "mydomainer",
   "displayName": "Mydomainer",
   "version": "1.0.0",
-  "description": "Ask about your clients' domains: expiry dates, DNS and its history with steps to go back, website, SSL certificates and email security, from Mydomainer's daily checks. Read only: it can't add, change or delete anything, and sees only the one workspace picked at sign-in. For owners and admins of a Mydomainer workspace on the Pro or Business plan.",
+  "description": "Ask about your clients' domains: expiry dates, DNS and its history with steps to go back, website, SSL certificates and email security, from Mydomainer's daily checks. Read only: it can't add, change or delete anything, and sees only the one workspace picked at sign-in. For owners and admins of a Mydomainer workspace.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
