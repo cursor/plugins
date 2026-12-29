@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "3Dstudio.co AI Render turns a screenshot of a SketchUp, Revit, Rhino, Archicad or Blender model into a photoreal architectural render, keeping walls, windows and proportions as modeled.",
+  "description": "Turn a screenshot of your SketchUp, Revit, Rhino, Archicad or Blender model, a sketch, a floor plan or a room photo into a photoreal architectural render. Then ask for changes: materials, furniture or light. Your first render is free, no credit card.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

@@ -1969,11 +1969,6 @@
       "description": "TravelDeals helps travelers decide where and when to stay using dated hotel price records. They can check a city's least expensive months, find destinations within a nightly budget, compare hotels on the same stay basis and find lower-priced check-in dates. Each result links to a TravelDeals price report. Travelers can check current prices and terms on the website. The app only reads published measurements. It cannot check availability, hold rooms, sign users up, book or take payment."
     },
     {
-      "name": "trip-com",
-      "source": "third_party/trip-com",
-      "description": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible travel plans, explore fares and find a flight that fits your schedule and budget."
-    },
-    {
       "name": "upsmith",
       "source": "third_party/upsmith",
       "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents."
@@ -2706,7 +2701,7 @@
     {
       "name": "clave",
       "source": "third_party/clave",
-      "description": "Ask James, Clave's AI for restaurant operators, about your sales, stores and operations, and start work in your connected systems. James sees only what you can see in Clave."
+      "description": "Ask James, Clave's AI for restaurant operators, anything about your operations, and have James do the work in your systems: inventory, ordering, forecasting, scheduling, labor, delivery reconciliation, and more."
     },
     {
       "name": "torim",
@@ -2951,7 +2946,7 @@
     {
       "name": "mydomainer",
       "source": "third_party/mydomainer",
-      "description": "Ask about your clients' domains: expiry dates, DNS and its history with steps to go back, website, SSL certificates and email security, from Mydomainer's daily checks. Read only: it can't add, change or delete anything, and sees only the one workspace picked at sign-in. For owners and admins of a Mydomainer workspace on the Pro or Business plan."
+      "description": "Ask about your clients' domains: expiry dates, DNS and its history with steps to go back, website, SSL certificates and email security, from Mydomainer's daily checks. Read only: it can't add, change or delete anything, and sees only the one workspace picked at sign-in. For owners and admins of a Mydomainer workspace."
     },
     {
       "name": "kira-ai",
@@ -2991,7 +2986,7 @@
     {
       "name": "3dstudio",
       "source": "third_party/3dstudio",
-      "description": "3Dstudio.co AI Render turns a screenshot of a SketchUp, Revit, Rhino, Archicad or Blender model into a photoreal architectural render, keeping walls, windows and proportions as modeled."
+      "description": "Turn a screenshot of your SketchUp, Revit, Rhino, Archicad or Blender model, a sketch, a floor plan or a room photo into a photoreal architectural render. Then ask for changes: materials, furniture or light. Your first render is free, no credit card."
     },
     {
       "name": "fire-your-coach",
@@ -3007,6 +3002,151 @@
       "name": "enterpret",
       "source": "third_party/enterpret",
       "description": "Enterpret helps teams understand what customers are saying across support tickets, sales calls, app reviews, surveys, Slack, and more. Ask natural-language questions to find complaint trends, feature requests, segment-specific patterns, and direct customer quotes. Results are grounded in your customer context graph and include links back to source records."
+    },
+    {
+      "name": "labcanvas",
+      "source": "third_party/labcanvas",
+      "description": "LabCanvas makes scientific figures and slide decks from a chat, as layers you can edit. Draw figures from science objects, icons, shapes, connectors, tables and equations, lay out journal figures with lettered panels, build slides with speaker notes, or start from a template. Each design comes with a link to open it in the LabCanvas editor. Needs LabCanvas Pro."
+    },
+    {
+      "name": "the-engine",
+      "source": "third_party/the-engine",
+      "description": "Make marketing videos, images and voiceovers from your chat. Describe what you want or share a video to remake, pick who appears and which voice speaks, and The Engine produces it in your account: UGC ads, product videos, presenter videos with your own avatar, remakes and edits. You see the price before any paid work starts, and nothing is made until you say yes."
+    },
+    {
+      "name": "surfnerd",
+      "source": "third_party/surfnerd",
+      "description": "Surf forecasts in Grok. Ask Grok where and when to surf, and it finds spots, reads spot guides and checks hourly surf windows, waves, wind and tide for you."
+    },
+    {
+      "name": "sally-by-norscout",
+      "source": "third_party/sally-by-norscout",
+      "description": "Sally is an AI sales assistant for people who sell to companies in the Nordics. Ask who to contact today and why, and she answers from your own leads: what happened, when, and why it matters for what you sell. Search companies in Norway, Sweden, Denmark and Finland by industry, place or size, add them to your leads, get a brief before a call, and have the first email drafted in your voice. She never sends email: you review and send the draft from Sally. Buying signals and people cover Norway only. Needs a Sally account."
+    },
+    {
+      "name": "frightmaps",
+      "source": "third_party/frightmaps",
+      "description": "Find haunted houses, free Halloween yard displays and ticketed attractions by US city, state or ZIP code. Compare scare levels, find fundraisers and open the original FrightMaps listings."
+    },
+    {
+      "name": "prologue",
+      "source": "third_party/prologue",
+      "description": "Create and manage creative production from a chat. Sign in with your Prologue account to write scripts and briefs, turn a script into a storyboard, and generate images, video, music, voice-overs and sound effects. You can also search your media library and track or cancel generation jobs. Credits come from your Prologue account or your organization's wallet."
+    },
+    {
+      "name": "noise",
+      "source": "third_party/noise",
+      "description": "Podcast quotes you can check: the show, the episode, the exact second, a link that plays from there, and the speaker when known. Also episode summaries, similar shows and rising topics. Built to return excerpts, summaries and links, not whole transcripts. Read-only, no sign-in."
+    },
+    {
+      "name": "policyseed",
+      "source": "third_party/policyseed",
+      "description": "Look up and check security answers for software vendors. Draft answers to a customer's security questionnaire (SOC 2, HECVAT, CAIQ), 22 SOC 2 policy templates, a live look at a domain, a check of a DPA, BAA or DORA contract, vendor risk facts such as SOC 2 reports and subprocessors, and what large customers ask of vendors. Read-only, no account. The drafts describe the templates and are true for a company only if it has adopted them."
+    },
+    {
+      "name": "biking-network",
+      "source": "third_party/biking-network",
+      "description": "Plan bike rides and multi-day tours on real roads, search global bike races and triathlons with course climb analysis, and compare bikes, frame sizes, geometry, recalls, and parts across 855 bikes. Free, no account and no key."
+    },
+    {
+      "name": "installments-com",
+      "source": "third_party/installments-com",
+      "description": "Installments.com is an AI-native financing search engine and agent discovery infrastructure built for humans and AI agents. Its free, public, read-only MCP server lets Grok search and compare published terms (APR ranges, amounts, terms, fees, state availability) from 837 U.S. installment-loan, personal-loan and Buy Now, Pay Later (BNPL) providers, list high-cost or tribal-lender labels, and compare up to 5 providers side by side, with source URLs and checked dates. Informational directory only; not a lender or broker."
+    },
+    {
+      "name": "crewforce",
+      "source": "third_party/crewforce",
+      "description": "Manage team leave, check who is off, track holiday allowances, review burnout risk, and approve time-off requests directly from Grok via Crewforce's remote MCP server."
+    },
+    {
+      "name": "contentscout",
+      "source": "third_party/contentscout",
+      "description": "ContentScout is social listening and content intelligence for brands, agencies and creators. Ask what your audience wants or complains about, which competitor posts beat their own median and why, and which topics are gaining traction on Instagram, TikTok, YouTube, Facebook and X. Turn it into content ideas, weekly plans and product decisions. Requires a ContentScout account. Actions run only with your permission, and those that spend credits say so. It does not publish to social networks."
+    },
+    {
+      "name": "genmagic",
+      "source": "third_party/genmagic",
+      "description": "Make AI videos, images, music and speech in chat: one by one, in priced batches, or on a schedule with a routine. Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0, Muse Video 2, Nano Banana 3, FLUX 3.1 and 450+ models on one pay-as-you-go account."
+    },
+    {
+      "name": "realorscam",
+      "source": "third_party/realorscam",
+      "description": "Check a link, text, email, or inbox batch and get a 0-100 risk score with evidence."
+    },
+    {
+      "name": "rrsource",
+      "source": "third_party/rrsource",
+      "description": "Check who you're dealing with before you rent, hire, lend or pay. RRSource confirms whether someone's RR number is Singular ID-verified, reads co-verified timelines people choose to share (work history, agreements, certificates), looks up Timeline Reactions about businesses, points to free signed forms, and estimates money claims. No sign-in needed; it never returns contact details or searches people by name, email or phone."
+    },
+    {
+      "name": "sparkle",
+      "source": "third_party/sparkle",
+      "description": "Order custom-printed apparel from SPARKLE Inc., a printing company in Japan. Describe what you need and get up to three matching items with prices and stock, see printing and embroidery options, and get an itemized estimate in yen including shipping. No sign-in is needed for any of this. After verifying an email address, customers can look up past orders and send an order request, which becomes an order only when they approve our quote. The plugin is free and takes no payments. For companies and organizations in Japan; results are in Japanese."
+    },
+    {
+      "name": "jupiter",
+      "source": "third_party/jupiter",
+      "description": "Finds recipes from food creators on Jupiter by dish, ingredient, diet, cuisine, or time, with the creator's cooking video. Sign in with your email to save recipes to a free Jupiter account."
+    },
+    {
+      "name": "carat-hunter",
+      "source": "third_party/carat-hunter",
+      "description": "Compare the latest prices for the same certified diamond across retailers. Search natural and lab-grown diamonds, look up a report number, check a quoted price against the typical one, and find buying guides. Every price carries its date. No account needed, read only."
+    },
+    {
+      "name": "bonez",
+      "source": "third_party/bonez",
+      "description": "Bonez connects Grok to your organization's System Model: one connected view of its code, tickets, pull requests, documents, people and past decisions. Ask who owns a service, why something was built, whether it was done before, or which team rules apply to a change, and get answers with links to the records behind them. It also recalls and saves team memories, and lists and manages Loops, your team's recurring work. Requires a Bonez account."
+    },
+    {
+      "name": "panta",
+      "source": "third_party/panta",
+      "description": "Find your next job in Switzerland with Panta. See who's hiring, compare vacancies and open the original adverts. Connect your Panta workspace to save roles and track applications, then visit https://withpanta.com/ to check and tailor your CV and prepare cover letters."
+    },
+    {
+      "name": "vizi",
+      "source": "third_party/vizi",
+      "description": "See how your brand shows up in AI answers. Ask about your visibility in ChatGPT, Gemini, Google AI Mode and Meta AI, which competitors and websites those answers name, where competitors are cited and you aren't, and Vizi's recommended next actions. Read-only: it reads your own Vizi data and never changes anything."
+    },
+    {
+      "name": "tradepick4u",
+      "source": "third_party/tradepick4u",
+      "description": "Look up when a US company reports earnings next, how far its stock usually moves, and whether the stock market or Bitcoin looks fearful or greedy. Read only, no sign-in, no prices and no trading. For information only."
+    },
+    {
+      "name": "a-versus-b",
+      "source": "third_party/a-versus-b",
+      "description": "A Versus B publishes side-by-side comparisons of products, services and software. This read-only connector lets your assistant look them up in the chat: compare two things and get the short answer, the verdict and the main differences; list alternatives to a product; get the best picks in a category; or search every comparison. Each answer links to the full page. No account or sign-in, and no ads or paid placements in the answers."
+    },
+    {
+      "name": "katana-cloud-inventory",
+      "source": "third_party/katana-cloud-inventory",
+      "description": "Bring your whole Katana account into Grok and run inventory, orders and production in plain language. Get the reports you’d otherwise build in a spreadsheet: true cost per order, what to reorder and when. Turn order emails, supplier quotes and photos of production sheets into orders. Set up products from your website and BOMs from drawings or CAD files. Make bulk changes, like a catalogue restructure, in one go. Sign in with your Katana account."
+    },
+    {
+      "name": "jinu",
+      "source": "third_party/jinu",
+      "description": "Jinu is an ai native local marketplace for buying and selling with people nearby, across the United States. With the Jinu connector, Grok can search listings near any US town, open a listing and its seller's trust signals, save listings and searches (with alerts for new matches), and help a member write a listing from a description or a photo. Anything that reaches another person, and anything paid, is confirmed by the member in Jinu."
+    },
+    {
+      "name": "net-zero-insights",
+      "source": "third_party/net-zero-insights",
+      "description": "Specialised market intelligence on companies, investors and market activity across the climate and energy transition sectors. Helping corporates, investors and advisors identify opportunities, analyse markets and make better-informed decisions."
+    },
+    {
+      "name": "scite",
+      "source": "third_party/scite",
+      "description": "Research, verify, and analyze peer-reviewed science at scale. Scite equips agents with Smart Citations (verbatim supporting, contrasting, and mentioning statements), retraction and editorial-notice checks, claim verification, hallucination-proof reference auditing, full-text reading, citation graphs, bibliometrics, Collections, alerts, and clean BibTeX/APA/RIS exports, plus ClinicalTrials.gov, patents, research grants, and FDA/MHRA drug and device databases."
+    },
+    {
+      "name": "listenbox",
+      "source": "third_party/listenbox",
+      "description": "Turn a YouTube channel or playlist into a podcast for Apple Podcasts and Spotify with automatic new episodes, RSS feed management, podcast and episode editing, download analytics, RSS imports, and team management."
+    },
+    {
+      "name": "employment-fyi",
+      "source": "third_party/employment-fyi",
+      "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "name": "genmagic",
+  "displayName": "GenMagic",
+  "version": "1.0.0",
+  "description": "Make AI videos, images, music and speech in chat: one by one, in priced batches, or on a schedule with a routine. Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0, Muse Video 2, Nano Banana 3, FLUX 3.1 and 450+ models on one pay-as-you-go account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://genmagic.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "genmagic",
+    "ai-video",
+    "video-generation",
+    "image-generation",
+    "text-to-video",
+    "image-to-video",
+    "music",
+    "speech",
+    "schedule",
+    "social-media",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "ai",
+    "video",
+    "image",
+    "generation"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

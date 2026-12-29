@@ -1,0 +1,31 @@
+{
+  "name": "jinu",
+  "displayName": "Jinu",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Jinu is an ai native local marketplace for buying and selling with people nearby, across the United States. With the Jinu connector, Grok can search listings near any US town, open a listing and its seller's trust signals, save listings and searches (with alerts for new matches), and help a member write a listing from a description or a photo. Anything that reaches another person, and anything paid, is confirmed by the member in Jinu.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.jinu.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "jinu",
+    "marketplace",
+    "listings",
+    "local",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "marketplace",
+    "listings",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

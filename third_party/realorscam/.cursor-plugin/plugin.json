@@ -1,0 +1,31 @@
+{
+  "name": "realorscam",
+  "displayName": "RealOrScam",
+  "version": "1.0.0",
+  "description": "Check a link, text, email, or inbox batch and get a 0-100 risk score with evidence.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://realorscam.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "realorscam",
+    "security",
+    "scam",
+    "phishing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "security",
+    "scam-detection",
+    "verification"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

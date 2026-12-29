@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Clave](https://tryclave.ai) through Clave's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Ask James, Clave's AI for restaurant operators, about your sales, stores and operations, and start work in your connected systems. James sees only what you can see in Clave.
+Ask James, Clave's AI for restaurant operators, anything about your operations, and have James do the work in your systems: inventory, ordering, forecasting, scheduling, labor, delivery reconciliation, and more.
 
 ## Install
 

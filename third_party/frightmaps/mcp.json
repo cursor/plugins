@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frightmaps": {
+      "type": "http",
+      "url": "https://frightmaps.com/api/discover/mcp"
+    }
+  }
+}
