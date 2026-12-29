@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mini-course-generator": {
+      "type": "http",
+      "url": "https://mcp.minicoursegenerator.com/mcp"
+    }
+  }
+}

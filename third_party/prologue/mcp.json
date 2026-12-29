@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prologue": {
+      "type": "http",
+      "url": "https://prologue.ai/api/mcp"
+    }
+  }
+}

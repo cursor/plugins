@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="23" fill="#2D2036" />
+  <path
+    d="M16 84V35c0-15 10-26 25-26s25 10 25 25-11 25-25 25h-7"
+    transform="translate(13 7) scale(.8)"
+    fill="none"
+    stroke="#FFE2CD"
+    stroke-width="12"
+  />
+</svg>

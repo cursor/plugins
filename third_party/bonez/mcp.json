@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bonez": {
+      "type": "http",
+      "url": "https://gateway.bonez.io/mcp"
+    }
+  }
+}

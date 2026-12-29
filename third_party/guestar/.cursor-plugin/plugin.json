@@ -1,0 +1,33 @@
+{
+  "name": "guestar",
+  "displayName": "Guestar",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Scores any small business website from 0 to 100 on how easily search engines, AI assistants and customers can find, read and contact it, and lists the fixes in plain English. The checks work with no account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://guestar.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "guestar",
+    "seo",
+    "ai-search",
+    "website-audit",
+    "small-business",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "guestar",
+    "seo",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

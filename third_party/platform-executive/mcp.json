@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "platform-executive": {
+      "type": "http",
+      "url": "https://mcp.platformexecutive.com/mcp"
+    }
+  }
+}

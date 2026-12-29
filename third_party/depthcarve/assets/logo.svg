@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">DepthCarve logo</title>
+  <rect width="64" height="64" rx="14" fill="#E85D4E"/>
+  <path d="M16 35 32 17l16 18-16 14L16 35Z" fill="none" stroke="#1C1C1E" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m22 35 10-10 10 10-10 8-10-8Z" fill="#F5F0E8" stroke="#1C1C1E" stroke-width="3"/>
+</svg>

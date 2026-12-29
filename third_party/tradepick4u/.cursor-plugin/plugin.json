@@ -1,0 +1,33 @@
+{
+  "name": "tradepick4u",
+  "displayName": "TradePick4U",
+  "version": "1.0.0",
+  "description": "Look up when a US company reports earnings next, how far its stock usually moves, and whether the stock market or Bitcoin looks fearful or greedy. Read only, no sign-in, no prices and no trading. For information only.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.tradepick4u.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "tradepick4u",
+    "earnings",
+    "stocks",
+    "market mood",
+    "bitcoin",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "tradepick4u",
+    "finance",
+    "markets",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

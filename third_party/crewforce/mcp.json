@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crewforce": {
+      "type": "http",
+      "url": "https://mcp.crewforce.app/mcp"
+    }
+  }
+}

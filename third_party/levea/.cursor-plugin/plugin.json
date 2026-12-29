@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Edit videos from plain-language prompts: viral clips, 200+ animated caption templates, 9:16 reframing, voiceover, and MP4 export.",
+  "description": "Edit real footage from chat: cut clips from long videos, add word-timed captions in 200+ styles, reframe to 9:16 around the speaker, add B-roll, voiceover and music, check rendered frames, and export an MP4. Requires a Levea account; free plan available.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
