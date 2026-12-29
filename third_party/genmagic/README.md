@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [GenMagic](https://genmagic.co) through GenMagic's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Generate AI videos, images, speech, music, and text across 450+ models (Veo 3.1, Seedance 2.6, Kling 4.5, Wan 3.0, Meta Muse Video 2, Nano Banana 3, FLUX 3.1, Google Lyria 4) from one pay-as-you-go balance with no subscription.
+Make AI videos, images, music and speech in chat: one by one, in priced batches, or on a schedule with a routine. Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0, Muse Video 2, Nano Banana 3, FLUX 3.1 and 450+ models on one pay-as-you-go account.
 
 ## Install
 
@@ -54,6 +54,7 @@ GenMagic supports dynamic client registration (OAuth 2.1), so there is no client
 | `edit_video` | Change one thing in a finished GenMagic video of this account and keep the rest as it is: an object, the clothes, the weather, the light, the words on something, or a spoken line. Use it when the person likes a clip and wants something different in it, instead of making the clip again. It can also return the clip up to 3 times larger. Starts a job and says what it costs; read it with get_video. Charged only when the new clip is ready; the first clip stays as it is. |
 | `create_batch` | Make many clips or pictures in one call with GenMagic: a clip of each picture in a set (a catalogue, a listing, a folder of photos), several versions of an ad, or every shot of a script. Use it instead of calling create_video or generate_image again and again: 8 are made at a time on GenMagic's side, and nobody has to wait or poll in between. Up to 12 items in one batch, up to 100 on a monthly plan. Call it first with estimate_only: true, tell the person the price, and start it once they agree. Each item is charged when it is done, and one that fails is not charged. When the balance runs out the rest wait and go on by themselves after a top-up. Then read it with get_batch. |
 | `get_batch` | Read a batch started with create_batch: how many are ready, and the address of every finished clip or picture with your own custom_id. A batch of clips takes minutes: each call waits a little for the next one that is ready, and the batch goes on without you. |
+| `plan_routine` | Plan videos or images on a schedule: the price of one run and of a month on this account, how long the balance lasts, what pays for it, and the text to save as the routine. Starts nothing and costs nothing. |
 
 ## Docs
 

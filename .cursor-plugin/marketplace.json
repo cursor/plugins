@@ -1969,11 +1969,6 @@
       "description": "TravelDeals helps travelers decide where and when to stay using dated hotel price records. They can check a city's least expensive months, find destinations within a nightly budget, compare hotels on the same stay basis and find lower-priced check-in dates. Each result links to a TravelDeals price report. Travelers can check current prices and terms on the website. The app only reads published measurements. It cannot check availability, hold rooms, sign users up, book or take payment."
     },
     {
-      "name": "trip-com",
-      "source": "third_party/trip-com",
-      "description": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible travel plans, explore fares and find a flight that fits your schedule and budget."
-    },
-    {
       "name": "upsmith",
       "source": "third_party/upsmith",
       "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents."
@@ -2706,7 +2701,7 @@
     {
       "name": "clave",
       "source": "third_party/clave",
-      "description": "Ask James, Clave's AI for restaurant operators, about your sales, stores and operations, and start work in your connected systems. James sees only what you can see in Clave."
+      "description": "Ask James, Clave's AI for restaurant operators, anything about your operations, and have James do the work in your systems: inventory, ordering, forecasting, scheduling, labor, delivery reconciliation, and more."
     },
     {
       "name": "torim",
@@ -2951,7 +2946,7 @@
     {
       "name": "mydomainer",
       "source": "third_party/mydomainer",
-      "description": "Ask about your clients' domains: expiry dates, DNS and its history with steps to go back, website, SSL certificates and email security, from Mydomainer's daily checks. Read only: it can't add, change or delete anything, and sees only the one workspace picked at sign-in. For owners and admins of a Mydomainer workspace on the Pro or Business plan."
+      "description": "Ask about your clients' domains: expiry dates, DNS and its history with steps to go back, website, SSL certificates and email security, from Mydomainer's daily checks. Read only: it can't add, change or delete anything, and sees only the one workspace picked at sign-in. For owners and admins of a Mydomainer workspace."
     },
     {
       "name": "kira-ai",
@@ -2991,7 +2986,7 @@
     {
       "name": "3dstudio",
       "source": "third_party/3dstudio",
-      "description": "3Dstudio.co AI Render turns a screenshot of a SketchUp, Revit, Rhino, Archicad or Blender model into a photoreal architectural render, keeping walls, windows and proportions as modeled."
+      "description": "Turn a screenshot of your SketchUp, Revit, Rhino, Archicad or Blender model, a sketch, a floor plan or a room photo into a photoreal architectural render. Then ask for changes: materials, furniture or light. Your first render is free, no credit card."
     },
     {
       "name": "fire-your-coach",
@@ -3071,7 +3066,7 @@
     {
       "name": "genmagic",
       "source": "third_party/genmagic",
-      "description": "Generate AI videos, images, speech, music, and text across 450+ models (Veo 3.1, Seedance 2.6, Kling 4.5, Wan 3.0, Meta Muse Video 2, Nano Banana 3, FLUX 3.1, Google Lyria 4) from one pay-as-you-go balance with no subscription."
+      "description": "Make AI videos, images, music and speech in chat: one by one, in priced batches, or on a schedule with a routine. Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0, Muse Video 2, Nano Banana 3, FLUX 3.1 and 450+ models on one pay-as-you-go account."
     },
     {
       "name": "realorscam",
@@ -3122,6 +3117,36 @@
       "name": "a-versus-b",
       "source": "third_party/a-versus-b",
       "description": "A Versus B publishes side-by-side comparisons of products, services and software. This read-only connector lets your assistant look them up in the chat: compare two things and get the short answer, the verdict and the main differences; list alternatives to a product; get the best picks in a category; or search every comparison. Each answer links to the full page. No account or sign-in, and no ads or paid placements in the answers."
+    },
+    {
+      "name": "katana-cloud-inventory",
+      "source": "third_party/katana-cloud-inventory",
+      "description": "Bring your whole Katana account into Grok and run inventory, orders and production in plain language. Get the reports you’d otherwise build in a spreadsheet: true cost per order, what to reorder and when. Turn order emails, supplier quotes and photos of production sheets into orders. Set up products from your website and BOMs from drawings or CAD files. Make bulk changes, like a catalogue restructure, in one go. Sign in with your Katana account."
+    },
+    {
+      "name": "jinu",
+      "source": "third_party/jinu",
+      "description": "Jinu is an ai native local marketplace for buying and selling with people nearby, across the United States. With the Jinu connector, Grok can search listings near any US town, open a listing and its seller's trust signals, save listings and searches (with alerts for new matches), and help a member write a listing from a description or a photo. Anything that reaches another person, and anything paid, is confirmed by the member in Jinu."
+    },
+    {
+      "name": "net-zero-insights",
+      "source": "third_party/net-zero-insights",
+      "description": "Specialised market intelligence on companies, investors and market activity across the climate and energy transition sectors. Helping corporates, investors and advisors identify opportunities, analyse markets and make better-informed decisions."
+    },
+    {
+      "name": "scite",
+      "source": "third_party/scite",
+      "description": "Research, verify, and analyze peer-reviewed science at scale. Scite equips agents with Smart Citations (verbatim supporting, contrasting, and mentioning statements), retraction and editorial-notice checks, claim verification, hallucination-proof reference auditing, full-text reading, citation graphs, bibliometrics, Collections, alerts, and clean BibTeX/APA/RIS exports, plus ClinicalTrials.gov, patents, research grants, and FDA/MHRA drug and device databases."
+    },
+    {
+      "name": "listenbox",
+      "source": "third_party/listenbox",
+      "description": "Turn a YouTube channel or playlist into a podcast for Apple Podcasts and Spotify with automatic new episodes, RSS feed management, podcast and episode editing, download analytics, RSS imports, and team management."
+    },
+    {
+      "name": "employment-fyi",
+      "source": "third_party/employment-fyi",
+      "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
     }
   ]
 }
