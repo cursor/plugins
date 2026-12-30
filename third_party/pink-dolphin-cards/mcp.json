@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pink-dolphin-cards": {
+      "type": "http",
+      "url": "https://www.pinkdolphincards.com/mcp"
+    }
+  }
+}

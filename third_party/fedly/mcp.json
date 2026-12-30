@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fedly": {
+      "type": "http",
+      "url": "https://fedly.ai/mcp"
+    }
+  }
+}
