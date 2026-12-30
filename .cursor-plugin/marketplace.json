@@ -3147,6 +3147,11 @@
       "name": "employment-fyi",
       "source": "third_party/employment-fyi",
       "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
+    },
+    {
+      "name": "taxai",
+      "source": "third_party/taxai",
+      "description": "TaxAI calculates UAE VAT and corporate tax from figures you supply. With read-only authorization, it summarizes payments, reviews company books and shows upcoming compliance deadlines."
     }
   ]
 }

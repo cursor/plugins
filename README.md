@@ -613,6 +613,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `scite` | [Scite](third_party/scite/) | Cursor | Research | Research, verify, and analyze peer-reviewed science at scale. Scite equips agents with Smart Citations (verbatim supporting, contrasting, and mentioning statements), retraction and editorial-notice checks, claim verification, hallucination-proof reference auditing, full-text reading, citation graphs, bibliometrics, Collections, alerts, and clean BibTeX/APA/RIS exports, plus ClinicalTrials.gov, patents, research grants, and FDA/MHRA drug and device databases. |
 | `listenbox` | [Listenbox](third_party/listenbox/) | Cursor | Productivity | Turn a YouTube channel or playlist into a podcast for Apple Podcasts and Spotify with automatic new episodes, RSS feed management, podcast and episode editing, download analytics, RSS imports, and team management. |
 | `employment-fyi` | [employment.fyi](third_party/employment-fyi/) | Cursor | Finance and Legal | Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice. |
+| `taxai` | [TaxAI](third_party/taxai/) | Cursor | Integrations | TaxAI calculates UAE VAT and corporate tax from figures you supply. With read-only authorization, it summarizes payments, reviews company books and shows upcoming compliance deadlines. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
