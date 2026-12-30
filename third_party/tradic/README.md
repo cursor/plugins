@@ -33,7 +33,7 @@ TRADIC supports dynamic client registration with OAuth 2.1, so there is no clien
 | --- | --- |
 | Bots & Backtesting | `list_my_bots`, `get_my_bot`, `get_my_bot_activity`, `explain_bot_settings`, `get_bot_draft`, `prepare_new_bot`, `prepare_bot_change`, `prepare_bot_action`, `run_backtest`, `get_backtest_result` |
 | Account, Billing & Preferences | `get_my_account`, `get_my_ai_access`, `get_my_billing`, `set_display_currency`, `set_info_emails`, `set_language` |
-| Brokers, Info & Support | `list_supported_brokers`, `get_trade_overview`, `get_trade_pricing`, `get_trade_links`, `search_trade_help`, `send_support_request` |
+| Brokers, Info & Support | `list_supported_brokers`, `get_tradic_overview`, `get_tradic_pricing`, `get_tradic_links`, `search_tradic_help`, `send_support_request` |
 
 ## Docs
 

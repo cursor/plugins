@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Sally">
+  <rect width="512" height="512" rx="112" fill="#121212"/>
+  <g transform="translate(96 96) scale(3.2)">
+    <path d="M50 4A46 46 0 0 1 96 50A46 46 0 0 1 50 96L14 96A10 10 0 0 1 4 86L4 50A46 46 0 0 1 50 4Z" fill="#f44c09"/>
+    <rect x="34" y="31" width="13" height="27" rx="6.5" fill="#121212"/>
+    <rect x="56" y="31" width="13" height="27" rx="6.5" fill="#121212"/>
+  </g>
+</svg>

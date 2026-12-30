@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "installments-com": {
+      "type": "http",
+      "url": "https://installments.com/mcp"
+    }
+  }
+}
