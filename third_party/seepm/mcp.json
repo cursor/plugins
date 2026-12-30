@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seepm": {
+      "type": "http",
+      "url": "https://www.seepm.app/api/mcp"
+    }
+  }
+}

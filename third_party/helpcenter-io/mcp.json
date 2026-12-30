@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "helpcenter-io": {
+      "type": "http",
+      "url": "https://mcp.helpcenter.io"
+    }
+  }
+}

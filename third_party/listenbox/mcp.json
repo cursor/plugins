@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "listenbox": {
+      "type": "http",
+      "url": "https://mcp.listenbox.app/mcp"
+    }
+  }
+}

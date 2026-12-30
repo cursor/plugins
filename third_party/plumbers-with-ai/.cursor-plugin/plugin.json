@@ -1,0 +1,35 @@
+{
+  "name": "plumbers-with-ai",
+  "displayName": "Plumbers with AI",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Set out jobs and do the plumbing take-off on your own building plans. For plumbers in Australia: ask for the set out, the water rough in or the whole take off, and the points and pipe lines go on the plan in your Plumbers with AI account. Then ask for the materials list or count a fitting. One undo takes a drawing back off. You need an active Plumbers with AI account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://plumberswithai.com.au",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "plumbers-with-ai",
+    "plumbing",
+    "takeoff",
+    "plans",
+    "construction",
+    "materials",
+    "australia",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "plumbing",
+    "construction",
+    "takeoff",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

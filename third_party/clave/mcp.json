@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clave": {
+      "type": "http",
+      "url": "https://www.clave.restaurant/mcp"
+    }
+  }
+}

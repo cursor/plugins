@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "faceless-video": {
+      "type": "http",
+      "url": "https://mcp.faceless.video/api/mcp"
+    }
+  }
+}

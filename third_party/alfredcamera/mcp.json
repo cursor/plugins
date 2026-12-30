@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alfredcamera": {
+      "type": "http",
+      "url": "https://service.mcp.alfredcamera.cloud/mcp"
+    }
+  }
+}

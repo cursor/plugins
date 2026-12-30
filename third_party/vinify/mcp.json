@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vinify": {
+      "type": "http",
+      "url": "https://ai-ws.vinify.app/mcp"
+    }
+  }
+}

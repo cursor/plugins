@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "policyseed": {
+      "type": "http",
+      "url": "https://policyseed.io/mcp"
+    }
+  }
+}

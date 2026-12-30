@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "covanic": {
+      "type": "http",
+      "url": "https://mcp.covanic.com/mcp"
+    }
+  }
+}
