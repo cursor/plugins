@@ -3252,6 +3252,11 @@
       "name": "mybestsim",
       "source": "third_party/mybestsim",
       "description": "MyBestSim is an independent comparator of prepaid travel eSIM plans, not owned by any eSIM provider. It compares plans from more than 30 providers across 234 destinations, with prices refreshed daily. Ask in plain words: it finds and compares plans by data, trip length and budget, plans trips through several countries, estimates how much data a trip needs from your habits, checks whether a phone supports eSIM, and shares its own hands-on tests of providers. Same rules for every provider. Free, no account. MyBestSim is paid a commission by providers; this never changes the results."
+    },
+    {
+      "name": "fiscal-flowcast",
+      "source": "third_party/fiscal-flowcast",
+      "description": "Cash-flow, net-worth, bills and what-if forecasts from your own Fiscal Flowcast books. It can also draft changes you approve, like a new bill or goal."
     }
   ]
 }
