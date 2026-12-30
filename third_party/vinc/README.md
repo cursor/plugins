@@ -1,6 +1,6 @@
-# Vinc
+# Vincs
 
-Cursor plugin that connects agents to [Vinc](https://vincs.io) through Vinc's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Vincs](https://vincs.io) through Vincs' hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
 An ontology for individuals, small teams, and departments where AI agents join a work layer and a data layer at one boundary.
 
@@ -8,7 +8,7 @@ The work layer is where people and agents think, decide, and record: concepts, d
 
 ## Install
 
-Open **Cursor Settings -> Plugins**, search for **Vinc**, click **Install**, and complete the sign-in prompt. You can also run `/add-plugin vinc` in chat.
+Open **Cursor Settings -> Plugins**, search for **Vincs**, click **Install**, and complete the sign-in prompt. You can also run `/add-plugin vinc` in chat.
 
 ## MCP
 
@@ -23,7 +23,7 @@ Open **Cursor Settings -> Plugins**, search for **Vinc**, click **Install**, and
 }
 ```
 
-Vinc supports OAuth with dynamic client registration, so there is no client ID or API key to configure. Each person signs in with their own account.
+Vincs supports OAuth with dynamic client registration, so there is no client ID or API key to configure. Each person signs in with their own account.
 
 ## What agents can do
 
@@ -32,8 +32,8 @@ Vinc supports OAuth with dynamic client registration, so there is no client ID o
 | Tool | Description |
 | --- | --- |
 | `fetch` | Fetch a record or entity by reference |
-| `search` | Search across the Vinc graph |
-| `vinc_search` | Search nodes and documents in the Vinc graph |
+| `search` | Search across the Vincs graph |
+| `vinc_search` | Search nodes and documents in the Vincs graph |
 | `vinc_recall` | Recall relevant context from the graph |
 | `vinc_brief` | Generate a concise brief from graph context |
 | `vinc_node` | Get details for a specific graph node |
@@ -104,7 +104,7 @@ Vinc supports OAuth with dynamic client registration, so there is no client ID o
 - Website: https://vincs.io
 - MCP server: `https://mcp.vincs.io/mcp`
 
-Logo is the Vinc logo from the vendor's plugin submission.
+Logo is the Vincs logo from the vendor's plugin submission.
 
 ## License
 

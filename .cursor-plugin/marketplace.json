@@ -2351,7 +2351,7 @@
     {
       "name": "seepm",
       "source": "third_party/seepm",
-      "description": "Read and change Google Ads, Meta, TikTok, LinkedIn and 11 more ad platforms from chat; every change waits for your approval."
+      "description": "Read and change your ads on Google, Meta, TikTok, LinkedIn and 8 more ads platforms from chat, plus Analytics, Tag Manager and Search Console. You decide, agents execute, as one mind."
     },
     {
       "name": "seline",
@@ -2606,7 +2606,7 @@
     {
       "name": "superset",
       "source": "third_party/superset",
-      "description": "Ask for any workout in Grok, and log each set with an interactive workout player. Members and coaches can access their Superset programs too: coaches build and assign programs, clients and members train them."
+      "description": "Ask Grok for a workout, log every set, and watch your personal records add up. Free for members: sign in with the Superset account you use with your coach. Coaches can build and assign programs too."
     },
     {
       "name": "scalepilot",
@@ -2856,12 +2856,12 @@
     {
       "name": "grantdata",
       "source": "third_party/grantdata",
-      "description": "GrantData helps nonprofit teams find U.S. organizations by name or EIN, compare peer finances, trace historical grants and shared funders, and review disclosed foundation investments. Its 15 read-only tools use public filings to show what funders have supported in the past."
+      "description": "GrantData is a nonprofit intelligence and grant research platform that helps nonprofits, foundations and researchers understand how philanthropic capital moves across the United States. Built on public IRS Form 990 and 990-PF filings, GrantData connects nonprofit financials, historical grantmaking, foundation investments and relationships between funders and recipients. Its 15 read-only tools allow users to identify prospective funders, research organizations by name or EIN, compare peer financials, uncover shared funding relationships and investigate historical giving patterns directly within their AI workflow. Explore the underlying data at https://grantdata.org/."
     },
     {
       "name": "coinbeacon",
       "source": "third_party/coinbeacon",
-      "description": "Live crypto market data in your chat: prices, top gainers and losers, funding rates, open interest, liquidations, trends and screener results across major exchanges. Sign in to see your own CoinBeacon alerts and watchlists, and to set, pause or resume a price alert. It places no trades, holds no funds and gives no advice."
+      "description": "Live Bitcoin and crypto market data in your chat: prices, top gainers and losers, funding rates, open interest, liquidations, trends and screener results for Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and other coins across major exchanges. For crypto trading and research. Sign in to see your own CoinBeacon alerts and watchlists, and to set, pause or resume a price alert. It places no trades, holds no funds and gives no advice."
     },
     {
       "name": "mini-course-generator",
@@ -3147,6 +3147,106 @@
       "name": "employment-fyi",
       "source": "third_party/employment-fyi",
       "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
+    },
+    {
+      "name": "sk0g",
+      "source": "third_party/sk0g",
+      "description": "Run free, read-only checks on website security, SEO, AI visibility, links, software packages, CVEs, and WordPress plugins without an account."
+    },
+    {
+      "name": "freeopenocean",
+      "source": "third_party/freeopenocean",
+      "description": "Get marine weather, tides, measurements, and storm or hazard data with source credits, and search yachts for sale. For planning only, not navigation."
+    },
+    {
+      "name": "tempguru",
+      "source": "third_party/tempguru",
+      "description": "Plan and estimate costs for temporary event staff in the US and Canada, review labor rules, and get a prefilled quote form to review and submit yourself."
+    },
+    {
+      "name": "fedly",
+      "source": "third_party/fedly",
+      "description": "Search open SAM.gov bids, USAspending awards, agency procurement information, and government contractors, with ranked matches and bid analysis for connected workspaces."
+    },
+    {
+      "name": "typespine",
+      "source": "third_party/typespine",
+      "description": "Help indie authors calculate print and ebook dimensions for Amazon KDP and IngramSpark, check manuscript readiness, and export EPUB 3 books."
+    },
+    {
+      "name": "arkangel-ai",
+      "source": "third_party/arkangel-ai",
+      "description": "Look up ICD-10-CM diagnoses, Colombian medical procedures, billing objections, and clinical calculators for professional review. Do not send patient data."
+    },
+    {
+      "name": "sassyhive",
+      "source": "third_party/sassyhive",
+      "description": "Get outfit ideas, find clothes by photo, match shoes and accessories, and plan outfits for weddings and trips, with prices and product links."
+    },
+    {
+      "name": "freeboxtemplate",
+      "source": "third_party/freeboxtemplate",
+      "description": "Find FEFCO and ECMA box templates, check size limits, and calculate flat sheet sizes with a link to the dieline editor."
+    },
+    {
+      "name": "ambi",
+      "source": "third_party/ambi",
+      "description": "Connect your AI assistant to your Ambi memory: search saved memories, Listening recaps, transcripts, notes, and action items, and propose new memories for your approval. Ten of the eleven tools are read-only; ambi_propose_memory only creates a pending draft you confirm in Ambi."
+    },
+    {
+      "name": "beiing-human",
+      "source": "third_party/beiing-human",
+      "description": "Foundation by Beiing Human: ask about your Foundation construction ERP in plain English. AP aging, job cost, WIP schedule, pay applications, POs and payroll."
+    },
+    {
+      "name": "cteni-faktur",
+      "source": "third_party/cteni-faktur",
+      "description": "Čtení Faktur reads Czech invoices, receipts and bank statements and turns them into data accounting software can import. Ask about your documents right from the chat: supplier, invoice number, variable symbol, total and due date, or a statement's balances and transactions. You can also send a document or statement from a public link for processing and check your remaining credits. You sign in with your own account and choose which workspaces the assistant may use. The free plan includes 20 documents a month."
+    },
+    {
+      "name": "adpulze",
+      "source": "third_party/adpulze",
+      "description": "Adpulze helps performance marketers and sales teams review call outcomes, closer performance, campaign metrics, objections, live Meta ad delivery metrics, and paid and organic ad attribution. Users sign in with an existing Adpulze account and can optionally record call outcomes when they grant write access."
+    },
+    {
+      "name": "askdolphin",
+      "source": "third_party/askdolphin",
+      "description": "Run your store's customer chat from your AI app. Connect AskDolphin to see what happened today, read and answer customer chats, find new leads, check your analytics and see who is on your site. Install and set up your chat widget, find the questions your AI could not answer and add the missing knowledge. Replies and setting changes show a preview first, so you confirm before they go out. You need an AskDolphin account, and you must be the store owner or an admin."
+    },
+    {
+      "name": "judaro",
+      "source": "third_party/judaro",
+      "description": "Israeli law for lawyers. Judaro gives your assistant legal skills, playbooks, legislation guides and case-law indexes, so it can draft clauses, run checklists and analyze disputes under Israeli law. Read-only. Most source material is in Hebrew. Requires a Judaro account with active access. Not legal advice."
+    },
+    {
+      "name": "opstats",
+      "source": "third_party/opstats",
+      "description": "OPstats connects your agent to analytics for your Roblox games. Ask how players, sessions, retention, and revenue changed after an update, find where players drop off in a funnel, inspect individual sessions and events, or export raw data. With edit access, it can also build and update your OPstats dashboards."
+    },
+    {
+      "name": "pink-dolphin-cards",
+      "source": "third_party/pink-dolphin-cards",
+      "description": "Manage your trading card inventory, sales, grading orders, expenses, and Schedule C tax summaries with natural language. Add cards, mark sales, track grading submissions, and pull live portfolio stats right from chat."
+    },
+    {
+      "name": "taxai",
+      "source": "third_party/taxai",
+      "description": "TaxAI calculates UAE VAT and corporate tax from figures you supply. With read-only authorization, it summarizes payments, reviews company books and shows upcoming compliance deadlines."
+    },
+    {
+      "name": "cayzu",
+      "source": "third_party/cayzu",
+      "description": "Find, read, reply to and update Cayzu help desk tickets, and draft help center articles."
+    },
+    {
+      "name": "landdata",
+      "source": "third_party/landdata",
+      "description": "Search Korean court auctions and public sales (Onbid) in plain language. Find active listings by region, property type, price, failed rounds and sale date, then read tenant and registered-rights data, estimate acquisition costs, and check real transaction prices, land and apartment data. Read-only, free, no account needed. Listings are in Korean."
+    },
+    {
+      "name": "vote-direct",
+      "source": "third_party/vote-direct",
+      "description": "Draft surveys, verified polls and private elections in Grok with vote.direct. If someone forwards the link, who gets a say? Anyone can answer an open survey. An email-verified vote still requires a code sent to a listed inbox. Check quorum and see how abstentions affect a close vote before you publish on vote.direct."
     }
   ]
 }

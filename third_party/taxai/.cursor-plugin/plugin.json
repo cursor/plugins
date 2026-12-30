@@ -1,0 +1,25 @@
+{
+  "name": "taxai",
+  "displayName": "TaxAI",
+  "version": "1.0.0",
+  "description": "TaxAI calculates UAE VAT and corporate tax from figures you supply. With read-only authorization, it summarizes payments, reviews company books and shows upcoming compliance deadlines.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://taxai.tech/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "taxai",
+    "mcp",
+    "integrations"
+  ],
+  "category": "integrations",
+  "tags": [
+    "taxai",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

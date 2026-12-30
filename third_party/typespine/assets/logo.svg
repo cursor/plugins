@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TypeSpine">
+  <defs>
+    <linearGradient id="ts-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a231b"/><stop offset="1" stop-color="#1a1612"/></linearGradient>
+    <linearGradient id="ts-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6c88f"/><stop offset="1" stop-color="#b98f4e"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="#1a1612"/>
+  <rect width="64" height="64" rx="14" fill="url(#ts-bg)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1.5"/>
+  <path d="M32 50.2C26.6 45.9 19.6 44.6 11 45.3V51C19.2 50.5 26.3 51.9 32 56.2Z" fill="#e2d5bd"/>
+  <path d="M32 50.2C37.4 45.9 44.4 44.6 53 45.3V51C44.8 50.5 37.7 51.9 32 56.2Z" fill="#f6efe2"/>
+  <path d="M14.5 12.5H49.5V21.6L47.6 21.6C46.9 18.9 45.6 17.6 42.6 17.6H35.2V47.6L32 50.6L28.8 47.6V17.6H21.4C18.4 17.6 17.1 18.9 16.4 21.6L14.5 21.6Z" fill="url(#ts-gold)"/>
+  <path d="M28.8 22.2H35.2" stroke="#1a1612" stroke-opacity="0.55" stroke-width="1.1"/>
+</svg>

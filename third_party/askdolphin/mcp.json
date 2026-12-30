@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "askdolphin": {
+      "type": "http",
+      "url": "https://mcp.askdolphin.com/mcp"
+    }
+  }
+}

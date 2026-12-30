@@ -1,12 +1,12 @@
-# Seepm
+# SeePM
 
 Cursor plugin that connects agents to [Seepm](https://www.seepm.app) through Seepm's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Read and change Google Ads, Meta, TikTok, LinkedIn and 11 more ad platforms from chat; every change waits for your approval.
+Read and change your ads on Google, Meta, TikTok, LinkedIn and 8 more ads platforms from chat, plus Analytics, Tag Manager and Search Console. You decide, agents execute, as one mind.
 
 ## Install
 
-Open Cursor Settings -> Plugins, search for **Seepm**, click **Install**, and complete the sign-in prompt. Or run `/add-plugin seepm`.
+Open Cursor Settings -> Plugins, search for **SeePM**, click **Install**, and complete the sign-in prompt. Or run `/add-plugin seepm`.
 
 ## MCP
 
