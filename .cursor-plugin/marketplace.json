@@ -3267,6 +3267,11 @@
       "name": "wunderscan",
       "source": "third_party/wunderscan",
       "description": "Wunderscan QR Product Designer enables businesses to discover, compare and personalize printed QR code products directly with AI. Create Google review cards, Instagram stickers, WhatsApp contact cards, flyers and table stands for reviews, social media, bookings, menus and more. Explore designs, check current prices and generate personalized product previews."
+    },
+    {
+      "name": "caseconnective",
+      "source": "third_party/caseconnective",
+      "description": "Caseconnective is a CRM built around your own data: find people, places and programs, run your saved reports, and add people, tasks and notes."
     }
   ]
 }
