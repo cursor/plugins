@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mirame": {
+      "type": "http",
+      "url": "https://app.mirame.style/mcp"
+    }
+  }
+}

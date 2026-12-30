@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mytripdude": {
+      "type": "http",
+      "url": "https://mcp.mytripdude.com/mcp"
+    }
+  }
+}

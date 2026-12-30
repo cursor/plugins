@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "while-you-talk": {
+      "type": "http",
+      "url": "https://app.whileyoutalk.com/mcp"
+    }
+  }
+}

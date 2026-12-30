@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yito-ai": {
+      "type": "http",
+      "url": "https://yito.ai/api/mcp"
+    }
+  }
+}

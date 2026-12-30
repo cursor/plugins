@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peakai": {
+      "type": "http",
+      "url": "https://mcp.thepeakai.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blueprint-by-sourcy": {
+      "type": "http",
+      "url": "https://mcp.blueprintbysourcy.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mydomainer": {
+      "type": "http",
+      "url": "https://api.mydomainer.com/mcp"
+    }
+  }
+}

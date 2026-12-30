@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neetochat": {
+      "type": "http",
+      "url": "https://connect.neetochat.com/mcp/messages"
+    }
+  }
+}

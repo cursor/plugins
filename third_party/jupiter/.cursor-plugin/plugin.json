@@ -1,0 +1,31 @@
+{
+  "name": "jupiter",
+  "displayName": "Jupiter Recipes",
+  "version": "1.0.0",
+  "description": "Finds recipes from food creators on Jupiter by dish, ingredient, diet, cuisine, or time, with the creator's cooking video. Sign in with your email to save recipes to a free Jupiter account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.jupiter.shop/connect-ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "recipes",
+    "cooking",
+    "food",
+    "creators",
+    "meal-planning"
+  ],
+  "category": "integrations",
+  "tags": [
+    "recipes",
+    "food",
+    "lifestyle"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "contentscout",
+  "displayName": "ContentScout",
+  "version": "1.0.0",
+  "description": "ContentScout is social listening and content intelligence for brands, agencies and creators. Ask what your audience wants or complains about, which competitor posts beat their own median and why, and which topics are gaining traction on Instagram, TikTok, YouTube, Facebook and X. Turn it into content ideas, weekly plans and product decisions. Requires a ContentScout account. Actions run only with your permission, and those that spend credits say so. It does not publish to social networks.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://contentscout.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "contentscout",
+    "social-listening",
+    "analytics",
+    "content",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "social-media",
+    "analytics",
+    "marketing"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}
