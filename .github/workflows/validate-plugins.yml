@@ -10,6 +10,8 @@ on:
       - "pstack/**"
       - "harness/**"
       - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
       - ".github/workflows/validate-plugins.yml"
 
 jobs:
@@ -21,12 +23,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
 
       - name: Install dependencies
-        run: npm install --no-save ajv ajv-formats fast-check@4.5.3
+        run: npm ci
 
       - name: Validate plugin definitions
-        run: node scripts/validate-plugins.mjs
+        run: npm run validate
 
       - name: Test the new plugin auto-merge check
         run: node --test scripts/test/*.test.mjs
