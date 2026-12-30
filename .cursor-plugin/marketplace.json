@@ -3147,6 +3147,46 @@
       "name": "employment-fyi",
       "source": "third_party/employment-fyi",
       "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
+    },
+    {
+      "name": "sk0g",
+      "source": "third_party/sk0g",
+      "description": "Run free, read-only checks on website security, SEO, AI visibility, links, software packages, CVEs, and WordPress plugins without an account."
+    },
+    {
+      "name": "freeopenocean",
+      "source": "third_party/freeopenocean",
+      "description": "Get marine weather, tides, measurements, and storm or hazard data with source credits, and search yachts for sale. For planning only, not navigation."
+    },
+    {
+      "name": "tempguru",
+      "source": "third_party/tempguru",
+      "description": "Plan and estimate costs for temporary event staff in the US and Canada, review labor rules, and get a prefilled quote form to review and submit yourself."
+    },
+    {
+      "name": "fedly",
+      "source": "third_party/fedly",
+      "description": "Search open SAM.gov bids, USAspending awards, agency procurement information, and government contractors, with ranked matches and bid analysis for connected workspaces."
+    },
+    {
+      "name": "typespine",
+      "source": "third_party/typespine",
+      "description": "Help indie authors calculate print and ebook dimensions for Amazon KDP and IngramSpark, check manuscript readiness, and export EPUB 3 books."
+    },
+    {
+      "name": "arkangel-ai",
+      "source": "third_party/arkangel-ai",
+      "description": "Look up ICD-10-CM diagnoses, Colombian medical procedures, billing objections, and clinical calculators for professional review. Do not send patient data."
+    },
+    {
+      "name": "sassyhive",
+      "source": "third_party/sassyhive",
+      "description": "Get outfit ideas, find clothes by photo, match shoes and accessories, and plan outfits for weddings and trips, with prices and product links."
+    },
+    {
+      "name": "freeboxtemplate",
+      "source": "third_party/freeboxtemplate",
+      "description": "Find FEFCO and ECMA box templates, check size limits, and calculate flat sheet sizes with a link to the dieline editor."
     }
   ]
 }
