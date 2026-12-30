@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Find, read, reply to and update Cayzu help desk tickets, and draft help center articles.",
+  "description": "Find, read, reply to and update Cayzu help desk tickets, and draft or update help center articles.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

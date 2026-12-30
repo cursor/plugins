@@ -25,7 +25,7 @@ Open Cursor Settings -> Plugins, search for **LandData**, and click **Install**.
 }
 ```
 
-LandData is a public MCP server. No sign-in required.
+Connecting opens a LandData page where you approve access. No account or password is needed.
 
 ## What agents can do
 

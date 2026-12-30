@@ -3236,7 +3236,7 @@
     {
       "name": "cayzu",
       "source": "third_party/cayzu",
-      "description": "Find, read, reply to and update Cayzu help desk tickets, and draft help center articles."
+      "description": "Find, read, reply to and update Cayzu help desk tickets, and draft or update help center articles."
     },
     {
       "name": "landdata",

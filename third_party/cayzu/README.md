@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Cayzu](https://www.cayzu.com/help-desk-mcp-server/) through Cayzu's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Find, read, reply to and update Cayzu help desk tickets, and draft help center articles.
+Find, read, reply to and update Cayzu help desk tickets, and draft or update help center articles.
 
 ## Install
 
