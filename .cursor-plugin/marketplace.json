@@ -2351,7 +2351,7 @@
     {
       "name": "seepm",
       "source": "third_party/seepm",
-      "description": "Read and change Google Ads, Meta, TikTok, LinkedIn and 11 more ad platforms from chat; every change waits for your approval."
+      "description": "Read and change your ads on Google, Meta, TikTok, LinkedIn and 8 more ads platforms from chat, plus Analytics, Tag Manager and Search Console. You decide, agents execute, as one mind."
     },
     {
       "name": "seline",
@@ -2606,7 +2606,7 @@
     {
       "name": "superset",
       "source": "third_party/superset",
-      "description": "Ask for any workout in Grok, and log each set with an interactive workout player. Members and coaches can access their Superset programs too: coaches build and assign programs, clients and members train them."
+      "description": "Ask Grok for a workout, log every set, and watch your personal records add up. Free for members: sign in with the Superset account you use with your coach. Coaches can build and assign programs too."
     },
     {
       "name": "scalepilot",
@@ -2856,12 +2856,12 @@
     {
       "name": "grantdata",
       "source": "third_party/grantdata",
-      "description": "GrantData helps nonprofit teams find U.S. organizations by name or EIN, compare peer finances, trace historical grants and shared funders, and review disclosed foundation investments. Its 15 read-only tools use public filings to show what funders have supported in the past."
+      "description": "GrantData is a nonprofit intelligence and grant research platform that helps nonprofits, foundations and researchers understand how philanthropic capital moves across the United States. Built on public IRS Form 990 and 990-PF filings, GrantData connects nonprofit financials, historical grantmaking, foundation investments and relationships between funders and recipients. Its 15 read-only tools allow users to identify prospective funders, research organizations by name or EIN, compare peer financials, uncover shared funding relationships and investigate historical giving patterns directly within their AI workflow. Explore the underlying data at https://grantdata.org/."
     },
     {
       "name": "coinbeacon",
       "source": "third_party/coinbeacon",
-      "description": "Live crypto market data in your chat: prices, top gainers and losers, funding rates, open interest, liquidations, trends and screener results across major exchanges. Sign in to see your own CoinBeacon alerts and watchlists, and to set, pause or resume a price alert. It places no trades, holds no funds and gives no advice."
+      "description": "Live Bitcoin and crypto market data in your chat: prices, top gainers and losers, funding rates, open interest, liquidations, trends and screener results for Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and other coins across major exchanges. For crypto trading and research. Sign in to see your own CoinBeacon alerts and watchlists, and to set, pause or resume a price alert. It places no trades, holds no funds and gives no advice."
     },
     {
       "name": "mini-course-generator",

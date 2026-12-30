@@ -1,4 +1,4 @@
-# Vinc
+# Vincs
 
 Cursor plugin that connects agents to [Vinc](https://vincs.io) through Vinc's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
@@ -8,7 +8,7 @@ The work layer is where people and agents think, decide, and record: concepts, d
 
 ## Install
 
-Open **Cursor Settings -> Plugins**, search for **Vinc**, click **Install**, and complete the sign-in prompt. You can also run `/add-plugin vinc` in chat.
+Open **Cursor Settings -> Plugins**, search for **Vincs**, click **Install**, and complete the sign-in prompt. You can also run `/add-plugin vinc` in chat.
 
 ## MCP
 
