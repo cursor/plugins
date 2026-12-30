@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trabajos-online": {
+      "type": "http",
+      "url": "https://trabajosonline.org/mcp"
+    }
+  }
+}

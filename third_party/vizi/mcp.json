@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vizi": {
+      "type": "http",
+      "url": "https://app.vizii.io/api/v1/mcp"
+    }
+  }
+}

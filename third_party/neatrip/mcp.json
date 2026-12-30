@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neatrip": {
+      "type": "http",
+      "url": "https://neatrip.app/mcp"
+    }
+  }
+}

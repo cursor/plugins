@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lido-edu": {
+      "type": "http",
+      "url": "https://china.lidoedu.com/mcp?src=grok"
+    }
+  }
+}

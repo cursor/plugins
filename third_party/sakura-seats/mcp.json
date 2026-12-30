@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sakura-seats": {
+      "type": "http",
+      "url": "https://mcp.sakuraseats.com/mcp/grok"
+    }
+  }
+}
