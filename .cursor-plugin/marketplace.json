@@ -3257,6 +3257,16 @@
       "name": "fiscal-flowcast",
       "source": "third_party/fiscal-flowcast",
       "description": "Cash-flow, net-worth, bills and what-if forecasts from your own Fiscal Flowcast books. It can also draft changes you approve, like a new bill or goal."
+    },
+    {
+      "name": "wayfind",
+      "source": "third_party/wayfind",
+      "description": "Wayfind is a Florida local guide. Ask what to do in a Florida city and get upcoming events, places ranked by the Wayfind Score (our own editorial rating), written local guides, and links for places to stay. Every result links to its Wayfind page. It is free, read only, and needs no account. It cannot book, buy, post or change anything. Some booking links are affiliate links and Wayfind may earn a commission, which never changes what is listed or its order."
+    },
+    {
+      "name": "wunderscan",
+      "source": "third_party/wunderscan",
+      "description": "Wunderscan QR Product Designer enables businesses to discover, compare and personalize printed QR code products directly with AI. Create Google review cards, Instagram stickers, WhatsApp contact cards, flyers and table stands for reviews, social media, bookings, menus and more. Explore designs, check current prices and generate personalized product previews."
     }
   ]
 }
