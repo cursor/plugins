@@ -1174,6 +1174,11 @@
       "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox with undoable changesets, and share, request, and sign files in The Drive AI."
     },
     {
+      "name": "nano-banana",
+      "source": "third_party/nano-banana",
+      "description": "Generate or edit Nano Banana images with Ace Data Cloud and retrieve completed images by the original task ID."
+    },
+    {
       "name": "easypdf",
       "source": "third_party/easypdf",
       "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF."
