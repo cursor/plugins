@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "freeboxtemplate": {
+      "type": "http",
+      "url": "https://freeboxtemplate.com/mcp"
+    }
+  }
+}

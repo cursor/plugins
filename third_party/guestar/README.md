@@ -1,6 +1,6 @@
 # Guestar
 
-Cursor plugin that connects agents to [Guestar](https://guestar.ai) through Guestar's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Guestar](https://guestar.ai/get-found) through Guestar's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
 Scores any small business website from 0 to 100 on how easily search engines, AI assistants and customers can find, read and contact it, and lists the fixes in plain English. The checks work with no account.
 
@@ -42,7 +42,7 @@ Guestar supports public read-only checks with no sign-in. It also supports OAuth
 
 ## Docs
 
-- Website: https://guestar.ai
+- Website: https://guestar.ai/get-found
 - Server URL: https://tools.guestar.ai/mcp
 
 Logo is the Guestar logo from the vendor's plugin submission.

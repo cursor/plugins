@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "judaro": {
+      "type": "http",
+      "url": "https://mcp.judaro.com/mcp"
+    }
+  }
+}

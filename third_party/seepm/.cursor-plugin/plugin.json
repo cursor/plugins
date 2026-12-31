@@ -1,11 +1,11 @@
 {
   "name": "seepm",
-  "displayName": "Seepm",
+  "displayName": "SeePM",
   "version": "1.0.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Read and change Google Ads, Meta, TikTok, LinkedIn and 11 more ad platforms from chat; every change waits for your approval.",
+  "description": "Read and change your ads on Google, Meta, TikTok, LinkedIn and 8 more ads platforms from chat, plus Analytics, Tag Manager and Search Console. You decide, agents execute, as one mind.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
