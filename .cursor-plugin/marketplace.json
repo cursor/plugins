@@ -3272,6 +3272,16 @@
       "name": "caseconnective",
       "source": "third_party/caseconnective",
       "description": "Caseconnective is a CRM built around your own data: find people, places and programs, run your saved reports, and add people, tasks and notes."
+    },
+    {
+      "name": "fixus",
+      "source": "third_party/fixus",
+      "description": "Fixus is a Brazilian procurement platform for businesses. Connect your account to check quotes, compare supplier proposals by total cost, follow orders and prepare new quotes, proposals and orders in plain language. Every action that sends something to another company is reviewed and confirmed by the user on fixus.com.br. The connector is free on every plan. Interface and data are in Portuguese (BRL)."
+    },
+    {
+      "name": "openrush",
+      "source": "third_party/openrush",
+      "description": "Connect OpenRush to Grok to research keywords, analyze competitors, check live Google search results, and track your own search traffic and ad spend. It can pull real ranking data from live Google SERPs and a full search index, find your competitors and keyword gaps, audit a site for issues, and read your Google Search Console, Google Analytics, and Google Ads for real clicks, sources, positions, spend, and conversions. Useful for finding keywords to target, seeing why a competitor outranks you, tracking your website traffic over time, or seeing which campaigns are paying off."
     }
   ]
 }
