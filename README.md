@@ -193,6 +193,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `plivo` | [Plivo](third_party/plivo/) | Cursor | Integrations | Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo. |
 | `pinata` | [Pinata](third_party/pinata/) | Cursor | Integrations | Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata. |
 | `artificial-analysis` | [Artificial Analysis](third_party/artificial-analysis/) | Cursor | Integrations | Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks. |
+| `minimax` | [MiniMax](third_party/minimax/) | Ace Data Cloud Dev | Integrations | Generate MiniMax H3 videos and retrieve the finished clip. |
 | `magic-hour` | [Magic Hour](third_party/magic-hour/) | Cursor | Integrations | Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour. |
 | `pixverse` | [PixVerse](third_party/pixverse/) | Cursor | Integrations | Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse. |
 | `ipinfo` | [IPinfo](third_party/ipinfo/) | Cursor | Integrations | Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo. |

@@ -1029,6 +1029,11 @@
       "description": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks."
     },
     {
+      "name": "minimax",
+      "source": "third_party/minimax",
+      "description": "Generate MiniMax H3 videos and retrieve the finished clip."
+    },
+    {
       "name": "magic-hour",
       "source": "third_party/magic-hour",
       "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour."
