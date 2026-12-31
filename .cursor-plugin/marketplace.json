@@ -3297,6 +3297,11 @@
       "name": "testee-ai",
       "source": "third_party/testee-ai",
       "description": "testee.ai is an AI interviewer for hiring teams. Connect your workspace to draft interviews from a job description, invite candidates, follow up on open invitations and read interview results with scores, must-haves and suggested questions for the next round. Scores are for people to review. The hiring decision stays with your team. Needs a testee.ai account; the 14-day trial needs no card."
+    },
+    {
+      "name": "roamdeck",
+      "source": "third_party/roamdeck",
+      "description": "Put a trip plan on your iPhone, ask what's on, and change it, with the Roamdeck app."
     }
   ]
 }
