@@ -3302,6 +3302,11 @@
       "name": "roamdeck",
       "source": "third_party/roamdeck",
       "description": "Put a trip plan on your iPhone, ask what's on, and change it, with the Roamdeck app."
+    },
+    {
+      "name": "7g",
+      "source": "third_party/7g",
+      "description": "Travel eSIMs, your data left, and the calls you share from your 7G Line. Find eSIM plans with exact prices for a country or a whole trip, without signing in. Connect your 7G account to see your eSIMs, data left and expiry, get a private install link, and find orders and receipts. If you have a 7G Line, choose which calls to share, and Grok Bot can read their transcripts and tell you what was said. Plans are bought in the 7G app. The plugin can't buy, place calls, send messages or change your account."
     }
   ]
 }
