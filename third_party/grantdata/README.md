@@ -2,7 +2,11 @@
 
 Cursor plugin that connects agents to [GrantData](https://grantdata.org/) through GrantData's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-GrantData helps nonprofit teams find U.S. organizations by name or EIN, compare peer finances, trace historical grants and shared funders, and review disclosed foundation investments. Its 15 read-only tools use public filings to show what funders have supported in the past.
+GrantData is a nonprofit intelligence and grant research platform that helps nonprofits, foundations and researchers understand how philanthropic capital moves across the United States.
+
+Built on public IRS Form 990 and 990-PF filings, GrantData connects nonprofit financials, historical grantmaking, foundation investments and relationships between funders and recipients. Its 15 read-only tools allow users to identify prospective funders, research organizations by name or EIN, compare peer financials, uncover shared funding relationships and investigate historical giving patterns directly within their AI workflow.
+
+Explore the underlying data at https://grantdata.org/.
 
 ## Install
 

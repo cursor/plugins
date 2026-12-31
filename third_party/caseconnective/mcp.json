@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "caseconnective": {
+      "type": "http",
+      "url": "https://www.caseconnective.com/api/mcp"
+    }
+  }
+}

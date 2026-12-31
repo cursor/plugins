@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "testee-ai": {
+      "type": "http",
+      "url": "https://api.testee.ai/mcp"
+    }
+  }
+}

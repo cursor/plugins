@@ -91,6 +91,8 @@ VitalSentinel supports OAuth with dynamic client registration (DCR), so there is
 
 - Website: https://www.vitalsentinel.com/mcp
 - Server URL: https://mcp.vitalsentinel.com/mcp
+- Setup docs: https://docs.vitalsentinel.com/mcp/connecting
+- Support: support@vitalsentinel.com
 
 Logo is the VitalSentinel logo from the vendor's plugin submission.
 
