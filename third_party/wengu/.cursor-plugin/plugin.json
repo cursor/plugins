@@ -1,0 +1,32 @@
+{
+  "name": "wengu",
+  "displayName": "wengu 温故",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Cross-session persistent memory for AI agents. Pure-stdlib single-file MCP server: settle observations, inject compact indexes, and retrieve with three-layer progressive search.",
+  "author": {
+    "name": "Tan Bopiao",
+    "url": "https://huodouai.com"
+  },
+  "homepage": "https://github.com/tanbopiao/wengu",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "AGPL-3.0-or-later",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "memory",
+    "mcp",
+    "agents",
+    "persistence",
+    "knowledge"
+  ],
+  "category": "developer tools",
+  "tags": [
+    "memory",
+    "mcp",
+    "agents",
+    "cross-session"
+  ],
+  "mcpServers": "./mcp.json"
+}
