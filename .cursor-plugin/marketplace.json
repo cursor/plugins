@@ -3307,6 +3307,26 @@
       "name": "7g",
       "source": "third_party/7g",
       "description": "Travel eSIMs, your data left, and the calls you share from your 7G Line. Find eSIM plans with exact prices for a country or a whole trip, without signing in. Connect your 7G account to see your eSIMs, data left and expiry, get a private install link, and find orders and receipts. If you have a 7G Line, choose which calls to share, and Grok Bot can read their transcripts and tell you what was said. Plans are bought in the 7G app. The plugin can't buy, place calls, send messages or change your account."
+    },
+    {
+      "name": "openshard",
+      "source": "third_party/openshard",
+      "description": "Ask about the work your AI coding agents did: what changed, which checks passed and what it cost. Openshard keeps a Receipt for each piece of agent work, and this connects those Receipts to your chat. Compare agents, models and repositories, see spend over time, find runs that failed their checks, or open one Receipt. It only reads."
+    },
+    {
+      "name": "lexplio",
+      "source": "third_party/lexplio",
+      "description": "Lexplio reviews leases, job offers and other contracts in plain English inside Grok Bot. Sign in with a Lexplio account to get a grade, risk score and quoted red flags, find renewal and notice deadlines with a calendar file, compare two versions clause by clause, track negotiation rounds, keep a clause watchlist, and draft a Word redline with tracked changes plus a counter-offer email that is never sent for you. Educational tool, not legal advice."
+    },
+    {
+      "name": "zenind",
+      "source": "third_party/zenind",
+      "description": "Compare US LLC and corporation formation costs, prepare formation drafts and check your Zenind companies, services and renewal dates. Ordering and payment stay on zenind.com."
+    },
+    {
+      "name": "clazar",
+      "source": "third_party/clazar",
+      "description": "Track cloud marketplace offers, contracts, revenue and co-sell on AWS, Azure and Google Cloud"
     }
   ]
 }
