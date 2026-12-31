@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "japka": {
+      "type": "http",
+      "url": "https://japka-app.com/mcp"
+    }
+  }
+}
