@@ -1254,6 +1254,11 @@
       "description": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic."
     },
     {
+      "name": "wan",
+      "source": "third_party/wan",
+      "description": "Generate Wan videos and retrieve the finished clip."
+    },
+    {
       "name": "creative-claw",
       "source": "third_party/creative-claw",
       "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw."
