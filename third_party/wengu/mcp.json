@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wengu": {
+      "type": "http",
+      "url": "https://mcp.huodouai.com/mcp/wengu"
+    }
+  }
+}
