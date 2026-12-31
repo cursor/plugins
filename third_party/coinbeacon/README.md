@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [CoinBeacon](https://coinbeacon.io) through CoinBeacon's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Live crypto market data in your chat: prices, top gainers and losers, funding rates, open interest, liquidations, trends and screener results across major exchanges. Sign in to see your own CoinBeacon alerts and watchlists, and to set, pause or resume a price alert. It places no trades, holds no funds and gives no advice.
+Live Bitcoin and crypto market data in your chat: prices, top gainers and losers, funding rates, open interest, liquidations, trends and screener results for Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and other coins across major exchanges. For crypto trading and research. Sign in to see your own CoinBeacon alerts and watchlists, and to set, pause or resume a price alert. It places no trades, holds no funds and gives no advice.
 
 ## Install
 

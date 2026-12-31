@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "GrantData helps nonprofit teams find U.S. organizations by name or EIN, compare peer finances, trace historical grants and shared funders, and review disclosed foundation investments. Its 15 read-only tools use public filings to show what funders have supported in the past.",
+  "description": "GrantData is a nonprofit intelligence and grant research platform that helps nonprofits, foundations and researchers understand how philanthropic capital moves across the United States.\n\nBuilt on public IRS Form 990 and 990-PF filings, GrantData connects nonprofit financials, historical grantmaking, foundation investments and relationships between funders and recipients. Its 15 read-only tools allow users to identify prospective funders, research organizations by name or EIN, compare peer financials, uncover shared funding relationships and investigate historical giving patterns directly within their AI workflow.\n\nExplore the underlying data at https://grantdata.org/.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"

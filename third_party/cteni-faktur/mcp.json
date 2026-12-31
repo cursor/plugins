@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cteni-faktur": {
+      "type": "http",
+      "url": "https://ctenifaktur.cz/api/mcp"
+    }
+  }
+}

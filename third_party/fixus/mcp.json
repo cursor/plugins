@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fixus": {
+      "type": "http",
+      "url": "https://fixus.com.br/mcp"
+    }
+  }
+}

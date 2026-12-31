@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "twinkle-ai": {
+      "type": "http",
+      "url": "https://api.twinkleai.tw/mcp/"
+    }
+  }
+}

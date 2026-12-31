@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "freeopenocean": {
+      "type": "http",
+      "url": "https://mcp.freeopenocean.com/mcp/public"
+    }
+  }
+}

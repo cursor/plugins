@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "beiing-human": {
+      "type": "http",
+      "url": "https://foundation.mcp.beiinghuman.com/mcp"
+    }
+  }
+}

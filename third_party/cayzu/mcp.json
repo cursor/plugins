@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cayzu": {
+      "type": "http",
+      "url": "https://developer.cayzu.com/mcp"
+    }
+  }
+}

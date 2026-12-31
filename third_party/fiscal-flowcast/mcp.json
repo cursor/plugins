@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fiscal-flowcast": {
+      "type": "http",
+      "url": "https://api.fiscalflowcast.com/mcp"
+    }
+  }
+}
