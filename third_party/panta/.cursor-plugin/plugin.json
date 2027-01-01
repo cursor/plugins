@@ -1,0 +1,33 @@
+{
+  "name": "panta",
+  "displayName": "Panta",
+  "version": "1.0.0",
+  "description": "Find your next job in Switzerland with Panta. See who's hiring, compare vacancies and open the original adverts. Connect your Panta workspace to save roles and track applications, then visit https://withpanta.com/ to check and tailor your CV and prepare cover letters.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://withpanta.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "panta",
+    "jobs",
+    "switzerland",
+    "careers",
+    "vacancies",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "panta",
+    "jobs",
+    "careers",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

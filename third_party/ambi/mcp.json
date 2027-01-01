@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ambi": {
+      "type": "http",
+      "url": "https://api.ambi.ai/external-agent/mcp"
+    }
+  }
+}

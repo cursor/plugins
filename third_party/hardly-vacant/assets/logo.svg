@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Hardly Vacant">
+  <title>Hardly Vacant</title>
+  <rect width="256" height="256" fill="#0F172A"/>
+  <g transform="translate(64,36) scale(1.15)">
+    <g transform="translate(0,0)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(28,0)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(56,0)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(84,0)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(0,32)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(28,32)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(56,32)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#e2e8f0"/></g>
+    <g transform="translate(84,32)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(0,64)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(28,64)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(56,64)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(84,64)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(0,96)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(28,96)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(56,96)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(84,96)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(0,128)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(28,128)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(56,128)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+    <g transform="translate(84,128)"><path d="M 12 0 L 0 10 L 0 28 L 24 28 L 24 10 Z" fill="#22c55e"/></g>
+  </g>
+</svg>

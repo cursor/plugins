@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tempguru": {
+      "type": "http",
+      "url": "https://mcp.tempguru.co/mcp"
+    }
+  }
+}

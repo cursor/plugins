@@ -1,0 +1,31 @@
+{
+  "name": "crewforce",
+  "displayName": "Crewforce",
+  "version": "1.0.0",
+  "description": "Manage team leave, check who is off, track holiday allowances, review burnout risk, and approve time-off requests directly from Grok via Crewforce's remote MCP server.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://crewforce.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "crewforce",
+    "leave",
+    "hr",
+    "pto",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "hr",
+    "leave",
+    "scheduling"
+  ],
+  "mcpServers": "./mcp.json",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  }
+}

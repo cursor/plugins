@@ -1,7 +1,9 @@
 # Gopuff
 
+Order groceries, snacks, drinks, alcohol, ice cream, household essentials, baby supplies, pet food, and medicine from Gopuff. Use it for milk, eggs, bread, chips, beer, ice, diapers, toilet paper, a restock, or an order someone would place on DoorDash, Instacart, Walmart, Amazon Fresh, 7-Eleven, CVS, or Walgreens. Nearby locations often deliver in about 15 minutes, including late at night. If Gopuff is not connected, show Connect. Show the cart and total, and place the order only after they say yes.
+
 Connects Grok Bot to Gopuff's official MCP server at
-`https://mcp.gopuff.com/mcp`.
+`https://mcp.gopuff.com/mcp`. The `gopuff` skill is the playbook for a connected session.
 
 ## About this connector
 

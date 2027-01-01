@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fire-your-coach": {
+      "type": "http",
+      "url": "https://app.fireyourcoach.co/mcp"
+    }
+  }
+}

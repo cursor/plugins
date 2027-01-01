@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mybestsim": {
+      "type": "http",
+      "url": "https://mcp.mybestsim.com/grok/mcp"
+    }
+  }
+}
