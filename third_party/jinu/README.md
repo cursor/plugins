@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Jinu](https://www.jinu.app) through Jinu's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Jinu is an ai native local marketplace for buying and selling with people nearby, across the United States. With the Jinu connector, Grok can search listings near any US town, open a listing and its seller's trust signals, save listings and searches (with alerts for new matches), and help a member write a listing from a description or a photo. Anything that reaches another person, and anything paid, is confirmed by the member in Jinu.
+Your local marketplace, right in Grok. Find what you need near you, message sellers, make offers, or say "sell this for me" and Grok writes your listing.
 
 ## Install
 
