@@ -7,6 +7,7 @@ import {
   type Facts,
   firstSentence,
   type FoldedEntry,
+  type Gate,
   formatDoubt,
   type Goal,
   type GoalId,
@@ -74,6 +75,7 @@ export function buildReport(input: {
   budgetedLemmas: BudgetedLemmas;
   trust: Trust;
   verdict: Verdict;
+  gate?: Gate;
   hiddenByView?: number;
   script?: Script;
   tree?: ProofTree;
@@ -86,6 +88,7 @@ export function buildReport(input: {
     budgetedLemmas,
     trust,
     verdict,
+    gate,
     hiddenByView = 0,
     script,
     tree,
@@ -158,6 +161,22 @@ export function buildReport(input: {
       const chain = entry.path.map((n) => graph.lemmas.get(n)?.decl.userName ?? n).join(" -> ");
       lines.push(`${i + 1}. ${formatDoubt(entry.doubt)}: ${chain}`);
     }
+  }
+
+  if (gate) {
+    lines.push("");
+    lines.push("## Lake comparator");
+    const where = gate.sandboxed ? "in its sandbox" : "without a sandbox (no `bwrap`)";
+    lines.push(
+      gate.rejected === undefined
+        ? `\`lake comparator --paranoid\` accepts the theorem with every kernel bundled with Lean, ${where}.`
+        : `\`lake comparator --paranoid\` rejects the theorem, ${where}: ${gate.rejected}.`,
+    );
+    lines.push(
+      gate.challenge === undefined
+        ? "Statement: not pinned. The file states the theorem itself; pass `--challenge` to hold it to the statement you asked for."
+        : `Statement: held to \`${gate.challenge}\`.`,
+    );
   }
 
   lines.push("");

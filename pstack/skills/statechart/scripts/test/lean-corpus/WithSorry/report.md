@@ -1,13 +1,17 @@
 # WithSorry.main
 
-Audit findings: 2 unproven paths.
+Audit findings: 2 unproven paths, the comparator does not permit the axiom sorryAx.
 
-File: `WithSorry.lean` · Module: `WithSorry` · Lean: `v4.34.1`
+File: `WithSorry.lean` · Module: `WithSorry` · Lean: `v4.36.0`
 Lemmas: 2 drawn of 2 · Proof blocks: 3 drawn of 3.
 
 ## Doubt paths
 1. unproven gap (sorry) in WithSorry.main (12:4): WithSorry.main
 2. unproven gap (sorry) in WithSorry.bad_helper (5:2): WithSorry.main -> WithSorry.bad_helper
+
+## Lake comparator
+`lake comparator --paranoid` rejects the theorem, in its sandbox: the comparator does not permit the axiom sorryAx.
+Statement: not pinned. The file states the theorem itself; pass `--challenge` to hold it to the statement you asked for.
 
 ## Axioms
 - `sorryAx` (unproven gap (sorry))

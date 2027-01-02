@@ -311,13 +311,13 @@ test("parseFacts rejects wrong format version and malformed fields", () => {
   );
 });
 
-test("toolchain parser accepts v4.34.1 and rejects unsupported pins", () => {
-  assert.equal(parseLeanToolchain("leanprover/lean4:v4.34.1\n"), "v4.34.1");
-  assert.equal(parseLeanToolchain("4.34.1\n"), "v4.34.1");
-  assert.equal(assertSupportedLean("v4.34.1"), "v4.34.1");
+test("toolchain parser accepts v4.36.0 and rejects unsupported pins", () => {
+  assert.equal(parseLeanToolchain("leanprover/lean4:v4.36.0\n"), "v4.36.0");
+  assert.equal(parseLeanToolchain("4.36.0\n"), "v4.36.0");
+  assert.equal(assertSupportedLean("v4.36.0"), "v4.36.0");
   assert.throws(() => assertSupportedLean("v4.32.2"), /Unsupported Lean toolchain/);
-  const tool = miseLeanTool({ version: "v4.34.1", platform: "linux_x86_64" });
+  const tool = miseLeanTool({ version: "v4.36.0", platform: "linux_x86_64" });
   assert.ok(
-    tool && tool.includes("3013aba02bb8bf31b1cf8c9d956d60fb95bb1c10920dfe91abcaa59cb461ddac"),
+    tool && tool.includes("92a996be487b48e1c2f2985be6b150490475c94d02f5a5e26665a9dab780902a"),
   );
 });

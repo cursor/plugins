@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "lean": "v4.34.1",
+  "lean": "v4.36.0",
   "file": "CustomAxiom.lean",
   "module": "CustomAxiom",
   "target": "CustomAxiom.main",

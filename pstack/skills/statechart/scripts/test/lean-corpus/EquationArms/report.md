@@ -2,8 +2,12 @@
 
 Clean. Closed proof resting on standard axioms at most (Quot.sound, propext).
 
-File: `EquationArms.lean` · Module: `EquationArms` · Lean: `v4.34.1`
+File: `EquationArms.lean` · Module: `EquationArms` · Lean: `v4.36.0`
 Lemmas: 1 drawn of 1 · Proof blocks: 2 drawn of 2.
+
+## Lake comparator
+`lake comparator --paranoid` accepts the theorem with every kernel bundled with Lean, in its sandbox.
+Statement: not pinned. The file states the theorem itself; pass `--challenge` to hold it to the statement you asked for.
 
 ## Axioms
 - `Quot.sound` (standard)

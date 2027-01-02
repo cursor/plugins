@@ -2,8 +2,12 @@
 
 Clean. Closed proof resting on standard axioms at most (Classical.choice, Quot.sound, propext).
 
-File: `TermMode.lean` · Module: `TermMode` · Lean: `v4.34.1`
+File: `TermMode.lean` · Module: `TermMode` · Lean: `v4.36.0`
 Lemmas: 2 drawn of 2.
+
+## Lake comparator
+`lake comparator --paranoid` accepts the theorem with every kernel bundled with Lean, in its sandbox.
+Statement: not pinned. The file states the theorem itself; pass `--challenge` to hold it to the statement you asked for.
 
 ## Axioms
 - `Classical.choice` (standard)
