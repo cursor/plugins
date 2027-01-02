@@ -1516,7 +1516,7 @@
     {
       "name": "gloriads",
       "source": "third_party/gloriads",
-      "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace."
+      "description": "Ask about your Amazon Ads across every marketplace, and approve the changes your agent proposes: bids, budgets, keywords, campaigns, rules."
     },
     {
       "name": "jet",
