@@ -247,6 +247,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `parcellab` | [parcelLab](third_party/parcellab/) | Cursor | Integrations | Configure parcelLab journeys, tracking pages, returns portals, and campaigns, look into orders, and query delivery analytics. |
 | `anydo` | [Any.do](third_party/anydo/) | Cursor | Integrations | Find and create Any.do tasks, lists, and boards, set reminders, and check your connected calendars. |
 | `leadpages` | [Leadpages](third_party/leadpages/) | Cursor | Integrations | Create, edit, and publish Leadpages landing pages, sites, blogs, and ad campaigns. |
+| `levea` | [Levea](third_party/levea/) | Cursor | Integrations | Edit real footage from chat: cut clips from long videos, add word-timed captions in 200+ styles, reframe to 9:16 around the speaker, add B-roll, voiceover and music, check rendered frames, and export an MP4. Requires a Levea account; free plan available. |
 | `reap` | [reap](third_party/reap/) | Cursor | Integrations | Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap. |
 | `raygun` | [Raygun](third_party/raygun/) | Cursor | Integrations | Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions. |
 | `takeprofit` | [TakeProfit](third_party/takeprofit/) | Cursor | Integrations | Write and validate Indie indicator scripts, manage alerts and watchlists, and run strategy backtests on TakeProfit (Charting.com). |

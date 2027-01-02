@@ -1299,6 +1299,11 @@
       "description": "Create, edit, and publish Leadpages landing pages, sites, blogs, and ad campaigns."
     },
     {
+      "name": "levea",
+      "source": "third_party/levea",
+      "description": "Edit real footage from chat: cut clips from long videos, add word-timed captions in 200+ styles, reframe to 9:16 around the speaker, add B-roll, voiceover and music, check rendered frames, and export an MP4. Requires a Levea account; free plan available."
+    },
+    {
       "name": "reap",
       "source": "third_party/reap",
       "description": "Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap."
