@@ -162,7 +162,7 @@ To watch the catch-up instead, run [`/ketchup-video`](../../skills/ketchup-video
 
 ## The pitfalls
 
-- **Enumerating skills in the prompt.** "use /architect then /arena then /interrogate" reorders steps the playbook already sequences. State the goal and constraints. Name a skill only to override a default.
+- **Writing a skill sequence for `/poteto-mode`.** An explicit sequence can reorder or skip playbook steps. Give the goal and constraints in plain English, including when you want to review the work. [What goes in a prompt](./02-poteto-mode.md#what-goes-in-a-prompt) has an example.
 - **A vague finish condition.** "make it better" gives `/loop` nothing to check. Give a command or artifact that can pass or fail.
 - **Leading with your theory of the cause.** The agent searches wherever you pointed. Ask it to restate the problem first, then share your hunch.
 - **Taking the first design.** One attempt locks in the first shape the model thought of. Ask for prototypes or `/architect` and pick from evidence.

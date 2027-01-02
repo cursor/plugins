@@ -55,7 +55,7 @@ Here's one prompt with all five:
 
 Two things are worth leaving out:
 
-- **The how.** Say what to achieve, and leave the agent room to find a better path than the one you'd pick. The same goes for a list of skills, covered in the pitfall below.
+- **The how.** Give `/poteto-mode` the goal and constraints in plain English. The playbook chooses the skills and their order. If you want to review a design before implementation, say "show me the design and wait for my feedback before implementing it."
 - **Your theory of the cause, at first.** A stated guess narrows the search to wherever you pointed. Let the agent restate the problem before you share your hunch.
 
 For a noisy report, such as a long thread or a vague bug, make the restatement the first step:
@@ -139,8 +139,6 @@ When you step away, say what done means and go:
 ```
 
 Work you'll review later routes through [`/figure-it-out`](../../skills/figure-it-out/SKILL.md), which designs the run's phases and keeps a [`/show-me-your-work`](../../skills/show-me-your-work/SKILL.md) decision log. [Run work while you sleep](./07-overnight.md) covers the full overnight contract.
-
-**Pitfall:** don't enumerate skills in your prompt ("use /architect, then /arena, then /interrogate..."). The playbook already sequences them, and a hand-written sequence usually reorders or drops steps the playbook would have kept. Name a skill only when you want to override a specific choice.
 
 Read [`poteto-mode`](../../skills/poteto-mode/SKILL.md) itself for the full routing rules.
 
