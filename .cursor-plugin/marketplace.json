@@ -1069,6 +1069,11 @@
       "description": "Generate and edit images, video, speech, and music with many models, estimate credits, transcribe and translate video, and assemble cuts in Pollo AI."
     },
     {
+      "name": "happyhorse",
+      "source": "third_party/happyhorse",
+      "description": "Generate or edit Happy Horse videos with Ace Data Cloud; retrieve the completed result using the same task ID."
+    },
+    {
       "name": "tolstoy",
       "source": "third_party/tolstoy",
       "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder."
