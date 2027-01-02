@@ -28,7 +28,7 @@ jobs:
       - name: Validate plugin definitions
         run: node scripts/validate-plugins.mjs
 
-      - name: Test the new plugin auto-merge check
+      - name: Test plugin auto-merge and pstack harness generation
         run: node --test scripts/test/*.test.mjs
 
       - name: Check generated pstack harness trees
