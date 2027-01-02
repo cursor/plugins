@@ -3482,6 +3482,11 @@
       "name": "reseau-lysi-immobilier",
       "source": "third_party/reseau-lysi-immobilier",
       "description": "Ma sortie Pinel by LYSI helps French property owners prepare the end of a Pinel rental investment: key dates, approximate tax reduction, sourced answers, zones and rent caps, glossary and reference texts. Read-only, free, no account. Answers in French. General information, not tax advice."
+    },
+    {
+      "name": "openclips",
+      "source": "third_party/openclips",
+      "description": "Make AI videos and images from a prompt or a photo, check what a generation would cost, and open what you made before. Needs an OpenClips account, and generating costs credits."
     }
   ]
 }

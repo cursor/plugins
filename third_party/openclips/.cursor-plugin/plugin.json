@@ -1,0 +1,32 @@
+{
+  "name": "openclips",
+  "displayName": "OpenClips.ai",
+  "version": "1.0.0",
+  "description": "Make AI videos and images from a prompt or a photo, check what a generation would cost, and open what you made before. Needs an OpenClips account, and generating costs credits.",
+  "author": {
+    "name": "OpenClips",
+    "email": "support@openclips.ai"
+  },
+  "homepage": "https://openclips.ai/mcp/cursor",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "openclips",
+    "ai-video",
+    "video-generation",
+    "image-generation",
+    "ad-creative",
+    "marketing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "openclips",
+    "video",
+    "images",
+    "marketing",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
