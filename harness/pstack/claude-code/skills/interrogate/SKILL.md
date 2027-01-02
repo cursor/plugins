@@ -29,5 +29,6 @@ Skip arena Phases C, D, and E. Adversaries find different failures, so the verdi
 ## Output
 
 - **Intent**: the restatement.
+- **Coverage**: for each adversary, whether it completed, failed, or was skipped, and its evidenced actual model vendor. When an adversary fell back, report both the requested vendor and the actual vendor. Never infer an actual vendor from an unsupported or unverified model request. Mark that vendor unknown. Report the count of distinct verified vendors from completed reviews only, not requested configurations. Fable counts as Claude. Failed, skipped, and unknown-vendor adversaries add no cross-vendor credit. Do not report same-vendor reviews or same-vendor fallback as cross-vendor coverage. Keep verified findings from same-vendor adversaries.
 - **Findings**: for each verified finding, the command, its output, how it breaks the intent, and the adversaries that found it. Say "no verified findings" when none survive.
 - **Dropped**: for each adversary, the count of dropped findings and why.
