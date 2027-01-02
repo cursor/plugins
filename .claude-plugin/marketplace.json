@@ -14,6 +14,16 @@
       "name": "pstack",
       "source": "./harness/pstack/claude-code",
       "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence."
+    },
+    {
+      "name": "ralph-loop-claude",
+      "source": "./ralph-loop-claude",
+      "description": "Continuous self-referential AI loops for iterative development in Claude Code, implementing the Ralph Wiggum technique."
+    },
+    {
+      "name": "pstack-claude",
+      "source": "./pstack-claude",
+      "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence in Claude Code."
     }
   ]
 }
