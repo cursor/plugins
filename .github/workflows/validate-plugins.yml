@@ -29,7 +29,7 @@ jobs:
         run: node scripts/validate-plugins.mjs
 
       - name: Test the new plugin auto-merge check
-        run: node --test scripts/test/*.test.mjs
+        run: node --test scripts/test/*.test.mjs scripts/validate-marketplace-names.test.mjs
 
       - name: Check generated pstack harness trees
         run: node scripts/generate-pstack-harness-trees.mjs --check
