@@ -1346,7 +1346,7 @@
     {
       "name": "cobl",
       "source": "third_party/cobl",
-      "description": "Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl."
+      "description": "Cobl - the AI sales agent that works for you"
     },
     {
       "name": "loot",

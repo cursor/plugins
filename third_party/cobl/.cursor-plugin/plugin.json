@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl.",
+  "description": "Cobl - the AI sales agent that works for you",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -16,21 +16,21 @@
   "logo": "assets/logo.png",
   "keywords": [
     "cobl",
-    "rfp",
-    "tenders",
-    "proposals",
-    "sales agent",
-    "deals",
-    "crm",
-    "bids",
     "sales",
+    "sales intelligence",
+    "deals",
+    "pipeline",
+    "accounts",
+    "crm",
+    "signals",
+    "meetings",
     "mcp"
   ],
   "category": "integrations",
   "tags": [
     "cobl",
     "sales",
-    "rfp",
+    "crm",
     "mcp"
   ],
   "mcpServers": "./mcp.json"
