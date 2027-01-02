@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "feel-cash": {
+      "type": "http",
+      "url": "https://api.feel.cash/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "revnest": {
+      "type": "http",
+      "url": "https://nestapi.revnest.com/mcp/connector"
+    }
+  }
+}

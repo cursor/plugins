@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "karakeep": {
+      "type": "http",
+      "url": "https://cloud.karakeep.com/mcp"
+    }
+  }
+}

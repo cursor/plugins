@@ -1,0 +1,30 @@
+{
+  "name": "opportify",
+  "displayName": "Opportify",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Find fake sign-ups, fake leads, form spam and bad bots with one explainable risk score. The Opportify platform uses 100+ signals in seven groups: behavior in the form, device, velocity, content, location consistency, email, and IP and network.\n\nPaste a sign-up, lead, email or IP address and see the score and the reasons. Check up to 500 emails or IPs per job and export to CSV or JSON.\n\nBehavior and device signals come from our website script. No API key: sign in with your Opportify account. Results are advisory, you decide. Free to install; checks use your account's credits.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.opportify.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "opportify",
+    "fraud detection",
+    "spam",
+    "bots",
+    "email",
+    "ip"
+  ],
+  "category": "integrations",
+  "tags": [
+    "integrations"
+  ],
+  "mcpServers": "./mcp.json"
+}

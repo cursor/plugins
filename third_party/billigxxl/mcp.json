@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "billigxxl": {
+      "type": "http",
+      "url": "https://billigxxl.de/mcp"
+    }
+  }
+}

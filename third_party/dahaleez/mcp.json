@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dahaleez": {
+      "type": "http",
+      "url": "https://rudood.dahaleez.ai/mcp"
+    }
+  }
+}

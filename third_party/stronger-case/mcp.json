@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stronger-case": {
+      "type": "http",
+      "url": "https://strongercase.com/api/mcp"
+    }
+  }
+}

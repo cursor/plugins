@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kamai": {
+      "type": "http",
+      "url": "https://mcp.kamai.io/mcp"
+    }
+  }
+}

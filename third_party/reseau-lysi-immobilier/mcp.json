@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reseau-lysi-immobilier": {
+      "type": "http",
+      "url": "https://www.reseau-lysi-immobilier.com/mcp"
+    }
+  }
+}

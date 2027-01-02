@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "watchkeeper": {
+      "type": "http",
+      "url": "https://watchkeeperapp.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roamdeck": {
+      "type": "http",
+      "url": "https://api.roamdeck.club/mcp"
+    }
+  }
+}

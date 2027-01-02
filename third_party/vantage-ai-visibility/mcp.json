@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vantage-ai-visibility": {
+      "type": "http",
+      "url": "https://vantagemcp.dev/mcp"
+    }
+  }
+}

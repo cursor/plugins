@@ -1,0 +1,33 @@
+{
+  "name": "lexplio",
+  "displayName": "Lexplio",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Lexplio reviews leases, job offers and other contracts in plain English inside Grok Bot. Sign in with a Lexplio account to get a grade, risk score and quoted red flags, find renewal and notice deadlines with a calendar file, compare two versions clause by clause, track negotiation rounds, keep a clause watchlist, and draft a Word redline with tracked changes plus a counter-offer email that is never sent for you. Educational tool, not legal advice.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://lexplio.com/connect",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "lexplio",
+    "contracts",
+    "leases",
+    "job-offers",
+    "redline",
+    "legal",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "contracts",
+    "legal",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

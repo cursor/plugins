@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bygio": {
+      "type": "http",
+      "url": "https://bygio.ai/mcp/directory"
+    }
+  }
+}

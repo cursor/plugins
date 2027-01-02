@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cheap-gpus": {
+      "type": "http",
+      "url": "https://cheap-gpus.com/mcp"
+    }
+  }
+}

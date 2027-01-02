@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "viva-la-ventana": {
+      "type": "http",
+      "url": "https://vivalaventana.com/api/mcp"
+    }
+  }
+}
