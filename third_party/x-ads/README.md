@@ -36,6 +36,12 @@ Or run `/add-plugin x-ads` in chat.
 }
 ```
 
+## Skills
+
+| Skill | Purpose |
+| --- | --- |
+| `x-ads` | The X Ads MCP server's instructions: where to start, how to build and launch a campaign step by step, what spends money, and how to pause. Agents that don't read MCP server instructions, such as Grok Bot, get the same guidance from it. |
+
 ## What agents can do
 
 | Category | Capabilities |
