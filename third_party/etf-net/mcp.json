@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "etf-net": {
+      "type": "http",
+      "url": "https://mcp.etf.net/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "utably": {
+      "type": "http",
+      "url": "https://mcp.utably.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lexplio": {
+      "type": "http",
+      "url": "https://mcp.lexplio.com"
+    }
+  }
+}

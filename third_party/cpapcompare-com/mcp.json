@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cpapcompare-com": {
+      "type": "http",
+      "url": "https://cpapcompare.com/api/mcp"
+    }
+  }
+}

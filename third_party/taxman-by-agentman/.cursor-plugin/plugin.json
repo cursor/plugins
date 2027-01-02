@@ -1,0 +1,25 @@
+{
+  "name": "taxman-by-agentman",
+  "displayName": "Taxman by Agentman",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Free, open-source tax prep in your AI assistant. Taxman prepares a U.S. federal return (Form 1040 and schedules) for tax year 2025, a 2026 draft estimate, and state returns for 12 states (beta). The assistant runs the interview; the open-source engine does the math in code (133 benchmark returns, 0 differences); you get filled IRS PDFs to sign and mail. It can also check a return someone else prepared. Public MCP server, no sign-in, 7 read-only tools that take no personal data. Your documents stay in your conversation. No e-file, no upsells.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://taxman.agentman.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "taxman-by-agentman"
+  ],
+  "category": "integrations",
+  "tags": [
+    "integrations"
+  ],
+  "mcpServers": "./mcp.json"
+}

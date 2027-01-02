@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rankila": {
+      "type": "http",
+      "url": "https://rankila.com/api/mcp"
+    }
+  }
+}

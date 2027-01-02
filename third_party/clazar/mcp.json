@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clazar": {
+      "type": "http",
+      "url": "https://mcp.clazar.io"
+    }
+  }
+}

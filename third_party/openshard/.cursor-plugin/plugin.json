@@ -1,0 +1,31 @@
+{
+  "name": "openshard",
+  "displayName": "Openshard",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Ask about the work your AI coding agents did: what changed, which checks passed and what it cost. Openshard keeps a Receipt for each piece of agent work, and this connects those Receipts to your chat. Compare agents, models and repositories, see spend over time, find runs that failed their checks, or open one Receipt. It only reads.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://openshard.dev",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "openshard",
+    "coding-agents",
+    "receipts",
+    "observability",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "coding-agents",
+    "observability",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
