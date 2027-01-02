@@ -22,13 +22,17 @@ function ciCell(row: T.PrSnapshot): string {
 function reviewCell(row: T.PrSnapshot): string {
   if (row.kind !== "open") return "\u2014";
   const open = row.threads.length;
-  return row.reviewAutomationRunning
-    ? open
-      ? `🤖 running, ${open} open`
-      : "🤖 running"
-    : open
-      ? `📝 ${open} open`
-      : "✅";
+  const activity = row.facts.reviewActivityAfterHeadCommit;
+  const details = [
+    ...(row.reviewAutomationRunning ? ["🤖 running"] : []),
+    ...(open ? [`📝 ${open} open`] : []),
+    ...(activity === null || activity === undefined
+      ? ["⚠️ activity unavailable"]
+      : activity.length
+        ? [`💬 ${activity.length} after head commit`]
+        : []),
+  ];
+  return details.length ? details.join(", ") : "✅";
 }
 function mergeCell(row: T.PrSnapshot): string {
   if (row.kind === "merged") return "✅ merged";
