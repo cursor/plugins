@@ -14,6 +14,8 @@ Cursor confirms the plugin is installed.
 
 In Claude Code, run `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`. Claude Code prefixes plugin commands, so each command in this guide takes a `pstack:` prefix there, such as `/pstack:setup-pstack`, which writes its model rule to `~/.claude/rules/pstack-models.md`. The [Claude Code adapter](../harness/claude-code.md) covers the other differences.
 
+In GitHub Copilot, run `copilot plugin marketplace add cursor/plugins`, then `copilot plugin install pstack@cursor-plugins`. In the GitHub Copilot app you can instead add the `cursor/plugins` marketplace and install pstack from **Customize**. The app and the Copilot CLI share `~/.copilot`, so one install covers both. Copilot keeps command names, so `/setup-pstack` stays `/setup-pstack`, and it writes its model rule to a marked block in `~/.copilot/copilot-instructions.md`. pstack's agents take a `pstack:` prefix there, such as `pstack:poteto-agent`. The [GitHub Copilot adapter](https://github.com/cursor/plugins/blob/main/pstack/docs/harness/copilot.md) covers the other differences.
+
 ## Pick your models
 
 Run:
