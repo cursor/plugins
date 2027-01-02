@@ -44,6 +44,7 @@ Run against a `.lean` file pinned to Lean `v4.34.1`, or a standalone `.lean` fil
 
 - Write each rule the operator agrees to as an `INVARIANT`. A rule can check a screen, a result, a stored value, or a message. Add any variable a rule needs, and never weaken a rule to make it hold.
 - Write `Next` as a disjunction of actions, such as `YouPressPlay \/ YouPressStop`. Otherwise TLC names every step `Next`.
+- The report uses TLC's verdict-run coverage to list actions that made no step, without changing rule outcomes or the exit code. It groups parameter instances by declaration and counts successors before constraints apply. Actions under an empty `\E` domain are not instantiated or listed. If no coverage run explores every reachable state, the report notes that the actions may still happen beyond the explored states.
 - A state with no step out breaks `NoDeadlock`, even when it is a valid end state. If an `INVARIANT` or `PROPERTY` already uses `NoDeadlock`, the rule name is `CHECK_DEADLOCK`. Add a no-op end-state action to `Next`, such as `Done == phase \in {"paid", "failed"} /\ UNCHANGED vars`, and label it in `step()`.
 
 ### Pick the TLA+ chart
