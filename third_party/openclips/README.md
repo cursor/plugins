@@ -1,16 +1,16 @@
 # OpenClips.ai
 
-Cursor plugin that connects agents to [OpenClips](https://openclips.ai/mcp/cursor) through the hosted [Model Context Protocol](https://modelcontextprotocol.io/) server (`https://mcp.openclips.ai`).
+Cursor plugin that connects agents to [OpenClips](https://openclips.ai) through OpenClips' hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Generate AI videos, images, voice, music, and product ads across multiple models with OpenClips through one hosted OAuth MCP server with exact upfront Credit quotes before generating. Free to try with ⚡30 on signup, with live rates published at [openclips.ai/pricing.md](https://openclips.ai/pricing.md).
+Make AI videos and images from a prompt or a photo, check what a generation would cost, and open what you made before. Needs an OpenClips account, and generating costs credits.
 
 ## Install
 
-1. Open Cursor Settings, then Plugins.
-2. Search for **OpenClips.ai** and click Install.
-3. Complete the OpenClips.ai OAuth sign-in prompt in your browser.
+Open Cursor Settings -> Plugins, search for **OpenClips.ai**, and click **Install**. Or run:
 
-Or run `/add-plugin openclips`.
+```
+/add-plugin openclips
+```
 
 ## MCP
 
@@ -25,22 +25,14 @@ Or run `/add-plugin openclips`.
 }
 ```
 
-OpenClips MCP supports standard OAuth 2.1 with dynamic client registration (`https://mcp.openclips.ai/.well-known/oauth-protected-resource`), so there is no client ID or API key to configure.
-
-## Capabilities
-
-- **Live Model Catalog Discovery:** Query live video, image, audio, and 3D models, parameters, and current Credit rates dynamically.
-- **Upfront Credit Quotes:** Inspect exact Credit costs before confirming any paid generation.
-- **Multi-Model Generation & Templates:** Create launch-ready video ads, images, audio, and product clips under one credit balance.
-- **Open-Source Companion Engine:** Pair with MIT-licensed [OpenClips Agent Skills](https://github.com/openclips/skills) for local planning, Style Packs, and Brand Memory.
+OpenClips uses OAuth. Sign in with your OpenClips account in the browser when Cursor asks. There is no API key or client ID to set up.
 
 ## Docs
 
-- Website & Cursor Guide: https://openclips.ai/mcp/cursor
-- Agent Skills & OSS Repo: https://openclips.ai/skills · https://github.com/openclips/skills
-- Agent Setup Prompt: https://openclips.ai/agent-setup/prompt.md
-- Live Pricing: https://openclips.ai/pricing.md
-- Server URL: https://mcp.openclips.ai
+- Tools: https://openclips.ai/mcp
+- Cursor guide: https://openclips.ai/mcp/cursor
+- Prices: https://openclips.ai/pricing
+- MCP server: https://mcp.openclips.ai
 
 ## License
 

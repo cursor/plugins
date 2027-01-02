@@ -3486,7 +3486,7 @@
     {
       "name": "openclips",
       "source": "third_party/openclips",
-      "description": "Generate AI videos, images, voice, music, and product ads across multiple models with OpenClips through one hosted OAuth MCP server with exact upfront Credit quotes before generating."
+      "description": "Make AI videos and images from a prompt or a photo, check what a generation would cost, and open what you made before. Needs an OpenClips account, and generating costs credits."
     }
   ]
 }
