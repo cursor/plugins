@@ -2,6 +2,13 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.8
+
+- The setup skill says the bot computer reaches tailnets like the member's laptop: full names, short names and `100.x` addresses on the default tailnet, split DNS, subnet-router hosts by name, and devices shared in from another tailnet, on any TCP port.
+- The bot computer's browser reaches tailnet hosts by full name or Tailscale address and keeps its sign-ins, so the member and the bot share one window.
+- Names the limits from the bot computer: UDP, `ping`, inbound connections, IPv6 tailnet addresses, and sign-ins that require a managed device certificate.
+- Uses the app's words (accounts under **Accounts** with **Reconnect**, the connect card in chat) and drops the disconnect flow.
+
 ## 1.0.7
 
 - The setup skill says the bot computer reaches tailnet hosts by full name only, not by `100.x` address or short name, and that split DNS and subnet routes need nothing turned on.
