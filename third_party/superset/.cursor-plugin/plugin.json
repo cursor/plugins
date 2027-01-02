@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Ask for any workout in Grok, and log each set with an interactive workout player. Members and coaches can access their Superset programs too: coaches build and assign programs, clients and members train them.",
+  "description": "Ask Grok for a workout, log every set, and watch your personal records add up. Free for members: sign in with the Superset account you use with your coach. Coaches can build and assign programs too.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,9 +15,16 @@
   "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [
+    "workouts",
+    "fitness",
+    "gym",
+    "strength",
+    "workout log",
+    "training",
+    "personal trainer",
+    "coaching",
     "superset",
-    "mcp",
-    "integrations"
+    "mcp"
   ],
   "category": "integrations",
   "tags": [

@@ -1,0 +1,36 @@
+{
+  "name": "testee-ai",
+  "displayName": "testee.ai",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "testee.ai is an AI interviewer for hiring teams. Connect your workspace to draft interviews from a job description, invite candidates, follow up on open invitations and read interview results with scores, must-haves and suggested questions for the next round. Scores are for people to review. The hiring decision stays with your team. Needs a testee.ai account; the 14-day trial needs no card.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://testee.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "testee-ai",
+    "hiring",
+    "recruiting",
+    "interviews",
+    "ai-interviewer",
+    "candidates",
+    "screening",
+    "hr",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "hiring",
+    "recruiting",
+    "interviews",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

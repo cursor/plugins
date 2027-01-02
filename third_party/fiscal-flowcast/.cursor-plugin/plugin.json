@@ -1,0 +1,36 @@
+{
+  "name": "fiscal-flowcast",
+  "displayName": "Fiscal Flowcast",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Cash-flow, net-worth, bills and what-if forecasts from your own Fiscal Flowcast books. It can also draft changes you approve, like a new bill or goal.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://fiscalflowcast.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "fiscal-flowcast",
+    "personal-finance",
+    "cash-flow",
+    "net-worth",
+    "budgeting",
+    "forecasting",
+    "bills",
+    "financial-planning",
+    "mcp"
+  ],
+  "category": "finance-and-legal",
+  "tags": [
+    "personal-finance",
+    "cash-flow",
+    "budgeting",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

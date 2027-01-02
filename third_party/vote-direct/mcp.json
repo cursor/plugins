@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vote-direct": {
+      "type": "http",
+      "url": "https://vote.direct/api/mcp/grok"
+    }
+  }
+}

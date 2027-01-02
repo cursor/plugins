@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opstats": {
+      "type": "http",
+      "url": "https://app.opstats.gg/mcp"
+    }
+  }
+}

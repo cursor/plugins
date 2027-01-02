@@ -1,12 +1,12 @@
-# Seepm
+# SeePM
 
-Cursor plugin that connects agents to [Seepm](https://www.seepm.app) through Seepm's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [SeePM](https://www.seepm.app) through SeePM's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Read and change Google Ads, Meta, TikTok, LinkedIn and 11 more ad platforms from chat; every change waits for your approval.
+Read and change your ads on Google, Meta, TikTok, LinkedIn and 8 more ads platforms from chat, plus Analytics, Tag Manager and Search Console. You decide, agents execute, as one mind.
 
 ## Install
 
-Open Cursor Settings -> Plugins, search for **Seepm**, click **Install**, and complete the sign-in prompt. Or run `/add-plugin seepm`.
+Open Cursor Settings -> Plugins, search for **SeePM**, click **Install**, and complete the sign-in prompt. Or run `/add-plugin seepm`.
 
 ## MCP
 
@@ -21,7 +21,7 @@ Open Cursor Settings -> Plugins, search for **Seepm**, click **Install**, and co
 }
 ```
 
-Seepm supports dynamic client registration, so there is no client ID or API key to configure. Each person signs in with their own Seepm account.
+SeePM supports dynamic client registration, so there is no client ID or API key to configure. Each person signs in with their own SeePM account.
 
 ## What agents can do
 
@@ -31,7 +31,7 @@ Seepm supports dynamic client registration, so there is no client ID or API key 
 | --- | --- |
 | `get_my_profile` | Get the signed-in user profile. |
 | `save_my_profile` | Update the signed-in user profile. |
-| `list_clients` | List Seepm clients. |
+| `list_clients` | List SeePM clients. |
 | `get_client_card` | Get a client profile card and linked ad accounts. |
 | `create_client` | Create a new client. |
 | `update_client` | Update an existing client. |
@@ -45,12 +45,12 @@ Seepm supports dynamic client registration, so there is no client ID or API key 
 | Tool | Description |
 | --- | --- |
 | `list_platform_tools` | List available tools for connected ad platforms. |
-| `list_seepm_actions` | List available Seepm actions. |
+| `list_seepm_actions` | List available SeePM actions. |
 | `read_platform_data` | Read data from a connected ad platform. |
-| `run_seepm_read` | Run a read operation in Seepm. |
+| `run_seepm_read` | Run a read operation in SeePM. |
 | `show_change_preview` | Preview a proposed ad platform change before approval. |
 | `change_platform` | Propose or apply an approved ad platform change. |
-| `run_seepm_change` | Run an approved change action in Seepm. |
+| `run_seepm_change` | Run an approved change action in SeePM. |
 | `get_budget_alerts` | Get configured budget alerts. |
 | `set_budget_alert` | Configure a budget alert. |
 
@@ -68,14 +68,14 @@ Seepm supports dynamic client registration, so there is no client ID or API key 
 | `run_persona_search` | Run a persona search. |
 | `create_upload_link` | Create a file upload link. |
 | `finish_upload` | Complete an upload. |
-| `report_issue` | Report an issue to Seepm. |
+| `report_issue` | Report an issue to SeePM. |
 
 ## Docs
 
 - Website: https://www.seepm.app
 - MCP server: `https://www.seepm.app/api/mcp`
 
-Logo is the Seepm logo from the vendor's plugin submission.
+Logo is the SeePM logo from the vendor's plugin submission.
 
 ## License
 

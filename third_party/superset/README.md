@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Superset](https://supersetapp.com) through Superset's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Ask for any workout in Grok, and log each set with an interactive workout player. Members and coaches can access their Superset programs too: coaches build and assign programs, clients and members train them.
+Ask Grok for a workout, log every set, and watch your personal records add up. Free for members: sign in with the Superset account you use with your coach. Coaches can build and assign programs too.
 
 ## Install
 

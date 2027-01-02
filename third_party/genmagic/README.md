@@ -55,6 +55,8 @@ GenMagic supports dynamic client registration (OAuth 2.1), so there is no client
 | `create_batch` | Make many clips or pictures in one call with GenMagic: a clip of each picture in a set (a catalogue, a listing, a folder of photos), several versions of an ad, or every shot of a script. Use it instead of calling create_video or generate_image again and again: 8 are made at a time on GenMagic's side, and nobody has to wait or poll in between. Up to 12 items in one batch, up to 100 on a monthly plan. Call it first with estimate_only: true, tell the person the price, and start it once they agree. Each item is charged when it is done, and one that fails is not charged. When the balance runs out the rest wait and go on by themselves after a top-up. Then read it with get_batch. |
 | `get_batch` | Read a batch started with create_batch: how many are ready, and the address of every finished clip or picture with your own custom_id. A batch of clips takes minutes: each call waits a little for the next one that is ready, and the batch goes on without you. |
 | `plan_routine` | Plan videos or images on a schedule: the price of one run and of a month on this account, how long the balance lasts, what pays for it, and the text to save as the routine. Starts nothing and costs nothing. |
+| `make_finished_video` | Hand over a whole video instead of one clip: an ad, product videos, a short film, a narrated video, a music video or a lesson. Answers with one link where the person sees all of it and its full price first, free and without an account. Needs no sign-in. |
+| `make_picture_book` | Turn a children's story into an illustrated picture book. Answers with one link where the characters, the cover and the first page are painted free. Needs no sign-in. |
 
 ## Docs
 

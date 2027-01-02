@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arkangel-ai": {
+      "type": "http",
+      "url": "https://arkangel.ai/mcp?src=grok"
+    }
+  }
+}

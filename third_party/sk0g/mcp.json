@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sk0g": {
+      "type": "http",
+      "url": "https://sk0g.com/mcp/grok"
+    }
+  }
+}
