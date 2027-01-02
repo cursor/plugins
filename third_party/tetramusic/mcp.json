@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tetramusic": {
+      "type": "http",
+      "url": "https://tetramusic.ai/mcp"
+    }
+  }
+}

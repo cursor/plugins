@@ -1,0 +1,25 @@
+{
+  "name": "vantage-ai-visibility",
+  "displayName": "Vantage AI Visibility",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "AI visibility checker and AI citation tracker for SEO, GEO and AEO. See whether ChatGPT, Gemini, Perplexity and Google AI Overviews cite your website or mention your brand, which questions already cite you, who is cited instead, and what the cited answer covers that your page does not. Ask \"Does ChatGPT cite my site?\", \"Who is cited instead of us?\" or \"Why is my page not cited?\". Eleven read-only tools; it never changes your site. Sign in with your email. Works on every plan, Free included (30 units a month, no card).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://vantagemcp.dev",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "vantage-ai-visibility"
+  ],
+  "category": "integrations",
+  "tags": [
+    "integrations"
+  ],
+  "mcpServers": "./mcp.json"
+}

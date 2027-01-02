@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opportify": {
+      "type": "http",
+      "url": "https://mcp.opportify.ai/mcp"
+    }
+  }
+}

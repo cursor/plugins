@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deskdrills": {
+      "type": "http",
+      "url": "https://mcp.deskdrills.com/mcp"
+    }
+  }
+}

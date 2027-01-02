@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vibetraveler": {
+      "type": "http",
+      "url": "https://www.vibetraveler.com/mcp/public"
+    }
+  }
+}

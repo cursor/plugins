@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ioutlet": {
+      "type": "http",
+      "url": "https://ioutlet.pt/mcp"
+    }
+  }
+}
