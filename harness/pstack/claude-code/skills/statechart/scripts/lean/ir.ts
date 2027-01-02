@@ -201,6 +201,7 @@ export type Drawn = Omit<Block, "into"> & {
   tags: string[];
   differentGoals: boolean;
   foldedEntries: FoldedEntry[];
+  originalIndex?: number;
   hidden: { steps: number; cases: number } | undefined;
 };
 
