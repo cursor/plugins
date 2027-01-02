@@ -1,11 +1,11 @@
 {
   "name": "3gpp-scout",
   "displayName": "3GPP Scout",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates.",
+  "description": "Answer 5G, LTE and RAN questions from the 3GPP specs, with spec number, version and clause. For telecom and wireless engineers: search specifications, TDocs and meeting decisions, look up timers and cause codes, and follow a topic for updates.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -17,9 +17,15 @@
   "keywords": [
     "3gpp",
     "5g",
+    "5g-nr",
     "nr",
     "lte",
+    "4g",
+    "6g",
+    "ran",
     "telecom",
+    "wireless",
+    "cellular",
     "specifications",
     "tdocs",
     "mcp"
@@ -28,8 +34,11 @@
   "tags": [
     "3gpp",
     "telecom",
+    "wireless",
+    "5g",
     "research",
     "mcp"
   ],
+  "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }
