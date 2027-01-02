@@ -994,6 +994,11 @@
       "description": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny."
     },
     {
+      "name": "iflytek-skills",
+      "source": "third_party/iflytek-skills",
+      "description": "Speech, OCR, translation, proofreading, and multimodal workflows powered by iFLYTEK APIs."
+    },
+    {
       "name": "assemblyai",
       "source": "third_party/assemblyai",
       "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI."
