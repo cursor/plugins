@@ -480,3 +480,23 @@ describe("polling deadline sleeps", () => {
   });
 
 });
+
+it("a rerun pending on the same head does not report the superseded failure", async () => {
+  const reader = fakeReader({
+    fastPath: {
+      kind: "checks",
+      checks: [
+        { ...failedCheck("build"), completedAt: "2026-11-28T10:00:00Z" },
+        { ...pendingCheck("build"), startedAt: "2026-11-28T11:00:00Z" },
+      ],
+    },
+  });
+  const snapshot = await readSnapshot({
+    reader,
+    context: context(6),
+    pendingHistory: "omit",
+    allowDraft: false,
+  });
+  if (snapshot.kind !== "open") throw new Error("expected open snapshot");
+  expect(snapshot.ci.kind).toBe("ci-pending");
+});
