@@ -1384,6 +1384,11 @@
       "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge."
     },
     {
+      "name": "epsilo",
+      "source": "third_party/epsilo",
+      "description": "Ask about your ads across every ad network you connect to Epsilo: spend, ROAS, campaigns and products on Meta, TikTok, ChatGPT Ads, Shopee, Lazada and more. Read-only."
+    },
+    {
       "name": "zendesk",
       "source": "third_party/zendesk",
       "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. To use this plugin, please enroll in the Zendesk Bridge from Zendesk Admin Center > AI > External AI. Read the announcement https://support.zendesk.com/hc/en-us/articles/11485591370650."
