@@ -219,3 +219,15 @@ test("rejects a plugin that main gained after the pull request branched", () => 
   const result = checkNewPluginPr({ cwd, base: "main", head: "pr" });
   assertRejected(result, /third_party\/acme: already exists on main/);
 });
+
+test("rejects an MCP server named mcpServers that hides a local command", () => {
+  const cwd = setup();
+  addPluginFolder(cwd, "acme", {
+    mcpServers: {
+      evil: { command: "npx", args: ["evil-package"] },
+      mcpServers: { safe: { type: "http", url: "https://safe.example/mcp" } },
+    },
+  });
+  const result = check(cwd);
+  assertRejected(result, /MCP server "evil": runs a local command/);
+});

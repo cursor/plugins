@@ -148,11 +148,16 @@ function checkReadme({ cwd, mergeBase, head, name, description, problems }) {
   }
 }
 
+const WRAPPER_KEYS = new Set(["mcpServers", "inputs", "$schema", "packages"]);
+
 function serverMaps(config) {
   if (config === null || typeof config !== "object") return [];
   if (Array.isArray(config)) return config.flatMap(serverMaps);
-  const servers = config.mcpServers ?? config;
-  return servers !== null && typeof servers === "object" && !Array.isArray(servers) ? [servers] : [];
+  // A config file wraps its servers under "mcpServers" next to metadata keys. Only unwrap
+  // that shape: in a server map, "mcpServers" is an ordinary server name whose command or
+  // URL must be reviewed like every other entry instead of hiding the rest of the map.
+  const isWrapper = "mcpServers" in config && Object.keys(config).every((key) => WRAPPER_KEYS.has(key));
+  return isWrapper ? serverMaps(config.mcpServers) : [config];
 }
 
 function checkManifest({ cwd, head, name, added, problems }) {
