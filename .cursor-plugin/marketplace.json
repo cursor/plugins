@@ -1259,6 +1259,11 @@
       "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw."
     },
     {
+      "name": "midjourney",
+      "source": "third_party/midjourney",
+      "description": "Generate Midjourney images and retrieve the finished image."
+    },
+    {
       "name": "paidsync",
       "source": "third_party/paidsync",
       "description": "Campaign management, keyword research, ad copy and bidding for Google Ads, Meta Ads (Facebook, Instagram), LinkedIn Ads and TikTok Ads. Also Microsoft Ads, Snapchat Ads and ChatGPT Ads, plus budgets, PPC audits, ROAS reporting, GA4 and Tag Manager, from Cursor."
