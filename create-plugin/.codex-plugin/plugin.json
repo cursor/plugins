@@ -1,0 +1,33 @@
+{
+  "name": "create-plugin",
+  "version": "1.0.0",
+  "description": "Scaffold and validate new agent plugins. Handles directory setup, manifest generation, and pre-submission quality checks for the marketplace.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com",
+    "url": "https://cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "create-plugin",
+    "cursor-plugin",
+    "marketplace",
+    "plugin-authoring"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Create Plugin",
+    "shortDescription": "Scaffold and validate new agent plugins.",
+    "longDescription": "Scaffold and validate new agent plugins. Handles directory setup, manifest generation, and pre-submission quality checks for the marketplace. Ships skills: `create-plugin-scaffold`, `review-plugin-submission`.",
+    "developerName": "Cursor",
+    "category": "Coding",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://cursor.com",
+    "supportURL": "https://github.com/cursor/plugins/issues",
+    "logo": "./assets/avatar.png"
+  }
+}

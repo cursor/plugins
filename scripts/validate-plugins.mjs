@@ -114,11 +114,98 @@ for (const entry of claudeMarketplace.plugins ?? []) {
       `Plugin "${entry.name}": Claude marketplace name does not match .claude-plugin/plugin.json name "${pluginJson.name}"`
     );
   }
+
+  if (
+    entry.strict === false &&
+    Array.isArray(entry.skills) &&
+    existsSync(pluginJsonPath)
+  ) {
+    fail(
+      `Plugin "${entry.name}": Claude marketplace entry has strict:false skills list alongside .claude-plugin/plugin.json; remove the marketplace skills list`
+    );
+  }
+
+  if (
+    typeof pluginJson.skills === "string" &&
+    !pluginJson.skills.startsWith("./")
+  ) {
+    fail(
+      `Plugin "${entry.name}": .claude-plugin/plugin.json skills path must be ./-relative (got "${pluginJson.skills}")`
+    );
+  }
+}
+
+const agentsMarketplacePath = resolve(root, ".agents/plugins/marketplace.json");
+const agentsMarketplace = existsSync(agentsMarketplacePath)
+  ? loadJSON(agentsMarketplacePath)
+  : { plugins: [] };
+
+if (!existsSync(agentsMarketplacePath)) {
+  fail(".agents/plugins/marketplace.json not found");
+} else if (!agentsMarketplace.name || !Array.isArray(agentsMarketplace.plugins)) {
+  fail(
+    ".agents/plugins/marketplace.json must include name and a plugins array"
+  );
+}
+
+for (const entry of agentsMarketplace.plugins ?? []) {
+  const sourcePath =
+    typeof entry.source === "string"
+      ? entry.source
+      : entry.source?.path;
+  if (!sourcePath) {
+    fail(`Agents marketplace plugin "${entry.name}": missing source path`);
+    continue;
+  }
+
+  const pluginDir = resolve(root, sourcePath);
+  const pluginJsonPath = resolve(pluginDir, ".codex-plugin/plugin.json");
+
+  if (!existsSync(pluginDir)) {
+    fail(
+      `Agents marketplace plugin "${entry.name}": source directory "${sourcePath}" does not exist`
+    );
+    continue;
+  }
+
+  if (!existsSync(pluginJsonPath)) {
+    fail(
+      `Agents marketplace plugin "${entry.name}": missing .codex-plugin/plugin.json in "${sourcePath}"`
+    );
+    continue;
+  }
+
+  const pluginJson = loadJSON(pluginJsonPath);
+  if (pluginJson.name && pluginJson.name !== entry.name) {
+    fail(
+      `Agents marketplace plugin "${entry.name}": name does not match .codex-plugin/plugin.json name "${pluginJson.name}"`
+    );
+  }
+
+  if (
+    typeof pluginJson.skills === "string" &&
+    !pluginJson.skills.startsWith("./")
+  ) {
+    fail(
+      `Plugin "${entry.name}": .codex-plugin/plugin.json skills path must be ./-relative (got "${pluginJson.skills}")`
+    );
+  }
+
+  const logo = pluginJson.interface?.logo;
+  if (typeof logo === "string") {
+    const logoPath = resolve(pluginDir, logo);
+    if (!existsSync(logoPath)) {
+      fail(
+        `Plugin "${entry.name}": .codex-plugin/plugin.json logo "${logo}" does not exist`
+      );
+    }
+  }
 }
 
 const manifestPaths = [
   ".cursor-plugin/plugin.json",
   ".claude-plugin/plugin.json",
+  ".codex-plugin/plugin.json",
   "plugin.json",
 ];
 const sources = new Map();
@@ -127,6 +214,15 @@ for (const entry of [
   ...(claudeMarketplace.plugins ?? []),
 ]) {
   sources.set(resolve(root, entry.source), entry.name);
+}
+for (const entry of agentsMarketplace.plugins ?? []) {
+  const sourcePath =
+    typeof entry.source === "string"
+      ? entry.source
+      : entry.source?.path;
+  if (sourcePath) {
+    sources.set(resolve(root, sourcePath), entry.name);
+  }
 }
 
 for (const [pluginDir, name] of sources) {

@@ -1,0 +1,34 @@
+{
+  "name": "teaching",
+  "version": "1.0.0",
+  "description": "Skill mapping, practice plans, and learning retrospectives. Builds personalized roadmaps with milestones and practice checkpoints, and runs periodic reviews to adjust based on progress.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com",
+    "url": "https://cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "teaching",
+    "study-plan",
+    "practice",
+    "feedback",
+    "mentorship"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Teaching",
+    "shortDescription": "Skill mapping, practice plans, and learning retrospectives.",
+    "longDescription": "Skill mapping, practice plans, and learning retrospectives. Builds personalized roadmaps with milestones and practice checkpoints, and runs periodic reviews to adjust based on progress. Ships skills: `create-learning-path`, `run-learning-retrospective`.",
+    "developerName": "Cursor",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://cursor.com",
+    "supportURL": "https://github.com/cursor/plugins/issues",
+    "logo": "./assets/avatar.png"
+  }
+}

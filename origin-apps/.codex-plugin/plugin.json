@@ -1,0 +1,35 @@
+{
+  "name": "origin-apps",
+  "version": "0.1.0",
+  "description": "Skills for building on the Cursor Origin API. Fetch the live spec first, then follow the Origin rules for credentials, scopes, webhooks, paging, and errors. Includes a skill that plans the port of an existing GitHub App.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com",
+    "url": "https://cursor.com"
+  },
+  "homepage": "https://cursor.com/docs/api/origin",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "cursor-plugin",
+    "origin",
+    "origin-api",
+    "origin-app",
+    "webhooks",
+    "github-app"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Origin Apps",
+    "shortDescription": "Skills for building on the Cursor Origin API. Fetch the live spec first, then follow the Origin rules for credentials, scopes, webhooks, paging, and errors. Includes a skill that plans the port of an existing GitHub App.",
+    "longDescription": "Skills for building on the Cursor Origin API. Fetch the live spec first, then follow the Origin rules for credentials, scopes, webhooks, paging, and errors. Includes a skill that plans the port of an existing GitHub App. Ships skills: `origin-api`, `port-github-app-to-origin`.",
+    "developerName": "Cursor",
+    "category": "Coding",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://cursor.com/docs/api/origin",
+    "supportURL": "https://github.com/cursor/plugins/issues",
+    "logo": "./assets/logo.png"
+  }
+}

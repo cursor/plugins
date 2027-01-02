@@ -4,16 +4,250 @@
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
+  "description": "Official Cursor plugins: agent skills and developer workflows for Claude Code",
   "plugins": [
+    {
+      "name": "advisor",
+      "source": "./advisor",
+      "description": "Consult a stronger model at key checkpoints: before major decisions, when stuck on an error, and before declaring a task done. The advisor gets a full briefing plus the conversation transcript, returns guidance, and the main model keeps doing the work.",
+      "category": "development",
+      "keywords": [
+        "advisor",
+        "second-opinion",
+        "grok",
+        "multi-model",
+        "subagents",
+        "review",
+        "quality"
+      ]
+    },
+    {
+      "name": "agent-compatibility",
+      "source": "./agent-compatibility",
+      "description": "CLI-backed repo compatibility scans plus agents that audit startup, validation, and docs against reality.",
+      "category": "development",
+      "keywords": [
+        "agent-compatibility",
+        "agents",
+        "compatibility",
+        "cursor-plugin",
+        "repo-audit",
+        "startup",
+        "validation"
+      ]
+    },
+    {
+      "name": "cli-for-agent",
+      "source": "./cli-for-agent",
+      "description": "Patterns for designing CLIs that coding agents can run reliably: non-interactive flags, layered help with examples, pipelines, actionable errors, idempotency, and dry-run.",
+      "category": "development",
+      "keywords": [
+        "cli",
+        "command-line",
+        "agents",
+        "automation",
+        "terminal",
+        "flags",
+        "help"
+      ]
+    },
+    {
+      "name": "continual-learning",
+      "source": "./continual-learning",
+      "description": "Incrementally learns durable user preferences and workspace facts from transcript changes and keeps AGENTS.md up to date with plain bullet points.",
+      "category": "development",
+      "keywords": [
+        "continual-learning",
+        "agent-memory",
+        "transcripts",
+        "hooks",
+        "incremental"
+      ]
+    },
+    {
+      "name": "create-plugin",
+      "source": "./create-plugin",
+      "description": "Scaffold and validate new agent plugins. Handles directory setup, manifest generation, and pre-submission quality checks for the marketplace.",
+      "category": "development",
+      "keywords": [
+        "create-plugin",
+        "cursor-plugin",
+        "marketplace",
+        "plugin-authoring"
+      ]
+    },
+    {
+      "name": "cursor-sdk",
+      "source": "./cursor-sdk",
+      "description": "Build apps, scripts, and automations with the TypeScript SDK.",
+      "category": "development",
+      "keywords": [
+        "cursor-sdk",
+        "cursor",
+        "sdk",
+        "typescript",
+        "agents",
+        "automation",
+        "ci",
+        "mcp"
+      ]
+    },
+    {
+      "name": "cursor-team-kit",
+      "source": "./cursor-team-kit",
+      "description": "Internal engineering team workflows for CI, code review, shipping, control-cli, control-ui, verify-this, test reliability, code cleanup, and work summaries. Designed to work without requiring third-party service integrations.",
+      "category": "development",
+      "keywords": [
+        "cursor-team-kit",
+        "ci",
+        "code-review",
+        "shipping",
+        "testing",
+        "verification",
+        "local-automation"
+      ]
+    },
+    {
+      "name": "docs-canvas",
+      "source": "./docs-canvas",
+      "description": "Render documentation as a navigable canvas.",
+      "category": "development",
+      "keywords": [
+        "cursor-plugin",
+        "canvas",
+        "documentation",
+        "docs",
+        "architecture",
+        "reference"
+      ]
+    },
+    {
+      "name": "dyl-stack",
+      "source": "./dyl-stack",
+      "description": "Dylan's agent style on top of pstack: root causes over symptom patches, The Algorithm before design, terse verified delivery, a PR review that fits in a paste, and Figma-to-UI with a visual judge.",
+      "category": "development",
+      "keywords": [
+        "dyl-stack",
+        "dyl-mode",
+        "pstack",
+        "figma",
+        "code-review",
+        "agent-style"
+      ]
+    },
+    {
+      "name": "grok-voice",
+      "source": "./grok-voice",
+      "description": "Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions.",
+      "category": "development",
+      "keywords": [
+        "grok",
+        "xai",
+        "voice",
+        "realtime",
+        "speech-to-speech",
+        "speech-to-text",
+        "text-to-speech",
+        "dictation"
+      ]
+    },
+    {
+      "name": "orchestrate",
+      "source": "./orchestrate",
+      "description": "Fan a large task out across parallel cloud agents via the Cursor SDK: planners publish tasks, workers hand off back up, and a script reconciles the tree from disk and git.",
+      "category": "development",
+      "keywords": [
+        "orchestrate",
+        "cursor",
+        "cursor-sdk",
+        "agents",
+        "cloud-agents",
+        "parallel",
+        "automation"
+      ]
+    },
     {
       "name": "origin-apps",
       "source": "./origin-apps",
-      "description": "Skills for building on the Cursor Origin API. Fetch the live spec first, then follow the Origin rules for credentials, scopes, webhooks, paging, and errors. Includes a skill that plans the port of an existing GitHub App."
+      "description": "Skills for building on the Cursor Origin API. Fetch the live spec first, then follow the Origin rules for credentials, scopes, webhooks, paging, and errors. Includes a skill that plans the port of an existing GitHub App.",
+      "category": "development",
+      "keywords": [
+        "cursor-plugin",
+        "origin",
+        "origin-api",
+        "origin-app",
+        "webhooks",
+        "github-app"
+      ]
+    },
+    {
+      "name": "pr-review-canvas",
+      "source": "./pr-review-canvas",
+      "description": "Render PR diffs as review canvases grouped by importance.",
+      "category": "development",
+      "keywords": [
+        "cursor-plugin",
+        "canvas",
+        "pr-review",
+        "code-review",
+        "diff",
+        "pull-request"
+      ]
     },
     {
       "name": "pstack",
       "source": "./harness/pstack/claude-code",
-      "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence."
+      "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+      "category": "development",
+      "keywords": [
+        "pstack",
+        "poteto-mode",
+        "workflow",
+        "principles",
+        "agent-style"
+      ]
+    },
+    {
+      "name": "ralph-loop",
+      "source": "./ralph-loop",
+      "description": "Continuous self-referential AI loops for iterative development, implementing the Ralph Wiggum technique. Run the agent in a while-true loop with the same prompt until task completion.",
+      "category": "development",
+      "keywords": [
+        "ralph",
+        "loop",
+        "iteration",
+        "self-referential",
+        "automation",
+        "iterative-development"
+      ]
+    },
+    {
+      "name": "teaching",
+      "source": "./teaching",
+      "description": "Skill mapping, practice plans, and learning retrospectives. Builds personalized roadmaps with milestones and practice checkpoints, and runs periodic reviews to adjust based on progress.",
+      "category": "productivity",
+      "keywords": [
+        "teaching",
+        "study-plan",
+        "practice",
+        "feedback",
+        "mentorship"
+      ]
+    },
+    {
+      "name": "thermos",
+      "source": "./thermos",
+      "description": "Thermo-nuclear branch review: deep correctness and security audits plus harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional take-the-wheel and FSD merge-ready flows.",
+      "category": "development",
+      "keywords": [
+        "thermos",
+        "thermo-nuclear",
+        "code-review",
+        "deep-review",
+        "code-quality",
+        "security-review",
+        "subagents"
+      ]
     }
   ]
 }
