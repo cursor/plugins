@@ -189,6 +189,53 @@ describe("closed enum parsing", () => {
     isDraft: false,
   };
 
+  it("reports settled reviews without letting later comments or older reviews replace them", () => {
+    const review = (login: string, state: string, day: number) => ({
+      author: { login },
+      state,
+      submittedAt: `2026-11-0${day}T12:00:00Z`,
+    });
+    const facts = parsePullRequest({
+      ...rawPullRequest,
+      reviews: [
+        review("Alice", "APPROVED", 3),
+        review("alice", "COMMENTED", 5),
+        review("alice", "CHANGES_REQUESTED", 1),
+        review("bob", "CHANGES_REQUESTED", 2),
+        review("bob", "DISMISSED", 4),
+        review("chris", "PENDING", 5),
+        { ...review("deleted", "APPROVED", 1), author: null },
+      ],
+      reviewRequests: [
+        { __typename: "User", login: "bob" },
+        { __typename: "Bot", login: "helper[bot]" },
+        { __typename: "Team", slug: "release-reviewers" },
+      ],
+    }, context);
+    expect(facts.reviewDecision).toBe("APPROVED");
+    expect(facts.reviewDetails).toEqual({
+      latestByReviewer: [
+        { login: "Alice", state: "APPROVED", submittedAt: "2026-11-03T12:00:00Z" },
+        { login: "bob", state: "DISMISSED", submittedAt: "2026-11-04T12:00:00Z" },
+      ],
+      pendingRequests: [
+        { kind: "user", login: "bob" },
+        { kind: "bot", login: "helper[bot]" },
+        { kind: "team", slug: "release-reviewers" },
+      ],
+      historyMayBeTruncated: false,
+    });
+  });
+
+  it("marks the review history as potentially incomplete at the CLI page limit", () => {
+    const facts = parsePullRequest({
+      ...rawPullRequest,
+      reviews: Array.from({ length: 100 }, () => ({ state: "COMMENTED" })),
+      reviewRequests: [],
+    }, context);
+    expect(facts.reviewDetails.historyMayBeTruncated).toBe(true);
+  });
+
   it("accepts mergeStateStatus CONFLICTING", () => {
     expect(
       parsePullRequest(

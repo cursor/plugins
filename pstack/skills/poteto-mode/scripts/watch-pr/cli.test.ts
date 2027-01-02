@@ -127,6 +127,7 @@ describe("rendering", () => {
           mergeable: "MERGEABLE",
           mergeStateStatus: "CLEAN",
           reviewDecision: "APPROVED",
+          reviewDetails: { latestByReviewer: [], pendingRequests: [], historyMayBeTruncated: false },
           headRefOid: "head",
           headRefName: "feature",
           baseRefName: "main",
