@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aipathway": {
+      "type": "http",
+      "url": "https://connect.aipathway.com.au/api/mcp"
+    }
+  }
+}
